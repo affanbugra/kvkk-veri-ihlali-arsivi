@@ -5,11 +5,11 @@
     "veriSorumlusu": "Sadunoğlu İnşaat Taah.Day. Tük. Malları San. ve Tic. AŞ (Mard-Inn Hotel)",
     "sektor": "Turizm ve Konaklama",
     "ihlalTuru": "Siber Saldırı",
-    "ihlalOzeti": "Veri sorumlusu bünyesindeki sunucu sistemlerine ve misafir kablosuz ağ (wi-fi) altyapısına yönelik siber saldırı gerçekleştirilmiş; sistem ve dosyalara erişim engellenmiş ve sunucuda kayıtlı otel misafirlerine ait kişisel veriler yetkisiz kişilerce ele geçirilmiştir.",
+    "ihlalOzeti": "Veri sorumlusunun sunucu sistemlerine ve misafir kablosuz ağ altyapısına yönelik siber saldırı sonucunda sistem ve dosyalara erişim engellenmiş, sunucuda kayıtlı otel misafirlerine ait kişisel veriler yetkisiz kişilerce ele geçirilmiştir.",
     "veriIsleyenKaynakli": false,
     "ihlalBaslangicTarihi": "2026-10-27",
     "tespitTarihi": "2026-10-27",
-    "etkilenenKisiAciklama": "İhlalden etkilenen kişi sayısı hakkında net bir tespit yapılamadığı belirtilmiştir.",
+    "etkilenenKisiAciklama": "Etkilenen kişi sayısı hakkında net bir tespit yapılamadığı belirtilmiştir.",
     "etkilenenKisiGrubu": "Çalışanlar, Müşteriler, Kullanıcılar",
     "veriKategorileri": [
       "Kimlik",
@@ -21,7 +21,7 @@
       "İşlem Güvenliği",
       "Görsel ve İşitsel Kayıtlar"
     ],
-    "veriDetayi": "Kimlik, iletişim, özlük, müşteri işlem, fiziksel mekân güvenliği, işlem güvenliği, finans, görsel ve işitsel kayıtlar",
+    "veriDetayi": "Kimlik, iletişim, özlük, müşteri işlem, fiziksel mekân güvenliği, işlem güvenliği, finans, görsel ve işitsel kayıtlar.",
     "kurulKararNo": "2026/2485",
     "kurulKararTarihi": "2026-11-11",
     "baslik": "Kamuoyu Duyurusu (Veri İhlali Bildirimi) – Sadunoğlu İnşaat Taah.Day. Tük. Malları San. ve Tic. AŞ (Mard-Inn Hotel)",

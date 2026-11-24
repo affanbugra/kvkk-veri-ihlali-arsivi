@@ -67,7 +67,7 @@
       "İletişim",
       "İşlem Güvenliği"
     ],
-    "veriDetayi": "Ad, soyad, telefon numarası, e-posta adresi, adres ve (hash'li) parola bilgileri",
+    "veriDetayi": "Ad, soyad, telefon numarası, e-posta adresi, adres ve (hash\u0027li) parola bilgileri",
     "veriIsleyenKaynakli": true,
     "sektor": "Perakende ve E-Ticaret",
     "reddedilenler": [],
@@ -609,7 +609,7 @@
       "İletişim",
       "İşlem Güvenliği"
     ],
-    "veriDetayi": "Mağaza müşterilerine ait ad-soyad, telefon numarası, e-posta adresi, adres bilgisi ve hash'lenmiş şifre değeri; satıcı (yönetim) paneli kullanıcı hesapları ve hash'li saklanan şifre değeri bilgileri",
+    "veriDetayi": "Mağaza müşterilerine ait ad-soyad, telefon numarası, e-posta adresi, adres bilgisi ve hash\u0027lenmiş şifre değeri; satıcı (yönetim) paneli kullanıcı hesapları ve hash\u0027li saklanan şifre değeri bilgileri",
     "veriIsleyenKaynakli": true,
     "sektor": "Gıda ve Restoran",
     "reddedilenler": [],
@@ -645,7 +645,7 @@
       "İletişim",
       "İşlem Güvenliği"
     ],
-    "veriDetayi": "Ad-soyad, telefon numarası, e-posta adresi, adres bilgisi ve hash'lenmiş parola/kullanıcı giriş bilgileri",
+    "veriDetayi": "Ad-soyad, telefon numarası, e-posta adresi, adres bilgisi ve hash\u0027lenmiş parola/kullanıcı giriş bilgileri",
     "veriIsleyenKaynakli": true,
     "sektor": "Sağlık",
     "reddedilenler": [],
@@ -653,7 +653,7 @@
   },
   "kvkk-9075": {
     "ihlalTuru": "Zafiyet İstismarı",
-    "ihlalOzeti": "Tedarikçi firmanın \"Servis Destek Masası\" uygulamasındaki güvenlik zafiyetinden yararlanan saldırganlar, kimlik doğrulama kontrollerini atlatarak birden fazla hesabın şifresini değiştirmiş ve bu hesaplara yetkisiz erişim sağlayarak veri sorumlusuna ait belgelerin ifşa olmasına yol açmıştır.",
+    "ihlalOzeti": "Tedarikçi firmanın \u0022Servis Destek Masası\u0022 uygulamasındaki güvenlik zafiyetinden yararlanan saldırganlar, kimlik doğrulama kontrollerini atlatarak birden fazla hesabın şifresini değiştirmiş ve bu hesaplara yetkisiz erişim sağlayarak veri sorumlusuna ait belgelerin ifşa olmasına yol açmıştır.",
     "ihlalBaslangicTarihi": "2026-10-12",
     "tespitTarihi": "2026-10-19",
     "etkilenenKisiSayisi": 855,
@@ -681,7 +681,7 @@
       "İletişim",
       "İşlem Güvenliği"
     ],
-    "veriDetayi": "Ad-soyad, telefon numarası, e-posta adresi, adres bilgisi ve hash'lenmiş şifre bilgileri",
+    "veriDetayi": "Ad-soyad, telefon numarası, e-posta adresi, adres bilgisi ve hash\u0027lenmiş şifre bilgileri",
     "veriIsleyenKaynakli": true,
     "sektor": "Perakende ve E-Ticaret",
     "reddedilenler": [],
@@ -730,7 +730,7 @@
       "Kimlik",
       "İletişim"
     ],
-    "veriDetayi": "WhatsApp'taki ad ve telefon numarası bilgileri",
+    "veriDetayi": "WhatsApp\u0027taki ad ve telefon numarası bilgileri",
     "veriIsleyenKaynakli": true,
     "sektor": "Telekom ve Teknoloji",
     "reddedilenler": [],
@@ -1029,6 +1029,28 @@
     "veriDetayi": "Sınırlı sayıda ad-soyad ve rezervasyon bilgileri (rezervasyon referans numarası / kısmi PNR kayıtları, uçuş tarihi ve numarası, maskelenmiş kart bilgileri)",
     "veriIsleyenKaynakli": true,
     "sektor": "Ulaşım ve Lojistik",
+    "reddedilenler": [],
+    "model": "deepseek-v4.1-flash"
+  },
+  "kvkk-9100": {
+    "ihlalTuru": "Siber Saldırı",
+    "ihlalOzeti": "Veri sorumlusunun sunucu sistemlerine ve misafir kablosuz ağ altyapısına yönelik siber saldırı sonucunda sistem ve dosyalara erişim engellenmiş, sunucuda kayıtlı otel misafirlerine ait kişisel veriler yetkisiz kişilerce ele geçirilmiştir.",
+    "ihlalBaslangicTarihi": "2026-10-27",
+    "tespitTarihi": "2026-10-27",
+    "etkilenenKisiDokum": "Etkilenen kişi sayısı hakkında net bir tespit yapılamadığı belirtilmiştir.",
+    "etkilenenKisiGrubu": "Çalışanlar, Müşteriler, Kullanıcılar",
+    "veriKategorileri": [
+      "Kimlik",
+      "İletişim",
+      "Özlük",
+      "Müşteri İşlem",
+      "Finans",
+      "Fiziksel Mekan Güvenliği",
+      "İşlem Güvenliği",
+      "Görsel ve İşitsel Kayıtlar"
+    ],
+    "veriDetayi": "Kimlik, iletişim, özlük, müşteri işlem, fiziksel mekân güvenliği, işlem güvenliği, finans, görsel ve işitsel kayıtlar.",
+    "sektor": "Turizm ve Konaklama",
     "reddedilenler": [],
     "model": "deepseek-v4.1-flash"
   }
