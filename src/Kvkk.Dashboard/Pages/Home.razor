@@ -1,0 +1,317 @@
+﻿@page "/"
+@using Kvkk.Core
+@using Kvkk.Dashboard.Services
+@inject VeriServisi Veri
+@inject NavigationManager Nav
+@inject IJSRuntime JS
+
+<PageTitle>KVKK Veri İhlali Arşivi</PageTitle>
+
+<header class="ust">
+    <div>
+        <h1>KVKK Veri İhlali Arşivi</h1>
+        <p class="alt-baslik">Kişisel Verileri Koruma Kurumu'nun yayımladığı veri ihlali bildirimlerinin kalıcı kaydı. Duyurular KVKK sitesinden 60 gün sonra kaldırılıyor; burada kalıyor.</p>
+    </div>
+    <DurumSatiri Durum="Veri.Durum" />
+</header>
+
+@if (!Veri.Yuklendi)
+{
+    <p class="bilgi">Kayıtlar yükleniyor…</p>
+}
+else if (Veri.Hata is not null)
+{
+    <p class="bilgi hata">Kayıtlar yüklenemedi: @Veri.Hata. Sayfayı yenilemeyi deneyin.</p>
+}
+else
+{
+    <section class="donem" aria-label="Dönem">
+        <div class="segment" role="group" aria-label="Hızlı dönem seçimi">
+            @foreach (var (ad, gun) in Donemler)
+            {
+                <button class="@(AktifDonem == ad ? "aktif" : null)" @onclick="() => DonemSec(ad, gun)">@ad</button>
+            }
+        </div>
+        <span class="kapsam">@F.Aciklama()</span>
+    </section>
+
+    <section class="rakamlar" aria-label="Özet">
+        <div>
+            <span class="rakam">@Sonuc.Count.ToString("N0", Tr)</span>
+            <span class="etiket">ihlal bildirimi</span>
+        </div>
+        <div>
+            <span class="rakam">@BilinenKisi.ToString("N0", Tr)</span>
+            <span class="etiket">kişi etkilendi <small>(@SayiliBildirim bildirimde sayı belirtilmiş)</small></span>
+        </div>
+        <div>
+            <span class="rakam">%@TedarikciOrani</span>
+            <span class="etiket">tedarikçi / veri işleyen kaynaklı</span>
+        </div>
+        <div>
+            <span class="rakam metin">@(EnSikTur ?? "—")</span>
+            <span class="etiket">en sık ihlal türü</span>
+        </div>
+    </section>
+
+    <section class="grafikler">
+        <figure class="grafik genis">
+            <figcaption>Aylık bildirim sayısı</figcaption>
+            <AylikGrafik Kayitlar="Sonuc" />
+        </figure>
+        <figure class="grafik">
+            <figcaption>İhlal türü</figcaption>
+            <CubukGrafik Veriler="TurDagilimi" Secili="@F.Tur" Secildi="TurSec" />
+        </figure>
+        <figure class="grafik">
+            <figcaption>Sektör</figcaption>
+            <CubukGrafik Veriler="SektorDagilimi" Secili="@F.Sektor" Secildi="SektorSec" />
+        </figure>
+    </section>
+
+    <section class="filtreler" aria-label="Filtreler">
+        <label class="arama">
+            <span>Ara</span>
+            <input type="search" placeholder="Firma, web sitesi, olay, veri türü…" value="@F.Arama"
+                   @oninput="e => { F.Arama = e.Value?.ToString() ?? string.Empty; Degisti(); }" />
+        </label>
+        <label>
+            <span>Başlangıç</span>
+            <input type="date" value="@F.Baslangic?.ToString("yyyy-MM-dd")" @onchange="e => { F.Baslangic = TarihOku(e.Value); AktifDonem = null; Degisti(); }" />
+        </label>
+        <label>
+            <span>Bitiş</span>
+            <input type="date" value="@F.Bitis?.ToString("yyyy-MM-dd")" @onchange="e => { F.Bitis = TarihOku(e.Value); AktifDonem = null; Degisti(); }" />
+        </label>
+        <label>
+            <span>İhlal türü</span>
+            <select value="@F.Tur" @onchange="e => { F.Tur = e.Value?.ToString() ?? string.Empty; Degisti(); }">
+                <option value="">Tümü</option>
+                @foreach (var t in Secenekler(x => x.IhlalTuru ?? "Diğer")) { <option value="@t">@t</option> }
+            </select>
+        </label>
+        <label>
+            <span>Sektör</span>
+            <select value="@F.Sektor" @onchange="e => { F.Sektor = e.Value?.ToString() ?? string.Empty; Degisti(); }">
+                <option value="">Tümü</option>
+                @foreach (var t in Secenekler(x => x.Sektor ?? "Diğer")) { <option value="@t">@t</option> }
+            </select>
+        </label>
+        <label>
+            <span>Veri kategorisi</span>
+            <select value="@F.Kategori" @onchange="e => { F.Kategori = e.Value?.ToString() ?? string.Empty; Degisti(); }">
+                <option value="">Tümü</option>
+                @foreach (var t in Veri.Tumu.SelectMany(x => x.VeriKategorileri).Distinct().Order(StringComparer.Create(Tr, true))) { <option value="@t">@t</option> }
+            </select>
+        </label>
+        @if (KaynakSayisi > 1)
+        {
+            <label>
+                <span>Kaynak</span>
+                <select value="@F.Kaynak" @onchange="e => { F.Kaynak = e.Value?.ToString() ?? string.Empty; Degisti(); }">
+                    <option value="">Tümü</option>
+                    @foreach (var t in Secenekler(x => x.Kaynak)) { <option value="@t">@t</option> }
+                </select>
+            </label>
+        }
+        @if (!F.BosMu)
+        {
+            <button class="metin-buton" @onclick="Temizle">Filtreleri temizle</button>
+        }
+    </section>
+
+    <section class="liste">
+        <div class="arac-cubugu">
+            <div class="sol">
+                <strong>@Sonuc.Count.ToString("N0", Tr) kayıt</strong>
+                <label class="sirala">
+                    <span>Sırala</span>
+                    <select value="@F.Siralama" @onchange="e => { F.Siralama = Enum.Parse<Siralama>(e.Value!.ToString()!); Degisti(); }">
+                        <option value="@Siralama.YeniOnce">En yeni duyuru</option>
+                        <option value="@Siralama.EskiOnce">En eski duyuru</option>
+                        <option value="@Siralama.EnCokEtkilenen">En çok kişi etkilenen</option>
+                        <option value="@Siralama.FirmaAdi">Firma adı (A–Z)</option>
+                    </select>
+                </label>
+            </div>
+            <div class="sag">
+                @if (Veri.Secili.Count > 0)
+                {
+                    <button class="metin-buton" @onclick="() => Veri.Secili.Clear()">Seçimi kaldır</button>
+                    <button class="ikincil" disabled="@indiriliyor" @onclick="SecilenleriIndir">Seçilen @Veri.Secili.Count kaydı indir</button>
+                }
+                <button class="birincil" disabled="@(indiriliyor || Sonuc.Count == 0)" @onclick="ListeyiIndir">
+                    @(indiriliyor ? "Hazırlanıyor…" : "Listeyi Excel'e aktar")
+                </button>
+            </div>
+        </div>
+
+        @if (Sonuc.Count == 0)
+        {
+            <div class="bos">
+                <p>Bu filtrelerle eşleşen bildirim yok.</p>
+                <button class="ikincil" @onclick="Temizle">Filtreleri temizle</button>
+            </div>
+        }
+        else
+        {
+            <div class="tablo-kap">
+                <table>
+                    <thead>
+                        <tr>
+                            <th class="sec">
+                                <input type="checkbox" aria-label="Bu sayfadakilerin tümünü seç"
+                                       checked="@SayfaTumuSecili" @onchange="SayfayiSec" />
+                            </th>
+                            <th>Duyuru</th>
+                            <th>Veri sorumlusu</th>
+                            <th>İhlal türü</th>
+                            <th class="sag">Etkilenen kişi</th>
+                            <th>Etkilenen veriler</th>
+                        </tr>
+                    </thead>
+                    <tbody>
+                        @foreach (var i in SayfaKayitlari)
+                        {
+                            var secili = Veri.Secili.Contains(i.Id);
+                            <tr class="@(secili ? "secili" : null)" @onclick="() => Ac(i)">
+                                <td class="sec" @onclick:stopPropagation="true">
+                                    <input type="checkbox" aria-label="@($"{i.VeriSorumlusu} seç")" checked="@secili" @onchange="() => Degistir(i.Id)" />
+                                </td>
+                                <td class="tarih">@i.DuyuruTarihi?.ToString("dd.MM.yyyy")</td>
+                                <td class="firma">
+                                    <a href="ihlal/@i.Id" @onclick:stopPropagation="true">@i.VeriSorumlusu</a>
+                                    <span class="ikincil-metin">@i.Sektor@(i.WebSitesi is null ? "" : $" · {i.WebSitesi}")</span>
+                                </td>
+                                <td>@(i.IhlalTuru ?? "—")</td>
+                                <td class="sag sayi">
+                                    @if (i.EtkilenenKisiSayisi is long n) { @n.ToString("N0", Tr) }
+                                    else { <span class="yok">Belirtilmemiş</span> }
+                                </td>
+                                <td class="kategoriler">
+                                    @if (i.VeriKategorileri.Count == 0) { <span class="yok">Belirtilmemiş</span> }
+                                    else { @string.Join(", ", i.VeriKategorileri) }
+                                </td>
+                            </tr>
+                        }
+                    </tbody>
+                </table>
+            </div>
+
+            @if (SayfaSayisi > 1)
+            {
+                <nav class="sayfalama" aria-label="Sayfalar">
+                    <button class="ikincil" disabled="@(sayfa == 1)" @onclick="() => sayfa--">Önceki</button>
+                    <span>Sayfa @sayfa / @SayfaSayisi</span>
+                    <button class="ikincil" disabled="@(sayfa == SayfaSayisi)" @onclick="() => sayfa++">Sonraki</button>
+                </nav>
+            }
+        }
+    </section>
+
+    <footer class="alt">
+        <div>
+            <strong>Ham veri</strong>
+            <a href="data/ihlaller.db" download>Veritabanı (SQLite)</a>
+            <a href="data/ihlaller.json" download>JSON</a>
+        </div>
+        <p>
+            Kaynak: <a href="https://www.kvkk.gov.tr/veri-ihlali-bildirimi" target="_blank" rel="noopener">kvkk.gov.tr Veri İhlali Bildirimleri</a>.
+            Sektör, ihlal türü ve veri kategorileri duyuru metninden otomatik çıkarılır; kesin bilgi için kaydın tam metnine bakın.
+        </p>
+    </footer>
+}
+
+@code {
+    static readonly System.Globalization.CultureInfo Tr = VeriServisi.Tr;
+    const int SayfaBoyu = 50;
+    static readonly (string ad, int? gun)[] Donemler = [("Son 30 gün", 30), ("Son 90 gün", 90), ("Son 1 yıl", 365), ("Tümü", null)];
+
+    Filtre F => Veri.Filtre;
+    string? AktifDonem { get => F.Donem; set => F.Donem = value; }
+    List<Ihlal> Sonuc = [];
+    int sayfa = 1;
+    bool indiriliyor;
+
+    protected override async Task OnInitializedAsync()
+    {
+        await Veri.YukleAsync();
+        Hesapla();
+    }
+
+    void Degisti() { sayfa = 1; Hesapla(); }
+
+    void Hesapla() => Sonuc = Veri.Uygula(Veri.Tumu).ToList();
+
+    void DonemSec(string ad, int? gun)
+    {
+        AktifDonem = ad;
+        F.Bitis = null;
+        F.Baslangic = gun is int g ? DateOnly.FromDateTime(DateTime.Today.AddDays(-g)) : null;
+        Degisti();
+    }
+
+    void TurSec(string v) { F.Tur = F.Tur == v ? "" : v; Degisti(); }
+    void SektorSec(string v) { F.Sektor = F.Sektor == v ? "" : v; Degisti(); }
+
+    void Temizle()
+    {
+        F.Temizle();
+        AktifDonem = "Tümü";
+        Degisti();
+    }
+
+    static DateOnly? TarihOku(object? v) => DateOnly.TryParse(v?.ToString(), System.Globalization.CultureInfo.InvariantCulture, out var d) ? d : null;
+
+    IEnumerable<string> Secenekler(Func<Ihlal, string> sec) =>
+        Veri.Tumu.Select(sec).Distinct().Order(StringComparer.Create(Tr, true));
+
+    int KaynakSayisi => Veri.Tumu.Select(x => x.Kaynak).Distinct().Count();
+
+    long BilinenKisi => Sonuc.Sum(x => x.EtkilenenKisiSayisi ?? 0);
+    int SayiliBildirim => Sonuc.Count(x => x.EtkilenenKisiSayisi is not null);
+    int TedarikciOrani => Sonuc.Count == 0 ? 0 : (int)Math.Round(100.0 * Sonuc.Count(x => x.VeriIsleyenKaynakli == true) / Sonuc.Count);
+    string? EnSikTur => Sonuc.GroupBy(x => x.IhlalTuru ?? "Diğer").OrderByDescending(g => g.Count()).FirstOrDefault()?.Key;
+
+    List<(string, int)> TurDagilimi => Dagilim(x => x.IhlalTuru ?? "Diğer");
+    List<(string, int)> SektorDagilimi => Dagilim(x => x.Sektor ?? "Diğer");
+
+    // Grafikler filtrelenmiş listeyi gösterir (en çok görülen 8 değer).
+    List<(string, int)> Dagilim(Func<Ihlal, string> sec) =>
+        Sonuc.GroupBy(sec).Select(g => (g.Key, g.Count())).OrderByDescending(x => x.Item2).Take(8).ToList();
+
+    int SayfaSayisi => Math.Max(1, (int)Math.Ceiling(Sonuc.Count / (double)SayfaBoyu));
+    IEnumerable<Ihlal> SayfaKayitlari => Sonuc.Skip((Math.Min(sayfa, SayfaSayisi) - 1) * SayfaBoyu).Take(SayfaBoyu);
+    bool SayfaTumuSecili => SayfaKayitlari.Any() && SayfaKayitlari.All(x => Veri.Secili.Contains(x.Id));
+
+    void Degistir(string id) { if (!Veri.Secili.Remove(id)) Veri.Secili.Add(id); }
+
+    void SayfayiSec()
+    {
+        var hepsi = SayfaTumuSecili;
+        foreach (var i in SayfaKayitlari) { if (hepsi) Veri.Secili.Remove(i.Id); else Veri.Secili.Add(i.Id); }
+    }
+
+    void Ac(Ihlal i) => Nav.NavigateTo($"ihlal/{i.Id}");
+
+    Task ListeyiIndir() => Indir(Sonuc, F.Aciklama(), "kvkk-ihlal-raporu");
+
+    Task SecilenleriIndir()
+    {
+        var secilen = Veri.Uygula(Veri.Tumu.Where(x => Veri.Secili.Contains(x.Id))).ToList();
+        return Indir(secilen, $"Elle seçilen {secilen.Count} kayıt", "kvkk-ihlal-secilenler");
+    }
+
+    async Task Indir(List<Ihlal> kayitlar, string kapsam, string dosya)
+    {
+        indiriliyor = true;
+        StateHasChanged();
+        await Task.Yield();
+        try
+        {
+            var bytes = RaporOlusturucu.Olustur(kayitlar, kapsam, Nav.BaseUri);
+            await Indirici.IndirAsync(JS, $"{dosya}-{DateTime.Now:yyyy-MM-dd}.xlsx", bytes);
+        }
+        finally { indiriliyor = false; }
+    }
+}

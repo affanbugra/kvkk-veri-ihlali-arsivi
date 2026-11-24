@@ -1,0 +1,24 @@
+Kamuoyu Duyurusu (Veri İhlali Bildirimi) – Ofix Ofis Malzemeleri AŞ
+Yayınlanma Tarihi: 30.09.2026
+Kaynak: https://www.kvkk.gov.tr/Icerik/9017/kamuoyu-duyurusu-veri-ihlali-bildirimi-ofix-ofis-malzemeleri-as
+Arşivlenme: 24.11.2026 12:35 UTC
+
+Bilindiği üzere, 6698 sayılı Kişisel Verilerin Korunması Kanununun “Veri güvenliğine ilişkin yükümlülükler” başlıklı 12 nci maddesinin (5) numaralı fıkrası “İşlenen kişisel verilerin kanuni olmayan yollarla başkaları tarafından elde edilmesi hâlinde, veri sorumlusu bu durumu en kısa sürede ilgilisine ve Kurula bildirir. Kurul, gerekmesi hâlinde bu durumu, kendi internet sitesinde ya da uygun göreceği başka bir yöntemle ilan edebilir.” hükmünü amirdir.
+
+Veri sorumlusu sıfatını haiz Ofix Ofis Malzemeleri AŞ tarafından Kurula iletilen veri ihlal bildiriminde özetle;
+
+• Veri sorumlusu tarafından kullanılan Elasticsearch servisine, kimliği belirlenemeyen üçüncü bir kişi tarafından hukuka aykırı yollarla elde edilen kimlik bilgisi (anahtar) ile yetkisiz erişim gerçekleştirilerek müşteri kayıtlarındaki kişisel verilere ulaşılması suretiyle ihlalin gerçekleştiği,
+
+• İhlalin 15.09.2026 tarihinde başladığı ve 21.09.2026 tarihinde tespit edildiği,
+
+• İhlalinden etkilenen kişisel verilerin; kimlik (ad soyad) ve iletişim (e-posta adresi) verileri olduğu,
+
+• İhlalden etkilenen kişi sayısının 183.873 kişi olduğu,
+
+• İhlalden etkilenen ilgili kişi grubunun; müşteriler olduğu,
+
+• İlgili kişilerin, veri sorumlusuna ait kvkk@ofix.com e-posta adresi aracılığıyla veri ihlali hakkında bilgi alabileceği bilgilerine yer verilmiştir.
+
+Konuya ilişkin inceleme devam etmekle birlikte, Kişisel Verileri Koruma Kurulunun 30.09.2026 tarih ve 2026/2139 sayılı Kararı ile söz konusu veri ihlal bildiriminin Kurumun internet sitesinde ilan edilmesine karar verilmiştir.
+
+Kamuoyuna saygıyla duyurulur.

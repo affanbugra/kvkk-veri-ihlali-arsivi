@@ -1,0 +1,32 @@
+Kamuoyu Duyurusu (Veri İhlali Bildirimi) – PCX Operasyon Yazılım ve Danışmanlık Hizmetleri Anonim Şirketi
+Yayınlanma Tarihi: 07.10.2026
+Kaynak: https://www.kvkk.gov.tr/Icerik/9028/kamuoyu-duyurusu-veri-ihlali-bildirimi-pcx-operasyon-yazilim-ve-danismanlik-hizmetleri-anonim-sirketi
+Arşivlenme: 24.11.2026 12:34 UTC
+
+Bilindiği üzere, 6698 sayılı Kişisel Verilerin Korunması Kanununun “Veri güvenliğine ilişkin yükümlülükler” başlıklı 12 nci maddesinin (5) numaralı fıkrası “İşlenen kişisel verilerin kanuni olmayan yollarla başkaları tarafından elde edilmesi hâlinde, veri sorumlusu bu durumu en kısa sürede ilgilisine ve Kurula bildirir. Kurul, gerekmesi hâlinde bu durumu, kendi internet sitesinde ya da uygun göreceği başka bir yöntemle ilan edebilir.” hükmünü amirdir.
+
+Veri sorumlusu sıfatını haiz PCX Operasyon Yazılım ve Danışmanlık Hizmetleri Anonim Şirketi tarafından Kurula iletilen veri ihlali bildiriminde özetle;
+
+• Veri sorumlusu sistemlerine gerçekleştirilen fidye yazılımı saldırısı neticesinde kişisel veri ihlalinin meydana geldiği,
+
+• İhlalin 30.09.2026 tarihinde gerçekleştiği ve aynı gün tespit edildiği,
+
+• Kişisel verilerin dışarıya aktarıldığına ilişkin henüz bir tespitin bulunmadığı, bu husustaki incelemelerin devam ettiği,
+
+• İhlale uğramış olabileceği değerlendirilen kişisel verilerin; Veri sorumlusu çalışanlarına ait performans değerlendirme verileri ve insan kaynakları özlük bilgileri (özlük dosyalarındaki eski tip nüfus cüzdanı suretleri üzerinde bulunan veriler dahil olmak üzere), Veri sorumlusuna iş başvurusunda bulunmuş kişilere ait özgeçmişler (CV), Çağrı merkezi hizmetleri kapsamında, veri sorumlusunun çağrı merkezini arayan veya veri sorumlusu tarafından aranan kişilere ait çağrı detay kayıtları (CDR - başka herhangi bir kişisel veriyle ilişkilendirilmemiş arayan veya aranan telefon numarasından ibaret veriler) ve çağrı ses kayıtları olduğu,
+
+• Veri sorumlusu çalışanlarına ait performans değerlendirme verileri ve insan kaynakları özlük bilgileri (özlük dosyalarındaki eski tip nüfus cüzdanı suretleri üzerinde bulunan veriler dahil olmak üzere),
+
+• Veri sorumlusuna iş başvurusunda bulunmuş kişilere ait özgeçmişler (CV),
+
+• Çağrı merkezi hizmetleri kapsamında, veri sorumlusunun çağrı merkezini arayan veya veri sorumlusu tarafından aranan kişilere ait çağrı detay kayıtları (CDR - başka herhangi bir kişisel veriyle ilişkilendirilmemiş arayan veya aranan telefon numarasından ibaret veriler) ve çağrı ses kayıtları olduğu,
+
+• İhlalden etkilenen kişi ve kayıt sayısının henüz kesin olarak tespit edilemediği,
+
+• İlgili kişilerin; e-posta adresi (info@procat.com.tr), telefon numarası (0 216 538 19 00) ve veri sorumlusu şirketin merkezi aracılığıyla ihlal hakkında bilgi alabilecekleri
+
+bilgilerine yer verilmiştir.
+
+Konuya ilişkin inceleme devam etmekle birlikte, Kişisel Verileri Koruma Kurulunun 07.10.2026 tarih ve 2026/2205 sayılı Kararı ile söz konusu veri ihlal bildiriminin Kurumun internet sitesinde ilan edilmesine karar verilmiştir.
+
+Kamuoyuna saygıyla duyurulur.

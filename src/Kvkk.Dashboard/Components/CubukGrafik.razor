@@ -1,0 +1,28 @@
+@* Yatay çubuk grafik. Çubuğa tıklamak o değere göre filtreler, tekrar tıklamak filtreyi kaldırır. *@
+@if (Veriler.Count == 0)
+{
+    <p class="grafik-bos">Veri yok</p>
+}
+else
+{
+    var enBuyuk = Veriler.Max(x => x.Item2);
+    <ul class="cubuklar">
+        @foreach (var (ad, sayi) in Veriler)
+        {
+            <li>
+                <button class="@(Secili == ad ? "secili" : null)" @onclick="() => Secildi.InvokeAsync(ad)"
+                        aria-pressed="@(Secili == ad ? "true" : "false")" title="@(Secili == ad ? "Filtreyi kaldır" : $"{ad} ile filtrele")">
+                    <span class="ad">@ad</span>
+                    <span class="iz"><span class="dolgu" style="width:@((100.0 * sayi / enBuyuk).ToString("0.#", System.Globalization.CultureInfo.InvariantCulture))%"></span></span>
+                    <span class="sayi">@sayi</span>
+                </button>
+            </li>
+        }
+    </ul>
+}
+
+@code {
+    [Parameter] public List<(string, int)> Veriler { get; set; } = [];
+    [Parameter] public string? Secili { get; set; }
+    [Parameter] public EventCallback<string> Secildi { get; set; }
+}

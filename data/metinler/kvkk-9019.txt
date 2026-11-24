@@ -1,0 +1,26 @@
+Kamuoyu Duyurusu (Veri İhlali Bildirimi) – Unigen Yapı Malzemeleri AŞ (https://www.unigen.com.tr/tr)
+Yayınlanma Tarihi: 30.09.2026
+Kaynak: https://www.kvkk.gov.tr/Icerik/9019/kamuoyu-duyurusu-veri-ihlali-bildirimi-unigen-yapi-malzemeleri-as-https-www-unigen-com-tr-tr
+Arşivlenme: 24.11.2026 12:35 UTC
+
+Bilindiği üzere, 6698 sayılı Kişisel Verilerin Korunması Kanunu’nun “Veri güvenliğine ilişkin yükümlülükler” başlıklı 12’nci maddesinin (5) numaralı fıkrası “İşlenen kişisel verilerin kanuni olmayan yollarla başkaları tarafından elde edilmesi hâlinde, veri sorumlusu bu durumu en kısa sürede ilgilisine ve Kurula bildirir. Kurul, gerekmesi hâlinde bu durumu, kendi internet sitesinde ya da uygun göreceği başka bir yöntemle ilan edebilir.” hükmünü amirdir.
+
+Veri sorumlusu sıfatını haiz Unigen Yapı Malzemeleri AŞ tarafından Kurula iletilen veri ihlal bildiriminde özetle;
+
+• Veri sorumlusuna ait verilerin bulunduğu veri işleyen sistemlerindeki bir sunucuya, kullanılan üçüncü taraf yazılım kütüphanesindeki güvenlik zafiyetinin istismar edilmesi suretiyle yetkisiz erişim sağlanması sonucunda ihlalin gerçekleştiği,
+
+• Veri sorumlusunun veri işleyeninin 24.09.2026 tarihinde gerçekleştirdiği bildirim üzerine ihlalin tespit edildiği,
+
+• İhlalden mağaza müşterilerinin adı, soyadı posta adresi, e-posta adresi, telefon numarası (son kullanıcı), mağaza müşterilerinin saklanan şifre değerleri (son müşteri şifreleri), admin paneli kullanıcı hesapları ve saklanan şifre değerlerinin etkilendiğinin belirtildiği,
+
+• Veri işleyenin bildirimine göre; etkilenen nihai müşteri (son kullanıcı) sayısının 27.163, etkilenen yönetim paneli hesabı sayısının 11 olduğu,
+
+• İhlalden etkilenen ilgili kişi gruplarının çalışanlar, aboneler/üyeler ve müşteriler/potansiyel müşteriler olduğu,
+
+• İlgili kişilerin; veri sorumlusunun bilgi@unigo.com.tr e-posta adresi ve 0216 606 0909 telefon numaralı iletişim hattından ihlal hakkında bilgi alabilecekleri
+
+bilgilerine yer verilmiştir.
+
+Konuya ilişkin inceleme devam etmekle birlikte, Kişisel Verileri Koruma Kurulunun 30.09.2026 tarih ve 2026/2137 sayılı Kararı ile söz konusu veri ihlali bildiriminin Kurumun internet sitesinde ilan edilmesine karar verilmiştir.
+
+Kamuoyuna saygıyla duyurulur.

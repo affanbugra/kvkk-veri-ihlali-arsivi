@@ -1,0 +1,101 @@
+name: Güncelle ve yayınla
+
+on:
+  schedule:
+    # Günde iki kez (Türkiye saatiyle 09:17 ve 18:17). Dakika tam saat değil: GitHub tam saatlerde yoğun.
+    - cron: "17 6,15 * * *"
+  workflow_dispatch:        # Actions sekmesinden elle çalıştırmak için
+  push:
+    branches: [main]
+    paths-ignore: ["**.md"]
+
+permissions:
+  contents: write           # data/ klasöründeki değişiklikleri kaydetmek için
+  pages: write
+  id-token: write
+
+concurrency:
+  group: guncelle-ve-yayinla
+  cancel-in-progress: false
+
+env:
+  DOTNET_NOLOGO: true
+  DOTNET_CLI_TELEMETRY_OPTOUT: true
+
+jobs:
+  guncelle:
+    # Kod gönderildiğinde (push) sadece yayınlanır; KVKK kontrolü zamanlanmış ve elle çalıştırmalarda yapılır.
+    if: github.event_name != 'push'
+    runs-on: ubuntu-latest
+    outputs:
+      alarm: ${{ steps.cek.outputs.alarm }}
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-dotnet@v4
+        with:
+          dotnet-version: "10.0.x"
+
+      - name: KVKK sitesini kontrol et
+        id: cek
+        run: |
+          set +e
+          dotnet run --project src/Kvkk.Scraper -c Release -- guncelle
+          kod=$?
+          set -e
+          echo "alarm=$([ $kod -eq 2 ] && echo evet || echo hayir)" >> "$GITHUB_OUTPUT"
+          if [ $kod -ne 0 ] && [ $kod -ne 2 ]; then exit $kod; fi
+
+      - name: Değişiklikleri kaydet
+        run: |
+          git config user.name "kvkk-arsiv-bot"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add data/
+          if git diff --cached --quiet; then echo "Değişiklik yok"; exit 0; fi
+          yeni=$(git diff --cached --name-only -- data/metinler | wc -l | tr -d ' ')
+          git commit -m "Veri güncellemesi: $yeni yeni duyuru"
+          git push
+
+  yayinla:
+    needs: guncelle
+    # Güncelleme başarısız olsa bile site (mevcut veriyle) yayınlanır.
+    if: ${{ !cancelled() }}
+    runs-on: ubuntu-latest
+    environment:
+      name: github-pages
+      url: ${{ steps.dagit.outputs.page_url }}
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          ref: main         # güncelle işinin az önce kaydettiği veriyi al
+      - uses: actions/setup-dotnet@v4
+        with:
+          dotnet-version: "10.0.x"
+
+      - name: Siteyi derle
+        run: |
+          scripts/site-verisini-hazirla.sh
+          dotnet publish src/Kvkk.Dashboard -c Release -o publish
+          site=publish/wwwroot
+          # GitHub Pages adresi /<repo-adı>/ altında çalışır
+          sed -i 's|<base href="/" />|<base href="/${{ github.event.repository.name }}/" />|' $site/index.html
+          # /ihlal/... gibi doğrudan bağlantılar için: bilinmeyen adreste de uygulama açılsın
+          cp $site/index.html $site/404.html
+          touch $site/.nojekyll
+
+      - uses: actions/configure-pages@v5
+      - uses: actions/upload-pages-artifact@v3
+        with:
+          path: publish/wwwroot
+      - id: dagit
+        uses: actions/deploy-pages@v4
+
+  alarm:
+    needs: [guncelle, yayinla]
+    if: ${{ !cancelled() && needs.guncelle.outputs.alarm == 'evet' }}
+    runs-on: ubuntu-latest
+    steps:
+      - name: Üst üste başarısız çekim
+        run: |
+          echo "::error::KVKK sitesinden yaklaşık 2 gündür veri alınamıyor. data/durum.json dosyasındaki hata mesajına bakın."
+          echo "Duyurular sitede 60 gün kaldığı için şimdilik kayıp yok, ama sorun sürerse incelenmeli."
+          exit 1

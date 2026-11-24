@@ -1,0 +1,42 @@
+@using Kvkk.Core
+@using Kvkk.Dashboard.Services
+
+@if (Durum is not null)
+{
+    var tamam = Durum.Basarili && Durum.ArsivdeOlanSayisi >= Durum.SitedekiDuyuruSayisi;
+    <div class="durum @(tamam ? "tamam" : "uyari")" role="status">
+        <span class="nokta" aria-hidden="true"></span>
+        <div>
+            @if (tamam)
+            {
+                <strong>Arşiv güncel</strong>
+                <span>KVKK sitesindeki @Durum.SitedekiDuyuruSayisi duyurunun tamamı arşivde. En yeni duyuru @Durum.SitedekiEnYeniDuyuru?.ToString("dd.MM.yyyy").</span>
+            }
+            else
+            {
+                <strong>Son kontrol tamamlanamadı</strong>
+                <span>
+                    @(Durum.Hata ?? "Bazı duyurular henüz alınamadı.")
+                    @if (Durum.SonBasariliKontrol is DateTime b) { <text> Son başarılı kontrol: @Yerel(b).</text> }
+                    Duyurular sitede 60 gün kaldığı için sonraki kontrolde tamamlanır.
+                </span>
+            }
+            <span class="zaman">Son kontrol: @Yerel(Durum.SonKontrol) · Günde iki kez otomatik kontrol edilir.</span>
+        </div>
+    </div>
+}
+
+@code {
+    [Parameter] public CekimDurumu? Durum { get; set; }
+
+    static readonly TimeZoneInfo Istanbul = Bul();
+
+    static TimeZoneInfo Bul()
+    {
+        try { return TimeZoneInfo.FindSystemTimeZoneById("Europe/Istanbul"); }
+        catch { return TimeZoneInfo.CreateCustomTimeZone("TRT", TimeSpan.FromHours(3), "TRT", "TRT"); }
+    }
+
+    static string Yerel(DateTime utc) =>
+        TimeZoneInfo.ConvertTimeFromUtc(DateTime.SpecifyKind(utc, DateTimeKind.Utc), Istanbul).ToString("dd.MM.yyyy HH:mm", VeriServisi.Tr);
+}

@@ -1,0 +1,26 @@
+Kamuoyu Duyurusu (Veri İhlali Bildirimi) – Hüşyar Tekstil Paz. İth. İhr. San. Tic. Ltd. Şti. (https://www.barrelsandoil.com)
+Yayınlanma Tarihi: 07.10.2026
+Kaynak: https://www.kvkk.gov.tr/Icerik/9036/kamuoyu-duyurusu-veri-ihlali-bildirimi-husyar-tekstil-paz-ith-ihr-san-tic-ltd-sti-https-www-barrelsandoil-com
+Arşivlenme: 24.11.2026 12:34 UTC
+
+Bilindiği üzere, 6698 sayılı Kişisel Verilerin Korunması Kanununun “Veri güvenliğine ilişkin yükümlülükler” başlıklı 12 nci maddesinin (5) numaralı fıkrası “İşlenen kişisel verilerin kanuni olmayan yollarla başkaları tarafından elde edilmesi hâlinde, veri sorumlusu bu durumu en kısa sürede ilgilisine ve Kurula bildirir. Kurul, gerekmesi hâlinde bu durumu, kendi internet sitesinde ya da uygun göreceği başka bir yöntemle ilan edebilir.” hükmünü amirdir.
+
+Veri sorumlusu sıfatını haiz Hüşyar Tekstil Paz. İth. İhr. San. Tic. Ltd. Şti. tarafından Kurula iletilen veri ihlal bildiriminde özetle;
+
+• Veri sorumlusuna ait verilerin bulunduğu veri işleyen sistemlerindeki bir sunucuya, kullanılan üçüncü taraf yazılım kütüphanesindeki güvenlik zafiyetinin istismar edilmesi suretiyle yetkisiz erişim sağlanması sonucunda ihlalin gerçekleştiği,
+
+• Veri sorumlusunun veri işleyeninin 29.09.2026 tarihinde gerçekleştirdiği bildirim üzerine ihlalin tespit edildiği,
+
+• İhlalden mağaza müşterilerinin adı, soyadı posta adresi, e-posta adresi, telefon numarası (son kullanıcı), mağaza müşterilerinin saklanan şifre değerleri (son müşteri şifreleri), admin paneli kullanıcı hesapları ve saklanan şifre değerlerinin etkilendiğinin belirtildiği,
+
+• İhlalden etkilenen ilgili kişi sayısının henüz tespit edilemediği,
+
+• İhlalden etkilenen ilgili kişi gruplarının kullanıcılar, aboneler/üyeler ve müşteriler/potansiyel müşteriler olduğu,
+
+• İlgili kişilerin; veri sorumlusunun internet@barrelsandoil.com e-posta adresi üzerinden ihlal hakkında bilgi alabilecekleri
+
+bilgilerine yer verilmiştir.
+
+Konuya ilişkin inceleme devam etmekle birlikte, Kişisel Verileri Koruma Kurulunun 07.10.2026 tarih ve 2026/2213 sayılı Kararı ile söz konusu veri ihlali bildiriminin Kurumun internet sitesinde ilan edilmesine karar verilmiştir.
+
+Kamuoyuna saygıyla duyurulur.

@@ -1,0 +1,24 @@
+Kamuoyu Duyurusu (Veri İhlali Bildirimi) – D-Market Elektronik Hizmetler ve Ticaret A.Ş.
+Yayınlanma Tarihi: 04.11.2026
+Kaynak: https://www.kvkk.gov.tr/Icerik/9080/kamuoyu-duyurusu-veri-ihlali-bildirimi-d-market-elektronik-hizmetler-ve-ticaret-a-s
+Arşivlenme: 24.11.2026 12:33 UTC
+
+Bilindiği üzere, 6698 sayılı Kişisel Verilerin Korunması Kanununun “Veri güvenliğine ilişkin yükümlülükler” başlıklı 12 nci maddesinin (5) numaralı fıkrası “İşlenen kişisel verilerin kanuni olmayan yollarla başkaları tarafından elde edilmesi hâlinde, veri sorumlusu bu durumu en kısa sürede ilgilisine ve Kurula bildirir. Kurul, gerekmesi hâlinde bu durumu, kendi internet sitesinde ya da uygun göreceği başka bir yöntemle ilan edebilir.” hükmünü amirdir.
+
+Veri sorumlusu sıfatını haiz D-Market Elektronik Hizmetler ve Ticaret A.Ş. tarafından Kurula iletilen veri ihlali bildiriminde özetle;
+
+• Veri sorumlusuna chat altyapısı hizmeti sunan veri işleyen nezdinde barındırılan bazı kayıtlara (2022 tarihli chat kayıtları) siber saldırgan/saldırganlarca yetkisiz erişim sağlanması neticesinde kişisel veri ihlalinin gerçekleştiği,
+
+• İhlalden etkilenen kişi sayısının 9.882 olduğu,
+
+• İhlalden etkilenen kişisel verilerin; kimlik (ad, soyadı), iletişim (cep telefonu, e-posta adresi, adres), müşteri işlem (sipariş numarası, gönderi numarası, talep/şikâyet kayıtları, satın alınan/iptal edilen ürün bilgileri) olduğu,
+
+• İhlalden etkilenen ilgili kişi gruplarının; çalışanlar, müşteriler/potansiyel müşteriler, tedarikçi çalışanları, iş ortakları, satıcılar olduğu,
+
+• İlgili kişilerin; “kvk@hepsiburada.com” e-posta adresi ve “0850 252 40 00” numaralı çağrı merkezi üzerinden konuya ilişkin bilgi alabilecekleri
+
+bilgilerine yer verilmiştir.
+
+Konuya ilişkin inceleme devam etmekle birlikte, Kişisel Verileri Koruma Kurulunun 04.11.2026 tarih ve 2026/2438 sayılı Kararı ile söz konusu veri ihlal bildiriminin Kurumun internet sitesinde ilan edilmesine karar verilmiştir.
+
+Kamuoyuna saygıyla duyurulur.
