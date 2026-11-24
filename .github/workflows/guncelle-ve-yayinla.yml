@@ -13,6 +13,7 @@ permissions:
   contents: write           # data/ klasöründeki değişiklikleri kaydetmek için
   pages: write
   id-token: write
+  actions: read             # yayın adımının yüklenen site paketini okuyabilmesi için
 
 concurrency:
   group: guncelle-ve-yayinla
