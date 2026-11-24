@@ -1,0 +1,232 @@
+<!DOCTYPE html>
+<html lang="tr">
+<head>
+<meta charset="utf-8">
+<title>KVKK İhlal Arşivi — Ekip Rehberi</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@400;500;600;700;800&family=JetBrains+Mono:wght@400;500&display=swap">
+<style>
+  @page { size: A4; margin: 18mm 17mm 18mm 17mm; }
+  :root {
+    --metin: #1c1414; --metin-2: #5c5454; --metin-3: #8f8585;
+    --kenar: #ebe7e7; --zemin: #faf8f8;
+    --kirmizi: #dc2626; --kirmizi-koyu: #a51b1b; --kirmizi-acik: #fef1f1; --kirmizi-kenar: #f8c9c6;
+  }
+  * { box-sizing: border-box; }
+  body { margin: 0; font-family: "Plus Jakarta Sans", system-ui, sans-serif; font-size: 10.2pt; line-height: 1.5; color: var(--metin); }
+  h1, h2, h3 { letter-spacing: -0.02em; margin: 0; }
+  h2 { font-size: 15pt; font-weight: 700; margin: 0 0 8px; display: flex; align-items: center; gap: 10px; }
+  h2 .no { display: inline-grid; place-items: center; width: 24px; height: 24px; border-radius: 7px; background: var(--kirmizi-acik); color: var(--kirmizi); font-size: 10pt; font-weight: 700; }
+  h3 { font-size: 11pt; font-weight: 700; margin: 14px 0 4px; }
+  p { margin: 0 0 8px; }
+  .soluk { color: var(--metin-2); }
+  section { margin-bottom: 18px; }
+  table, .akis, .iki, .uc, h2, h3 { break-inside: avoid; }
+  h2, h3 { break-after: avoid; }
+  .sayfa-sonu { break-before: page; }
+  code, .kod { font-family: "JetBrains Mono", ui-monospace, monospace; font-size: 8.8pt; }
+  code { background: #f4f1f1; padding: 1px 5px; border-radius: 4px; }
+
+  /* Kapak bandı */
+  .bant {
+    border-radius: 16px; padding: 26px 28px; color: #fff; margin-bottom: 22px;
+    background: radial-gradient(rgb(255 255 255 / .14) 1px, transparent 1.3px) 0 0 / 16px 16px,
+                linear-gradient(120deg, #f25c54 0%, #dc2626 45%, #a51b1b 100%);
+  }
+  .bant .hap { display: inline-block; padding: 4px 11px; border-radius: 99px; background: rgb(255 255 255 / .18); border: 1px solid rgb(255 255 255 / .28); font-size: 9pt; font-weight: 500; }
+  .bant h1 { font-size: 25pt; font-weight: 800; margin: 12px 0 6px; line-height: 1.1; }
+  .bant p { margin: 0; color: rgb(255 255 255 / .88); font-size: 11pt; max-width: 52ch; }
+
+  .kutu { border: 1px solid var(--kenar); border-radius: 12px; padding: 14px 16px; background: #fff; }
+  .vurgu-kutu { border: 1px solid var(--kirmizi-kenar); background: var(--kirmizi-acik); border-radius: 12px; padding: 12px 16px; }
+  .vurgu-kutu strong { color: var(--kirmizi-koyu); }
+  .iki { display: grid; grid-template-columns: 1fr 1fr; gap: 12px; }
+  .uc { display: grid; grid-template-columns: repeat(3, 1fr); gap: 10px; }
+  .kart-baslik { font-size: 9pt; color: var(--metin-3); font-weight: 600; margin-bottom: 2px; }
+  .kart-deger { font-size: 11pt; font-weight: 700; }
+
+  /* Akış şeması */
+  .akis { display: grid; grid-template-columns: 1fr 22px 1fr 22px 1fr 22px 1fr; align-items: stretch; margin: 10px 0 6px; }
+  .adim { border: 1px solid var(--kenar); border-radius: 12px; padding: 10px 12px; background: #fff; }
+  .adim.koyu { background: var(--kirmizi-acik); border-color: var(--kirmizi-kenar); }
+  .adim b { display: block; font-size: 10pt; }
+  .adim span { font-size: 8.6pt; color: var(--metin-2); line-height: 1.4; display: block; margin-top: 3px; }
+  .ok { display: grid; place-items: center; color: var(--kirmizi); font-weight: 700; }
+
+  table { width: 100%; border-collapse: separate; border-spacing: 0; font-size: 9.4pt; border: 1px solid var(--kenar); border-radius: 12px; overflow: hidden; }
+  th { text-align: left; background: var(--zemin); color: var(--metin-2); font-weight: 600; padding: 7px 10px; border-bottom: 1px solid var(--kenar); }
+  td { padding: 7px 10px; border-bottom: 1px solid #f3efef; vertical-align: top; }
+  tr:last-child td { border-bottom: 0; }
+  td:first-child { font-weight: 600; white-space: nowrap; }
+
+  ol.adimlar { list-style: none; counter-reset: a; padding: 0; margin: 6px 0 0; }
+  ol.adimlar > li { counter-increment: a; position: relative; padding: 0 0 12px 38px; }
+  ol.adimlar > li::before {
+    content: counter(a); position: absolute; left: 0; top: 0; width: 26px; height: 26px; border-radius: 50%;
+    display: grid; place-items: center; background: var(--kirmizi); color: #fff; font-weight: 700; font-size: 9.5pt;
+  }
+  ol.adimlar > li > b:first-child { display: block; font-size: 10.5pt; margin-bottom: 1px; }
+  ol.adimlar > li { break-inside: avoid; }
+
+  ul.duz { margin: 4px 0 0; padding-left: 18px; }
+  ul.duz li { margin-bottom: 3px; }
+
+  pre.kod {
+    margin: 8px 0 0; padding: 12px 14px; border-radius: 12px; background: #1f1717; color: #f5eaea;
+    line-height: 1.5; white-space: pre-wrap; break-inside: avoid;
+  }
+  pre.kod .y { color: #8f8585; }
+  pre.kod .s { color: #fca5a5; }
+
+  .alt { margin-top: 10px; padding-top: 10px; border-top: 1px solid var(--kenar); font-size: 8.8pt; color: var(--metin-3); display: flex; justify-content: space-between; }
+</style>
+</head>
+<body>
+
+<div class="bant">
+  <span class="hap">Ekip rehberi · Kasım 2026</span>
+  <h1>KVKK İhlal Arşivi</h1>
+  <p>Proje ne yapıyor, nasıl çalışıyor ve 2. aşamada (eski kayıtların eklenmesi) senin ne yapman gerekiyor.</p>
+</div>
+
+<section>
+  <h2><span class="no">1</span> Sorun ve amaç</h2>
+  <p>KVKK, 2026 başından beri veri ihlali duyurularını <b>60 gün sonra sitesinden siliyor</b>. Eski bildirimlere ulaşamıyoruz, 3. parti sitelerdeki KVKK linkleri de artık çalışmıyor.</p>
+  <p>Amaç: Tüm ihlal bildirimlerini kalıcı olarak saklayan, kendini her gün güncelleyen, aranabilir bir veritabanı ve dashboard.</p>
+  <div class="iki" style="margin-top:10px">
+    <div class="kutu">
+      <div class="kart-baslik">1. aşama · tamamlandı</div>
+      <div class="kart-deger">Güncel kayıtlar + otomatik takip + site</div>
+      <p class="soluk" style="margin:4px 0 0">KVKK sitesindeki duyurular günde 2 kez otomatik arşivleniyor ve sitede gösteriliyor.</p>
+    </div>
+    <div class="vurgu-kutu">
+      <div class="kart-baslik" style="color:var(--kirmizi-koyu)">2. aşama · senin görevin</div>
+      <div class="kart-deger">Siteden silinmiş eski kayıtlar</div>
+      <p style="margin:4px 0 0">Ekim 2024 – Eylül 2026 arası ve öncesi; tek seferlik bir aktarım.</p>
+    </div>
+  </div>
+</section>
+
+<section>
+  <h2><span class="no">2</span> Nasıl çalışıyor?</h2>
+  <div class="akis">
+    <div class="adim"><b>KVKK sitesi</b><span>kvkk.gov.tr/veri-ihlali-bildirimi · son ~60 günün duyuruları</span></div>
+    <div class="ok">→</div>
+    <div class="adim koyu"><b>Çekici (C#)</b><span>Günde 2 kez (09:17, 18:17) GitHub Actions'ta çalışır, eksik duyuruları indirir ve ayrıştırır</span></div>
+    <div class="ok">→</div>
+    <div class="adim"><b>Veri (data/)</b><span><code>ihlaller.json</code> = veritabanı<br><code>metinler/</code> = tam metinler</span></div>
+    <div class="ok">→</div>
+    <div class="adim"><b>Site</b><span>Blazor dashboard GitHub Pages'te yayınlanır; arama, grafik, Excel</span></div>
+  </div>
+  <ul class="duz">
+    <li><b>Hiçbir şey kaçmaz:</b> Her çalışma sitedeki tüm listeyi arşivle karşılaştırır; bir gün aksarsa sonraki çalışma eksiği tamamlar.</li>
+    <li><b>Alarm:</b> ~2 gün üst üste veri alınamazsa GitHub e-posta gönderir.</li>
+    <li><b>Kapsam çubuğu:</b> Sitenin sol altında gri kısım = senin ekleyeceğin arşiv kayıtları, yeşil kısım = KVKK'dan canlı çekilenler. Sen veri ekledikçe gri kısım kendiliğinden dolar.</li>
+    <li><b>Ayrıştırma:</b> KVKK duyuruları kalıp cümlelerle yazıldığı için tarih, kişi sayısı, veri türleri gibi alanlar metinden kurallarla (regex) çıkarılır. Bulunamayan alan boş kalır, sitede "—", Excel'de "Belirtilmemiş" görünür.</li>
+  </ul>
+</section>
+
+<section>
+  <h2><span class="no">3</span> Kullanılan teknolojiler</h2>
+  <table>
+    <tr><th>Teknoloji</th><th>Ne için</th></tr>
+    <tr><td>C# / .NET 10</td><td>Tüm proje tek dilde: çekici, ayrıştırıcı ve site</td></tr>
+    <tr><td>AngleSharp</td><td>KVKK sayfalarının HTML'ini okumak</td></tr>
+    <tr><td>Blazor WebAssembly</td><td>Dashboard (şirkette yaygın olduğu için seçildi); sunucu gerektirmez</td></tr>
+    <tr><td>JSON dosyası</td><td>Ana veritabanı (<code>data/ihlaller.json</code>); git'te değişiklik geçmişi tutulur</td></tr>
+    <tr><td>SQLite</td><td>JSON'dan her yayında otomatik üretilir, sitede "SQLite indir" olarak sunulur</td></tr>
+    <tr><td>ClosedXML</td><td>Standart şablonlu Excel raporu (tarayıcıda üretilir)</td></tr>
+    <tr><td>GitHub Actions</td><td>Zamanlanmış çekim + derleme + yayın</td></tr>
+    <tr><td>GitHub Pages</td><td>Sitenin ücretsiz yayınlandığı yer</td></tr>
+  </table>
+</section>
+
+<section>
+  <h2><span class="no">4</span> Proje yapısı</h2>
+  <table>
+    <tr><th>Klasör</th><th>İçerik</th></tr>
+    <tr><td>src/Kvkk.Core</td><td><b>Ortak kurallar.</b> Veri modeli (<code>Ihlal</code>), ayrıştırıcı, sınıflandırıcı ve <code>Arsiv</code> (kayıt ekleme). <b>Senin de kullanacağın kısım.</b></td></tr>
+    <tr><td>src/Kvkk.Scraper</td><td>Komut satırı aracı: <code>guncelle</code>, <code>sqlite</code>, <code>yeniden-ayristir</code>, <code>test</code></td></tr>
+    <tr><td>src/Kvkk.Dashboard</td><td>Blazor site (sayfalar, grafikler, Excel)</td></tr>
+    <tr><td>data/</td><td>Arşiv verisi. Botun ve senin aktarımının yazdığı tek klasör.</td></tr>
+    <tr><td>scripts/</td><td><code>yerel-calistir.sh</code>: siteyi kendi bilgisayarında açar (localhost:5080)</td></tr>
+  </table>
+
+  <h3>Bir kaydın alanları (data/ihlaller.json)</h3>
+  <table>
+    <tr><th>Alan</th><th>Anlamı</th><th>Örnek</th></tr>
+    <tr><td>id</td><td>Benzersiz anahtar</td><td><code>kvkk-9097</code>, <code>webrecord-123</code></td></tr>
+    <tr><td>duyuruTarihi</td><td>KVKK'nın duyuruyu yayımladığı tarih</td><td>2026-11-11</td></tr>
+    <tr><td>veriSorumlusu</td><td>Firma / kurum adı</td><td>Pegasus Hava Taşımacılığı A.Ş.</td></tr>
+    <tr><td>ihlalTuru</td><td>Yetkisiz Erişim, Fidye Yazılımı, Oltalama…</td><td>Yetkisiz Erişim</td></tr>
+    <tr><td>sektor</td><td>Firma adından tahmin</td><td>Ulaşım ve Lojistik</td></tr>
+    <tr><td>ihlalBaslangicTarihi / ihlalBitisTarihi / tespitTarihi</td><td>Olay tarihleri</td><td>2026-10-12</td></tr>
+    <tr><td>etkilenenKisiSayisi</td><td>Sayı (bilinmiyorsa boş)</td><td>11762</td></tr>
+    <tr><td>veriKategorileri</td><td>Standart liste</td><td>["Kimlik", "İletişim"]</td></tr>
+    <tr><td>kaynak / kaynakUrl</td><td>Kaydın nereden geldiği</td><td>webrecord.media</td></tr>
+  </table>
+  <p class="soluk" style="margin-top:6px">Tam liste: <code>src/Kvkk.Core/Ihlal.cs</code></p>
+</section>
+
+<section>
+  <h2><span class="no">5</span> 2. aşama: senin yapman gerekenler</h2>
+  <p>Hedef: KVKK sitesinden silinmiş eski duyuruları, mevcut kayıtlarla <b>aynı formatta</b> <code>data/ihlaller.json</code>'a eklemek. Bu tek seferlik bir iş; eklenen kayıtlar sitede otomatik görünür.</p>
+
+  <ol class="adimlar">
+    <li><b>Projeyi kur ve çalıştır</b>
+      .NET 10 SDK'yı kur, repoyu klonla, <code>scripts/yerel-calistir.sh</code> ile siteyi localhost:5080'de aç. Bir kaydın JSON'una ve sitedeki görünümüne bak.</li>
+    <li><b>Kaynakları incele</b>
+      <b>webrecord.media/kvkk-veri-ihlalleri</b>: Ekim 2024 – Eylül 2026 arası; firma, tarih, tür, kişi sayısı, veri türleri var.<br>
+      <b>archive.org</b>: KVKK duyuru sayfalarının eski kopyaları olabilir; bulunursa en değerli kaynak bu (tam metin).<br>
+      GitHub'da daha önce yapılmış benzer projeler / diğer haber siteleri de olabilir.</li>
+    <li><b>Aktarım kodunu yaz</b>
+      Önerim: <code>Kvkk.Scraper</code>'a yeni bir komut ekle (örn. <code>ice-aktar-webrecord</code>). Kayıtları <code>Ihlal</code> nesnesine çevir ve <b>mutlaka <code>Arsiv.Ekle(...)</code> ile ekle</b>; aynı kayıt (aynı id ya da aynı firma + aynı tarih) iki kez girmez.</li>
+    <li><b>archive.org'da orijinal KVKK sayfası bulursan</b>
+      HTML'i mevcut ayrıştırıcıya ver: <code>KvkkSayfa.Detay(html)</code> + <code>KvkkAyristirici.Ayristir(...)</code>. Güncel kayıtlarla birebir aynı alanlar çıkar. Tam metni <code>data/metinler/{id}.txt</code> olarak kaydet; detay sayfasında görünür.</li>
+    <li><b>Kontrol et</b>
+      Yerelde siteyi aç: tabloda "Kaynak" sütunu ve filtresi kendiliğinden çıkar. Rastgele 5–10 kaydı orijinal kaynağıyla karşılaştır.</li>
+    <li><b>Gönder</b>
+      Yeni bir branch aç, değişiklikleri commit'le, Pull Request oluştur. Birlikte bakıp birleştiririz; birleşince site kendiliğinden güncellenir.</li>
+  </ol>
+
+  <pre class="kod"><span class="y">// Örnek: bir webrecord kaydını arşive eklemek</span>
+var arsiv = Arsiv.Yukle(<span class="s">"data/ihlaller.json"</span>);
+
+var kayit = new Ihlal
+{
+    Id = <span class="s">"webrecord-12345"</span>,              <span class="y">// "{kaynak}-{kaynaktaki no}"</span>
+    DuyuruTarihi = new DateOnly(2025, 3, 12),
+    VeriSorumlusu = <span class="s">"Örnek AŞ"</span>,
+    IhlalTuru = <span class="s">"Yetkisiz Erişim"</span>,
+    EtkilenenKisiSayisi = 12000,                <span class="y">// bilinmiyorsa hiç yazma (boş kalsın)</span>
+    Kaynak = <span class="s">"webrecord.media"</span>,
+    KaynakUrl = <span class="s">"https://..."</span>,
+};
+kayit.Sektor = Siniflandirici.Sektor(kayit.VeriSorumlusu);
+
+arsiv.Ekle(kayit);
+arsiv.Kaydet(<span class="s">"data/ihlaller.json"</span>);</pre>
+</section>
+
+<section>
+  <h2><span class="no">6</span> Dikkat edilecekler</h2>
+  <div class="uc">
+    <div class="kutu"><div class="kart-deger">Uydurma veri yok</div><p class="soluk" style="margin:4px 0 0">Bilinmeyen alanı boş bırak. Tahmin gerekiyorsa sadece <code>Siniflandirici</code> kullan.</p></div>
+    <div class="kutu"><div class="kart-deger">Nazik tarama</div><p class="soluk" style="margin:4px 0 0">İstekler arasında 1–2 sn bekle. Siteler bot koruması gösterirse aşmaya çalışma, bize sor.</p></div>
+    <div class="kutu"><div class="kart-deger">Öncelik sırası</div><p class="soluk" style="margin:4px 0 0">Aynı duyuru birden fazla yerde varsa önce tam metinli kaynağı (archive.org) ekle.</p></div>
+  </div>
+</section>
+
+<section>
+  <h2><span class="no">7</span> Linkler</h2>
+  <table>
+    <tr><td>Site</td><td>affanbugra.github.io/kvkk-veri-ihlali-arsivi</td></tr>
+    <tr><td>Kod (GitHub)</td><td>github.com/affanbugra/kvkk-veri-ihlali-arsivi</td></tr>
+    <tr><td>Ayrıntılı teknik bilgi</td><td>Repodaki <code>README.md</code> dosyası</td></tr>
+  </table>
+</section>
+
+<div class="alt"><span>KVKK İhlal Arşivi · Ekip rehberi</span><span>Sorular için: Affan</span></div>
+
+</body>
+</html>
