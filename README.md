@@ -32,7 +32,7 @@ Kurallar kesin alanları (tarih, karar no, firma) çıkarır. Yorum gerektiren a
 | Klasör | İçerik |
 |---|---|
 | `src/Kvkk.Core` | Veri modeli (`Ihlal`), KVKK metin ayrıştırıcı, sınıflandırıcı, `Arsiv` (kayıt ekleme / tekrar kontrolü) |
-| `src/Kvkk.Scraper` | Komut satırı aracı: `guncelle`, `sqlite`, `yeniden-ayristir`, `test` |
+| `src/Kvkk.Scraper` | Komut satırı aracı: `guncelle`, `sqlite`, `yeniden-ayristir`, `llm-karsilastir`, `test` |
 | `src/Kvkk.Dashboard` | Blazor WebAssembly arayüz: arama, filtreler, grafikler, Excel raporu, kayıt detay sayfası |
 | `data/` | Arşiv verisi (botun güncellediği tek klasör) |
 | `scripts/` | Yerel çalıştırma betikleri |
@@ -44,20 +44,22 @@ Kurallar kesin alanları (tarih, karar no, firma) çıkarır. Yorum gerektiren a
 ```bash
 scripts/yerel-calistir.sh                              # siteyi http://localhost:5080 adresinde açar
 dotnet run --project src/Kvkk.Scraper -- guncelle      # KVKK sitesini şimdi kontrol et
-dotnet run --project src/Kvkk.Scraper -- yeniden-ayristir   # ayrıştırma kuralları değişince tüm arşivi yeniden işle
+dotnet run --project src/Kvkk.Scraper -- yeniden-ayristir   # kurallar değişince arşivi yeniden işle (kayıtlı LLM sonuçları korunur)
 ```
 
 ## Alanlar
 
-Boş alanlar arayüzde ve raporlarda **"Belirtilmemiş"** olarak gösterilir.
+Boş alanlar arayüzde "—", Excel raporunda **"Belirtilmemiş"** olarak gösterilir. "LLM" yazan alanlar önce kurallarla çıkarılır, LLM ayarlıysa doğrulanmış LLM sonucuyla iyileştirilir (bkz. yukarıdaki LLM bölümü).
 
 | Alan | Kaynak |
 |---|---|
 | KVKK duyuru tarihi, veri sorumlusu, web sitesi, Kurul karar no/tarihi | Duyurudan, kesin |
-| İhlal başlangıç / bitiş / tespit tarihi, etkilenen kişi sayısı ve açıklaması | Duyurudaki kalıp cümlelerden |
-| Etkilenen kişi grubu, veri kategorileri, veri detayı, ihlal özeti | Duyurudan, kural tabanlı çıkarım |
-| İhlal türü, veri işleyen/tedarikçi kaynaklı mı | Metindeki anahtar kelimelerden (`Siniflandirici.cs`) |
-| Sektör | Firma adından tahmin (`Siniflandirici.cs`) |
+| İhlal başlangıç / bitiş / tespit tarihi | Duyurudaki kalıp cümlelerden + LLM (metinde geçmeli) |
+| Etkilenen kişi sayısı ve dökümü | Kural + LLM (ör. "140.000 öğrenci, 4.500 personel" → 144.500; sayılar metinde geçmeli) |
+| Etkilenen kişi grubu, veri kategorileri, veri detayı, ihlal özeti | Kural + LLM |
+| İhlal türü, veri işleyen/tedarikçi kaynaklı mı | Anahtar kelimeler (`Siniflandirici.cs`) + LLM |
+| Sektör | Firma adından tahmin (`Siniflandirici.cs`); kural "Diğer" derse LLM |
+| Ayrıştırma yöntemi | `kural` ya da `kural+llm (model)` |
 | Kaynak, kaynak URL, iç erişim linki | Kayıt bilgisi; iç erişim linki = sitedeki `/ihlal/{id}` sayfası |
 
 Yeni bir yazım kalıbı ya da yanlış sınıflandırma görülürse `src/Kvkk.Core/Siniflandirici.cs` dosyasına bir satır eklemek ve `yeniden-ayristir` çalıştırmak yeterli.
@@ -65,6 +67,8 @@ Yeni bir yazım kalıbı ya da yanlış sınıflandırma görülürse `src/Kvkk.
 ## 2. aşama: eski kayıtları ekleme
 
 Siteden silinmiş eski duyurular (webrecord.media, archive.org vb.) aynı `data/ihlaller.json` dosyasına eklenir. **`Kvkk.Core` içindeki `Arsiv` sınıfını kullanın**: aynı kayıt (aynı Id veya aynı firma + aynı duyuru tarihi) ikinci kez eklenmez.
+
+**İş bölümü:** Aktarımın görevi sadece veriyi toplayıp eklemektir; kaynakta olan alanları doldurun, gerisini boş bırakın. İhlal türü, veri kategorileri, sektör, kişi dökümü gibi alanlar sonradan bu repodaki botun LLM adımıyla, her gün azar azar (önce yeni KVKK kayıtları, sonra eski arşiv kayıtları) doldurulur. Projenin LLM anahtarı paylaşılmaz; aktarım için LLM gerekmez.
 
 ```csharp
 using Kvkk.Core;
@@ -76,17 +80,16 @@ var kayit = new Ihlal
     Id = "webrecord-12345",                 // "{kaynak}-{kaynaktaki no}"; KVKK içerik no'su biliniyorsa "kvkk-{no}" kullanın
     DuyuruTarihi = new DateOnly(2025, 3, 12),
     VeriSorumlusu = "Örnek AŞ",
-    IhlalTuru = "Yetkisiz Erişim",          // Siniflandirici.IhlalTuru(metin) ile de üretilebilir
-    EtkilenenKisiSayisi = 12000,
+    EtkilenenKisiSayisi = 12000,            // kaynakta varsa; yoksa boş bırakın
     Kaynak = "webrecord.media",             // "KVKK Sitesi", "webrecord.media", "archive.org" ...
     KaynakUrl = "https://...",
 };
-kayit.Sektor = Siniflandirici.Sektor(kayit.VeriSorumlusu);
+// Tür, kategori, sektör vb. yazmaya gerek yok: botun LLM adımı sonradan doldurur.
 
 var (eklendi, _) = arsiv.Ekle(kayit);
 arsiv.Kaydet("data/ihlaller.json");
 ```
 
-- Duyurunun tam metni bulunabiliyorsa `data/metinler/{Id}.txt` olarak kaydedin; detay sayfasında gösterilir.
+- Kaynakta duyuruya ait ne kadar metin varsa `data/metinler/{Id}.txt` olarak kaydedin; detay sayfasında gösterilir ve LLM bu metinden çalışır.
 - archive.org'da KVKK'nın orijinal sayfası bulunursa HTML'i `KvkkSayfa.Detay(...)` + `KvkkAyristirici.Ayristir(...)` ile, güncel kayıtlarla birebir aynı şekilde işlenebilir.
 - Bilinmeyen alanları boş (null) bırakın; uydurma değer girmeyin.
