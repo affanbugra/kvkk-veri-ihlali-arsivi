@@ -144,6 +144,7 @@ else
                             <th>Sektör</th>
                             <th class="sag">Etkilenen</th>
                             <th>Veriler</th>
+                            @if (KaynakSayisi > 1) { <th>Kaynak</th> }
                         </tr>
                     </thead>
                     <tbody>
@@ -160,6 +161,10 @@ else
                                 <td class="soluk">@(i.Sektor ?? "—")</td>
                                 <td class="sag sayi">@(i.EtkilenenKisiSayisi?.ToString("N0", Tr) ?? "—")</td>
                                 <td class="soluk veriler">@(i.VeriKategorileri.Count == 0 ? "—" : string.Join(", ", i.VeriKategorileri))</td>
+                                @if (KaynakSayisi > 1)
+                                {
+                                    <td><span class="hap @(i.Kaynak == "KVKK Sitesi" ? null : "gecmis")">@KaynakKisa(i.Kaynak)</span></td>
+                                }
                             </tr>
                         }
                     </tbody>
@@ -222,6 +227,9 @@ else
 
     IEnumerable<string> Secenekler(Func<Ihlal, string> sec) =>
         Veri.Tumu.Select(sec).Distinct().Order(StringComparer.Create(Tr, true));
+
+    // Tabloda kısa gösterim: "KVKK Sitesi" → "KVKK", "webrecord.media" → "webrecord"
+    static string KaynakKisa(string k) => k == "KVKK Sitesi" ? "KVKK" : k.Split('.')[0];
 
     int KaynakSayisi => Veri.Tumu.Select(x => x.Kaynak).Distinct().Count();
 

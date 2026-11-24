@@ -34,8 +34,9 @@ else
             <button class="dugme beyaz" @onclick="Indir"><Ikon Ad="indir" Boyut="16" /> Excel</button>
             @if (kayit.KaynakUrl is not null)
             {
-                <a class="dugme saydam" href="@kayit.KaynakUrl" target="_blank" rel="noopener" title="KVKK duyuruları 60 gün sonra kaldırılabilir">
-                    <Ikon Ad="dis-baglanti" Boyut="16" /> Orijinal
+                <a class="dugme saydam" href="@kayit.KaynakUrl" target="_blank" rel="noopener"
+                   title="@(KvkkMi ? "KVKK duyuruları 60 gün sonra kaldırılabilir" : kayit.Kaynak)">
+                    <Ikon Ad="dis-baglanti" Boyut="16" /> @(KvkkMi ? "Orijinal" : "Kaynak")
                 </a>
             }
         </div>
@@ -75,7 +76,10 @@ else
             <h2><Ikon Ad="belge" Boyut="16" /> Duyuru metni</h2>
             @if (metin is null)
             {
-                <p class="soluk">—</p>
+                <p class="soluk">
+                    Bu kayıt için arşivlenmiş duyuru metni yok@(kayit.KaynakUrl is null ? "." : "; ")
+                    @if (kayit.KaynakUrl is not null) { <a href="@kayit.KaynakUrl" target="_blank" rel="noopener">@kayit.Kaynak ↗</a> }
+                </p>
             }
             else
             {
@@ -102,6 +106,8 @@ else
         kayit = Veri.Bul(Id);
         metin = kayit is null ? null : await Veri.MetinAsync(kayit.Id);
     }
+
+    bool KvkkMi => kayit?.Kaynak == "KVKK Sitesi";
 
     static string? T(DateOnly? d) => d?.ToString("dd.MM.yyyy");
 
