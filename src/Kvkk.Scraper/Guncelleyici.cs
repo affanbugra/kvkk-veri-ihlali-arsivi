@@ -20,6 +20,9 @@ public class Guncelleyici(string veriKlasoru)
     string JsonYolu => Path.Combine(veriKlasoru, "ihlaller.json");
     string DurumYolu => Path.Combine(veriKlasoru, "durum.json");
     string MetinKlasoru => Path.Combine(veriKlasoru, "metinler");
+    string LlmYolu => Path.Combine(veriKlasoru, "llm-sonuclari.json");
+    const int LlmCalismaBasinaEnFazla = 10;   // bir çalışmada LLM'e gönderilecek en fazla kayıt (yeni + geride kalanlar)
+    static readonly TimeSpan LlmSureSiniri = TimeSpan.FromMinutes(10);   // LLM ne kadar yavaş olursa olsun çekim/yayın gecikmesin
 
     public async Task<int> CalistirAsync()
     {
@@ -82,11 +85,63 @@ public class Guncelleyici(string veriKlasoru)
             Console.Error.WriteLine($"Çekim başarısız ({durum.ArdisikHataSayisi}. kez üst üste): {ex.Message}");
         }
 
+        // LLM adımı çekimden bağımsız: başarısız olsa da arşiv ve durum etkilenmez.
+        await LlmIleZenginlestirAsync(arsiv);
+
         arsiv.Kaydet(JsonYolu);
         File.WriteAllText(DurumYolu, JsonSerializer.Serialize(durum, Arsiv.Json) + "\n", new UTF8Encoding(false));
 
         // Tek seferlik aksama normal; üst üste aksama olursa iş kırmızıya düşer ve GitHub e-posta gönderir.
         return durum.ArdisikHataSayisi >= AlarmEsigi ? 2 : 0;
+    }
+
+    /// <summary>
+    /// Henüz LLM'den geçmemiş KVKK kayıtlarını (önce en yeniler) LLM ile zenginleştirir.
+    /// LLM ayarı yoksa, servis yanıt vermezse ya da kota bittiyse sessizce atlanır; kayıtlar kural sonucuyla kalır
+    /// ve sonraki çalışmalarda tekrar denenir.
+    /// </summary>
+    async Task LlmIleZenginlestirAsync(Arsiv arsiv)
+    {
+        using var llm = LlmAyristirici.OrtamdanOlustur();
+        if (llm is null) { Console.WriteLine("LLM ayarı yok; kayıtlar sadece kurallarla işlendi."); return; }
+
+        var sonuclar = LlmSonuclari.Yukle(LlmYolu);
+        var adaylar = arsiv.Kayitlar
+            .Where(x => x.Kaynak == "KVKK Sitesi" && !sonuclar.ContainsKey(x.Id) && File.Exists(Path.Combine(MetinKlasoru, $"{x.Id}.txt")))
+            .OrderByDescending(x => x.DuyuruTarihi)
+            .Take(LlmCalismaBasinaEnFazla)
+            .ToList();
+        if (adaylar.Count == 0) return;
+        Console.WriteLine($"LLM ({llm.Model}): {adaylar.Count} kayıt işlenecek.");
+
+        using var sure = new CancellationTokenSource(LlmSureSiniri);
+        try
+        {
+            foreach (var kayit in adaylar)
+            {
+                var metin = LlmKarsilastirma.Metin(veriKlasoru, kayit.Id)!;
+                var sonuc = await llm.AyristirAsync(kayit.Baslik, metin, sure.Token);
+                if (sonuc is null) { Console.WriteLine($"  LLM yanıt vermedi, sonra denenecek: {kayit.VeriSorumlusu} ({llm.SonHata})"); continue; }
+                sonuc.Model = llm.Model;
+                sonuc.Uygula(kayit, llm.Model);
+                sonuclar[kayit.Id] = sonuc;
+                LlmSonuclari.Kaydet(LlmYolu, sonuclar);
+                arsiv.Kaydet(JsonYolu);
+                Console.WriteLine($"  LLM ✓ {kayit.VeriSorumlusu}");
+            }
+        }
+        catch (OperationCanceledException)
+        {
+            Console.WriteLine($"LLM süre sınırı ({LlmSureSiniri.TotalMinutes} dk) doldu; kalan kayıtlar sonraki çalışmada işlenecek.");
+        }
+        catch (LlmKullanilamazException ex)
+        {
+            Console.WriteLine($"LLM kullanılamıyor, bu çalışmada atlandı: {ex.Message}");
+        }
+        catch (Exception ex)
+        {
+            Console.WriteLine($"LLM adımında beklenmeyen hata, atlandı: {ex.Message}");
+        }
     }
 
     async Task<List<ListeOgesi>> ListeyiAlAsync()

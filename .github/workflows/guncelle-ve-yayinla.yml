@@ -28,6 +28,7 @@ jobs:
     # Kod gönderildiğinde (push) sadece yayınlanır; KVKK kontrolü zamanlanmış ve elle çalıştırmalarda yapılır.
     if: github.event_name != 'push'
     runs-on: ubuntu-latest
+    timeout-minutes: 40
     outputs:
       alarm: ${{ steps.cek.outputs.alarm }}
     steps:
@@ -38,6 +39,12 @@ jobs:
 
       - name: KVKK sitesini kontrol et
         id: cek
+        env:
+          # LLM isteğe bağlı: ayarlar boşsa kayıtlar sadece kurallarla işlenir.
+          LLM_API_KEY: ${{ secrets.LLM_API_KEY }}
+          LLM_BASE_URL: ${{ vars.LLM_BASE_URL }}
+          LLM_MODEL: ${{ vars.LLM_MODEL }}
+          LLM_EKSTRA: ${{ vars.LLM_EKSTRA }}
         run: |
           set +e
           dotnet run --project src/Kvkk.Scraper -c Release -- guncelle

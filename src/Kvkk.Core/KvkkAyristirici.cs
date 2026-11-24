@@ -30,6 +30,7 @@ public static partial class KvkkAyristirici
             DuyuruTarihi = TurkceTarih(yayinTarihi),
             Kaynak = "KVKK Sitesi",
             KaynakUrl = url,
+            AyristirmaYontemi = "kural",
         };
 
         Tarihler(olayMetni, ihlal);

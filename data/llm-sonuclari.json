@@ -1,0 +1,1035 @@
+{
+  "kvkk-9015": {
+    "ihlalTuru": "Oltalama / Sosyal Mühendislik",
+    "ihlalOzeti": "Sosyal mühendislikle hazırlanmış oltalama e-postasının yurtdışındaki veri işleyen çalışanlarına gönderilmesiyle, veri işleyenin Okta çok faktörlü tek oturum açma (SSO) platformuna yetkisiz erişim sağlanmıştır. Verilerin dışarı çıkarılıp çıkarılmadığı henüz teyit edilmemiştir.",
+    "ihlalBaslangicTarihi": "2026-09-04",
+    "ihlalBitisTarihi": "2026-09-06",
+    "tespitTarihi": "2026-09-05",
+    "etkilenenKisiDokum": "Etkilenen kişi sayısı duyuruda belirtilmemiş",
+    "etkilenenKisiGrubu": "Müşteriler",
+    "veriKategorileri": [
+      "Kimlik",
+      "İletişim",
+      "Finans"
+    ],
+    "veriDetayi": "Müşterilere ait ad, soyad, e-posta, telefon, adres, yatırım profili ve vergi statüsü (FATCA kapsamında belirlenen) bilgileri; erişilen veriler şifrelenmiş olup banka bilgileri ve finansal hizmetlere erişim bilgileri yer almamaktadır.",
+    "veriIsleyenKaynakli": true,
+    "sektor": "Finans ve Sigorta",
+    "reddedilenler": [],
+    "model": "deepseek-v4.1-flash"
+  },
+  "kvkk-9016": {
+    "ihlalTuru": "Zafiyet İstismarı",
+    "ihlalOzeti": "Veri sorumlusunun internet sitesindeki başvuru yükleme alt sisteminde bulunan güvenlik açığı nedeniyle URL adreslerinde kimlik doğrulaması yapılamamış, depolanan başvuru belgeleri yetkisiz bir üçüncü kişi tarafından otomatik taleplerle ele geçirilmiştir.",
+    "ihlalBaslangicTarihi": "2026-09-04",
+    "tespitTarihi": "2026-09-09",
+    "etkilenenKisiSayisi": 7591,
+    "etkilenenKisiDokum": "7.591 kişi",
+    "etkilenenKisiGrubu": "Müşteriler",
+    "veriKategorileri": [
+      "Kimlik",
+      "Mesleki Deneyim",
+      "Görsel ve İşitsel Kayıtlar",
+      "Ceza Mahkûmiyeti (Özel Nitelikli)"
+    ],
+    "veriDetayi": "Kimlik (ad, doğum tarihi, imza, pasaport bilgileri, mali kefilin adı, doğum tarihi ve yakınlık derecesi), ceza mahkûmiyeti ve güvenlik tedbirleri (adli sicil ve güvenlik soruşturması belgeleri), eğitim (diploma, not dökümü, denklik belgeleri), mesleki deneyim (iş ve referans mektupları) ile görsel kayıtlar (fotoğraflar)",
+    "veriIsleyenKaynakli": false,
+    "sektor": "Eğitim",
+    "reddedilenler": [],
+    "model": "deepseek-v4.1-flash"
+  },
+  "kvkk-9017": {
+    "ihlalTuru": "Yetkisiz Erişim",
+    "ihlalOzeti": "Veri sorumlusunun kullandığı Elasticsearch servisine, kimliği belirlenemeyen üçüncü bir kişi tarafından hukuka aykırı yollarla elde edilen kimlik bilgisi (anahtar) ile yetkisiz erişim gerçekleştirilerek müşteri kayıtlarındaki kişisel verilere ulaşılmıştır.",
+    "ihlalBaslangicTarihi": "2026-09-15",
+    "tespitTarihi": "2026-09-21",
+    "etkilenenKisiSayisi": 183873,
+    "etkilenenKisiDokum": "183.873 müşteri",
+    "etkilenenKisiGrubu": "Müşteriler",
+    "veriKategorileri": [
+      "Kimlik",
+      "İletişim"
+    ],
+    "veriDetayi": "Kimlik (ad soyad) ve iletişim (e-posta adresi) verileri",
+    "veriIsleyenKaynakli": false,
+    "sektor": "Perakende ve E-Ticaret",
+    "reddedilenler": [],
+    "model": "deepseek-v4.1-flash"
+  },
+  "kvkk-9018": {
+    "ihlalTuru": "Diğer",
+    "ihlalOzeti": "Veri sorumlusunun e-ticaret altyapısına ilişkin hizmet sağlayıcısının (veri işleyen) sistemlerinde meydana gelen bir veri güvenliği olayı sonucu ihlal gerçekleşmiştir. İhlal, veri işleyenin veri sorumlusuna yaptığı bildirim üzerine tespit edilmiştir.",
+    "etkilenenKisiSayisi": 353811,
+    "etkilenenKisiDokum": "353.811 ilgili kişi",
+    "etkilenenKisiGrubu": "Müşteriler, Potansiyel müşteriler",
+    "veriKategorileri": [
+      "Kimlik",
+      "İletişim",
+      "İşlem Güvenliği"
+    ],
+    "veriDetayi": "Ad, soyad, telefon numarası, e-posta adresi, adres ve (hash'li) parola bilgileri",
+    "veriIsleyenKaynakli": true,
+    "sektor": "Perakende ve E-Ticaret",
+    "reddedilenler": [],
+    "model": "deepseek-v4.1-flash"
+  },
+  "kvkk-9019": {
+    "ihlalTuru": "Zafiyet İstismarı",
+    "ihlalOzeti": "Veri sorumlusuna ait verilerin bulunduğu veri işleyen sistemlerindeki bir sunucuya, kullanılan üçüncü taraf yazılım kütüphanesindeki güvenlik zafiyetinin istismar edilmesi suretiyle yetkisiz erişim sağlanmıştır.",
+    "tespitTarihi": "2026-09-24",
+    "etkilenenKisiSayisi": 27174,
+    "etkilenenKisiDokum": "27.163 nihai müşteri (son kullanıcı), 11 yönetim paneli hesabı",
+    "etkilenenKisiGrubu": "Çalışanlar, Aboneler/üyeler, Müşteriler/potansiyel müşteriler",
+    "veriKategorileri": [
+      "Kimlik",
+      "İletişim",
+      "İşlem Güvenliği"
+    ],
+    "veriDetayi": "Mağaza müşterilerinin adı, soyadı, posta adresi, e-posta adresi, telefon numarası (son kullanıcı) ve saklanan şifre değerleri; admin paneli kullanıcı hesapları ve saklanan şifre değerleri",
+    "veriIsleyenKaynakli": true,
+    "sektor": "Sanayi ve İnşaat",
+    "reddedilenler": [],
+    "model": "deepseek-v4.1-flash"
+  },
+  "kvkk-9020": {
+    "ihlalTuru": "Diğer",
+    "ihlalOzeti": "Veri sorumlusunun e-ticaret altyapısına ilişkin hizmet sağlayıcısının sistemlerinde meydana gelen bir bilgi güvenliği olayı sonucu ihlal gerçekleşmiştir. İhlal, veri işleyenin veri sorumlusuna yaptığı bildirim üzerine tespit edilmiştir.",
+    "etkilenenKisiSayisi": 3642,
+    "etkilenenKisiDokum": "3.642 ilgili kişi",
+    "etkilenenKisiGrubu": "Kullanıcılar, Aboneler/Üyeler",
+    "veriKategorileri": [
+      "Kimlik",
+      "İletişim",
+      "Müşteri İşlem"
+    ],
+    "veriDetayi": "Kimlik (ad, soyad), iletişim (e-posta adresi, adres) ve müşteri işlem kategorilerindeki kişisel veriler",
+    "veriIsleyenKaynakli": true,
+    "sektor": "Perakende ve E-Ticaret",
+    "reddedilenler": [],
+    "model": "deepseek-v4.1-flash"
+  },
+  "kvkk-9021": {
+    "ihlalTuru": "Yetkisiz Erişim",
+    "ihlalOzeti": "Veri sorumlusuna ait verilerin bulunduğu veri işleyen sistemlerindeki bir sunucuya yetkisiz erişim sağlanması sonucunda ihlal gerçekleşmiştir. İhlal, veri işleyenin 21.09.2026 tarihinde yaptığı bildirim üzerine tespit edilmiştir.",
+    "tespitTarihi": "2026-09-21",
+    "etkilenenKisiSayisi": 323052,
+    "etkilenenKisiDokum": "Tahmini 323.052 ilgili kişi",
+    "etkilenenKisiGrubu": "Müşteriler, Potansiyel müşteriler",
+    "veriKategorileri": [
+      "Kimlik",
+      "İletişim",
+      "İşlem Güvenliği"
+    ],
+    "veriDetayi": "İsimler, telefon numaraları, e-posta adresleri ve MD5 ile hashlenmiş kullanıcı giriş bilgileri",
+    "veriIsleyenKaynakli": true,
+    "sektor": "Perakende ve E-Ticaret",
+    "reddedilenler": [],
+    "model": "deepseek-v4.1-flash"
+  },
+  "kvkk-9022": {
+    "ihlalTuru": "Yetkisiz Erişim",
+    "ihlalOzeti": "Veri sorumlusuna ait verilerin bulunduğu veri işleyen sistemlerindeki bir sunucuya yetkisiz erişim sağlanması sonucunda ihlal gerçekleşmiştir. İhlal, veri işleyenin 24.09.2026 tarihinde yaptığı bildirim üzerine tespit edilmiştir.",
+    "tespitTarihi": "2026-09-24",
+    "etkilenenKisiSayisi": 133031,
+    "etkilenenKisiDokum": "tahmini 133.031 kişi",
+    "etkilenenKisiGrubu": "Aboneler/üyeler, Müşteriler/potansiyel müşteriler",
+    "veriKategorileri": [
+      "Kimlik",
+      "İletişim",
+      "Müşteri İşlem",
+      "İşlem Güvenliği"
+    ],
+    "veriDetayi": "Ad, soyad, telefon numarası, e-posta adresi, adres, kullanıcı/yönetici giriş bilgileri ile sipariş ve teslimat bilgileri",
+    "veriIsleyenKaynakli": true,
+    "sektor": "Perakende ve E-Ticaret",
+    "reddedilenler": [],
+    "model": "deepseek-v4.1-flash"
+  },
+  "kvkk-9023": {
+    "ihlalTuru": "Siber Saldırı",
+    "ihlalOzeti": "Üçüncü parti uygulama kaynaklı zararlı yazılım yoluyla veri sorumlusu siber saldırıya uğramıştır. İhlalin 2025 yılında çalışan personel ve şirket verileri ile güncelliğini yitirmiş eski dokümantasyonları kapsadığı anlaşılmıştır.",
+    "ihlalBaslangicTarihi": "2026-09-23",
+    "tespitTarihi": "2026-09-24",
+    "etkilenenKisiSayisi": 1690,
+    "etkilenenKisiDokum": "tahmini 1.690 kişi; mükerrer kayıtlar bulunması sebebiyle detaylı inceleme devam ediyor",
+    "etkilenenKisiGrubu": "Çalışanlar",
+    "veriKategorileri": [
+      "Kimlik",
+      "İletişim",
+      "Görsel ve İşitsel Kayıtlar"
+    ],
+    "veriDetayi": "2025 yılında çalışan personel ve şirket verileri ile güncelliğini yitirmiş eski dokümantasyonlar",
+    "sektor": "Sanayi ve İnşaat",
+    "reddedilenler": [],
+    "model": "deepseek-v4.1-flash"
+  },
+  "kvkk-9027": {
+    "ihlalTuru": "Fidye Yazılımı",
+    "ihlalOzeti": "Veri sorumlusu sistemlerine fidye yazılımı saldırısı gerçekleştirilmiş ve kişisel veri ihlali meydana gelmiştir. Kişisel verilerin dışarıya aktarıldığına ilişkin henüz bir tespit bulunmamakta olup incelemeler devam etmektedir.",
+    "ihlalBaslangicTarihi": "2026-09-30",
+    "tespitTarihi": "2026-09-30",
+    "etkilenenKisiDokum": "İhlalden etkilenen kişi ve kayıt sayısı henüz kesin olarak tespit edilemedi",
+    "etkilenenKisiGrubu": "Veri sorumlusu çalışanları, Veri sorumlusuna iş başvurusunda bulunmuş kişiler, Çağrı merkezini arayan veya veri sorumlusu tarafından aranan kişiler",
+    "veriKategorileri": [
+      "Kimlik",
+      "İletişim",
+      "Özlük",
+      "Müşteri İşlem",
+      "Mesleki Deneyim",
+      "Görsel ve İşitsel Kayıtlar"
+    ],
+    "veriDetayi": "Çalışanlara ait performans değerlendirme verileri ve insan kaynakları özlük bilgileri (özlük dosyalarındaki eski tip nüfus cüzdanı suretleri üzerinde bulunan veriler dahil), iş başvurusunda bulunmuş kişilere ait özgeçmişler (CV), çağrı merkezi hizmetleri kapsamında çağrı detay kayıtları (CDR – başka bir kişisel veriyle ilişkilendirilmemiş arayan veya aranan telefon numarası) ve çağrı ses kayıtları",
+    "veriIsleyenKaynakli": false,
+    "sektor": "Telekom ve Teknoloji",
+    "reddedilenler": [],
+    "model": "deepseek-v4.1-flash"
+  },
+  "kvkk-9028": {
+    "ihlalTuru": "Fidye Yazılımı",
+    "ihlalOzeti": "Veri sorumlusunun sistemlerine fidye yazılımı saldırısı gerçekleştirilmiş ve kişisel veri ihlali meydana gelmiştir. Kişisel verilerin dışarıya aktarıldığına ilişkin henüz bir tespit bulunmamakta olup incelemeler devam etmektedir.",
+    "ihlalBaslangicTarihi": "2026-09-30",
+    "tespitTarihi": "2026-09-30",
+    "etkilenenKisiDokum": "İhlalden etkilenen kişi ve kayıt sayısı henüz kesin olarak tespit edilemedi",
+    "etkilenenKisiGrubu": "Veri sorumlusu çalışanları, Veri sorumlusuna iş başvurusunda bulunmuş kişiler, Çağrı merkezini arayan veya veri sorumlusu tarafından aranan kişiler",
+    "veriKategorileri": [
+      "Kimlik",
+      "İletişim",
+      "Özlük",
+      "Mesleki Deneyim",
+      "Görsel ve İşitsel Kayıtlar"
+    ],
+    "veriDetayi": "Çalışanlara ait performans değerlendirme verileri ve insan kaynakları özlük bilgileri (özlük dosyalarındaki eski tip nüfus cüzdanı suretleri üzerindeki veriler dahil), iş başvurusunda bulunmuş kişilere ait özgeçmişler (CV), çağrı merkezi kapsamında çağrı detay kayıtları (CDR - başka bir kişisel veriyle ilişkilendirilmemiş arayan/aranan telefon numarası) ve çağrı ses kayıtları",
+    "veriIsleyenKaynakli": false,
+    "sektor": "Telekom ve Teknoloji",
+    "reddedilenler": [],
+    "model": "deepseek-v4.1-flash"
+  },
+  "kvkk-9029": {
+    "ihlalTuru": "Fidye Yazılımı",
+    "ihlalOzeti": "Veri sorumlusu sistemlerine gerçekleştirilen fidye yazılımı saldırısı neticesinde kişisel veri ihlali meydana gelmiştir. Kişisel verilerin dışarıya aktarıldığına ilişkin henüz bir tespit bulunmamakta olup incelemeler devam etmektedir.",
+    "ihlalBaslangicTarihi": "2026-09-30",
+    "tespitTarihi": "2026-09-30",
+    "etkilenenKisiDokum": "İhlalden etkilenen kişi ve kayıt sayısı henüz kesin olarak tespit edilemedi",
+    "etkilenenKisiGrubu": "Çalışanlar, İş başvurusunda bulunmuş kişiler, Çağrı merkezini arayan veya aranan kişiler",
+    "veriKategorileri": [
+      "Kimlik",
+      "İletişim",
+      "Özlük",
+      "Mesleki Deneyim",
+      "Görsel ve İşitsel Kayıtlar"
+    ],
+    "veriDetayi": "Çalışanlara ait performans değerlendirme verileri ve insan kaynakları özlük bilgileri (özlük dosyalarındaki eski tip nüfus cüzdanı suretleri üzerindeki veriler dahil), iş başvurusunda bulunmuş kişilere ait özgeçmişler (CV), çağrı merkezi hizmetleri kapsamında çağrı detay kayıtları (CDR - başka bir kişisel veriyle ilişkilendirilmemiş arayan/aranan telefon numarası) ve çağrı ses kayıtları",
+    "sektor": "Telekom ve Teknoloji",
+    "reddedilenler": [],
+    "model": "deepseek-v4.1-flash"
+  },
+  "kvkk-9030": {
+    "ihlalTuru": "Fidye Yazılımı",
+    "ihlalOzeti": "Veri sorumlusu sistemlerine gerçekleştirilen fidye yazılımı saldırısı neticesinde kişisel veri ihlali meydana gelmiştir. Kişisel verilerin dışarıya aktarıldığına ilişkin henüz bir tespit bulunmamakta olup incelemeler devam etmektedir.",
+    "ihlalBaslangicTarihi": "2026-09-30",
+    "tespitTarihi": "2026-09-30",
+    "etkilenenKisiDokum": "İhlalden etkilenen kişi ve kayıt sayısı henüz kesin olarak tespit edilemedi",
+    "etkilenenKisiGrubu": "Çalışanlar, İş başvurusunda bulunmuş kişiler, Çağrı merkezini arayan veya aranan kişiler",
+    "veriKategorileri": [
+      "Kimlik",
+      "İletişim",
+      "Özlük",
+      "Mesleki Deneyim",
+      "Görsel ve İşitsel Kayıtlar"
+    ],
+    "veriDetayi": "Çalışanlara ait performans değerlendirme verileri ve insan kaynakları özlük bilgileri (özlük dosyalarındaki eski tip nüfus cüzdanı suretleri üzerindeki veriler dahil), iş başvurusunda bulunmuş kişilere ait özgeçmişler (CV), çağrı merkezi kapsamında çağrı detay kayıtları (CDR - başka bir kişisel veriyle ilişkilendirilmemiş arayan/aranan telefon numarası) ve çağrı ses kayıtları",
+    "sektor": "Telekom ve Teknoloji",
+    "reddedilenler": [],
+    "model": "deepseek-v4.1-flash"
+  },
+  "kvkk-9031": {
+    "ihlalTuru": "Fidye Yazılımı",
+    "ihlalOzeti": "Veri sorumlusunun teknolojik altyapı, IVR kurulumu ve ses kayıtlarının arşivlenmesi hizmeti aldığı veri işleyenin siber saldırıya maruz kalması sonucu 1 günlük ses kayıt verileri şifrelenmiş, erişim sağlanmasına yönelik çalışmalar devam etmektedir.",
+    "tespitTarihi": "2026-09-30",
+    "etkilenenKisiDokum": "161 adet çağrıya ilişkin ses kaydına erişim sağlanamadığı; etkilenen kişi sayısı belirtilmemiş",
+    "etkilenenKisiGrubu": "Müşteriler",
+    "veriKategorileri": [
+      "Kimlik",
+      "İletişim",
+      "Müşteri İşlem",
+      "Görsel ve İşitsel Kayıtlar"
+    ],
+    "veriDetayi": "Müşterilere ait kimlik, iletişim ve müşteri işlem verileri ile 1 günlük ses kayıt verileri",
+    "veriIsleyenKaynakli": true,
+    "sektor": "Finans ve Sigorta",
+    "reddedilenler": [],
+    "model": "deepseek-v4.1-flash"
+  },
+  "kvkk-9032": {
+    "ihlalTuru": "Fidye Yazılımı",
+    "ihlalOzeti": "Veri sorumlusu Monnalisa Bebek Giyim San ve Tic A.Ş., fidye yazılımı saldırısına maruz kalmış; dosyalar siber korsanlar tarafından şifre ile kilitlenmiştir. Saldırının yöntemi ve yararlanılan güvenlik açığı kesin olarak belirlenememiş olup teknik inceleme devam etmektedir.",
+    "ihlalBaslangicTarihi": "2026-09-28",
+    "ihlalBitisTarihi": "2026-09-29",
+    "tespitTarihi": "2026-09-29",
+    "etkilenenKisiDokum": "Dosyalar şifre ile kilitlendiğinden ihlalden etkilenen kişi sayısı açısından tam bir rakam verilememiştir.",
+    "veriKategorileri": [],
+    "veriIsleyenKaynakli": false,
+    "sektor": "Perakende ve E-Ticaret",
+    "reddedilenler": [],
+    "model": "deepseek-v4.1-flash"
+  },
+  "kvkk-9033": {
+    "ihlalTuru": "Fidye Yazılımı",
+    "ihlalOzeti": "Veri sorumlusunun sanallaştırma altyapısı ve üzerinde çalışan sunucular fidye yazılımı saldırısından etkilenmiştir.",
+    "ihlalBaslangicTarihi": "2026-10-01",
+    "tespitTarihi": "2026-10-01",
+    "etkilenenKisiSayisi": 144500,
+    "etkilenenKisiDokum": "yaklaşık 140.000 öğrenci ve 4.500 personel; ziyaretçilere ilişkin sayı henüz belirlenemedi",
+    "etkilenenKisiGrubu": "Öğrenciler, Personel, Ziyaretçiler",
+    "veriKategorileri": [],
+    "veriDetayi": "İhlalden etkilenen kişisel veri kategorileri belirlenememiştir.",
+    "sektor": "Eğitim",
+    "reddedilenler": [],
+    "model": "deepseek-v4.1-flash"
+  },
+  "kvkk-9034": {
+    "ihlalTuru": "Fidye Yazılımı",
+    "ihlalOzeti": "Çağrı merkezi hizmeti alınan veri işleyenin sistemlerine siber saldırı gerçekleştirilmiş ve veriler şifrelenerek erişilemez hale getirilmiştir. Veri işleyen, 30.09.2026 tarihinde sisteminde hizmet kesintisi yaşaması üzerine durumu tespit ederek veri sorumlusuna bildirmiştir.",
+    "tespitTarihi": "2026-09-30",
+    "etkilenenKisiDokum": "Kaç adet dosyanın şifrelendiği ve kişisel verilerin üçüncü kişilerce elde edilip edilmediği tespit edilemediğinden etkilenen kişi ve kayıt sayısı belirlenememektedir.",
+    "etkilenenKisiGrubu": "Çağrı merkezini arayan veya çağrı merkezince aranan müşteriler, Üyelik işlemleri için arayan potansiyel müşteriler, Görme engelli üyeler",
+    "veriKategorileri": [
+      "Kimlik",
+      "İletişim",
+      "Müşteri İşlem",
+      "Görsel ve İşitsel Kayıtlar",
+      "Sağlık (Özel Nitelikli)"
+    ],
+    "veriDetayi": "Çağrı ses kayıtları ve çağrı detay kayıtları (arayan/aranan telefon numarası, çağrı tarih-saat ve süresi); görüşmelerde beyan edilen ad, soyad ve kimlik doğrulama amacıyla sorulan bilgiler (doğum tarihi, T.C. kimlik numarası vb.); talep ve şikâyet içeriği ile işlem bilgileri; sınırlı sayıda görüşmede engellilik durumuna ilişkin beyan.",
+    "veriIsleyenKaynakli": true,
+    "sektor": "Bahis ve Şans Oyunları",
+    "reddedilenler": [],
+    "model": "deepseek-v4.1-flash"
+  },
+  "kvkk-9035": {
+    "ihlalTuru": "Fidye Yazılımı",
+    "ihlalOzeti": "Çağrı merkezi hizmeti alınan veri işleyenin sistemlerine siber saldırı gerçekleştirilmiş ve veriler şifrelenerek erişilemez hale getirilmiştir. Veri işleyen, 30.09.2026 tarihinde sisteminde hizmet kesintisi yaşaması üzerine durumu tespit ederek veri sorumlusuna bilgi vermiştir.",
+    "tespitTarihi": "2026-09-30",
+    "etkilenenKisiDokum": "Şifrelenen dosya sayısı ve kişisel verilerin üçüncü kişilerce elde edilip edilmediği tespit edilemediğinden etkilenen kişi ve kayıt sayısı belirlenememektedir",
+    "etkilenenKisiGrubu": "Çağrı merkezini arayan veya çağrı merkezince aranan müşteriler, Üyelik işlemleri için arayan potansiyel müşteriler, Görme engelli üyeler",
+    "veriKategorileri": [
+      "Kimlik",
+      "İletişim",
+      "Müşteri İşlem",
+      "Görsel ve İşitsel Kayıtlar",
+      "Sağlık (Özel Nitelikli)"
+    ],
+    "veriDetayi": "Çağrı ses kayıtları ve çağrı detay kayıtları (arayan/aranan telefon numarası, çağrı tarih-saat ve süresi); görüşmelerde beyan edilen ad, soyad ve kimlik doğrulama amacıyla sorulan bilgiler (doğum tarihi, T.C. kimlik numarası vb.); talep ve şikâyet içeriği ile işlem bilgileri; sınırlı sayıda görüşmede engellilik durumuna ilişkin beyan",
+    "veriIsleyenKaynakli": true,
+    "sektor": "Bahis ve Şans Oyunları",
+    "reddedilenler": [],
+    "model": "deepseek-v4.1-flash"
+  },
+  "kvkk-9036": {
+    "ihlalTuru": "Zafiyet İstismarı",
+    "ihlalOzeti": "Veri sorumlusuna ait verilerin bulunduğu veri işleyen sistemlerindeki bir sunucuya, kullanılan üçüncü taraf yazılım kütüphanesindeki güvenlik zafiyetinin istismar edilmesi suretiyle yetkisiz erişim sağlanmıştır. İhlal, veri işleyenin 29.09.2026 tarihinde gerçekleştirdiği bildirim üzerine tespit edilmiştir.",
+    "tespitTarihi": "2026-09-29",
+    "etkilenenKisiDokum": "Etkilenen ilgili kişi sayısı henüz tespit edilememiştir.",
+    "etkilenenKisiGrubu": "Kullanıcılar, Aboneler/üyeler, Müşteriler/potansiyel müşteriler",
+    "veriKategorileri": [
+      "Kimlik",
+      "İletişim",
+      "İşlem Güvenliği"
+    ],
+    "veriDetayi": "Mağaza müşterilerinin adı, soyadı, posta adresi, e-posta adresi, telefon numarası (son kullanıcı) ve saklanan şifre değerleri (son müşteri şifreleri); admin paneli kullanıcı hesapları ve saklanan şifre değerleri.",
+    "veriIsleyenKaynakli": true,
+    "sektor": "Perakende ve E-Ticaret",
+    "reddedilenler": [],
+    "model": "deepseek-v4.1-flash"
+  },
+  "kvkk-9037": {
+    "ihlalTuru": "Fidye Yazılımı",
+    "ihlalOzeti": "Veri sorumlusu sistemlerine dışarıdan erişim sağlanarak verilerin şifrelendiği ve erişime kapatıldığı bildirilmiştir.",
+    "ihlalBaslangicTarihi": "2026-10-03",
+    "tespitTarihi": "2026-10-03",
+    "etkilenenKisiDokum": "Etkilenmiş olabilecek kişi sayısının tahmin edilemediği belirtilmiştir",
+    "etkilenenKisiGrubu": "Çalışanlar, Kullanıcılar, Müşteriler",
+    "veriKategorileri": [
+      "Lokasyon",
+      "Özlük",
+      "Hukuki İşlem",
+      "Finans",
+      "Risk Yönetimi",
+      "Mesleki Deneyim",
+      "Pazarlama",
+      "Görsel ve İşitsel Kayıtlar"
+    ],
+    "veriDetayi": "Lokasyon, özlük, hukuki işlem, risk yönetimi, finans, mesleki deneyim, pazarlama, görsel ve işitsel kayıtlar",
+    "veriIsleyenKaynakli": false,
+    "sektor": "Diğer",
+    "reddedilenler": [],
+    "model": "deepseek-v4.1-flash"
+  },
+  "kvkk-9038": {
+    "ihlalTuru": "Fidye Yazılımı",
+    "ihlalOzeti": "Veri sorumlusu sistemlerine dışarıdan erişim sağlanarak verilerin şifrelendiği ve erişime kapatıldığı bildirilmiştir.",
+    "ihlalBaslangicTarihi": "2026-10-03",
+    "tespitTarihi": "2026-10-03",
+    "etkilenenKisiDokum": "Etkilenmiş olabilecek kişi sayısı tahmin edilemediği belirtilmiştir.",
+    "etkilenenKisiGrubu": "Çalışanlar, Kullanıcılar, Müşteriler",
+    "veriKategorileri": [
+      "Lokasyon",
+      "Özlük",
+      "Hukuki İşlem",
+      "Finans",
+      "Risk Yönetimi",
+      "Mesleki Deneyim",
+      "Pazarlama",
+      "Görsel ve İşitsel Kayıtlar"
+    ],
+    "veriDetayi": "Lokasyon, özlük, hukuki işlem, risk yönetimi, finans, mesleki deneyim, pazarlama, görsel ve işitsel kayıtlar.",
+    "sektor": "Sağlık",
+    "reddedilenler": [],
+    "model": "deepseek-v4.1-flash"
+  },
+  "kvkk-9039": {
+    "ihlalTuru": "Fidye Yazılımı",
+    "ihlalOzeti": "Veri sorumlusu sistemlerine dışarıdan erişim sağlanarak verilerin şifrelendiği ve erişime kapatıldığı bildirilmiştir.",
+    "ihlalBaslangicTarihi": "2026-10-03",
+    "tespitTarihi": "2026-10-03",
+    "etkilenenKisiDokum": "İhlalden etkilenmiş olabilecek kişi sayısının tahmin edilemediği belirtilmiştir.",
+    "etkilenenKisiGrubu": "Çalışanlar, Kullanıcılar",
+    "veriKategorileri": [
+      "Lokasyon",
+      "Özlük",
+      "Görsel ve İşitsel Kayıtlar"
+    ],
+    "veriDetayi": "Lokasyon, özlük, görsel ve işitsel kayıtlar",
+    "veriIsleyenKaynakli": false,
+    "sektor": "Sanayi ve İnşaat",
+    "reddedilenler": [],
+    "model": "deepseek-v4.1-flash"
+  },
+  "kvkk-9040": {
+    "ihlalTuru": "Yetkisiz Erişim",
+    "ihlalOzeti": "Veri sorumlusuna ait verilerin bulunduğu veri işleyen sistemlerine yetkisiz erişim sağlanması sonucunda ihlal gerçekleşmiştir. İhlal, veri işleyenin veri sorumlusuna 30.09.2026 tarihinde bildirmesiyle tespit edilmiştir.",
+    "tespitTarihi": "2026-09-30",
+    "etkilenenKisiDokum": "Etkilenen ilgili kişi sayısının tespiti çalışmaları devam ediyor",
+    "etkilenenKisiGrubu": "Müşteriler, Çalışanlar",
+    "veriKategorileri": [
+      "Kimlik",
+      "İletişim",
+      "Lokasyon",
+      "Müşteri İşlem",
+      "Finans"
+    ],
+    "veriDetayi": "Kimlik, iletişim, lokasyon, müşteri işlem ve finans bilgileri",
+    "veriIsleyenKaynakli": true,
+    "sektor": "Perakende ve E-Ticaret",
+    "reddedilenler": [],
+    "model": "deepseek-v4.1-flash"
+  },
+  "kvkk-9041": {
+    "ihlalTuru": "Yetkisiz Erişim",
+    "ihlalOzeti": "Veri sorumlusuna ait verilerin bulunduğu veri işleyen sistemlerine yetkisiz erişim sağlanması sonucunda ihlal gerçekleşmiştir. İhlal, veri işleyenin veri sorumlusuna 01.10.2026 tarihinde bildirmesiyle tespit edilmiştir.",
+    "tespitTarihi": "2026-10-01",
+    "etkilenenKisiDokum": "Etkilenen ilgili kişi sayısının tespiti çalışmaları devam ediyor",
+    "etkilenenKisiGrubu": "Müşteriler, Çalışanlar",
+    "veriKategorileri": [
+      "Kimlik",
+      "İletişim",
+      "Lokasyon",
+      "Müşteri İşlem",
+      "Finans"
+    ],
+    "veriDetayi": "Kimlik, iletişim, lokasyon, müşteri işlem ve finans bilgileri",
+    "veriIsleyenKaynakli": true,
+    "sektor": "Gıda ve Restoran",
+    "reddedilenler": [],
+    "model": "deepseek-v4.1-flash"
+  },
+  "kvkk-9042": {
+    "ihlalTuru": "Yetkisiz Erişim",
+    "ihlalOzeti": "Veri sorumlusuna ait verilerin bulunduğu veri işleyen sistemlerine yetkisiz erişim sağlanması sonucunda ihlal gerçekleşmiştir. İhlal, veri işleyenin veri sorumlusuna 30.09.2026 tarihinde bildirmesiyle tespit edilmiştir.",
+    "tespitTarihi": "2026-09-30",
+    "etkilenenKisiDokum": "Etkilenen ilgili kişi sayısının tespiti çalışmaları devam etmektedir",
+    "etkilenenKisiGrubu": "Müşteriler, Çalışanlar",
+    "veriKategorileri": [
+      "Kimlik",
+      "İletişim",
+      "Lokasyon",
+      "Müşteri İşlem",
+      "Finans"
+    ],
+    "veriDetayi": "Kimlik, iletişim, lokasyon, müşteri işlem ve finans bilgileri",
+    "veriIsleyenKaynakli": true,
+    "sektor": "Gıda ve Restoran",
+    "reddedilenler": [],
+    "model": "deepseek-v4.1-flash"
+  },
+  "kvkk-9043": {
+    "ihlalTuru": "Yetkisiz Erişim",
+    "ihlalOzeti": "Veri sorumlusuna ait verilerin bulunduğu sistemlere yetkisiz erişim sağlanması sonucunda ihlal gerçekleşmiştir. İhlal, 28.09.2026 tarihinde tespit edilmiştir.",
+    "tespitTarihi": "2026-09-28",
+    "etkilenenKisiDokum": "Etkilenen ilgili kişi sayısının tespiti çalışmaları devam etmektedir",
+    "etkilenenKisiGrubu": "Müşteriler, Çalışanlar",
+    "veriKategorileri": [
+      "Kimlik",
+      "İletişim",
+      "Lokasyon",
+      "Müşteri İşlem",
+      "Finans"
+    ],
+    "veriDetayi": "Kimlik, iletişim, lokasyon, müşteri işlem ve finans bilgileri",
+    "sektor": "Gıda ve Restoran",
+    "reddedilenler": [],
+    "model": "deepseek-v4.1-flash"
+  },
+  "kvkk-9064": {
+    "ihlalTuru": "Zafiyet İstismarı",
+    "ihlalOzeti": "Veri sorumlusunun kullandığı bir yazılımdaki güvenlik açığından yararlanılarak yetkisiz erişim gerçekleştirilmiş ve 109 kişinin kişisel verileri ele geçirilmiştir. İhlal, USOM’dan gelen bildirim ile tespit edilmiştir.",
+    "tespitTarihi": "2026-10-14",
+    "etkilenenKisiSayisi": 109,
+    "etkilenenKisiDokum": "109 kişi",
+    "veriKategorileri": [
+      "Kimlik",
+      "İletişim",
+      "Lokasyon"
+    ],
+    "veriDetayi": "Kimlik, iletişim ve lokasyon verileri",
+    "sektor": "Eğitim",
+    "reddedilenler": [],
+    "model": "deepseek-v4.1-flash"
+  },
+  "kvkk-9065": {
+    "ihlalTuru": "Yetkisiz Erişim",
+    "ihlalOzeti": "Veri sorumlusunun işlettiği tesisin bilgi işlem altyapısı ve kurumsal elektronik posta hesaplarına yönelik siber güvenlik olayları meydana gelmiş, yetkisiz erişim şüphesi bulunan kurumsal hesaplarda kişisel verilerin bulunmasının mümkün olduğu belirtilmiştir. Olayın kapsamına ilişkin inceleme süreci devam etmektedir.",
+    "etkilenenKisiDokum": "İlgili kişi sayısı duyuruda belirtilmemiş; etkilenen hesaplar, kişisel veri kategorileri ve ilgili kişi sayısının tespiti için inceleme sürüyor.",
+    "etkilenenKisiGrubu": "Çalışanlar, Misafirler, Tedarikçi ve iş ortaklarının gerçek kişi temsilcileri",
+    "veriKategorileri": [
+      "Kimlik",
+      "İletişim",
+      "Özlük",
+      "Müşteri İşlem",
+      "Finans"
+    ],
+    "veriDetayi": "Kimlik ve iletişim bilgileri, kurumsal elektronik posta yazışmalarındaki gerçek kişilere ait bilgiler, rezervasyon ve konaklama süreçlerine ilişkin kişisel veriler, çalışanlara ilişkin özlük ve iletişim bilgileri, gerçek kişilere ait finansal veya işlem bilgileri.",
+    "veriIsleyenKaynakli": false,
+    "sektor": "Turizm ve Konaklama",
+    "reddedilenler": [],
+    "model": "deepseek-v4.1-flash"
+  },
+  "kvkk-9066": {
+    "ihlalTuru": "Oltalama / Sosyal Mühendislik",
+    "ihlalOzeti": "Tehdit aktörü, sosyal mühendislik yöntemini kullanarak veri sorumlusu çalışanının ağ hesabına yetkisiz erişim sağlamıştır. İhlal, güvenlik izleme kontrolleri aracılığıyla üretilen bir uyarı vasıtasıyla tespit edilmiştir.",
+    "ihlalBaslangicTarihi": "2026-06-05",
+    "ihlalBitisTarihi": "2026-06-06",
+    "tespitTarihi": "2026-06-05",
+    "etkilenenKisiSayisi": 9550,
+    "etkilenenKisiDokum": "9.550 kişi",
+    "etkilenenKisiGrubu": "Müşteriler",
+    "veriKategorileri": [
+      "Kimlik",
+      "İletişim",
+      "Müşteri İşlem"
+    ],
+    "veriDetayi": "Ad-soyad ve iletişim bilgileri; etkilenen kişilerin bir kısmı için geçmiş otel konaklamalarına ilişkin detaylar",
+    "sektor": "Turizm ve Konaklama",
+    "reddedilenler": [],
+    "model": "deepseek-v4.1-flash"
+  },
+  "kvkk-9067": {
+    "ihlalTuru": "Yetkisiz Erişim",
+    "ihlalOzeti": "Bir kurumsal e-posta hesabına, e-posta sunucusundaki bir güvenlik zafiyetinden değil, önceden ele geçirilmiş parola vasıtasıyla yetkisiz erişim sağlanmıştır. Erişilen hesaplardan ikisinin posta kutusu içerikleri kurum dışına aktarılmış, gelen iletileri silmeye yönelik kural tanımlanmış, toplu spam gönderimi yapılmış, ileti ayarları değiştirilmiş ve e-posta imza alanına dolandırıcılık içerikli metin eklenmiştir.",
+    "tespitTarihi": "2026-09-30",
+    "etkilenenKisiDokum": "İhlalden etkilenen ilgili kişi sayısı tam olarak belirlenememiştir.",
+    "veriKategorileri": [
+      "Kimlik",
+      "İletişim"
+    ],
+    "veriDetayi": "Ad, soyad, e-posta adresi ve dahili telefon numarası.",
+    "veriIsleyenKaynakli": false,
+    "sektor": "Kamu",
+    "reddedilenler": [],
+    "model": "deepseek-v4.1-flash"
+  },
+  "kvkk-9068": {
+    "ihlalTuru": "Fidye Yazılımı",
+    "ihlalOzeti": "Veri sorumlusunun sunucu altyapısına yönelik fidye yazılımı saldırısı gerçekleştirilmiştir. Saldırganın sisteme giriş yöntemi ve etkilenen sistemlerin tam kapsamına ilişkin teknik inceleme devam etmektedir.",
+    "etkilenenKisiDokum": "Etkilenen kişi ve kayıt sayısı bu aşamada bilinmiyor",
+    "etkilenenKisiGrubu": "Çalışanlar, Öğrenciler, Mezun öğrenciler, Çocuklar",
+    "veriKategorileri": [
+      "Kimlik",
+      "Görsel ve İşitsel Kayıtlar"
+    ],
+    "veriDetayi": "Öğretmen, öğrenci ve mezunlara ait pasaport kopyalarında yer alan ad-soyad, doğum tarihi ve yeri, uyruk, pasaport numarası ve fotoğraf bilgileri; sunucuda arşivlenmiş etkinlik fotoğrafları ve pasaport fotoğrafları",
+    "veriIsleyenKaynakli": false,
+    "sektor": "Vakıf ve Dernek",
+    "reddedilenler": [],
+    "model": "deepseek-v4.1-flash"
+  },
+  "kvkk-9069": {
+    "ihlalTuru": "Fidye Yazılımı",
+    "ihlalOzeti": "Veri sorumlusu bilişim personelinin sunucu ekranında Türkçe fidye notunu görmesi ve veri tabanı dosyalarına erişilemediğinin anlaşılması üzerine ihlal tespit edilmiştir. Sunucu veri tabanı şifrelenmiştir.",
+    "etkilenenKisiDokum": "Sunucu veri tabanının şifrelenmiş olması sebebiyle kesin kişi ve kayıt sayısı ilk aşamada tespit edilemedi",
+    "etkilenenKisiGrubu": "Hastalar, Hasta yakınları, Şirket personeli, İş ortakları",
+    "veriKategorileri": [
+      "Kimlik",
+      "İletişim",
+      "Müşteri İşlem",
+      "Finans",
+      "Sağlık (Özel Nitelikli)"
+    ],
+    "veriDetayi": "Kimlik verileri (ad, soyadı, T.C. kimlik numarası); iletişim verileri (telefon numarası, adres, e-posta adresi); özel nitelikli sağlık verileri (muayene, tahlil, tetkik, tanı, teşhis, reçete ve tıbbi tedavi geçmişi); finansal veriler (randevu kayıtları, faturalandırma ve SGK/özel sigorta provizyon kayıtları)",
+    "sektor": "Sağlık",
+    "reddedilenler": [],
+    "model": "deepseek-v4.1-flash"
+  },
+  "kvkk-9070": {
+    "ihlalTuru": "Oltalama / Sosyal Mühendislik",
+    "ihlalOzeti": "Yetkisiz üçüncü taraflarca veri sorumlusu çalışanlarını hedef alan sesli oltalama temelli bir sosyal mühendislik saldırısı gerçekleştirilmiş; tehdit aktörü çalışanların kimlik bilgilerini elde ederek tek bir çalışan hesabı üzerinden Salesforce veri tabanına ve Active Directory olarak işlev gören dahili veri dosyasına erişmiştir.",
+    "ihlalBaslangicTarihi": "2026-08-04",
+    "tespitTarihi": "2026-10-06",
+    "etkilenenKisiDokum": "Etkilenen ilgili kişi sayısı henüz tespit edilemedi; incelemeler devam ediyor",
+    "veriKategorileri": [
+      "Kimlik",
+      "İletişim",
+      "İşlem Güvenliği"
+    ],
+    "veriDetayi": "Ad, e-posta adresi ve posta adresi gibi temel iş iletişim bilgileri; ayrıca çalışanların kimlik bilgileri ele geçirilmiştir.",
+    "veriIsleyenKaynakli": false,
+    "sektor": "Sağlık",
+    "reddedilenler": [],
+    "model": "deepseek-v4.1-flash"
+  },
+  "kvkk-9071": {
+    "ihlalTuru": "Zafiyet İstismarı",
+    "ihlalOzeti": "Veri işleyen sistemlerindeki bir sunucuya, kullanılan üçüncü taraf yazılım kütüphanesindeki güvenlik zafiyetinin istismar edilmesi suretiyle yetkisiz erişim sağlanmıştır. İhlal, veri işleyenin veri sorumlusuna bildirimi üzerine tespit edilmiştir.",
+    "tespitTarihi": "2026-10-07",
+    "etkilenenKisiSayisi": 15321,
+    "etkilenenKisiDokum": "en fazla 15.303 nihai müşteri, 18 yönetim paneli hesabı sahibi",
+    "etkilenenKisiGrubu": "Çalışanlar, Müşteriler/potansiyel müşteriler",
+    "veriKategorileri": [
+      "Kimlik",
+      "İletişim",
+      "İşlem Güvenliği"
+    ],
+    "veriDetayi": "Mağaza müşterilerine ait ad-soyad, telefon numarası, e-posta adresi, adres bilgisi ve hash'lenmiş şifre değeri; satıcı (yönetim) paneli kullanıcı hesapları ve hash'li saklanan şifre değeri bilgileri",
+    "veriIsleyenKaynakli": true,
+    "sektor": "Gıda ve Restoran",
+    "reddedilenler": [],
+    "model": "deepseek-v4.1-flash"
+  },
+  "kvkk-9072": {
+    "ihlalTuru": "Zafiyet İstismarı",
+    "ihlalOzeti": "Veri işleyene ait sistemlerdeki bir sunucuya, kullanılan üçüncü taraf yazılım kütüphanesindeki güvenlik zafiyetinin istismar edilmesi suretiyle yetkisiz erişim sağlanmıştır. İhlal, veri işleyenin veri sorumlusuna bildirimi üzerine tespit edilmiştir.",
+    "tespitTarihi": "2026-10-08",
+    "etkilenenKisiSayisi": 67193,
+    "etkilenenKisiDokum": "67.193 kullanıcı",
+    "etkilenenKisiGrubu": "Kullanıcılar, Mağaza müşterileri, Satıcı paneli kullanıcıları",
+    "veriKategorileri": [
+      "Kimlik",
+      "İletişim",
+      "İşlem Güvenliği"
+    ],
+    "veriDetayi": "Mağaza müşterilerine ait ad-soyad, telefon numarası, e-posta adresi, adres bilgisi ve saklanan şifre değerleri ile satıcı paneli kullanıcı hesapları ve saklanan şifre değerleri",
+    "veriIsleyenKaynakli": true,
+    "sektor": "Gıda ve Restoran",
+    "reddedilenler": [],
+    "model": "deepseek-v4.1-flash"
+  },
+  "kvkk-9073": {
+    "ihlalTuru": "Zafiyet İstismarı",
+    "ihlalOzeti": "Veri sorumlusuna ait verilerin bulunduğu veri işleyen sistemlerindeki bir sunucuya, kullanılan üçüncü taraf yazılım kütüphanesindeki güvenlik zafiyetinin istismar edilmesi suretiyle yetkisiz erişim sağlanmıştır.",
+    "tespitTarihi": "2026-09-10",
+    "etkilenenKisiSayisi": 50636,
+    "etkilenenKisiDokum": "50.636 müşteri/potansiyel müşteri",
+    "etkilenenKisiGrubu": "Müşteriler, Potansiyel müşteriler",
+    "veriKategorileri": [
+      "Kimlik",
+      "İletişim",
+      "İşlem Güvenliği"
+    ],
+    "veriDetayi": "Ad-soyad, telefon numarası, e-posta adresi, adres bilgisi ve hash'lenmiş parola/kullanıcı giriş bilgileri",
+    "veriIsleyenKaynakli": true,
+    "sektor": "Sağlık",
+    "reddedilenler": [],
+    "model": "deepseek-v4.1-flash"
+  },
+  "kvkk-9075": {
+    "ihlalTuru": "Zafiyet İstismarı",
+    "ihlalOzeti": "Tedarikçi firmanın \"Servis Destek Masası\" uygulamasındaki güvenlik zafiyetinden yararlanan saldırganlar, kimlik doğrulama kontrollerini atlatarak birden fazla hesabın şifresini değiştirmiş ve bu hesaplara yetkisiz erişim sağlayarak veri sorumlusuna ait belgelerin ifşa olmasına yol açmıştır.",
+    "ihlalBaslangicTarihi": "2026-10-12",
+    "tespitTarihi": "2026-10-19",
+    "etkilenenKisiSayisi": 855,
+    "etkilenenKisiDokum": "İlk aşamada 855 kişi olarak tespit edilmiştir",
+    "etkilenenKisiGrubu": "Çalışanlar, Kullanıcılar, Müşteriler",
+    "veriKategorileri": [
+      "Kimlik",
+      "İletişim"
+    ],
+    "veriDetayi": "Kimlik (ad soyad) ve iletişim (e-posta adresi ve telefon numarası) verileri",
+    "veriIsleyenKaynakli": true,
+    "sektor": "Ulaşım ve Lojistik",
+    "reddedilenler": [],
+    "model": "deepseek-v4.1-flash"
+  },
+  "kvkk-9076": {
+    "ihlalTuru": "Diğer",
+    "ihlalOzeti": "Veri sorumlusuna e-ticaret altyapı hizmeti sağlayan veri işleyenin sistemlerinde veri güvenliği olayı meydana gelmesi sonucu ihlal gerçekleşmiştir. İhlal, veri işleyenin 10.09.2026 tarihinde veri sorumlusuna yaptığı bildirim üzerine tespit edilmiştir.",
+    "tespitTarihi": "2026-09-10",
+    "etkilenenKisiSayisi": 596,
+    "etkilenenKisiDokum": "592 nihai müşteri (son kullanıcı), 4 yönetim paneli hesap kullanıcısı",
+    "etkilenenKisiGrubu": "Çalışanlar, Kullanıcılar, Aboneler/Üyeler",
+    "veriKategorileri": [
+      "Kimlik",
+      "İletişim",
+      "İşlem Güvenliği"
+    ],
+    "veriDetayi": "Ad-soyad, telefon numarası, e-posta adresi, adres bilgisi ve hash'lenmiş şifre bilgileri",
+    "veriIsleyenKaynakli": true,
+    "sektor": "Perakende ve E-Ticaret",
+    "reddedilenler": [],
+    "model": "deepseek-v4.1-flash"
+  },
+  "kvkk-9079": {
+    "ihlalTuru": "Yetkisiz Erişim",
+    "ihlalOzeti": "Veri sorumlusuna chat altyapısı hizmeti sunan veri işleyen nezdinde barındırılan bazı kayıtlara (2022 tarihli chat kayıtları) siber saldırgan/saldırganlarca yetkisiz erişim sağlanmıştır.",
+    "etkilenenKisiSayisi": 3217,
+    "etkilenenKisiDokum": "3.217 kişi",
+    "etkilenenKisiGrubu": "Çalışanlar, Müşteriler/potansiyel müşteriler, Kargo alıcıları",
+    "veriKategorileri": [
+      "Kimlik",
+      "İletişim",
+      "Müşteri İşlem"
+    ],
+    "veriDetayi": "Kimlik (ad, soyadı), iletişim (cep telefonu, e-posta adresi, adres), müşteri işlem (kargo/gönderi numaraları, sipariş numarası ve alışveriş platformu bilgisi, talep/şikâyet bilgileri)",
+    "veriIsleyenKaynakli": true,
+    "sektor": "Ulaşım ve Lojistik",
+    "reddedilenler": [],
+    "model": "deepseek-v4.1-flash"
+  },
+  "kvkk-9080": {
+    "ihlalTuru": "Yetkisiz Erişim",
+    "ihlalOzeti": "Veri sorumlusuna chat altyapısı hizmeti sunan veri işleyen nezdinde barındırılan bazı kayıtlara (2022 tarihli chat kayıtları) siber saldırgan/saldırganlarca yetkisiz erişim sağlanmıştır.",
+    "etkilenenKisiSayisi": 9882,
+    "etkilenenKisiDokum": "9.882 kişi",
+    "etkilenenKisiGrubu": "Çalışanlar, müşteriler/potansiyel müşteriler, tedarikçi çalışanları, iş ortakları, satıcılar",
+    "veriKategorileri": [
+      "Kimlik",
+      "İletişim",
+      "Müşteri İşlem"
+    ],
+    "veriDetayi": "Kimlik (ad, soyadı), iletişim (cep telefonu, e-posta adresi, adres), müşteri işlem (sipariş numarası, gönderi numarası, talep/şikâyet kayıtları, satın alınan/iptal edilen ürün bilgileri)",
+    "veriIsleyenKaynakli": true,
+    "sektor": "Perakende ve E-Ticaret",
+    "reddedilenler": [],
+    "model": "deepseek-v4.1-flash"
+  },
+  "kvkk-9081": {
+    "ihlalTuru": "Siber Saldırı",
+    "ihlalOzeti": "Veri işleyen nezdinde barındırılan chat kayıtlarına (624 adet chat kaydı) siber saldırgan/saldırganlar tarafından yetkisiz bir şekilde erişim sağlanmıştır.",
+    "etkilenenKisiDokum": "624 adet chat kaydı etkilendi; etkilenen kişi sayısı henüz belirlenemedi, chat kayıtları veri işleyenden bekleniyor",
+    "etkilenenKisiGrubu": "Müşteriler, Potansiyel müşteriler",
+    "veriKategorileri": [
+      "Kimlik",
+      "İletişim"
+    ],
+    "veriDetayi": "WhatsApp'taki ad ve telefon numarası bilgileri",
+    "veriIsleyenKaynakli": true,
+    "sektor": "Telekom ve Teknoloji",
+    "reddedilenler": [],
+    "model": "deepseek-v4.1-flash"
+  },
+  "kvkk-9082": {
+    "ihlalTuru": "Yetkisiz Erişim",
+    "ihlalOzeti": "Veri sorumlusuna bulut tabanlı çağrı merkezi ve müşteri iletişim (chat) hizmeti sunan veri işleyen nezdinde barındırılan bazı kayıtlara (541 adet chat kaydı) siber saldırganlarca yetkisiz erişim sağlanmıştır.",
+    "etkilenenKisiSayisi": 383,
+    "etkilenenKisiDokum": "383 kişi; 541 adet chat kaydı etkilendi",
+    "etkilenenKisiGrubu": "Müşteriler/potansiyel müşteriler, Çalışanlar",
+    "veriKategorileri": [
+      "Kimlik",
+      "İletişim",
+      "Müşteri İşlem"
+    ],
+    "veriDetayi": "Ad-soyad, telefon numarası, sipariş numarası, talep ve şikâyet bilgileri (ön değerlendirmeye göre; inceleme devam ediyor)",
+    "veriIsleyenKaynakli": true,
+    "sektor": "Perakende ve E-Ticaret",
+    "reddedilenler": [],
+    "model": "deepseek-v4.1-flash"
+  },
+  "kvkk-9083": {
+    "ihlalTuru": "Siber Saldırı",
+    "ihlalOzeti": "Veri sorumlusuna ait kişisel verilerin de yer aldığı sistemlere siber saldırganlarca erişilmiş ve bazı kişisel veriler sistem dışına çıkarılmıştır.",
+    "ihlalBaslangicTarihi": "2026-10-14",
+    "tespitTarihi": "2026-10-23",
+    "etkilenenKisiDokum": "Etkilenen ilgili kişi sayısı henüz belirlenememiş; incelemeler devam ediyor",
+    "etkilenenKisiGrubu": "Kurumsal müşterilerin çalışanları, Hastalar",
+    "veriKategorileri": [
+      "Kimlik",
+      "Müşteri İşlem",
+      "Mesleki Deneyim",
+      "Sağlık (Özel Nitelikli)"
+    ],
+    "veriDetayi": "Büyük çoğunluğu kurumsal müşteri çalışanlarına ve mesleki faaliyetlerine ilişkin bilgiler; ayrıca yapılandırılmamış veriler içinde hastalara ait ad-soyad, satın alınan işitme cihazlarına ilişkin bilgiler ve bazı durumlarda odyogramlar (işitme testi sonuçları)",
+    "veriIsleyenKaynakli": false,
+    "sektor": "Sağlık",
+    "reddedilenler": [],
+    "model": "deepseek-v4.1-flash"
+  },
+  "kvkk-9084": {
+    "ihlalTuru": "Yetkisiz Erişim",
+    "ihlalOzeti": "Veri işleyen nezdinde barındırılan chat dosyasına siber saldırgan/saldırganlar tarafından yetkisiz bir şekilde erişim sağlanmıştır. Etkilenen kişi sayısı henüz belirlenememiş olup 8.268 chat kaydının ihlale konu olduğu veri işleyen tarafından bildirilmiştir.",
+    "etkilenenKisiDokum": "8.268 chat kaydı ihlale konu; etkilenen kişi sayısı henüz belirlenemedi, inceleme devam ediyor",
+    "etkilenenKisiGrubu": "Müşteriler, Potansiyel müşteriler",
+    "veriKategorileri": [
+      "Kimlik",
+      "İletişim",
+      "Müşteri İşlem"
+    ],
+    "veriDetayi": "Sınırlı örnekler üzerinde yapılan incelemelere göre ad, soyadı, telefon numarası, araç plakası ve randevu bilgileri; ayrıca chat kayıtlarında mesaj içerikleri, kayıt alanları, varsa ekler ve meta veriler",
+    "veriIsleyenKaynakli": true,
+    "sektor": "Diğer",
+    "reddedilenler": [],
+    "model": "deepseek-v4.1-flash"
+  },
+  "kvkk-9085": {
+    "ihlalTuru": "Yetkisiz Erişim",
+    "ihlalOzeti": "Veri sorumlusuna ait verilerin bulunduğu veri işleyen sistemlerine yetkisiz erişim sağlanması sonucunda ihlal gerçekleşmiştir.",
+    "tespitTarihi": "2026-10-23",
+    "etkilenenKisiDokum": "Etkilenen ilgili kişi sayısının tespiti çalışmaları devam ediyor",
+    "etkilenenKisiGrubu": "Müşteriler",
+    "veriKategorileri": [
+      "Kimlik",
+      "İletişim",
+      "Müşteri İşlem"
+    ],
+    "veriDetayi": "Kimlik, iletişim ve müşteri işlem bilgileri",
+    "veriIsleyenKaynakli": true,
+    "sektor": "Turizm ve Konaklama",
+    "reddedilenler": [],
+    "model": "deepseek-v4.1-flash"
+  },
+  "kvkk-9086": {
+    "ihlalTuru": "Yetkisiz Erişim",
+    "ihlalOzeti": "Veri sorumlusuna ait verilerin bulunduğu veri işleyen sistemlerine yetkisiz erişim sağlanması sonucunda ihlal gerçekleşmiştir.",
+    "tespitTarihi": "2026-10-24",
+    "etkilenenKisiDokum": "İhlalden etkilenen ilgili kişi sayısının tespiti çalışmaları devam ediyor",
+    "etkilenenKisiGrubu": "Müşteriler",
+    "veriKategorileri": [
+      "Kimlik",
+      "İletişim",
+      "Müşteri İşlem"
+    ],
+    "veriDetayi": "Kimlik, iletişim ve müşteri işlem bilgileri",
+    "veriIsleyenKaynakli": true,
+    "sektor": "Turizm ve Konaklama",
+    "reddedilenler": [],
+    "model": "deepseek-v4.1-flash"
+  },
+  "kvkk-9087": {
+    "ihlalTuru": "Yetkisiz Erişim",
+    "ihlalOzeti": "Veri sorumlusuna ait verilerin bulunduğu veri işleyen sistemlerine yetkisiz erişim sağlanması sonucunda ihlal gerçekleşmiştir.",
+    "tespitTarihi": "2026-10-26",
+    "etkilenenKisiDokum": "Etkilenen ilgili kişi sayısının tespiti çalışmaları devam etmektedir",
+    "etkilenenKisiGrubu": "Müşteriler",
+    "veriKategorileri": [
+      "Kimlik",
+      "İletişim",
+      "Müşteri İşlem"
+    ],
+    "veriDetayi": "Kimlik, iletişim ve müşteri işlem bilgileri",
+    "veriIsleyenKaynakli": true,
+    "sektor": "Turizm ve Konaklama",
+    "reddedilenler": [],
+    "model": "deepseek-v4.1-flash"
+  },
+  "kvkk-9088": {
+    "ihlalTuru": "Yetkisiz Erişim",
+    "ihlalOzeti": "Veri sorumlusuna ait verilerin bulunduğu veri işleyen sistemlerine yetkisiz erişim sağlanması sonucunda ihlal gerçekleşmiştir.",
+    "tespitTarihi": "2026-10-23",
+    "etkilenenKisiDokum": "Etkilenen ilgili kişi sayısının tespiti çalışmaları devam ediyor",
+    "etkilenenKisiGrubu": "Müşteriler",
+    "veriKategorileri": [
+      "Kimlik",
+      "İletişim",
+      "Müşteri İşlem"
+    ],
+    "veriDetayi": "Kimlik, iletişim ve müşteri işlem bilgileri",
+    "veriIsleyenKaynakli": true,
+    "sektor": "Diğer",
+    "reddedilenler": [],
+    "model": "deepseek-v4.1-flash"
+  },
+  "kvkk-9089": {
+    "ihlalTuru": "Yetkisiz Erişim",
+    "ihlalOzeti": "Veri sorumlusuna ait verilerin bulunduğu veri işleyen sistemlerine yetkisiz erişim sağlanması sonucunda ihlal gerçekleşmiştir. İhlal 23.10.2026 tarihinde tespit edilmiştir.",
+    "tespitTarihi": "2026-10-23",
+    "etkilenenKisiDokum": "Etkilenen ilgili kişi sayısının tespiti çalışmaları devam ediyor; sayı belirtilmemiştir.",
+    "etkilenenKisiGrubu": "Müşteriler",
+    "veriKategorileri": [
+      "Kimlik",
+      "İletişim",
+      "Müşteri İşlem"
+    ],
+    "veriDetayi": "Kimlik, iletişim ve müşteri işlem bilgileri",
+    "veriIsleyenKaynakli": true,
+    "sektor": "Turizm ve Konaklama",
+    "reddedilenler": [],
+    "model": "deepseek-v4.1-flash"
+  },
+  "kvkk-9090": {
+    "ihlalTuru": "Yetkisiz Erişim",
+    "ihlalOzeti": "Veri sorumlusuna ait verilerin bulunduğu veri işleyen sistemlerine yetkisiz erişim sağlanması sonucunda ihlal gerçekleşmiştir. İhlal, 25.10.2026 tarihinde tespit edilmiştir.",
+    "tespitTarihi": "2026-10-25",
+    "etkilenenKisiDokum": "İhlalden etkilenen ilgili kişi sayısının tespiti çalışmaları devam ediyor",
+    "etkilenenKisiGrubu": "Müşteriler",
+    "veriKategorileri": [
+      "Kimlik",
+      "İletişim",
+      "Müşteri İşlem"
+    ],
+    "veriDetayi": "Kimlik, iletişim ve müşteri işlem bilgileri",
+    "veriIsleyenKaynakli": true,
+    "sektor": "Turizm ve Konaklama",
+    "reddedilenler": [],
+    "model": "deepseek-v4.1-flash"
+  },
+  "kvkk-9091": {
+    "ihlalTuru": "Yetkisiz Erişim",
+    "ihlalOzeti": "Veri sorumlusuna ait verilerin bulunduğu veri işleyen sistemlerine yetkisiz erişim sağlanması sonucunda ihlal gerçekleşmiştir. İhlal 26.10.2026 tarihinde tespit edilmiştir.",
+    "tespitTarihi": "2026-10-26",
+    "etkilenenKisiDokum": "Etkilenen ilgili kişi sayısının tespiti çalışmaları devam ediyor",
+    "etkilenenKisiGrubu": "Müşteriler",
+    "veriKategorileri": [
+      "Kimlik",
+      "İletişim",
+      "Müşteri İşlem"
+    ],
+    "veriDetayi": "Kimlik, iletişim ve müşteri işlem bilgileri",
+    "veriIsleyenKaynakli": true,
+    "sektor": "Turizm ve Konaklama",
+    "reddedilenler": [],
+    "model": "deepseek-v4.1-flash"
+  },
+  "kvkk-9092": {
+    "ihlalTuru": "Zafiyet İstismarı",
+    "ihlalOzeti": "Veri sorumlusunun rezervasyon yönetimi için kullandığı web uygulamasındaki güvenlik açığından yararlanan yetkisiz kişiler, bazı müşterilerin bilgilerine erişmiş ve bu bilgileri kullanarak müşterilere kötü amaçlı (sahte) e-postalar göndermiştir.",
+    "tespitTarihi": "2026-10-10",
+    "etkilenenKisiSayisi": 2392,
+    "etkilenenKisiDokum": "en fazla 2.392 ilgili kişi (müşteri)",
+    "etkilenenKisiGrubu": "Müşteriler",
+    "veriKategorileri": [
+      "Kimlik",
+      "İletişim",
+      "Müşteri İşlem"
+    ],
+    "veriDetayi": "Ad, e-posta adresi, doğum tarihi ve rezervasyon numarası",
+    "veriIsleyenKaynakli": false,
+    "sektor": "Turizm ve Konaklama",
+    "reddedilenler": [],
+    "model": "deepseek-v4.1-flash"
+  },
+  "kvkk-9094": {
+    "ihlalTuru": "Zafiyet İstismarı",
+    "ihlalOzeti": "Veri sorumlusu SQL injection saldırısına maruz kalmış; ihlal, 02.11.2026 tarihinde veri tabanı hizmetinin durması üzerine yapılan kontrollerde tespit edilmiştir. Üye firma ve şahıslara ait kimlik, iletişim, üyelik ve tahsilat kayıtlarının dışarı aktarıldığı belirtilmiştir.",
+    "tespitTarihi": "2026-11-02",
+    "etkilenenKisiDokum": "Gerçek kişi sayısı ve kişisel veri kaydı sayısı henüz kesin olarak belirlenemedi",
+    "etkilenenKisiGrubu": "Aboneler/Üyeler",
+    "veriKategorileri": [
+      "Kimlik",
+      "İletişim",
+      "Müşteri İşlem",
+      "İşlem Güvenliği"
+    ],
+    "veriDetayi": "Üye firma ve şahıslara ait kimlik, iletişim, üyelik ve tahsilat kayıtları dışarı aktarıldı; genel muhasebe kayıtlarının etkilenmediği belirtildi.",
+    "veriIsleyenKaynakli": false,
+    "sektor": "Diğer",
+    "reddedilenler": [],
+    "model": "deepseek-v4.1-flash"
+  },
+  "kvkk-9095": {
+    "ihlalTuru": "Oltalama / Sosyal Mühendislik",
+    "ihlalOzeti": "Yetkisiz bir üçüncü kişi, sesli oltalama yöntemiyle alt veri işleyenin bilgi teknolojileri personelinin kimliğine bürünerek çalışanlarına ait hesaplara erişim sağlamış ve alt veri işleyenin bazı bulut uygulamalarına erişerek veri sızıntısına neden olmuştur.",
+    "etkilenenKisiSayisi": 18,
+    "etkilenenKisiDokum": "Alt veri işleyen tarafından verileri işlenen azami kişi sayısı 18; ihlalin kapsamı ve detayları henüz belirlenmemiş, incelemeler devam ediyor",
+    "etkilenenKisiGrubu": "Hastalar",
+    "veriKategorileri": [
+      "Sağlık (Özel Nitelikli)"
+    ],
+    "veriDetayi": "Sağlık verileri ve genetik veriler (yalnızca belirli mutasyonların tespiti amacıyla analiz edilen tümör hücrelerinin genomunun sınırlı bir kısmına ilişkin) takma adlandırılmış (psödonimleştirmiş) şekilde işlenmektedir",
+    "veriIsleyenKaynakli": true,
+    "sektor": "Sağlık",
+    "reddedilenler": [],
+    "model": "deepseek-v4.1-flash"
+  },
+  "kvkk-9096": {
+    "ihlalTuru": "Yetkisiz Erişim",
+    "ihlalOzeti": "Merkezi olarak yürütülen çalışan anketleri kapsamında hizmet alınan veri işleyenin işlettiği veri analizi ve raporlama ortamına yetkisiz erişim sağlanmıştır.",
+    "tespitTarihi": "2026-11-02",
+    "etkilenenKisiSayisi": 10622,
+    "etkilenenKisiDokum": "10.622 çalışan",
+    "etkilenenKisiGrubu": "Çalışanlar",
+    "veriKategorileri": [
+      "Kimlik",
+      "İletişim",
+      "Özlük"
+    ],
+    "veriDetayi": "Kimlik, iletişim ve özlük verileri",
+    "veriIsleyenKaynakli": true,
+    "sektor": "Ulaşım ve Lojistik",
+    "reddedilenler": [],
+    "model": "deepseek-v4.1-flash"
+  },
+  "kvkk-9097": {
+    "ihlalTuru": "Yetkisiz Erişim",
+    "ihlalOzeti": "Veri sorumlusunun bilgi teknolojileri talep ve geliştirme sistemine ait yönetici (admin) parolasının ne şekilde elde edildiği tespit edilememiş, ancak bu parola kullanılarak sisteme yetkisiz erişim sağlanmıştır.",
+    "ihlalBaslangicTarihi": "2026-10-12",
+    "tespitTarihi": "2026-10-26",
+    "etkilenenKisiSayisi": 11762,
+    "etkilenenKisiDokum": "11.762 ilgili kişi",
+    "etkilenenKisiGrubu": "Çalışanlar, Kullanıcılar",
+    "veriKategorileri": [
+      "Kimlik",
+      "İletişim"
+    ],
+    "veriDetayi": "Kimlik ve iletişim verileri",
+    "veriIsleyenKaynakli": false,
+    "sektor": "Ulaşım ve Lojistik",
+    "reddedilenler": [],
+    "model": "deepseek-v4.1-flash"
+  },
+  "kvkk-9098": {
+    "ihlalTuru": "Zafiyet İstismarı",
+    "ihlalOzeti": "Hasar süreçlerinde danışmanlık hizmeti alınan firmanın kullandığı alt tedarikçi yazılımındaki güvenlik açığı nedeniyle hasar dosyalarına ve evraklarına yetkisiz erişim sağlanmıştır.",
+    "ihlalBaslangicTarihi": "2022-01-15",
+    "ihlalBitisTarihi": "2022-02-14",
+    "etkilenenKisiDokum": "Kişi sayısı belirtilmemiş; veri kayıt adetleri: 3091 adet ad-soyad/TCKN/dosya no/poliçe no/hasar bilgisi/araç plaka, 2318 araç model yılı, 2321 araç marka-model, 2256 araç şasi no, 2251 araç motor no, 885 sigorta bedeli, 722 hasar ödeme tarihi, 657 cep telefonu, 153 IBAN",
+    "etkilenenKisiGrubu": "Müşteriler, Potansiyel müşteriler",
+    "veriKategorileri": [
+      "Kimlik",
+      "İletişim",
+      "Müşteri İşlem",
+      "Finans"
+    ],
+    "veriDetayi": "Ad, soyad, TC kimlik numarası, dosya numarası, poliçe numarası, hasar bilgisi, araç plaka bilgisi, araç model yılı, araç marka-model adı, araç şasi numarası, araç motor numarası, sigorta bedeli, hasar ödeme tarihi, cep telefonu, IBAN",
+    "veriIsleyenKaynakli": true,
+    "sektor": "Finans ve Sigorta",
+    "reddedilenler": [],
+    "model": "deepseek-v4.1-flash"
+  },
+  "kvkk-9099": {
+    "ihlalTuru": "Yetkisiz Erişim",
+    "ihlalOzeti": "Veri sorumlusunun veri işleyen sistemlerinde bulunan seyahat rezervasyonu verilerine yetkisiz olarak erişilmesi neticesinde ihlal gerçekleşmiştir.",
+    "ihlalBaslangicTarihi": "2023-08-10",
+    "ihlalBitisTarihi": "2026-09-23",
+    "tespitTarihi": "2026-11-03",
+    "etkilenenKisiDokum": "Sınırlı sayıda kişi; etkilenen kişi sayısı bilinmiyor",
+    "etkilenenKisiGrubu": "Müşteriler",
+    "veriKategorileri": [
+      "Kimlik",
+      "Müşteri İşlem",
+      "Finans"
+    ],
+    "veriDetayi": "Sınırlı sayıda ad-soyad ve rezervasyon bilgileri (rezervasyon referans numarası / kısmi PNR kayıtları, uçuş tarihi ve numarası, maskelenmiş kart bilgileri)",
+    "veriIsleyenKaynakli": true,
+    "sektor": "Ulaşım ve Lojistik",
+    "reddedilenler": [],
+    "model": "deepseek-v4.1-flash"
+  }
+}

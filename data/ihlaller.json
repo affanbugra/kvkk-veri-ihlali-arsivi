@@ -5,17 +5,19 @@
     "veriSorumlusu": "Sadunoğlu İnşaat Taah.Day. Tük. Malları San. ve Tic. AŞ (Mard-Inn Hotel)",
     "sektor": "Turizm ve Konaklama",
     "ihlalTuru": "Siber Saldırı",
+    "ihlalOzeti": "Veri sorumlusu bünyesindeki sunucu sistemlerine ve misafir kablosuz ağ (wi-fi) altyapısına yönelik siber saldırı gerçekleştirilmiş; sistem ve dosyalara erişim engellenmiş ve sunucuda kayıtlı otel misafirlerine ait kişisel veriler yetkisiz kişilerce ele geçirilmiştir.",
     "veriIsleyenKaynakli": false,
     "ihlalBaslangicTarihi": "2026-10-27",
     "tespitTarihi": "2026-10-27",
-    "etkilenenKisiAciklama": "İhlalden etkilenen kişi sayısı hakkında net bir tespit yapılamadığı",
-    "etkilenenKisiGrubu": "Çalışanlar, müşteriler ve kullanıcılar",
+    "etkilenenKisiAciklama": "İhlalden etkilenen kişi sayısı hakkında net bir tespit yapılamadığı belirtilmiştir.",
+    "etkilenenKisiGrubu": "Çalışanlar, Müşteriler, Kullanıcılar",
     "veriKategorileri": [
       "Kimlik",
       "İletişim",
       "Özlük",
       "Müşteri İşlem",
       "Finans",
+      "Fiziksel Mekan Güvenliği",
       "İşlem Güvenliği",
       "Görsel ve İşitsel Kayıtlar"
     ],
@@ -25,7 +27,8 @@
     "baslik": "Kamuoyu Duyurusu (Veri İhlali Bildirimi) – Sadunoğlu İnşaat Taah.Day. Tük. Malları San. ve Tic. AŞ (Mard-Inn Hotel)",
     "kaynak": "KVKK Sitesi",
     "kaynakUrl": "https://www.kvkk.gov.tr/Icerik/9100/kamuoyu-duyurusu-veri-ihlali-bildirimi-sadunoglu-insaat-taah-day-tuk-mallari-san-ve-tic-as-mard-inn-hotel",
-    "eklenmeZamani": "2026-11-24T12:31:16.870699Z"
+    "eklenmeZamani": "2026-11-24T12:31:16.870699Z",
+    "ayristirmaYontemi": "kural\u002Bllm (deepseek-v4.1-flash)"
   },
   {
     "id": "kvkk-9099",
@@ -33,26 +36,26 @@
     "veriSorumlusu": "Air India Limited",
     "sektor": "Ulaşım ve Lojistik",
     "ihlalTuru": "Yetkisiz Erişim",
-    "ihlalOzeti": "İhlalin; veri sorumlusunun veri işleyen sistemlerinde bulunan seyahat rezervasyonu verilerine yetkisiz olarak erişilmesi neticesinde gerçekleştiği",
+    "ihlalOzeti": "Veri sorumlusunun veri işleyen sistemlerinde bulunan seyahat rezervasyonu verilerine yetkisiz olarak erişilmesi neticesinde ihlal gerçekleşmiştir.",
     "veriIsleyenKaynakli": true,
     "ihlalBaslangicTarihi": "2023-08-10",
     "ihlalBitisTarihi": "2026-09-23",
     "tespitTarihi": "2026-11-03",
-    "etkilenenKisiAciklama": "İhlalden etkilenen kişi sayısının bilinmediği",
+    "etkilenenKisiAciklama": "Sınırlı sayıda kişi; etkilenen kişi sayısı bilinmiyor",
     "etkilenenKisiGrubu": "Müşteriler",
     "veriKategorileri": [
       "Kimlik",
       "Müşteri İşlem",
-      "Finans",
-      "Mesleki Deneyim"
+      "Finans"
     ],
-    "veriDetayi": "Sınırlı sayıda ad-soyad ve rezervasyon bilgilerini (rezervasyon referans numarası / kısmi PNR kayıtları, uçuş tarihi ve numarası, maskelenmiş kart bilgileri) içerdiğinin görüldüğü",
+    "veriDetayi": "Sınırlı sayıda ad-soyad ve rezervasyon bilgileri (rezervasyon referans numarası / kısmi PNR kayıtları, uçuş tarihi ve numarası, maskelenmiş kart bilgileri)",
     "kurulKararNo": "2026/2487",
     "kurulKararTarihi": "2026-11-11",
     "baslik": "Kamuoyu Duyurusu (Veri İhlali Bildirimi) – Air India Limited",
     "kaynak": "KVKK Sitesi",
     "kaynakUrl": "https://www.kvkk.gov.tr/Icerik/9099/kamuoyu-duyurusu-veri-ihlali-bildirimi-air-india-limited",
-    "eklenmeZamani": "2026-11-24T12:31:19.126506Z"
+    "eklenmeZamani": "2026-11-24T12:31:19.126506Z",
+    "ayristirmaYontemi": "kural\u002Bllm (deepseek-v4.1-flash)"
   },
   {
     "id": "kvkk-9098",
@@ -60,22 +63,26 @@
     "veriSorumlusu": "Ethica Sigorta A.Ş.",
     "sektor": "Finans ve Sigorta",
     "ihlalTuru": "Zafiyet İstismarı",
-    "ihlalOzeti": "Hasar süreçlerinde danışmanlık hizmeti alınan firmanın kullandığı alt tedarikçi yazılımında bulunan yazılımdan kaynaklı güvenlik açığı nedeniyle, hasar dosyalarına ve evraklarına yetkisiz erişim sağlandığının anlaşıldığı",
+    "ihlalOzeti": "Hasar süreçlerinde danışmanlık hizmeti alınan firmanın kullandığı alt tedarikçi yazılımındaki güvenlik açığı nedeniyle hasar dosyalarına ve evraklarına yetkisiz erişim sağlanmıştır.",
     "veriIsleyenKaynakli": true,
-    "ihlalBaslangicTarihi": "2022-02-14",
-    "etkilenenKisiGrubu": "Müşteriler ve potansiyel müşteriler",
+    "ihlalBaslangicTarihi": "2022-01-15",
+    "ihlalBitisTarihi": "2022-02-14",
+    "etkilenenKisiAciklama": "Kişi sayısı belirtilmemiş; veri kayıt adetleri: 3091 adet ad-soyad/TCKN/dosya no/poliçe no/hasar bilgisi/araç plaka, 2318 araç model yılı, 2321 araç marka-model, 2256 araç şasi no, 2251 araç motor no, 885 sigorta bedeli, 722 hasar ödeme tarihi, 657 cep telefonu, 153 IBAN",
+    "etkilenenKisiGrubu": "Müşteriler, Potansiyel müşteriler",
     "veriKategorileri": [
       "Kimlik",
       "İletişim",
+      "Müşteri İşlem",
       "Finans"
     ],
-    "veriDetayi": "İhlalden etkilenen kişisel verilerin ve dağılımının aşağıdaki gibi",
+    "veriDetayi": "Ad, soyad, TC kimlik numarası, dosya numarası, poliçe numarası, hasar bilgisi, araç plaka bilgisi, araç model yılı, araç marka-model adı, araç şasi numarası, araç motor numarası, sigorta bedeli, hasar ödeme tarihi, cep telefonu, IBAN",
     "kurulKararNo": "2026/2493",
     "kurulKararTarihi": "2026-11-11",
     "baslik": "Kamuoyu Duyurusu (Veri İhlali Bildirimi) – Ethica Sigorta A.Ş.",
     "kaynak": "KVKK Sitesi",
     "kaynakUrl": "https://www.kvkk.gov.tr/Icerik/9098/kamuoyu-duyurusu-veri-ihlali-bildirimi-ethica-sigorta-a-s",
-    "eklenmeZamani": "2026-11-24T12:31:21.663331Z"
+    "eklenmeZamani": "2026-11-24T12:31:21.663331Z",
+    "ayristirmaYontemi": "kural\u002Bllm (deepseek-v4.1-flash)"
   },
   {
     "id": "kvkk-9097",
@@ -83,24 +90,25 @@
     "veriSorumlusu": "Pegasus Hava Taşımacılığı A.Ş.",
     "sektor": "Ulaşım ve Lojistik",
     "ihlalTuru": "Yetkisiz Erişim",
-    "ihlalOzeti": "Veri sorumlusu bilgi teknolojileri talep ve geliştirme sistemine ait yönetici (admin) parolasının ne şekilde elde edildiği kesin olarak tespit edilememekle birlikte, bahse konu parola kullanılarak yetkisiz erişim sağlandığı",
+    "ihlalOzeti": "Veri sorumlusunun bilgi teknolojileri talep ve geliştirme sistemine ait yönetici (admin) parolasının ne şekilde elde edildiği tespit edilememiş, ancak bu parola kullanılarak sisteme yetkisiz erişim sağlanmıştır.",
     "veriIsleyenKaynakli": false,
     "ihlalBaslangicTarihi": "2026-10-12",
     "tespitTarihi": "2026-10-26",
     "etkilenenKisiSayisi": 11762,
-    "etkilenenKisiAciklama": "İhlalden etkilenen ilgili kişi sayısının 11.762 olduğu",
-    "etkilenenKisiGrubu": "Çalışanlar ve kullanıcılar",
+    "etkilenenKisiAciklama": "11.762 ilgili kişi",
+    "etkilenenKisiGrubu": "Çalışanlar, Kullanıcılar",
     "veriKategorileri": [
       "Kimlik",
       "İletişim"
     ],
-    "veriDetayi": "Kimlik ve iletişim",
+    "veriDetayi": "Kimlik ve iletişim verileri",
     "kurulKararNo": "2026/2486",
     "kurulKararTarihi": "2026-11-11",
     "baslik": "Kamuoyu Duyurusu (Veri İhlali Bildirimi) – Pegasus Hava Taşımacılığı A.Ş.",
     "kaynak": "KVKK Sitesi",
     "kaynakUrl": "https://www.kvkk.gov.tr/Icerik/9097/kamuoyu-duyurusu-veri-ihlali-bildirimi-pegasus-hava-tasimaciligi-a-s",
-    "eklenmeZamani": "2026-11-24T12:31:23.994681Z"
+    "eklenmeZamani": "2026-11-24T12:31:23.994681Z",
+    "ayristirmaYontemi": "kural\u002Bllm (deepseek-v4.1-flash)"
   },
   {
     "id": "kvkk-9096",
@@ -108,22 +116,25 @@
     "veriSorumlusu": "DHL AG",
     "sektor": "Ulaşım ve Lojistik",
     "ihlalTuru": "Yetkisiz Erişim",
-    "ihlalOzeti": "Veri sorumlusu tarafından merkezi olarak yürütülen çalışan anketleri kapsamında hizmet alınan veri işleyenin işlettiği veri analizi ve raporlama ortamına yetkisiz erişim sağlanması sonucunda ihlalin gerçekleştiği",
+    "ihlalOzeti": "Merkezi olarak yürütülen çalışan anketleri kapsamında hizmet alınan veri işleyenin işlettiği veri analizi ve raporlama ortamına yetkisiz erişim sağlanmıştır.",
     "veriIsleyenKaynakli": true,
     "tespitTarihi": "2026-11-02",
+    "etkilenenKisiSayisi": 10622,
+    "etkilenenKisiAciklama": "10.622 çalışan",
     "etkilenenKisiGrubu": "Çalışanlar",
     "veriKategorileri": [
       "Kimlik",
       "İletişim",
       "Özlük"
     ],
-    "veriDetayi": "Kimlik, iletişim ve özlük",
+    "veriDetayi": "Kimlik, iletişim ve özlük verileri",
     "kurulKararNo": "2026/2483",
     "kurulKararTarihi": "2026-11-11",
     "baslik": "Kamuoyu Duyurusu (Veri İhlali Bildirimi) – DHL AG",
     "kaynak": "KVKK Sitesi",
     "kaynakUrl": "https://www.kvkk.gov.tr/Icerik/9096/kamuoyu-duyurusu-veri-ihlali-bildirimi-dhl-ag",
-    "eklenmeZamani": "2026-11-24T12:31:26.26498Z"
+    "eklenmeZamani": "2026-11-24T12:31:26.26498Z",
+    "ayristirmaYontemi": "kural\u002Bllm (deepseek-v4.1-flash)"
   },
   {
     "id": "kvkk-9095",
@@ -131,18 +142,22 @@
     "veriSorumlusu": "Stemline Therapeutics, Inc.",
     "sektor": "Sağlık",
     "ihlalTuru": "Oltalama / Sosyal Mühendislik",
-    "ihlalOzeti": "Veri Sorumlusu’nun Alt Veri İşleyen’inden edindiği beyana göre; yetkisiz bir üçüncü kişi tarafından sesli oltalama yöntemi kullanılarak alt veri işleyenin bilgi teknolojileri personelinin kimliğine bürünüldüğü ve bu suretle çalışanlarına ait hesaplara erişim sağlanarak, saldırganın Alt Veri İşleyen’in bazı bulut uygulamalarına erişerek veri sızıntısına neden olduğu",
+    "ihlalOzeti": "Yetkisiz bir üçüncü kişi, sesli oltalama yöntemiyle alt veri işleyenin bilgi teknolojileri personelinin kimliğine bürünerek çalışanlarına ait hesaplara erişim sağlamış ve alt veri işleyenin bazı bulut uygulamalarına erişerek veri sızıntısına neden olmuştur.",
     "veriIsleyenKaynakli": true,
     "etkilenenKisiSayisi": 18,
-    "etkilenenKisiAciklama": "Alt Veri İşleyen tarafından verileri işlenen azami kişi sayısının 18 olduğu, bununla birlikte, ihlalin kapsamı ve detayları henüz belirlenmemiş olup incelemelerin devam ettiği",
+    "etkilenenKisiAciklama": "Alt veri işleyen tarafından verileri işlenen azami kişi sayısı 18; ihlalin kapsamı ve detayları henüz belirlenmemiş, incelemeler devam ediyor",
     "etkilenenKisiGrubu": "Hastalar",
-    "veriKategorileri": [],
+    "veriKategorileri": [
+      "Sağlık (Özel Nitelikli)"
+    ],
+    "veriDetayi": "Sağlık verileri ve genetik veriler (yalnızca belirli mutasyonların tespiti amacıyla analiz edilen tümör hücrelerinin genomunun sınırlı bir kısmına ilişkin) takma adlandırılmış (psödonimleştirmiş) şekilde işlenmektedir",
     "kurulKararNo": "2026/2490",
     "kurulKararTarihi": "2026-11-11",
     "baslik": "Kamuoyu Duyurusu (Veri İhlali Bildirimi) – Stemline Therapeutics, Inc.",
     "kaynak": "KVKK Sitesi",
     "kaynakUrl": "https://www.kvkk.gov.tr/Icerik/9095/kamuoyu-duyurusu-veri-ihlali-bildirimi-stemline-therapeutics-inc",
-    "eklenmeZamani": "2026-11-24T12:31:30.489165Z"
+    "eklenmeZamani": "2026-11-24T12:31:30.489165Z",
+    "ayristirmaYontemi": "kural\u002Bllm (deepseek-v4.1-flash)"
   },
   {
     "id": "kvkk-9094",
@@ -150,46 +165,51 @@
     "veriSorumlusu": "Bursa Ticaret ve Sanayi Odası",
     "sektor": "Kamu",
     "ihlalTuru": "Zafiyet İstismarı",
-    "ihlalOzeti": "Veri sorumlusunun SQL injection saldırısına maruz kaldığı",
+    "ihlalOzeti": "Veri sorumlusu SQL injection saldırısına maruz kalmış; ihlal, 02.11.2026 tarihinde veri tabanı hizmetinin durması üzerine yapılan kontrollerde tespit edilmiştir. Üye firma ve şahıslara ait kimlik, iletişim, üyelik ve tahsilat kayıtlarının dışarı aktarıldığı belirtilmiştir.",
     "veriIsleyenKaynakli": false,
     "tespitTarihi": "2026-11-02",
-    "etkilenenKisiAciklama": "İhlalden etkilenen gerçek kişi sayısı ve kişisel veri kaydı sayısı henüz kesin olarak belirlenemediği",
-    "etkilenenKisiGrubu": "Aboneler/üyeler",
+    "etkilenenKisiAciklama": "Gerçek kişi sayısı ve kişisel veri kaydı sayısı henüz kesin olarak belirlenemedi",
+    "etkilenenKisiGrubu": "Aboneler/Üyeler",
     "veriKategorileri": [
       "Kimlik",
       "İletişim",
       "Müşteri İşlem",
       "İşlem Güvenliği"
     ],
-    "veriDetayi": "Kimlik, iletişim, müşteri işlem, işlem güvenliği",
+    "veriDetayi": "Üye firma ve şahıslara ait kimlik, iletişim, üyelik ve tahsilat kayıtları dışarı aktarıldı; genel muhasebe kayıtlarının etkilenmediği belirtildi.",
     "kurulKararNo": "2026/2494",
     "kurulKararTarihi": "2026-11-11",
     "baslik": "Kamuoyu Duyurusu (Veri İhlali Bildirimi) – Bursa Ticaret ve Sanayi Odası",
     "kaynak": "KVKK Sitesi",
     "kaynakUrl": "https://www.kvkk.gov.tr/Icerik/9094/kamuoyu-duyurusu-veri-ihlali-bildirimi-bursa-ticaret-ve-sanayi-odasi",
-    "eklenmeZamani": "2026-11-24T12:31:34.320611Z"
+    "eklenmeZamani": "2026-11-24T12:31:34.320611Z",
+    "ayristirmaYontemi": "kural\u002Bllm (deepseek-v4.1-flash)"
   },
   {
     "id": "kvkk-9092",
     "duyuruTarihi": "2026-11-04",
     "veriSorumlusu": "NCL (Bahamas) Ltd.",
     "sektor": "Turizm ve Konaklama",
-    "ihlalTuru": "Oltalama / Sosyal Mühendislik",
-    "ihlalOzeti": "Veri sorumlusu tarafından rezervasyonların yönetimi amacıyla kullanılan bir web uygulamasındaki güvenlik açığından yararlanan yetkisiz kişilerin, bazı müşterilerin adı, e-posta adresi, doğum tarihi ve rezervasyon numarası bilgilerine eriştiğine dair bulgular tespit edildiği",
+    "ihlalTuru": "Zafiyet İstismarı",
+    "ihlalOzeti": "Veri sorumlusunun rezervasyon yönetimi için kullandığı web uygulamasındaki güvenlik açığından yararlanan yetkisiz kişiler, bazı müşterilerin bilgilerine erişmiş ve bu bilgileri kullanarak müşterilere kötü amaçlı (sahte) e-postalar göndermiştir.",
     "veriIsleyenKaynakli": false,
-    "tespitTarihi": "2026-10-12",
+    "tespitTarihi": "2026-10-10",
+    "etkilenenKisiSayisi": 2392,
+    "etkilenenKisiAciklama": "en fazla 2.392 ilgili kişi (müşteri)",
+    "etkilenenKisiGrubu": "Müşteriler",
     "veriKategorileri": [
       "Kimlik",
       "İletişim",
       "Müşteri İşlem"
     ],
-    "veriDetayi": "İhlalden, bazı müşterilere ait ad, e-posta adresi, doğum tarihi ve rezervasyon numarası",
+    "veriDetayi": "Ad, e-posta adresi, doğum tarihi ve rezervasyon numarası",
     "kurulKararNo": "2026/2437",
     "kurulKararTarihi": "2026-11-04",
     "baslik": "Kamuoyu Duyurusu (Veri İhlali Bildirimi) – NCL (Bahamas) Ltd.",
     "kaynak": "KVKK Sitesi",
     "kaynakUrl": "https://www.kvkk.gov.tr/Icerik/9092/kamuoyu-duyurusu-veri-ihlali-bildirimi-ncl-bahamas-ltd",
-    "eklenmeZamani": "2026-11-24T12:31:36.62586Z"
+    "eklenmeZamani": "2026-11-24T12:31:36.62586Z",
+    "ayristirmaYontemi": "kural\u002Bllm (deepseek-v4.1-flash)"
   },
   {
     "id": "kvkk-9091",
@@ -197,23 +217,24 @@
     "veriSorumlusu": "Yazıcı Turizm Yatırımları ve İşletmeleri AŞ",
     "sektor": "Turizm ve Konaklama",
     "ihlalTuru": "Yetkisiz Erişim",
-    "ihlalOzeti": "Veri sorumlusuna ait verilerin bulunduğu veri işleyen sistemlerine yetkisiz erişim sağlanması sonucunda ihlalin gerçekleştiği",
+    "ihlalOzeti": "Veri sorumlusuna ait verilerin bulunduğu veri işleyen sistemlerine yetkisiz erişim sağlanması sonucunda ihlal gerçekleşmiştir. İhlal 26.10.2026 tarihinde tespit edilmiştir.",
     "veriIsleyenKaynakli": true,
     "tespitTarihi": "2026-10-26",
-    "etkilenenKisiAciklama": "İhlalden etkilenen ilgili kişi sayısının tespiti çalışmalarının devam ettiği",
+    "etkilenenKisiAciklama": "Etkilenen ilgili kişi sayısının tespiti çalışmaları devam ediyor",
     "etkilenenKisiGrubu": "Müşteriler",
     "veriKategorileri": [
       "Kimlik",
       "İletişim",
       "Müşteri İşlem"
     ],
-    "veriDetayi": "Kimlik, iletişim ve müşteri işlem",
+    "veriDetayi": "Kimlik, iletişim ve müşteri işlem bilgileri",
     "kurulKararNo": "2026/2442",
     "kurulKararTarihi": "2026-11-04",
     "baslik": "Kamuoyu Duyurusu (Veri İhlali Bildirimi) – Yazıcı Turizm Yatırımları ve İşletmeleri AŞ",
     "kaynak": "KVKK Sitesi",
     "kaynakUrl": "https://www.kvkk.gov.tr/Icerik/9091/kamuoyu-duyurusu-veri-ihlali-bildirimi-yazici-turizm-yatirimlari-ve-isletmeleri-as",
-    "eklenmeZamani": "2026-11-24T12:31:38.933906Z"
+    "eklenmeZamani": "2026-11-24T12:31:38.933906Z",
+    "ayristirmaYontemi": "kural\u002Bllm (deepseek-v4.1-flash)"
   },
   {
     "id": "kvkk-9090",
@@ -221,23 +242,24 @@
     "veriSorumlusu": "Yazıcı Turizm Marmaris İşletmeleri A.Ş.",
     "sektor": "Turizm ve Konaklama",
     "ihlalTuru": "Yetkisiz Erişim",
-    "ihlalOzeti": "Veri sorumlusuna ait verilerin bulunduğu veri işleyen sistemlerine yetkisiz erişim sağlanması sonucunda ihlalin gerçekleştiği",
+    "ihlalOzeti": "Veri sorumlusuna ait verilerin bulunduğu veri işleyen sistemlerine yetkisiz erişim sağlanması sonucunda ihlal gerçekleşmiştir. İhlal, 25.10.2026 tarihinde tespit edilmiştir.",
     "veriIsleyenKaynakli": true,
     "tespitTarihi": "2026-10-25",
-    "etkilenenKisiAciklama": "İhlalden etkilenen ilgili kişi sayısının tespiti çalışmalarının devam ettiği",
+    "etkilenenKisiAciklama": "İhlalden etkilenen ilgili kişi sayısının tespiti çalışmaları devam ediyor",
     "etkilenenKisiGrubu": "Müşteriler",
     "veriKategorileri": [
       "Kimlik",
       "İletişim",
       "Müşteri İşlem"
     ],
-    "veriDetayi": "Kimlik, iletişim ve müşteri işlem",
+    "veriDetayi": "Kimlik, iletişim ve müşteri işlem bilgileri",
     "kurulKararNo": "2026/2441",
     "kurulKararTarihi": "2026-11-04",
     "baslik": "Kamuoyu Duyurusu (Veri İhlali Bildirimi) – Yazıcı Turizm Marmaris İşletmeleri A.Ş.",
     "kaynak": "KVKK Sitesi",
     "kaynakUrl": "https://www.kvkk.gov.tr/Icerik/9090/kamuoyu-duyurusu-veri-ihlali-bildirimi-yazici-turizm-marmaris-isletmeleri-a-s",
-    "eklenmeZamani": "2026-11-24T12:31:41.249873Z"
+    "eklenmeZamani": "2026-11-24T12:31:41.249873Z",
+    "ayristirmaYontemi": "kural\u002Bllm (deepseek-v4.1-flash)"
   },
   {
     "id": "kvkk-9089",
@@ -245,23 +267,24 @@
     "veriSorumlusu": "Çamyuva Otelcilik İşletmeleri AŞ (Sveo Resort Kemer)",
     "sektor": "Turizm ve Konaklama",
     "ihlalTuru": "Yetkisiz Erişim",
-    "ihlalOzeti": "Veri sorumlusuna ait verilerin bulunduğu veri işleyen sistemlerine yetkisiz erişim sağlanması sonucunda ihlalin gerçekleştiği",
+    "ihlalOzeti": "Veri sorumlusuna ait verilerin bulunduğu veri işleyen sistemlerine yetkisiz erişim sağlanması sonucunda ihlal gerçekleşmiştir. İhlal 23.10.2026 tarihinde tespit edilmiştir.",
     "veriIsleyenKaynakli": true,
     "tespitTarihi": "2026-10-23",
-    "etkilenenKisiAciklama": "İhlalden etkilenen ilgili kişi sayısının tespiti çalışmalarının devam ettiği",
+    "etkilenenKisiAciklama": "Etkilenen ilgili kişi sayısının tespiti çalışmaları devam ediyor; sayı belirtilmemiştir.",
     "etkilenenKisiGrubu": "Müşteriler",
     "veriKategorileri": [
       "Kimlik",
       "İletişim",
       "Müşteri İşlem"
     ],
-    "veriDetayi": "Kimlik, iletişim ve müşteri işlem",
+    "veriDetayi": "Kimlik, iletişim ve müşteri işlem bilgileri",
     "kurulKararNo": "2026/2431",
     "kurulKararTarihi": "2026-11-04",
     "baslik": "Kamuoyu Duyurusu (Veri İhlali Bildirimi) – Çamyuva Otelcilik İşletmeleri AŞ (Sveo Resort Kemer)",
     "kaynak": "KVKK Sitesi",
     "kaynakUrl": "https://www.kvkk.gov.tr/Icerik/9089/kamuoyu-duyurusu-veri-ihlali-bildirimi-camyuva-otelcilik-isletmeleri-as-sveo-resort-kemer",
-    "eklenmeZamani": "2026-11-24T12:31:43.584851Z"
+    "eklenmeZamani": "2026-11-24T12:31:43.584851Z",
+    "ayristirmaYontemi": "kural\u002Bllm (deepseek-v4.1-flash)"
   },
   {
     "id": "kvkk-9088",
@@ -269,23 +292,24 @@
     "veriSorumlusu": "Vinero Bağcılık Sanayi ve Ticaret AŞ",
     "sektor": "Sanayi ve İnşaat",
     "ihlalTuru": "Yetkisiz Erişim",
-    "ihlalOzeti": "Veri sorumlusuna ait verilerin bulunduğu veri işleyen sistemlerine yetkisiz erişim sağlanması sonucunda ihlalin gerçekleştiği",
+    "ihlalOzeti": "Veri sorumlusuna ait verilerin bulunduğu veri işleyen sistemlerine yetkisiz erişim sağlanması sonucunda ihlal gerçekleşmiştir.",
     "veriIsleyenKaynakli": true,
     "tespitTarihi": "2026-10-23",
-    "etkilenenKisiAciklama": "İhlalden etkilenen ilgili kişi sayısının tespiti çalışmalarının devam ettiği",
+    "etkilenenKisiAciklama": "Etkilenen ilgili kişi sayısının tespiti çalışmaları devam ediyor",
     "etkilenenKisiGrubu": "Müşteriler",
     "veriKategorileri": [
       "Kimlik",
       "İletişim",
       "Müşteri İşlem"
     ],
-    "veriDetayi": "Kimlik, iletişim ve müşteri işlem",
+    "veriDetayi": "Kimlik, iletişim ve müşteri işlem bilgileri",
     "kurulKararNo": "2026/2432",
     "kurulKararTarihi": "2026-11-04",
     "baslik": "Kamuoyu Duyurusu (Veri İhlali Bildirimi) – Vinero Bağcılık Sanayi ve Ticaret AŞ",
     "kaynak": "KVKK Sitesi",
     "kaynakUrl": "https://www.kvkk.gov.tr/Icerik/9088/kamuoyu-duyurusu-veri-ihlali-bildirimi-vinero-bagcilik-sanayi-ve-ticaret-as",
-    "eklenmeZamani": "2026-11-24T12:31:45.873877Z"
+    "eklenmeZamani": "2026-11-24T12:31:45.873877Z",
+    "ayristirmaYontemi": "kural\u002Bllm (deepseek-v4.1-flash)"
   },
   {
     "id": "kvkk-9087",
@@ -293,23 +317,24 @@
     "veriSorumlusu": "Yazz Otelcilik Turizm İşletmeleri Tic. AŞ.",
     "sektor": "Turizm ve Konaklama",
     "ihlalTuru": "Yetkisiz Erişim",
-    "ihlalOzeti": "Veri sorumlusuna ait verilerin bulunduğu veri işleyen sistemlerine yetkisiz erişim sağlanması sonucunda ihlalin gerçekleştiği",
+    "ihlalOzeti": "Veri sorumlusuna ait verilerin bulunduğu veri işleyen sistemlerine yetkisiz erişim sağlanması sonucunda ihlal gerçekleşmiştir.",
     "veriIsleyenKaynakli": true,
     "tespitTarihi": "2026-10-26",
-    "etkilenenKisiAciklama": "İhlalden etkilenen ilgili kişi sayısının tespiti çalışmalarının devam ettiği",
+    "etkilenenKisiAciklama": "Etkilenen ilgili kişi sayısının tespiti çalışmaları devam etmektedir",
     "etkilenenKisiGrubu": "Müşteriler",
     "veriKategorileri": [
       "Kimlik",
       "İletişim",
       "Müşteri İşlem"
     ],
-    "veriDetayi": "Kimlik, iletişim ve müşteri işlem",
+    "veriDetayi": "Kimlik, iletişim ve müşteri işlem bilgileri",
     "kurulKararNo": "2026/2433",
     "kurulKararTarihi": "2026-11-04",
     "baslik": "Kamuoyu Duyurusu (Veri İhlali Bildirimi) – Yazz Otelcilik Turizm İşletmeleri Tic. AŞ.",
     "kaynak": "KVKK Sitesi",
     "kaynakUrl": "https://www.kvkk.gov.tr/Icerik/9087/kamuoyu-duyurusu-veri-ihlali-bildirimi-yazz-otelcilik-turizm-isletmeleri-tic-as",
-    "eklenmeZamani": "2026-11-24T12:31:48.406804Z"
+    "eklenmeZamani": "2026-11-24T12:31:48.406804Z",
+    "ayristirmaYontemi": "kural\u002Bllm (deepseek-v4.1-flash)"
   },
   {
     "id": "kvkk-9086",
@@ -317,23 +342,24 @@
     "veriSorumlusu": "Dalyan İztuzu Seyahat Acentası Turizm Ticaret Ltd. Şti.",
     "sektor": "Turizm ve Konaklama",
     "ihlalTuru": "Yetkisiz Erişim",
-    "ihlalOzeti": "Veri sorumlusuna ait verilerin bulunduğu veri işleyen sistemlerine yetkisiz erişim sağlanması sonucunda ihlalin gerçekleştiği",
+    "ihlalOzeti": "Veri sorumlusuna ait verilerin bulunduğu veri işleyen sistemlerine yetkisiz erişim sağlanması sonucunda ihlal gerçekleşmiştir.",
     "veriIsleyenKaynakli": true,
     "tespitTarihi": "2026-10-24",
-    "etkilenenKisiAciklama": "İhlalden etkilenen ilgili kişi sayısının tespiti çalışmalarının devam ettiği",
+    "etkilenenKisiAciklama": "İhlalden etkilenen ilgili kişi sayısının tespiti çalışmaları devam ediyor",
     "etkilenenKisiGrubu": "Müşteriler",
     "veriKategorileri": [
       "Kimlik",
       "İletişim",
       "Müşteri İşlem"
     ],
-    "veriDetayi": "Kimlik, iletişim ve müşteri işlem",
+    "veriDetayi": "Kimlik, iletişim ve müşteri işlem bilgileri",
     "kurulKararNo": "2026/2434",
     "kurulKararTarihi": "2026-11-04",
     "baslik": "Kamuoyu Duyurusu (Veri İhlali Bildirimi) – Dalyan İztuzu Seyahat Acentası Turizm Ticaret Ltd. Şti.",
     "kaynak": "KVKK Sitesi",
     "kaynakUrl": "https://www.kvkk.gov.tr/Icerik/9086/kamuoyu-duyurusu-veri-ihlali-bildirimi-dalyan-iztuzu-seyahat-acentasi-turizm-ticaret-ltd-sti",
-    "eklenmeZamani": "2026-11-24T12:33:04.472508Z"
+    "eklenmeZamani": "2026-11-24T12:33:04.472508Z",
+    "ayristirmaYontemi": "kural\u002Bllm (deepseek-v4.1-flash)"
   },
   {
     "id": "kvkk-9085",
@@ -341,23 +367,24 @@
     "veriSorumlusu": "Bize Proje Geliştirme Anonim Şirketi (Çanakkale Eceabat Bengodi Boutique Hotel)",
     "sektor": "Turizm ve Konaklama",
     "ihlalTuru": "Yetkisiz Erişim",
-    "ihlalOzeti": "Veri sorumlusuna ait verilerin bulunduğu veri işleyen sistemlerine yetkisiz erişim sağlanması sonucunda ihlalin gerçekleştiği",
+    "ihlalOzeti": "Veri sorumlusuna ait verilerin bulunduğu veri işleyen sistemlerine yetkisiz erişim sağlanması sonucunda ihlal gerçekleşmiştir.",
     "veriIsleyenKaynakli": true,
     "tespitTarihi": "2026-10-23",
-    "etkilenenKisiAciklama": "İhlalden etkilenen ilgili kişi sayısının tespiti çalışmalarının devam ettiği",
+    "etkilenenKisiAciklama": "Etkilenen ilgili kişi sayısının tespiti çalışmaları devam ediyor",
     "etkilenenKisiGrubu": "Müşteriler",
     "veriKategorileri": [
       "Kimlik",
       "İletişim",
       "Müşteri İşlem"
     ],
-    "veriDetayi": "Kimlik, iletişim ve müşteri işlem",
+    "veriDetayi": "Kimlik, iletişim ve müşteri işlem bilgileri",
     "kurulKararNo": "2026/2430",
     "kurulKararTarihi": "2026-11-04",
     "baslik": "Kamuoyu Duyurusu (Veri İhlali Bildirimi) – Bize Proje Geliştirme Anonim Şirketi (Çanakkale Eceabat Bengodi Boutique Hotel)",
     "kaynak": "KVKK Sitesi",
     "kaynakUrl": "https://www.kvkk.gov.tr/Icerik/9085/kamuoyu-duyurusu-veri-ihlali-bildirimi-bize-proje-gelistirme-anonim-sirketi-canakkale-eceabat-bengodi-boutique-hotel",
-    "eklenmeZamani": "2026-11-24T12:33:07.390828Z"
+    "eklenmeZamani": "2026-11-24T12:33:07.390828Z",
+    "ayristirmaYontemi": "kural\u002Bllm (deepseek-v4.1-flash)"
   },
   {
     "id": "kvkk-9084",
@@ -365,43 +392,50 @@
     "veriSorumlusu": "Vava Cars Turkey Otomotiv A.Ş.",
     "sektor": "Sanayi ve İnşaat",
     "ihlalTuru": "Yetkisiz Erişim",
-    "ihlalOzeti": "İhlalin, veri işleyen nezdinde barındırılan chat dosyasına siber saldırgan/saldırganlar tarafından yetkisiz bir şekilde erişim sağlanması neticesinde gerçekleştiği",
+    "ihlalOzeti": "Veri işleyen nezdinde barındırılan chat dosyasına siber saldırgan/saldırganlar tarafından yetkisiz bir şekilde erişim sağlanmıştır. Etkilenen kişi sayısı henüz belirlenememiş olup 8.268 chat kaydının ihlale konu olduğu veri işleyen tarafından bildirilmiştir.",
     "veriIsleyenKaynakli": true,
-    "etkilenenKisiAciklama": "İhlalden etkilenen kişi sayısının henüz belirlenemediği ancak 8.268 chat kaydının ihlale konu olduğunun veri işleyen tarafından bildirildiği, bu konudaki incelemenin devam ettiği",
-    "etkilenenKisiGrubu": "Müşteriler/potansiyel müşteriler",
+    "etkilenenKisiAciklama": "8.268 chat kaydı ihlale konu; etkilenen kişi sayısı henüz belirlenemedi, inceleme devam ediyor",
+    "etkilenenKisiGrubu": "Müşteriler, Potansiyel müşteriler",
     "veriKategorileri": [
       "Kimlik",
-      "İletişim"
+      "İletişim",
+      "Müşteri İşlem"
     ],
-    "veriDetayi": "Etkilenen kişisel veriler ile ilgili olarak; Sınırlı örnekler üzerinde yapılan incelemelere göre ad, soyadı, telefon numarası, araç plakası ve randevu bilgilerinin ihlalden",
+    "veriDetayi": "Sınırlı örnekler üzerinde yapılan incelemelere göre ad, soyadı, telefon numarası, araç plakası ve randevu bilgileri; ayrıca chat kayıtlarında mesaj içerikleri, kayıt alanları, varsa ekler ve meta veriler",
     "kurulKararNo": "2026/2438",
     "kurulKararTarihi": "2026-11-04",
     "baslik": "Kamuoyu Duyurusu (Veri İhlali Bildirimi) – Vava Cars Turkey Otomotiv A.Ş.",
     "kaynak": "KVKK Sitesi",
     "kaynakUrl": "https://www.kvkk.gov.tr/Icerik/9084/kamuoyu-duyurusu-veri-ihlali-bildirimi-vava-cars-turkey-otomotiv-a-s",
-    "eklenmeZamani": "2026-11-24T12:33:10.572492Z"
+    "eklenmeZamani": "2026-11-24T12:33:10.572492Z",
+    "ayristirmaYontemi": "kural\u002Bllm (deepseek-v4.1-flash)"
   },
   {
     "id": "kvkk-9083",
     "duyuruTarihi": "2026-11-04",
     "veriSorumlusu": "WS Audiology Turkey Tıbbi Cihazlar A.Ş.",
     "sektor": "Sağlık",
-    "ihlalTuru": "Diğer",
+    "ihlalTuru": "Siber Saldırı",
+    "ihlalOzeti": "Veri sorumlusuna ait kişisel verilerin de yer aldığı sistemlere siber saldırganlarca erişilmiş ve bazı kişisel veriler sistem dışına çıkarılmıştır.",
     "veriIsleyenKaynakli": false,
     "ihlalBaslangicTarihi": "2026-10-14",
     "tespitTarihi": "2026-10-23",
-    "etkilenenKisiAciklama": "İhlalden etkilenen ilgili kişi sayısının henüz belirlenemediği, bu konudaki incelemelerin devam ettiği",
+    "etkilenenKisiAciklama": "Etkilenen ilgili kişi sayısı henüz belirlenememiş; incelemeler devam ediyor",
+    "etkilenenKisiGrubu": "Kurumsal müşterilerin çalışanları, Hastalar",
     "veriKategorileri": [
       "Kimlik",
+      "Müşteri İşlem",
+      "Mesleki Deneyim",
       "Sağlık (Özel Nitelikli)"
     ],
-    "veriDetayi": "İhlale konu sistemde yer alan verilerin büyük çoğunluğunun kurumsal müşterilerin çalışanlarına ve bu kişilerin mesleki faaliyetlerine ilişkin bilgiler olduğunun değerlendirildiği; bununla birlikte, müşteriler tarafından paylaşılan yapılandırılmamış veriler içerisinde hastalara ait ad-soyadı bilgileri, satın alınan işitme cihazlarına ilişkin bilgiler ve bazı durumlarda odyogramların (işitme testi sonuçları) da bulunmasının mümkün",
+    "veriDetayi": "Büyük çoğunluğu kurumsal müşteri çalışanlarına ve mesleki faaliyetlerine ilişkin bilgiler; ayrıca yapılandırılmamış veriler içinde hastalara ait ad-soyad, satın alınan işitme cihazlarına ilişkin bilgiler ve bazı durumlarda odyogramlar (işitme testi sonuçları)",
     "kurulKararNo": "2026/2438",
     "kurulKararTarihi": "2026-11-04",
     "baslik": "Kamuoyu Duyurusu (Veri İhlali Bildirimi) – WS Audiology Turkey Tıbbi Cihazlar A.Ş.",
     "kaynak": "KVKK Sitesi",
     "kaynakUrl": "https://www.kvkk.gov.tr/Icerik/9083/kamuoyu-duyurusu-veri-ihlali-bildirimi-ws-audiology-turkey-tibbi-cihazlar-a-s",
-    "eklenmeZamani": "2026-11-24T12:33:13.004889Z"
+    "eklenmeZamani": "2026-11-24T12:33:13.004889Z",
+    "ayristirmaYontemi": "kural\u002Bllm (deepseek-v4.1-flash)"
   },
   {
     "id": "kvkk-9082",
@@ -409,45 +443,47 @@
     "veriSorumlusu": "Turksport Spor Ürünleri San. ve Tic. Ltd. Şti.",
     "sektor": "Perakende ve E-Ticaret",
     "ihlalTuru": "Yetkisiz Erişim",
-    "ihlalOzeti": "Veri sorumlusuna bulut tabanlı çağrı merkezi ve müşteri iletişim (chat) hizmeti sunan veri işleyen nezdinde barındırılan bazı kayıtlara (541 adet chat kaydı) siber saldırgan/saldırganlarca yetkisiz erişim sağlanması neticesinde kişisel veri ihlalinin gerçekleştiği",
+    "ihlalOzeti": "Veri sorumlusuna bulut tabanlı çağrı merkezi ve müşteri iletişim (chat) hizmeti sunan veri işleyen nezdinde barındırılan bazı kayıtlara (541 adet chat kaydı) siber saldırganlarca yetkisiz erişim sağlanmıştır.",
     "veriIsleyenKaynakli": true,
     "etkilenenKisiSayisi": 383,
-    "etkilenenKisiAciklama": "İhlalden etkilenen kişi sayısının 383 olduğu",
-    "etkilenenKisiGrubu": "Müşteriler/potansiyel müşteriler ile çalışanlar",
+    "etkilenenKisiAciklama": "383 kişi; 541 adet chat kaydı etkilendi",
+    "etkilenenKisiGrubu": "Müşteriler/potansiyel müşteriler, Çalışanlar",
     "veriKategorileri": [
       "Kimlik",
       "İletişim",
       "Müşteri İşlem"
     ],
-    "veriDetayi": "Ön değerlendirmeye göre ihlale konu kayıtlarda ad-soyadı, telefon numarası, sipariş numarası, talep ve şikâyet bilgileri olduğunun değerlendirildiği; konu ile ilgili incelemenin devam ettiği",
+    "veriDetayi": "Ad-soyad, telefon numarası, sipariş numarası, talep ve şikâyet bilgileri (ön değerlendirmeye göre; inceleme devam ediyor)",
     "kurulKararNo": "2026/2438",
     "kurulKararTarihi": "2026-11-04",
     "baslik": "Kamuoyu Duyurusu (Veri İhlali Bildirimi) – Turksport Spor Ürünleri San. ve Tic. Ltd. Şti.",
     "kaynak": "KVKK Sitesi",
     "kaynakUrl": "https://www.kvkk.gov.tr/Icerik/9082/kamuoyu-duyurusu-veri-ihlali-bildirimi-turksport-spor-urunleri-san-ve-tic-ltd-sti",
-    "eklenmeZamani": "2026-11-24T12:33:15.569499Z"
+    "eklenmeZamani": "2026-11-24T12:33:15.569499Z",
+    "ayristirmaYontemi": "kural\u002Bllm (deepseek-v4.1-flash)"
   },
   {
     "id": "kvkk-9081",
     "duyuruTarihi": "2026-11-04",
     "veriSorumlusu": "KVK Teknik Servis Hiz. ve Tic. A.Ş.",
-    "sektor": "Diğer",
-    "ihlalTuru": "Yetkisiz Erişim",
-    "ihlalOzeti": "İhlalin, veri işleyen nezdinde barındırılan chat kayıtlarına (624 adet chat kaydı) siber saldırgan/saldırganlar tarafından yetkisiz bir şekilde erişim sağlanması neticesinde gerçekleştiği",
+    "sektor": "Telekom ve Teknoloji",
+    "ihlalTuru": "Siber Saldırı",
+    "ihlalOzeti": "Veri işleyen nezdinde barındırılan chat kayıtlarına (624 adet chat kaydı) siber saldırgan/saldırganlar tarafından yetkisiz bir şekilde erişim sağlanmıştır.",
     "veriIsleyenKaynakli": true,
-    "etkilenenKisiAciklama": "İhlalden etkilenen kişi sayısının henüz belirlenemediği, olaydan etkilenen chat kayıtlarının veri işleyenden beklendiği",
-    "etkilenenKisiGrubu": "Müşteriler/potansiyel müşteriler",
+    "etkilenenKisiAciklama": "624 adet chat kaydı etkilendi; etkilenen kişi sayısı henüz belirlenemedi, chat kayıtları veri işleyenden bekleniyor",
+    "etkilenenKisiGrubu": "Müşteriler, Potansiyel müşteriler",
     "veriKategorileri": [
       "Kimlik",
       "İletişim"
     ],
-    "veriDetayi": "WhatsApp’taki ad ve telefon numarası",
+    "veriDetayi": "WhatsApp\u0027taki ad ve telefon numarası bilgileri",
     "kurulKararNo": "2026/2438",
     "kurulKararTarihi": "2026-11-04",
     "baslik": "Kamuoyu Duyurusu (Veri İhlali Bildirimi) – KVK Teknik Servis Hiz. ve Tic. A.Ş.",
     "kaynak": "KVKK Sitesi",
     "kaynakUrl": "https://www.kvkk.gov.tr/Icerik/9081/kamuoyu-duyurusu-veri-ihlali-bildirimi-kvk-teknik-servis-hiz-ve-tic-a-s",
-    "eklenmeZamani": "2026-11-24T12:33:17.872215Z"
+    "eklenmeZamani": "2026-11-24T12:33:17.872215Z",
+    "ayristirmaYontemi": "kural\u002Bllm (deepseek-v4.1-flash)"
   },
   {
     "id": "kvkk-9080",
@@ -455,10 +491,10 @@
     "veriSorumlusu": "D-Market Elektronik Hizmetler ve Ticaret A.Ş.",
     "sektor": "Perakende ve E-Ticaret",
     "ihlalTuru": "Yetkisiz Erişim",
-    "ihlalOzeti": "Veri sorumlusuna chat altyapısı hizmeti sunan veri işleyen nezdinde barındırılan bazı kayıtlara (2022 tarihli chat kayıtları) siber saldırgan/saldırganlarca yetkisiz erişim sağlanması neticesinde kişisel veri ihlalinin gerçekleştiği",
+    "ihlalOzeti": "Veri sorumlusuna chat altyapısı hizmeti sunan veri işleyen nezdinde barındırılan bazı kayıtlara (2022 tarihli chat kayıtları) siber saldırgan/saldırganlarca yetkisiz erişim sağlanmıştır.",
     "veriIsleyenKaynakli": true,
     "etkilenenKisiSayisi": 9882,
-    "etkilenenKisiAciklama": "İhlalden etkilenen kişi sayısının 9.882 olduğu",
+    "etkilenenKisiAciklama": "9.882 kişi",
     "etkilenenKisiGrubu": "Çalışanlar, müşteriler/potansiyel müşteriler, tedarikçi çalışanları, iş ortakları, satıcılar",
     "veriKategorileri": [
       "Kimlik",
@@ -471,7 +507,8 @@
     "baslik": "Kamuoyu Duyurusu (Veri İhlali Bildirimi) – D-Market Elektronik Hizmetler ve Ticaret A.Ş.",
     "kaynak": "KVKK Sitesi",
     "kaynakUrl": "https://www.kvkk.gov.tr/Icerik/9080/kamuoyu-duyurusu-veri-ihlali-bildirimi-d-market-elektronik-hizmetler-ve-ticaret-a-s",
-    "eklenmeZamani": "2026-11-24T12:33:20.335824Z"
+    "eklenmeZamani": "2026-11-24T12:33:20.335824Z",
+    "ayristirmaYontemi": "kural\u002Bllm (deepseek-v4.1-flash)"
   },
   {
     "id": "kvkk-9079",
@@ -479,11 +516,11 @@
     "veriSorumlusu": "D Fast Dağıtım Hizmetleri ve Lojistik A.Ş.",
     "sektor": "Ulaşım ve Lojistik",
     "ihlalTuru": "Yetkisiz Erişim",
-    "ihlalOzeti": "Veri sorumlusuna chat altyapısı hizmeti sunan veri işleyen nezdinde barındırılan bazı kayıtlara (2022 tarihli chat kayıtları) siber saldırgan/saldırganlarca yetkisiz erişim sağlanması neticesinde kişisel veri ihlalinin gerçekleştiği",
+    "ihlalOzeti": "Veri sorumlusuna chat altyapısı hizmeti sunan veri işleyen nezdinde barındırılan bazı kayıtlara (2022 tarihli chat kayıtları) siber saldırgan/saldırganlarca yetkisiz erişim sağlanmıştır.",
     "veriIsleyenKaynakli": true,
     "etkilenenKisiSayisi": 3217,
-    "etkilenenKisiAciklama": "İhlalden etkilenen kişi sayısının 3.217 olduğu",
-    "etkilenenKisiGrubu": "Çalışanlar, müşteriler/potansiyel müşteriler ve kargo alıcıları",
+    "etkilenenKisiAciklama": "3.217 kişi",
+    "etkilenenKisiGrubu": "Çalışanlar, Müşteriler/potansiyel müşteriler, Kargo alıcıları",
     "veriKategorileri": [
       "Kimlik",
       "İletişim",
@@ -495,7 +532,8 @@
     "baslik": "Kamuoyu Duyurusu (Veri İhlali Bildirimi) – D Fast Dağıtım Hizmetleri ve Lojistik A.Ş.",
     "kaynak": "KVKK Sitesi",
     "kaynakUrl": "https://www.kvkk.gov.tr/Icerik/9079/kamuoyu-duyurusu-veri-ihlali-bildirimi-d-fast-dagitim-hizmetleri-ve-lojistik-a-s",
-    "eklenmeZamani": "2026-11-24T12:33:23.578648Z"
+    "eklenmeZamani": "2026-11-24T12:33:23.578648Z",
+    "ayristirmaYontemi": "kural\u002Bllm (deepseek-v4.1-flash)"
   },
   {
     "id": "kvkk-9076",
@@ -504,22 +542,25 @@
     "webSitesi": "elevti.com",
     "sektor": "Perakende ve E-Ticaret",
     "ihlalTuru": "Siber Saldırı",
-    "ihlalOzeti": "Veri sorumlusuna e-ticaret altyapı hizmeti sağlayan Şirketin sistemlerinde veri güvenliği olayı meydana gelmesi sonucu ihlalin gerçekleştiği",
+    "ihlalOzeti": "Veri sorumlusuna e-ticaret altyapı hizmeti sağlayan veri işleyenin sistemlerinde veri güvenliği olayı meydana gelmesi sonucu ihlal gerçekleşmiştir. İhlal, veri işleyenin 10.09.2026 tarihinde veri sorumlusuna yaptığı bildirim üzerine tespit edilmiştir.",
     "veriIsleyenKaynakli": true,
     "tespitTarihi": "2026-09-10",
-    "etkilenenKisiGrubu": "Çalışanlar, kullanıcılar, aboneler/üyeler",
+    "etkilenenKisiSayisi": 596,
+    "etkilenenKisiAciklama": "592 nihai müşteri (son kullanıcı), 4 yönetim paneli hesap kullanıcısı",
+    "etkilenenKisiGrubu": "Çalışanlar, Kullanıcılar, Aboneler/Üyeler",
     "veriKategorileri": [
       "Kimlik",
       "İletişim",
       "İşlem Güvenliği"
     ],
-    "veriDetayi": "İlgili kişilere ait ad-soyad, telefon numarası, e-posta adresi, adres bilgisi ve hash’lenmiş şifre bilgilerinin",
+    "veriDetayi": "Ad-soyad, telefon numarası, e-posta adresi, adres bilgisi ve hash\u0027lenmiş şifre bilgileri",
     "kurulKararNo": "2026/2353",
     "kurulKararTarihi": "2026-10-27",
     "baslik": "Kamuoyu Duyurusu (Veri İhlali Bildirimi) – Anadolu Planet Elektronik Tic. A.Ş. (https://www.elevti.com/)",
     "kaynak": "KVKK Sitesi",
     "kaynakUrl": "https://www.kvkk.gov.tr/Icerik/9076/kamuoyu-duyurusu-veri-ihlali-bildirimi-anadolu-planet-elektronik-tic-a-s-https-www-elevti-com",
-    "eklenmeZamani": "2026-11-24T12:33:26.245566Z"
+    "eklenmeZamani": "2026-11-24T12:33:26.245566Z",
+    "ayristirmaYontemi": "kural\u002Bllm (deepseek-v4.1-flash)"
   },
   {
     "id": "kvkk-9075",
@@ -527,24 +568,25 @@
     "veriSorumlusu": "Asyaport Liman AŞ",
     "sektor": "Ulaşım ve Lojistik",
     "ihlalTuru": "Zafiyet İstismarı",
-    "ihlalOzeti": "Tedarikçi firmanın \u0022Servis Destek Masası\u0022 uygulamasındaki bir güvenlik zafiyetinden yararlanan saldırganların kimlik doğrulama kontrollerini atlatarak birden fazla hesabın şifresini değiştirmesi ve bu hesaplara yetkisiz erişim sağlaması sonucunda veri sorumlusuna ait belgelerin ifşa olması suretiyle veri ihlalinin gerçekleştiği",
+    "ihlalOzeti": "Tedarikçi firmanın \u0022Servis Destek Masası\u0022 uygulamasındaki güvenlik zafiyetinden yararlanan saldırganlar, kimlik doğrulama kontrollerini atlatarak birden fazla hesabın şifresini değiştirmiş ve bu hesaplara yetkisiz erişim sağlayarak veri sorumlusuna ait belgelerin ifşa olmasına yol açmıştır.",
     "veriIsleyenKaynakli": true,
     "ihlalBaslangicTarihi": "2026-10-12",
     "tespitTarihi": "2026-10-19",
     "etkilenenKisiSayisi": 855,
-    "etkilenenKisiAciklama": "İhlalden etkilenen kişi sayısının ilk aşamada 855 kişi olarak tespit edildiği",
-    "etkilenenKisiGrubu": "Çalışanlar, kullanıcılar ve müşteriler",
+    "etkilenenKisiAciklama": "İlk aşamada 855 kişi olarak tespit edilmiştir",
+    "etkilenenKisiGrubu": "Çalışanlar, Kullanıcılar, Müşteriler",
     "veriKategorileri": [
       "Kimlik",
       "İletişim"
     ],
-    "veriDetayi": "Kimlik (ad soyad) ve iletişim (e-posta adresi ve telefon numarası)",
+    "veriDetayi": "Kimlik (ad soyad) ve iletişim (e-posta adresi ve telefon numarası) verileri",
     "kurulKararNo": "2026/2363",
     "kurulKararTarihi": "2026-10-27",
     "baslik": "Kamuoyu Duyurusu (Veri İhlali Bildirimi) – Asyaport Liman AŞ",
     "kaynak": "KVKK Sitesi",
     "kaynakUrl": "https://www.kvkk.gov.tr/Icerik/9075/kamuoyu-duyurusu-veri-ihlali-bildirimi-asyaport-liman-as",
-    "eklenmeZamani": "2026-11-24T12:33:32.33817Z"
+    "eklenmeZamani": "2026-11-24T12:33:32.33817Z",
+    "ayristirmaYontemi": "kural\u002Bllm (deepseek-v4.1-flash)"
   },
   {
     "id": "kvkk-9073",
@@ -553,24 +595,25 @@
     "webSitesi": "dermojet.com.tr",
     "sektor": "Sağlık",
     "ihlalTuru": "Zafiyet İstismarı",
-    "ihlalOzeti": "Veri sorumlusuna ait verilerin bulunduğu veri işleyen sistemlerindeki bir sunucuya, kullanılan üçüncü taraf yazılım kütüphanesindeki güvenlik zafiyetinin istismar edilmesi suretiyle yetkisiz erişim sağlanması sonucunda ihlalin gerçekleştiği",
+    "ihlalOzeti": "Veri sorumlusuna ait verilerin bulunduğu veri işleyen sistemlerindeki bir sunucuya, kullanılan üçüncü taraf yazılım kütüphanesindeki güvenlik zafiyetinin istismar edilmesi suretiyle yetkisiz erişim sağlanmıştır.",
     "veriIsleyenKaynakli": true,
     "tespitTarihi": "2026-09-10",
     "etkilenenKisiSayisi": 50636,
-    "etkilenenKisiAciklama": "İhlalden etkilenen ilgili kişi sayısının 50.636 olduğu",
-    "etkilenenKisiGrubu": "Müşteriler/potansiyel müşteriler",
+    "etkilenenKisiAciklama": "50.636 müşteri/potansiyel müşteri",
+    "etkilenenKisiGrubu": "Müşteriler, Potansiyel müşteriler",
     "veriKategorileri": [
       "Kimlik",
       "İletişim",
       "İşlem Güvenliği"
     ],
-    "veriDetayi": "İlgili kişilere ait ad-soyad, telefon numarası, e-posta adresi, adres bilgisi ve hash’lenmiş parola/kullanıcı giriş bilgileri",
+    "veriDetayi": "Ad-soyad, telefon numarası, e-posta adresi, adres bilgisi ve hash\u0027lenmiş parola/kullanıcı giriş bilgileri",
     "kurulKararNo": "2026/2281",
     "kurulKararTarihi": "2026-10-21",
     "baslik": "Kamuoyu Duyurusu (Veri İhlali Bildirimi) – Dermojet Sağlık Ürünleri Sanayi ve Ticaret Anonim Şirketi (https://www.dermojet.com.tr/)",
     "kaynak": "KVKK Sitesi",
     "kaynakUrl": "https://www.kvkk.gov.tr/Icerik/9073/kamuoyu-duyurusu-veri-ihlali-bildirimi-dermojet-saglik-urunleri-sanayi-ve-ticaret-anonim-sirketi-https-www-dermojet-com-tr",
-    "eklenmeZamani": "2026-11-24T12:33:34.66244Z"
+    "eklenmeZamani": "2026-11-24T12:33:34.66244Z",
+    "ayristirmaYontemi": "kural\u002Bllm (deepseek-v4.1-flash)"
   },
   {
     "id": "kvkk-9072",
@@ -579,24 +622,25 @@
     "webSitesi": "karakoygulluoglu.com",
     "sektor": "Gıda ve Restoran",
     "ihlalTuru": "Zafiyet İstismarı",
-    "ihlalOzeti": "Veri sorumlusuna ait verilerin bulunduğu veri işleyen sistemlerindeki bir sunucuya, kullanılan üçüncü taraf yazılım kütüphanesindeki güvenlik zafiyetinin istismar edilmesi suretiyle yetkisiz erişim sağlanması sonucunda ihlalin gerçekleştiği",
+    "ihlalOzeti": "Veri işleyene ait sistemlerdeki bir sunucuya, kullanılan üçüncü taraf yazılım kütüphanesindeki güvenlik zafiyetinin istismar edilmesi suretiyle yetkisiz erişim sağlanmıştır. İhlal, veri işleyenin veri sorumlusuna bildirimi üzerine tespit edilmiştir.",
     "veriIsleyenKaynakli": true,
     "tespitTarihi": "2026-10-08",
     "etkilenenKisiSayisi": 67193,
-    "etkilenenKisiAciklama": "İhlalden etkilenen ilgili kişi sayısının 67.193 olduğu",
-    "etkilenenKisiGrubu": "Kullanıcılar",
+    "etkilenenKisiAciklama": "67.193 kullanıcı",
+    "etkilenenKisiGrubu": "Kullanıcılar, Mağaza müşterileri, Satıcı paneli kullanıcıları",
     "veriKategorileri": [
       "Kimlik",
       "İletişim",
       "İşlem Güvenliği"
     ],
-    "veriDetayi": "Mağaza müşterilerine ait ad-soyad, telefon numarası, e-posta adresi, adres bilgisi ve saklanan şifre değerleri ile satıcı paneli kullanıcı hesapları ve saklanan şifre değerleri bilgilerinin",
+    "veriDetayi": "Mağaza müşterilerine ait ad-soyad, telefon numarası, e-posta adresi, adres bilgisi ve saklanan şifre değerleri ile satıcı paneli kullanıcı hesapları ve saklanan şifre değerleri",
     "kurulKararNo": "2026/2281",
     "kurulKararTarihi": "2026-10-21",
     "baslik": "Kamuoyu Duyurusu (Veri İhlali Bildirimi) – Güllüoğlu Gıda San. ve Tic. AŞ (https://www.karakoygulluoglu.com/)",
     "kaynak": "KVKK Sitesi",
     "kaynakUrl": "https://www.kvkk.gov.tr/Icerik/9072/kamuoyu-duyurusu-veri-ihlali-bildirimi-gulluoglu-gida-san-ve-tic-as-https-www-karakoygulluoglu-com",
-    "eklenmeZamani": "2026-11-24T12:33:38.410769Z"
+    "eklenmeZamani": "2026-11-24T12:33:38.410769Z",
+    "ayristirmaYontemi": "kural\u002Bllm (deepseek-v4.1-flash)"
   },
   {
     "id": "kvkk-9071",
@@ -605,23 +649,25 @@
     "webSitesi": "mehmetefendi.com",
     "sektor": "Gıda ve Restoran",
     "ihlalTuru": "Zafiyet İstismarı",
-    "ihlalOzeti": "Veri sorumlusuna ait verilerin bulunduğu veri işleyen sistemlerindeki bir sunucuya, kullanılan üçüncü taraf yazılım kütüphanesindeki güvenlik zafiyetinin istismar edilmesi suretiyle yetkisiz erişim sağlanması sonucunda ihlalin gerçekleştiği",
+    "ihlalOzeti": "Veri işleyen sistemlerindeki bir sunucuya, kullanılan üçüncü taraf yazılım kütüphanesindeki güvenlik zafiyetinin istismar edilmesi suretiyle yetkisiz erişim sağlanmıştır. İhlal, veri işleyenin veri sorumlusuna bildirimi üzerine tespit edilmiştir.",
     "veriIsleyenKaynakli": true,
     "tespitTarihi": "2026-10-07",
-    "etkilenenKisiAciklama": "İhlalden etkilenmiş olabilecek ilgili kişi sayısının en fazla 15.303 nihai müşteri ile 18 yönetim paneli hesabı sahibinden oluşabileceği",
-    "etkilenenKisiGrubu": "Çalışanlar, müşteriler/potansiyel müşteriler",
+    "etkilenenKisiSayisi": 15321,
+    "etkilenenKisiAciklama": "en fazla 15.303 nihai müşteri, 18 yönetim paneli hesabı sahibi",
+    "etkilenenKisiGrubu": "Çalışanlar, Müşteriler/potansiyel müşteriler",
     "veriKategorileri": [
       "Kimlik",
       "İletişim",
       "İşlem Güvenliği"
     ],
-    "veriDetayi": "Mağaza müşterilerine ait ad-soyad, telefon numarası, e-posta adresi, adres bilgisi ve hash’lenmiş şifre değeri, satıcı (yönetim) paneli kullanıcı hesapları ve hash’li saklanan şifre değeri bilgilerinin",
+    "veriDetayi": "Mağaza müşterilerine ait ad-soyad, telefon numarası, e-posta adresi, adres bilgisi ve hash\u0027lenmiş şifre değeri; satıcı (yönetim) paneli kullanıcı hesapları ve hash\u0027li saklanan şifre değeri bilgileri",
     "kurulKararNo": "2026/2281",
     "kurulKararTarihi": "2026-10-21",
     "baslik": "Kamuoyu Duyurusu (Veri İhlali Bildirimi) – Kurukahveci Mehmet Efendi Mahdumları Gıda Sanayi ve Ticaret Anonim Şirketi (www.mehmetefendi.com)",
     "kaynak": "KVKK Sitesi",
     "kaynakUrl": "https://www.kvkk.gov.tr/Icerik/9071/kamuoyu-duyurusu-veri-ihlali-bildirimi-kurukahveci-mehmet-efendi-mahdumlari-gida-sanayi-ve-ticaret-anonim-sirketi-www-mehmetefendi-com",
-    "eklenmeZamani": "2026-11-24T12:33:40.774177Z"
+    "eklenmeZamani": "2026-11-24T12:33:40.774177Z",
+    "ayristirmaYontemi": "kural\u002Bllm (deepseek-v4.1-flash)"
   },
   {
     "id": "kvkk-9070",
@@ -629,22 +675,24 @@
     "veriSorumlusu": "Baxter Turkey Renal Hizmetler AŞ",
     "sektor": "Sağlık",
     "ihlalTuru": "Oltalama / Sosyal Mühendislik",
-    "ihlalOzeti": "Yetkisiz üçüncü taraflarca veri sorumlusu çalışanlarını hedef alan sesli oltalama temelli bir sosyal mühendislik saldırısı gerçekleştirildiği",
+    "ihlalOzeti": "Yetkisiz üçüncü taraflarca veri sorumlusu çalışanlarını hedef alan sesli oltalama temelli bir sosyal mühendislik saldırısı gerçekleştirilmiş; tehdit aktörü çalışanların kimlik bilgilerini elde ederek tek bir çalışan hesabı üzerinden Salesforce veri tabanına ve Active Directory olarak işlev gören dahili veri dosyasına erişmiştir.",
     "veriIsleyenKaynakli": false,
     "ihlalBaslangicTarihi": "2026-08-04",
     "tespitTarihi": "2026-10-06",
-    "etkilenenKisiAciklama": "İhlalden etkilenen ilgili kişi sayısının henüz tespit edilemediği, incelemelerin devam ettiği",
+    "etkilenenKisiAciklama": "Etkilenen ilgili kişi sayısı henüz tespit edilemedi; incelemeler devam ediyor",
     "veriKategorileri": [
       "Kimlik",
-      "İletişim"
+      "İletişim",
+      "İşlem Güvenliği"
     ],
-    "veriDetayi": "Veri ihlalinden etkilenen kişisel verilerin ad, e-posta adresi ve posta adresi gibi temel iş iletişim bilgilerini",
+    "veriDetayi": "Ad, e-posta adresi ve posta adresi gibi temel iş iletişim bilgileri; ayrıca çalışanların kimlik bilgileri ele geçirilmiştir.",
     "kurulKararNo": "2026/2292",
     "kurulKararTarihi": "2026-10-21",
     "baslik": "Kamuoyu Duyurusu (Veri İhlali Bildirimi) – Baxter Turkey Renal Hizmetler AŞ",
     "kaynak": "KVKK Sitesi",
     "kaynakUrl": "https://www.kvkk.gov.tr/Icerik/9070/kamuoyu-duyurusu-veri-ihlali-bildirimi-baxter-turkey-renal-hizmetler-as",
-    "eklenmeZamani": "2026-11-24T12:33:43.161966Z"
+    "eklenmeZamani": "2026-11-24T12:33:43.161966Z",
+    "ayristirmaYontemi": "kural\u002Bllm (deepseek-v4.1-flash)"
   },
   {
     "id": "kvkk-9069",
@@ -652,22 +700,25 @@
     "veriSorumlusu": "DNC Sağlık Hizmetleri AŞ",
     "sektor": "Sağlık",
     "ihlalTuru": "Fidye Yazılımı",
-    "ihlalOzeti": "10.2026 tarihinde veri sorumlusu bilişim personeli tarafından sunucu ekranında beliren Türkçe fidye notunun görülmesi ve veri tabanı dosyalarına erişilemediğinin anlaşılması üzerine ihlalin tespit edildiği",
+    "ihlalOzeti": "Veri sorumlusu bilişim personelinin sunucu ekranında Türkçe fidye notunu görmesi ve veri tabanı dosyalarına erişilemediğinin anlaşılması üzerine ihlal tespit edilmiştir. Sunucu veri tabanı şifrelenmiştir.",
     "veriIsleyenKaynakli": false,
-    "etkilenenKisiAciklama": "Sunucu veri tabanının şifrelenmiş olması sebebiyle kesin kişi ve kayıt sayısının ilk aşamada tespit edilemediği",
+    "etkilenenKisiAciklama": "Sunucu veri tabanının şifrelenmiş olması sebebiyle kesin kişi ve kayıt sayısı ilk aşamada tespit edilemedi",
+    "etkilenenKisiGrubu": "Hastalar, Hasta yakınları, Şirket personeli, İş ortakları",
     "veriKategorileri": [
       "Kimlik",
       "İletişim",
+      "Müşteri İşlem",
       "Finans",
       "Sağlık (Özel Nitelikli)"
     ],
-    "veriDetayi": "Kimlik Verileri: Ad, soyadı, T.C. kimlik numarası, İletişim Verileri: Telefon numarası, adres, e-posta adresi, Özel Nitelikli Kişisel Veriler (Sağlık Verileri): Muayene, tahlil, tetkik, tanı, teşhis, reçete ve tıbbi tedavi geçmişine dair sağlık kayıtları, Finansal Veriler: Randevu kayıtları, faturalandırma ve SGK/özel sigorta provizyon kayıtlar",
+    "veriDetayi": "Kimlik verileri (ad, soyadı, T.C. kimlik numarası); iletişim verileri (telefon numarası, adres, e-posta adresi); özel nitelikli sağlık verileri (muayene, tahlil, tetkik, tanı, teşhis, reçete ve tıbbi tedavi geçmişi); finansal veriler (randevu kayıtları, faturalandırma ve SGK/özel sigorta provizyon kayıtları)",
     "kurulKararNo": "2026/2282",
     "kurulKararTarihi": "2026-10-21",
     "baslik": "Kamuoyu Duyurusu (Veri İhlali Bildirimi) – DNC Sağlık Hizmetleri AŞ",
     "kaynak": "KVKK Sitesi",
     "kaynakUrl": "https://www.kvkk.gov.tr/Icerik/9069/kamuoyu-duyurusu-veri-ihlali-bildirimi-dnc-saglik-hizmetleri-as",
-    "eklenmeZamani": "2026-11-24T12:33:48.558062Z"
+    "eklenmeZamani": "2026-11-24T12:33:48.558062Z",
+    "ayristirmaYontemi": "kural\u002Bllm (deepseek-v4.1-flash)"
   },
   {
     "id": "kvkk-9068",
@@ -675,21 +726,22 @@
     "veriSorumlusu": "Enka Spor Eğitim ve Sosyal Yardım Vakfı",
     "sektor": "Eğitim",
     "ihlalTuru": "Fidye Yazılımı",
-    "ihlalOzeti": "Veri sorumlusunun sunucu altyapısına yönelik fidye yazılımı saldırısı gerçekleştirildiği",
+    "ihlalOzeti": "Veri sorumlusunun sunucu altyapısına yönelik fidye yazılımı saldırısı gerçekleştirilmiştir. Saldırganın sisteme giriş yöntemi ve etkilenen sistemlerin tam kapsamına ilişkin teknik inceleme devam etmektedir.",
     "veriIsleyenKaynakli": false,
-    "etkilenenKisiAciklama": "İhlalden etkilenen kişi ve kayıt sayısının bu aşamada bilinmediği",
-    "etkilenenKisiGrubu": "Çalışanlar, öğrenciler, mezun öğrenciler ve çocuklar",
+    "etkilenenKisiAciklama": "Etkilenen kişi ve kayıt sayısı bu aşamada bilinmiyor",
+    "etkilenenKisiGrubu": "Çalışanlar, Öğrenciler, Mezun öğrenciler, Çocuklar",
     "veriKategorileri": [
       "Kimlik",
       "Görsel ve İşitsel Kayıtlar"
     ],
-    "veriDetayi": "Kimlik (öğretmen, öğrenci, mezunlara ait pasaport kopyalarında yer alan ad-soyad, doğum tarihi ve yeri, uyruk, pasaport numarası ve fotoğraf bilgileri) görsel ve işitsel kayıtlar (sunucuda arşivlenmiş etkinlik fotoğrafları ve pasaport fotoğrafları)",
+    "veriDetayi": "Öğretmen, öğrenci ve mezunlara ait pasaport kopyalarında yer alan ad-soyad, doğum tarihi ve yeri, uyruk, pasaport numarası ve fotoğraf bilgileri; sunucuda arşivlenmiş etkinlik fotoğrafları ve pasaport fotoğrafları",
     "kurulKararNo": "2026/2284",
     "kurulKararTarihi": "2026-10-21",
     "baslik": "Kamuoyu Duyurusu (Veri İhlali Bildirimi) – Enka Spor Eğitim ve Sosyal Yardım Vakfı",
     "kaynak": "KVKK Sitesi",
     "kaynakUrl": "https://www.kvkk.gov.tr/Icerik/9068/kamuoyu-duyurusu-veri-ihlali-bildirimi-enka-spor-egitim-ve-sosyal-yardim-vakfi",
-    "eklenmeZamani": "2026-11-24T12:33:53.168879Z"
+    "eklenmeZamani": "2026-11-24T12:33:53.168879Z",
+    "ayristirmaYontemi": "kural\u002Bllm (deepseek-v4.1-flash)"
   },
   {
     "id": "kvkk-9067",
@@ -697,21 +749,22 @@
     "veriSorumlusu": "İzmir Büyükşehir Belediyesi",
     "sektor": "Kamu",
     "ihlalTuru": "Yetkisiz Erişim",
-    "ihlalOzeti": "Bir kurumsal e-posta hesabından olağan dışı hacimde e-posta gönderimi yapıldığının 30.09.2026 tarihinde tespit edildiği",
+    "ihlalOzeti": "Bir kurumsal e-posta hesabına, e-posta sunucusundaki bir güvenlik zafiyetinden değil, önceden ele geçirilmiş parola vasıtasıyla yetkisiz erişim sağlanmıştır. Erişilen hesaplardan ikisinin posta kutusu içerikleri kurum dışına aktarılmış, gelen iletileri silmeye yönelik kural tanımlanmış, toplu spam gönderimi yapılmış, ileti ayarları değiştirilmiş ve e-posta imza alanına dolandırıcılık içerikli metin eklenmiştir.",
     "veriIsleyenKaynakli": false,
     "tespitTarihi": "2026-09-30",
-    "etkilenenKisiAciklama": "İhlalden etkilenen ilgili kişi sayısının tam olarak belirlenemediği",
+    "etkilenenKisiAciklama": "İhlalden etkilenen ilgili kişi sayısı tam olarak belirlenememiştir.",
     "veriKategorileri": [
       "Kimlik",
       "İletişim"
     ],
-    "veriDetayi": "Ad, soyad, e-posta adresi ve dahili telefon numarası",
+    "veriDetayi": "Ad, soyad, e-posta adresi ve dahili telefon numarası.",
     "kurulKararNo": "2026/2271",
     "kurulKararTarihi": "2026-10-21",
     "baslik": "Kamuoyu Duyurusu (Veri İhlali Bildirimi) – İzmir Büyükşehir Belediyesi",
     "kaynak": "KVKK Sitesi",
     "kaynakUrl": "https://www.kvkk.gov.tr/Icerik/9067/kamuoyu-duyurusu-veri-ihlali-bildirimi-izmir-buyuksehir-belediyesi",
-    "eklenmeZamani": "2026-11-24T12:33:55.545653Z"
+    "eklenmeZamani": "2026-11-24T12:33:55.545653Z",
+    "ayristirmaYontemi": "kural\u002Bllm (deepseek-v4.1-flash)"
   },
   {
     "id": "kvkk-9066",
@@ -719,36 +772,38 @@
     "veriSorumlusu": "Choice Hotels International, Inc.",
     "sektor": "Turizm ve Konaklama",
     "ihlalTuru": "Oltalama / Sosyal Mühendislik",
-    "ihlalOzeti": "İhlalin; tehdit aktörünün, sosyal mühendislik yöntemini kullanarak veri sorumlusu çalışanının ağ hesabına yetkisiz erişim sağlaması neticesinde gerçekleştiği",
+    "ihlalOzeti": "Tehdit aktörü, sosyal mühendislik yöntemini kullanarak veri sorumlusu çalışanının ağ hesabına yetkisiz erişim sağlamıştır. İhlal, güvenlik izleme kontrolleri aracılığıyla üretilen bir uyarı vasıtasıyla tespit edilmiştir.",
     "veriIsleyenKaynakli": false,
     "ihlalBaslangicTarihi": "2026-06-05",
     "ihlalBitisTarihi": "2026-06-06",
     "tespitTarihi": "2026-06-05",
     "etkilenenKisiSayisi": 9550,
-    "etkilenenKisiAciklama": "İhlalden etkilenen kişi sayısının 9.550 olduğu",
+    "etkilenenKisiAciklama": "9.550 kişi",
     "etkilenenKisiGrubu": "Müşteriler",
     "veriKategorileri": [
       "Kimlik",
       "İletişim",
       "Müşteri İşlem"
     ],
-    "veriDetayi": "Ad-soyad ve iletişim bilgileri, etkilenen kişilerin bir kısmı için geçmiş otel konaklamalarına ilişkin detaylar",
+    "veriDetayi": "Ad-soyad ve iletişim bilgileri; etkilenen kişilerin bir kısmı için geçmiş otel konaklamalarına ilişkin detaylar",
     "kurulKararNo": "2026/2288",
     "kurulKararTarihi": "2026-10-21",
     "baslik": "Kamuoyu Duyurusu (Veri İhlali Bildirimi) – Choice Hotels International, Inc.",
     "kaynak": "KVKK Sitesi",
     "kaynakUrl": "https://www.kvkk.gov.tr/Icerik/9066/kamuoyu-duyurusu-veri-ihlali-bildirimi-choice-hotels-international-inc",
-    "eklenmeZamani": "2026-11-24T12:33:59.583884Z"
+    "eklenmeZamani": "2026-11-24T12:33:59.583884Z",
+    "ayristirmaYontemi": "kural\u002Bllm (deepseek-v4.1-flash)"
   },
   {
     "id": "kvkk-9065",
     "duyuruTarihi": "2026-10-21",
     "veriSorumlusu": "Akropol Turizm Yatırımları İnşaat ve Dış Ticaret Anonim Şirketi (MW Phokaia Beach \u0026 Resort)",
     "sektor": "Turizm ve Konaklama",
-    "ihlalTuru": "Siber Saldırı",
-    "ihlalOzeti": "Veri sorumlusu tarafından işletilen MW Phokaia Beach \u0026 Resort\u0027un bilgi işlem altyapısı ve kurumsal elektronik posta hesaplarına yönelik siber güvenlik olaylarının meydana geldiği",
-    "veriIsleyenKaynakli": true,
-    "etkilenenKisiAciklama": "Olayın başlangıç ve bitiş tarihi, etkilenen hesaplar, kişisel veri kategorileri, ilgili kişi sayısı ve olası veri aktarımının tespiti için veri sorumlusu tarafından inceleme sürecinin yürütülmekte olduğu",
+    "ihlalTuru": "Yetkisiz Erişim",
+    "ihlalOzeti": "Veri sorumlusunun işlettiği tesisin bilgi işlem altyapısı ve kurumsal elektronik posta hesaplarına yönelik siber güvenlik olayları meydana gelmiş, yetkisiz erişim şüphesi bulunan kurumsal hesaplarda kişisel verilerin bulunmasının mümkün olduğu belirtilmiştir. Olayın kapsamına ilişkin inceleme süreci devam etmektedir.",
+    "veriIsleyenKaynakli": false,
+    "etkilenenKisiAciklama": "İlgili kişi sayısı duyuruda belirtilmemiş; etkilenen hesaplar, kişisel veri kategorileri ve ilgili kişi sayısının tespiti için inceleme sürüyor.",
+    "etkilenenKisiGrubu": "Çalışanlar, Misafirler, Tedarikçi ve iş ortaklarının gerçek kişi temsilcileri",
     "veriKategorileri": [
       "Kimlik",
       "İletişim",
@@ -756,13 +811,14 @@
       "Müşteri İşlem",
       "Finans"
     ],
-    "veriDetayi": "Yetkisiz erişim şüphesi bulunan kurumsal hesaplarda; veri sorumlusu çalışanları, misafirleri, tedarikçi ve iş ortaklarının gerçek kişi temsilcilerine ait kişisel verilerin bulunmasının mümkün",
+    "veriDetayi": "Kimlik ve iletişim bilgileri, kurumsal elektronik posta yazışmalarındaki gerçek kişilere ait bilgiler, rezervasyon ve konaklama süreçlerine ilişkin kişisel veriler, çalışanlara ilişkin özlük ve iletişim bilgileri, gerçek kişilere ait finansal veya işlem bilgileri.",
     "kurulKararNo": "2026/2285",
     "kurulKararTarihi": "2026-10-21",
     "baslik": "Kamuoyu Duyurusu (Veri İhlali Bildirimi) – Akropol Turizm Yatırımları İnşaat ve Dış Ticaret Anonim Şirketi (MW Phokaia Beach \u0026 Resort)",
     "kaynak": "KVKK Sitesi",
     "kaynakUrl": "https://www.kvkk.gov.tr/Icerik/9065/kamuoyu-duyurusu-veri-ihlali-bildirimi-akropol-turizm-yatirimlari-insaat-ve-dis-ticaret-anonim-sirketi-mw-phokaia-beach-resort",
-    "eklenmeZamani": "2026-11-24T12:34:03.322676Z"
+    "eklenmeZamani": "2026-11-24T12:34:03.322676Z",
+    "ayristirmaYontemi": "kural\u002Bllm (deepseek-v4.1-flash)"
   },
   {
     "id": "kvkk-9064",
@@ -770,34 +826,36 @@
     "veriSorumlusu": "Ondokuz Mayıs Üniversitesi",
     "sektor": "Eğitim",
     "ihlalTuru": "Zafiyet İstismarı",
+    "ihlalOzeti": "Veri sorumlusunun kullandığı bir yazılımdaki güvenlik açığından yararlanılarak yetkisiz erişim gerçekleştirilmiş ve 109 kişinin kişisel verileri ele geçirilmiştir. İhlal, USOM’dan gelen bildirim ile tespit edilmiştir.",
     "veriIsleyenKaynakli": false,
     "tespitTarihi": "2026-10-14",
     "etkilenenKisiSayisi": 109,
-    "etkilenenKisiAciklama": "Veri sorumlusunun kullandığı bir yazılımdaki güvenlik açığından yararlanılarak yetkisiz erişim gerçekleştirildiği ve 109 kişinin kişisel verilerinin ele geçirildiği",
+    "etkilenenKisiAciklama": "109 kişi",
     "veriKategorileri": [
       "Kimlik",
       "İletişim",
       "Lokasyon"
     ],
-    "veriDetayi": "Kimlik, iletişim ve lokasyon",
+    "veriDetayi": "Kimlik, iletişim ve lokasyon verileri",
     "kurulKararNo": "2026/2290",
     "kurulKararTarihi": "2026-10-21",
     "baslik": "Kamuoyu Duyurusu (Veri İhlali Bildirimi) – Ondokuz Mayıs Üniversitesi",
     "kaynak": "KVKK Sitesi",
     "kaynakUrl": "https://www.kvkk.gov.tr/Icerik/9064/kamuoyu-duyurusu-veri-ihlali-bildirimi-ondokuz-mayis-universitesi",
-    "eklenmeZamani": "2026-11-24T12:34:05.899286Z"
+    "eklenmeZamani": "2026-11-24T12:34:05.899286Z",
+    "ayristirmaYontemi": "kural\u002Bllm (deepseek-v4.1-flash)"
   },
   {
     "id": "kvkk-9043",
     "duyuruTarihi": "2026-10-07",
     "veriSorumlusu": "Dodo Brands International FZCO",
-    "sektor": "Diğer",
+    "sektor": "Gıda ve Restoran",
     "ihlalTuru": "Yetkisiz Erişim",
-    "ihlalOzeti": "Veri sorumlusuna ait verilerin bulunduğu sistemlere yetkisiz erişim sağlanması sonucunda ihlalin gerçekleştiği",
+    "ihlalOzeti": "Veri sorumlusuna ait verilerin bulunduğu sistemlere yetkisiz erişim sağlanması sonucunda ihlal gerçekleşmiştir. İhlal, 28.09.2026 tarihinde tespit edilmiştir.",
     "veriIsleyenKaynakli": false,
     "tespitTarihi": "2026-09-28",
-    "etkilenenKisiAciklama": "İhlalden etkilenen ilgili kişi sayısının tespiti çalışmalarının devam ettiği",
-    "etkilenenKisiGrubu": "Müşteriler ve çalışanlar",
+    "etkilenenKisiAciklama": "Etkilenen ilgili kişi sayısının tespiti çalışmaları devam etmektedir",
+    "etkilenenKisiGrubu": "Müşteriler, Çalışanlar",
     "veriKategorileri": [
       "Kimlik",
       "İletişim",
@@ -805,13 +863,14 @@
       "Müşteri İşlem",
       "Finans"
     ],
-    "veriDetayi": "Kimlik, iletişim, lokasyon, müşteri işlem ve finans",
+    "veriDetayi": "Kimlik, iletişim, lokasyon, müşteri işlem ve finans bilgileri",
     "kurulKararNo": "2026/2199",
     "kurulKararTarihi": "2026-10-07",
     "baslik": "Kamuoyu Duyurusu (Veri İhlali Bildirimi) – Dodo Brands International FZCO",
     "kaynak": "KVKK Sitesi",
     "kaynakUrl": "https://www.kvkk.gov.tr/Icerik/9043/kamuoyu-duyurusu-veri-ihlali-bildirimi-dodo-brands-international-fzco",
-    "eklenmeZamani": "2026-11-24T12:34:09.748808Z"
+    "eklenmeZamani": "2026-11-24T12:34:09.748808Z",
+    "ayristirmaYontemi": "kural\u002Bllm (deepseek-v4.1-flash)"
   },
   {
     "id": "kvkk-9042",
@@ -819,11 +878,11 @@
     "veriSorumlusu": "Deniz Pizza Restoranları ve Ticaret Limited Şirketi",
     "sektor": "Gıda ve Restoran",
     "ihlalTuru": "Yetkisiz Erişim",
-    "ihlalOzeti": "Veri sorumlusuna ait verilerin bulunduğu veri işleyen sistemlerine yetkisiz erişim sağlanması sonucunda ihlalin gerçekleştiği",
+    "ihlalOzeti": "Veri sorumlusuna ait verilerin bulunduğu veri işleyen sistemlerine yetkisiz erişim sağlanması sonucunda ihlal gerçekleşmiştir. İhlal, veri işleyenin veri sorumlusuna 30.09.2026 tarihinde bildirmesiyle tespit edilmiştir.",
     "veriIsleyenKaynakli": true,
     "tespitTarihi": "2026-09-30",
-    "etkilenenKisiAciklama": "İhlalden etkilenen ilgili kişi sayısının tespiti çalışmalarının devam ettiği",
-    "etkilenenKisiGrubu": "Müşteriler ve çalışanlar",
+    "etkilenenKisiAciklama": "Etkilenen ilgili kişi sayısının tespiti çalışmaları devam etmektedir",
+    "etkilenenKisiGrubu": "Müşteriler, Çalışanlar",
     "veriKategorileri": [
       "Kimlik",
       "İletişim",
@@ -831,13 +890,14 @@
       "Müşteri İşlem",
       "Finans"
     ],
-    "veriDetayi": "Kimlik, iletişim, lokasyon, müşteri işlem ve finans",
+    "veriDetayi": "Kimlik, iletişim, lokasyon, müşteri işlem ve finans bilgileri",
     "kurulKararNo": "2026/2198",
     "kurulKararTarihi": "2026-10-07",
     "baslik": "Kamuoyu Duyurusu (Veri İhlali Bildirimi) – Deniz Pizza Restoranları ve Ticaret Limited Şirketi",
     "kaynak": "KVKK Sitesi",
     "kaynakUrl": "https://www.kvkk.gov.tr/Icerik/9042/kamuoyu-duyurusu-veri-ihlali-bildirimi-deniz-pizza-restoranlari-ve-ticaret-limited-sirketi",
-    "eklenmeZamani": "2026-11-24T12:34:12.169873Z"
+    "eklenmeZamani": "2026-11-24T12:34:12.169873Z",
+    "ayristirmaYontemi": "kural\u002Bllm (deepseek-v4.1-flash)"
   },
   {
     "id": "kvkk-9041",
@@ -845,11 +905,11 @@
     "veriSorumlusu": "DDP Temizlik Pizza Gıda Sanayi ve Ticaret Limited Şirketi",
     "sektor": "Gıda ve Restoran",
     "ihlalTuru": "Yetkisiz Erişim",
-    "ihlalOzeti": "Veri sorumlusuna ait verilerin bulunduğu veri işleyen sistemlerine yetkisiz erişim sağlanması sonucunda ihlalin gerçekleştiği",
+    "ihlalOzeti": "Veri sorumlusuna ait verilerin bulunduğu veri işleyen sistemlerine yetkisiz erişim sağlanması sonucunda ihlal gerçekleşmiştir. İhlal, veri işleyenin veri sorumlusuna 01.10.2026 tarihinde bildirmesiyle tespit edilmiştir.",
     "veriIsleyenKaynakli": true,
     "tespitTarihi": "2026-10-01",
-    "etkilenenKisiAciklama": "İhlalden etkilenen ilgili kişi sayısının tespiti çalışmalarının devam ettiği",
-    "etkilenenKisiGrubu": "Müşteriler ve çalışanlar",
+    "etkilenenKisiAciklama": "Etkilenen ilgili kişi sayısının tespiti çalışmaları devam ediyor",
+    "etkilenenKisiGrubu": "Müşteriler, Çalışanlar",
     "veriKategorileri": [
       "Kimlik",
       "İletişim",
@@ -857,13 +917,14 @@
       "Müşteri İşlem",
       "Finans"
     ],
-    "veriDetayi": "Kimlik, iletişim, lokasyon, müşteri işlem ve finans",
+    "veriDetayi": "Kimlik, iletişim, lokasyon, müşteri işlem ve finans bilgileri",
     "kurulKararNo": "2026/2197",
     "kurulKararTarihi": "2026-10-07",
     "baslik": "Kamuoyu Duyurusu (Veri İhlali Bildirimi) – DDP Temizlik Pizza Gıda Sanayi ve Ticaret Limited Şirketi",
     "kaynak": "KVKK Sitesi",
     "kaynakUrl": "https://www.kvkk.gov.tr/Icerik/9041/kamuoyu-duyurusu-veri-ihlali-bildirimi-ddp-temizlik-pizza-gida-sanayi-ve-ticaret-limited-sirketi",
-    "eklenmeZamani": "2026-11-24T12:34:16.549285Z"
+    "eklenmeZamani": "2026-11-24T12:34:16.549285Z",
+    "ayristirmaYontemi": "kural\u002Bllm (deepseek-v4.1-flash)"
   },
   {
     "id": "kvkk-9040",
@@ -871,11 +932,11 @@
     "veriSorumlusu": "Smart Delivery Pizza Yemekçilik Gıda E-Ticaret Reklamcılık ve Ticaret Limited Şirketi",
     "sektor": "Gıda ve Restoran",
     "ihlalTuru": "Yetkisiz Erişim",
-    "ihlalOzeti": "Veri sorumlusuna ait verilerin bulunduğu veri işleyen sistemlerine yetkisiz erişim sağlanması sonucunda ihlalin gerçekleştiği",
+    "ihlalOzeti": "Veri sorumlusuna ait verilerin bulunduğu veri işleyen sistemlerine yetkisiz erişim sağlanması sonucunda ihlal gerçekleşmiştir. İhlal, veri işleyenin veri sorumlusuna 30.09.2026 tarihinde bildirmesiyle tespit edilmiştir.",
     "veriIsleyenKaynakli": true,
     "tespitTarihi": "2026-09-30",
-    "etkilenenKisiAciklama": "İhlalden etkilenen ilgili kişi sayısının tespiti çalışmalarının devam ettiği",
-    "etkilenenKisiGrubu": "Müşteriler ve çalışanlar",
+    "etkilenenKisiAciklama": "Etkilenen ilgili kişi sayısının tespiti çalışmaları devam ediyor",
+    "etkilenenKisiGrubu": "Müşteriler, Çalışanlar",
     "veriKategorileri": [
       "Kimlik",
       "İletişim",
@@ -883,13 +944,14 @@
       "Müşteri İşlem",
       "Finans"
     ],
-    "veriDetayi": "Kimlik, iletişim, lokasyon, müşteri işlem ve finans",
+    "veriDetayi": "Kimlik, iletişim, lokasyon, müşteri işlem ve finans bilgileri",
     "kurulKararNo": "2026/2200",
     "kurulKararTarihi": "2026-10-07",
     "baslik": "Kamuoyu Duyurusu (Veri İhlali Bildirimi) – Smart Delivery Pizza Yemekçilik Gıda E-Ticaret Reklamcılık ve Ticaret Limited Şirketi",
     "kaynak": "KVKK Sitesi",
     "kaynakUrl": "https://www.kvkk.gov.tr/Icerik/9040/kamuoyu-duyurusu-veri-ihlali-bildirimi-smart-delivery-pizza-yemekcilik-gida-e-ticaret-reklamcilik-ve-ticaret-limited-sirketi",
-    "eklenmeZamani": "2026-11-24T12:34:18.909719Z"
+    "eklenmeZamani": "2026-11-24T12:34:18.909719Z",
+    "ayristirmaYontemi": "kural\u002Bllm (deepseek-v4.1-flash)"
   },
   {
     "id": "kvkk-9039",
@@ -897,12 +959,12 @@
     "veriSorumlusu": "Gür Grup İnşaat San.ve Tic. Anonim Şirketi",
     "sektor": "Sanayi ve İnşaat",
     "ihlalTuru": "Fidye Yazılımı",
-    "ihlalOzeti": "Veri sorumlusu sistemlerine dışından erişim sağlanarak verilerin şifrelendiği ve erişime kapatıldığı",
+    "ihlalOzeti": "Veri sorumlusu sistemlerine dışarıdan erişim sağlanarak verilerin şifrelendiği ve erişime kapatıldığı bildirilmiştir.",
     "veriIsleyenKaynakli": false,
     "ihlalBaslangicTarihi": "2026-10-03",
     "tespitTarihi": "2026-10-03",
-    "etkilenenKisiAciklama": "İhlalden etkilenmiş olabilecek kişi sayısının tahmin edilemediği",
-    "etkilenenKisiGrubu": "Çalışanlar ve kullanıcılar",
+    "etkilenenKisiAciklama": "İhlalden etkilenmiş olabilecek kişi sayısının tahmin edilemediği belirtilmiştir.",
+    "etkilenenKisiGrubu": "Çalışanlar, Kullanıcılar",
     "veriKategorileri": [
       "Lokasyon",
       "Özlük",
@@ -914,7 +976,8 @@
     "baslik": "Kamuoyu Duyurusu (Veri İhlali Bildirimi) – Gür Grup İnşaat San.ve Tic. Anonim Şirketi",
     "kaynak": "KVKK Sitesi",
     "kaynakUrl": "https://www.kvkk.gov.tr/Icerik/9039/kamuoyu-duyurusu-veri-ihlali-bildirimi-gur-grup-insaat-san-ve-tic-anonim-sirketi",
-    "eklenmeZamani": "2026-11-24T12:34:21.199254Z"
+    "eklenmeZamani": "2026-11-24T12:34:21.199254Z",
+    "ayristirmaYontemi": "kural\u002Bllm (deepseek-v4.1-flash)"
   },
   {
     "id": "kvkk-9038",
@@ -922,12 +985,12 @@
     "veriSorumlusu": "Medikalyapı Sağlık Yatırımları Anonim Şirketi",
     "sektor": "Sağlık",
     "ihlalTuru": "Fidye Yazılımı",
-    "ihlalOzeti": "Veri sorumlusu sistemlerine dışından erişim sağlanarak verilerin şifrelendiği ve erişime kapatıldığı",
+    "ihlalOzeti": "Veri sorumlusu sistemlerine dışarıdan erişim sağlanarak verilerin şifrelendiği ve erişime kapatıldığı bildirilmiştir.",
     "veriIsleyenKaynakli": false,
     "ihlalBaslangicTarihi": "2026-10-03",
     "tespitTarihi": "2026-10-03",
-    "etkilenenKisiAciklama": "İhlalden etkilenmiş olabilecek kişi sayısının tahmin edilemediği",
-    "etkilenenKisiGrubu": "Çalışanlar, kullanıcılar ve müşteriler",
+    "etkilenenKisiAciklama": "Etkilenmiş olabilecek kişi sayısı tahmin edilemediği belirtilmiştir.",
+    "etkilenenKisiGrubu": "Çalışanlar, Kullanıcılar, Müşteriler",
     "veriKategorileri": [
       "Lokasyon",
       "Özlük",
@@ -938,13 +1001,14 @@
       "Pazarlama",
       "Görsel ve İşitsel Kayıtlar"
     ],
-    "veriDetayi": "Lokasyon, özlük, hukuki işlem, risk yönetimi, finans, mesleki deneyim, pazarlama, görsel ve işitsel kayıtlar",
+    "veriDetayi": "Lokasyon, özlük, hukuki işlem, risk yönetimi, finans, mesleki deneyim, pazarlama, görsel ve işitsel kayıtlar.",
     "kurulKararNo": "2026/2215",
     "kurulKararTarihi": "2026-10-07",
     "baslik": "Kamuoyu Duyurusu (Veri İhlali Bildirimi) – Medikalyapı Sağlık Yatırımları Anonim Şirketi",
     "kaynak": "KVKK Sitesi",
     "kaynakUrl": "https://www.kvkk.gov.tr/Icerik/9038/kamuoyu-duyurusu-veri-ihlali-bildirimi-medikalyapi-saglik-yatirimlari-anonim-sirketi",
-    "eklenmeZamani": "2026-11-24T12:34:23.744015Z"
+    "eklenmeZamani": "2026-11-24T12:34:23.744015Z",
+    "ayristirmaYontemi": "kural\u002Bllm (deepseek-v4.1-flash)"
   },
   {
     "id": "kvkk-9037",
@@ -952,12 +1016,12 @@
     "veriSorumlusu": "Ortadoğu Holding Anonim Şirketi",
     "sektor": "Sanayi ve İnşaat",
     "ihlalTuru": "Fidye Yazılımı",
-    "ihlalOzeti": "Veri sorumlusu sistemlerine dışından erişim sağlanarak verilerin şifrelendiği ve erişime kapatıldığı",
+    "ihlalOzeti": "Veri sorumlusu sistemlerine dışarıdan erişim sağlanarak verilerin şifrelendiği ve erişime kapatıldığı bildirilmiştir.",
     "veriIsleyenKaynakli": false,
     "ihlalBaslangicTarihi": "2026-10-03",
     "tespitTarihi": "2026-10-03",
-    "etkilenenKisiAciklama": "İhlalden etkilenmiş olabilecek kişi sayısının tahmin edilemediği",
-    "etkilenenKisiGrubu": "Çalışanlar, kullanıcılar ve müşteriler",
+    "etkilenenKisiAciklama": "Etkilenmiş olabilecek kişi sayısının tahmin edilemediği belirtilmiştir",
+    "etkilenenKisiGrubu": "Çalışanlar, Kullanıcılar, Müşteriler",
     "veriKategorileri": [
       "Lokasyon",
       "Özlük",
@@ -974,7 +1038,8 @@
     "baslik": "Kamuoyu Duyurusu (Veri İhlali Bildirimi) – Ortadoğu Holding Anonim Şirketi",
     "kaynak": "KVKK Sitesi",
     "kaynakUrl": "https://www.kvkk.gov.tr/Icerik/9037/kamuoyu-duyurusu-veri-ihlali-bildirimi-ortadogu-holding-anonim-sirketi",
-    "eklenmeZamani": "2026-11-24T12:34:26.164274Z"
+    "eklenmeZamani": "2026-11-24T12:34:26.164274Z",
+    "ayristirmaYontemi": "kural\u002Bllm (deepseek-v4.1-flash)"
   },
   {
     "id": "kvkk-9036",
@@ -983,23 +1048,24 @@
     "webSitesi": "barrelsandoil.com",
     "sektor": "Perakende ve E-Ticaret",
     "ihlalTuru": "Zafiyet İstismarı",
-    "ihlalOzeti": "Veri sorumlusuna ait verilerin bulunduğu veri işleyen sistemlerindeki bir sunucuya, kullanılan üçüncü taraf yazılım kütüphanesindeki güvenlik zafiyetinin istismar edilmesi suretiyle yetkisiz erişim sağlanması sonucunda ihlalin gerçekleştiği",
+    "ihlalOzeti": "Veri sorumlusuna ait verilerin bulunduğu veri işleyen sistemlerindeki bir sunucuya, kullanılan üçüncü taraf yazılım kütüphanesindeki güvenlik zafiyetinin istismar edilmesi suretiyle yetkisiz erişim sağlanmıştır. İhlal, veri işleyenin 29.09.2026 tarihinde gerçekleştirdiği bildirim üzerine tespit edilmiştir.",
     "veriIsleyenKaynakli": true,
     "tespitTarihi": "2026-09-29",
-    "etkilenenKisiAciklama": "İhlalden etkilenen ilgili kişi sayısının henüz tespit edilemediği",
-    "etkilenenKisiGrubu": "Kullanıcılar, aboneler/üyeler ve müşteriler/potansiyel müşteriler",
+    "etkilenenKisiAciklama": "Etkilenen ilgili kişi sayısı henüz tespit edilememiştir.",
+    "etkilenenKisiGrubu": "Kullanıcılar, Aboneler/üyeler, Müşteriler/potansiyel müşteriler",
     "veriKategorileri": [
       "Kimlik",
       "İletişim",
       "İşlem Güvenliği"
     ],
-    "veriDetayi": "Mağaza müşterilerinin adı, soyadı posta adresi, e-posta adresi, telefon numarası (son kullanıcı), mağaza müşterilerinin saklanan şifre değerleri (son müşteri şifreleri), admin paneli kullanıcı hesapları ve saklanan şifre değerlerinin",
+    "veriDetayi": "Mağaza müşterilerinin adı, soyadı, posta adresi, e-posta adresi, telefon numarası (son kullanıcı) ve saklanan şifre değerleri (son müşteri şifreleri); admin paneli kullanıcı hesapları ve saklanan şifre değerleri.",
     "kurulKararNo": "2026/2213",
     "kurulKararTarihi": "2026-10-07",
     "baslik": "Kamuoyu Duyurusu (Veri İhlali Bildirimi) – Hüşyar Tekstil Paz. İth. İhr. San. Tic. Ltd. Şti. (https://www.barrelsandoil.com)",
     "kaynak": "KVKK Sitesi",
     "kaynakUrl": "https://www.kvkk.gov.tr/Icerik/9036/kamuoyu-duyurusu-veri-ihlali-bildirimi-husyar-tekstil-paz-ith-ihr-san-tic-ltd-sti-https-www-barrelsandoil-com",
-    "eklenmeZamani": "2026-11-24T12:34:28.456046Z"
+    "eklenmeZamani": "2026-11-24T12:34:28.456046Z",
+    "ayristirmaYontemi": "kural\u002Bllm (deepseek-v4.1-flash)"
   },
   {
     "id": "kvkk-9035",
@@ -1007,11 +1073,11 @@
     "veriSorumlusu": "4 Race Teknoloji ve Yazılım A.Ş.",
     "sektor": "Telekom ve Teknoloji",
     "ihlalTuru": "Fidye Yazılımı",
-    "ihlalOzeti": "Çağrı merkezi hizmeti alınan ve veri işleyen sistemlerine siber saldırı gerçekleştirildiği ve verilerin şifrelenerek erişilemez hale getirildiği; söz konusu veri işleyenin, 30.09.2026 tarihinde sisteminde hizmet kesintisi yaşaması üzerine durumu tespit ederek veri sorumlusuna bilgi verdiği",
+    "ihlalOzeti": "Çağrı merkezi hizmeti alınan veri işleyenin sistemlerine siber saldırı gerçekleştirilmiş ve veriler şifrelenerek erişilemez hale getirilmiştir. Veri işleyen, 30.09.2026 tarihinde sisteminde hizmet kesintisi yaşaması üzerine durumu tespit ederek veri sorumlusuna bilgi vermiştir.",
     "veriIsleyenKaynakli": true,
     "tespitTarihi": "2026-09-30",
-    "etkilenenKisiAciklama": "Kaç adet dosyanın şifrelendiği ve kişisel verilerin üçüncü kişilerce elde edilip edilmediği hususlarının mevcut aşamada kesin olarak tespit edilemediği belirtildiğinden bu aşamada etkilenen kişi ve kayıt sayısının belirlenmesinin mümkün olamadığı",
-    "etkilenenKisiGrubu": "Çağrı merkezini arayan veya çağrı merkezince aranan müşteriler ile üyelik işlemleri için arayan potansiyel müşteriler",
+    "etkilenenKisiAciklama": "Şifrelenen dosya sayısı ve kişisel verilerin üçüncü kişilerce elde edilip edilmediği tespit edilemediğinden etkilenen kişi ve kayıt sayısı belirlenememektedir",
+    "etkilenenKisiGrubu": "Çağrı merkezini arayan veya çağrı merkezince aranan müşteriler, Üyelik işlemleri için arayan potansiyel müşteriler, Görme engelli üyeler",
     "veriKategorileri": [
       "Kimlik",
       "İletişim",
@@ -1019,13 +1085,14 @@
       "Görsel ve İşitsel Kayıtlar",
       "Sağlık (Özel Nitelikli)"
     ],
-    "veriDetayi": "Çağrı ses kayıtları ve çağrı detay kayıtlarından (arayan/aranan telefon numarası, çağrı tarih-saat ve süresi) oluştuğu; bu bağlamda etkilenen kişisel verilerin iletişim (çağrı detay kayıtlarındaki telefon numaraları), kimlik (görüşmelerde beyan edilen ad, soyad ve kimlik doğrulama amacıyla sorulan bilgiler), müşteri işlem (talep ve şikâyet içeriği, işlem bilgileri) ve görsel-işitsel kayıtlar (ses kayıtları)",
+    "veriDetayi": "Çağrı ses kayıtları ve çağrı detay kayıtları (arayan/aranan telefon numarası, çağrı tarih-saat ve süresi); görüşmelerde beyan edilen ad, soyad ve kimlik doğrulama amacıyla sorulan bilgiler (doğum tarihi, T.C. kimlik numarası vb.); talep ve şikâyet içeriği ile işlem bilgileri; sınırlı sayıda görüşmede engellilik durumuna ilişkin beyan",
     "kurulKararNo": "2026/2211",
     "kurulKararTarihi": "2026-10-07",
     "baslik": "Kamuoyu Duyurusu (Veri İhlali Bildirimi) – 4 Race Teknoloji ve Yazılım A.Ş.",
     "kaynak": "KVKK Sitesi",
     "kaynakUrl": "https://www.kvkk.gov.tr/Icerik/9035/kamuoyu-duyurusu-veri-ihlali-bildirimi-4-race-teknoloji-ve-yazilim-a-s",
-    "eklenmeZamani": "2026-11-24T12:34:30.928314Z"
+    "eklenmeZamani": "2026-11-24T12:34:30.928314Z",
+    "ayristirmaYontemi": "kural\u002Bllm (deepseek-v4.1-flash)"
   },
   {
     "id": "kvkk-9034",
@@ -1033,11 +1100,11 @@
     "veriSorumlusu": "D Elektronik Şans Oyunları ve Yayıncılık A.Ş.",
     "sektor": "Bahis ve Şans Oyunları",
     "ihlalTuru": "Fidye Yazılımı",
-    "ihlalOzeti": "Çağrı merkezi hizmeti alınan veri işleyen sistemlerine siber saldırı gerçekleştirildiği ve verilerin şifrelenerek erişilemez hale getirildiği; söz konusu veri işleyenin, 30.09.2026 tarihinde sisteminde hizmet kesintisi yaşaması üzerine durumu tespit ederek veri sorumlusuna bilgi verdiği",
+    "ihlalOzeti": "Çağrı merkezi hizmeti alınan veri işleyenin sistemlerine siber saldırı gerçekleştirilmiş ve veriler şifrelenerek erişilemez hale getirilmiştir. Veri işleyen, 30.09.2026 tarihinde sisteminde hizmet kesintisi yaşaması üzerine durumu tespit ederek veri sorumlusuna bildirmiştir.",
     "veriIsleyenKaynakli": true,
     "tespitTarihi": "2026-09-30",
-    "etkilenenKisiAciklama": "Kaç adet dosyanın şifrelendiği ve kişisel verilerin üçüncü kişilerce elde edilip edilmediği hususlarının mevcut aşamada kesin olarak tespit edilemediği belirtildiğinden bu aşamada etkilenen kişi ve kayıt sayısının belirlenmesinin mümkün olamadığı",
-    "etkilenenKisiGrubu": "Çağrı merkezini arayan veya çağrı merkezince aranan müşteriler ile üyelik işlemleri için arayan potansiyel müşteriler",
+    "etkilenenKisiAciklama": "Kaç adet dosyanın şifrelendiği ve kişisel verilerin üçüncü kişilerce elde edilip edilmediği tespit edilemediğinden etkilenen kişi ve kayıt sayısı belirlenememektedir.",
+    "etkilenenKisiGrubu": "Çağrı merkezini arayan veya çağrı merkezince aranan müşteriler, Üyelik işlemleri için arayan potansiyel müşteriler, Görme engelli üyeler",
     "veriKategorileri": [
       "Kimlik",
       "İletişim",
@@ -1045,13 +1112,14 @@
       "Görsel ve İşitsel Kayıtlar",
       "Sağlık (Özel Nitelikli)"
     ],
-    "veriDetayi": "Çağrı ses kayıtları ve çağrı detay kayıtlarından (arayan/aranan telefon numarası, çağrı tarih-saat ve süresi) oluştuğu; bu bağlamda etkilenen kişisel verilerin iletişim (çağrı detay kayıtlarındaki telefon numaraları), kimlik (görüşmelerde beyan edilen ad, soyad ve kimlik doğrulama amacıyla sorulan bilgiler), müşteri işlem (talep ve şikâyet içeriği, işlem bilgileri) ve görsel-işitsel kayıtlar (ses kayıtları)",
+    "veriDetayi": "Çağrı ses kayıtları ve çağrı detay kayıtları (arayan/aranan telefon numarası, çağrı tarih-saat ve süresi); görüşmelerde beyan edilen ad, soyad ve kimlik doğrulama amacıyla sorulan bilgiler (doğum tarihi, T.C. kimlik numarası vb.); talep ve şikâyet içeriği ile işlem bilgileri; sınırlı sayıda görüşmede engellilik durumuna ilişkin beyan.",
     "kurulKararNo": "2026/2212",
     "kurulKararTarihi": "2026-10-07",
     "baslik": "Kamuoyu Duyurusu (Veri İhlali Bildirimi) – D Elektronik Şans Oyunları ve Yayıncılık A.Ş.",
     "kaynak": "KVKK Sitesi",
     "kaynakUrl": "https://www.kvkk.gov.tr/Icerik/9034/kamuoyu-duyurusu-veri-ihlali-bildirimi-d-elektronik-sans-oyunlari-ve-yayincilik-a-s",
-    "eklenmeZamani": "2026-11-24T12:34:33.727622Z"
+    "eklenmeZamani": "2026-11-24T12:34:33.727622Z",
+    "ayristirmaYontemi": "kural\u002Bllm (deepseek-v4.1-flash)"
   },
   {
     "id": "kvkk-9033",
@@ -1059,19 +1127,22 @@
     "veriSorumlusu": "Yıldız Teknik Üniversitesi",
     "sektor": "Eğitim",
     "ihlalTuru": "Fidye Yazılımı",
+    "ihlalOzeti": "Veri sorumlusunun sanallaştırma altyapısı ve üzerinde çalışan sunucular fidye yazılımı saldırısından etkilenmiştir.",
     "veriIsleyenKaynakli": false,
     "ihlalBaslangicTarihi": "2026-10-01",
     "tespitTarihi": "2026-10-01",
-    "etkilenenKisiSayisi": 140000,
-    "etkilenenKisiAciklama": "Mevcut kayıtlara göre ihlalden etkilenmiş olabilecek ilgili kişi sayısının yaklaşık 140.000 öğrenci ve 4.500 personel olduğu, ziyaretçilere ilişkin sayının henüz belirlenemediği",
-    "etkilenenKisiGrubu": "Öğrenci, personel ve ziyaretçiler",
+    "etkilenenKisiSayisi": 144500,
+    "etkilenenKisiAciklama": "yaklaşık 140.000 öğrenci ve 4.500 personel; ziyaretçilere ilişkin sayı henüz belirlenemedi",
+    "etkilenenKisiGrubu": "Öğrenciler, Personel, Ziyaretçiler",
     "veriKategorileri": [],
+    "veriDetayi": "İhlalden etkilenen kişisel veri kategorileri belirlenememiştir.",
     "kurulKararNo": "2026/2203",
     "kurulKararTarihi": "2026-10-07",
     "baslik": "Kamuoyu Duyurusu (Veri İhlali Bildirimi) – Yıldız Teknik Üniversitesi",
     "kaynak": "KVKK Sitesi",
     "kaynakUrl": "https://www.kvkk.gov.tr/Icerik/9033/kamuoyu-duyurusu-veri-ihlali-bildirimi-yildiz-teknik-universitesi",
-    "eklenmeZamani": "2026-11-24T12:34:36.42048Z"
+    "eklenmeZamani": "2026-11-24T12:34:36.42048Z",
+    "ayristirmaYontemi": "kural\u002Bllm (deepseek-v4.1-flash)"
   },
   {
     "id": "kvkk-9032",
@@ -1079,41 +1150,46 @@
     "veriSorumlusu": "Monnalisa Bebek Giyim San ve Tic AŞ",
     "sektor": "Perakende ve E-Ticaret",
     "ihlalTuru": "Fidye Yazılımı",
-    "ihlalOzeti": "İhlalin, veri sorumlusunun fidye yazılımı saldırısına maruz kalması neticesinde gerçekleştiği",
+    "ihlalOzeti": "Veri sorumlusu Monnalisa Bebek Giyim San ve Tic A.Ş., fidye yazılımı saldırısına maruz kalmış; dosyalar siber korsanlar tarafından şifre ile kilitlenmiştir. Saldırının yöntemi ve yararlanılan güvenlik açığı kesin olarak belirlenememiş olup teknik inceleme devam etmektedir.",
     "veriIsleyenKaynakli": false,
     "ihlalBaslangicTarihi": "2026-09-28",
     "ihlalBitisTarihi": "2026-09-29",
     "tespitTarihi": "2026-09-29",
-    "etkilenenKisiAciklama": "Dosyalar siber korsanlar tarafından şifre ile kilitlendiğinden, ihlalden etkilenen kişi sayısı açısından tam bir rakam verilemediği",
+    "etkilenenKisiAciklama": "Dosyalar şifre ile kilitlendiğinden ihlalden etkilenen kişi sayısı açısından tam bir rakam verilememiştir.",
     "veriKategorileri": [],
     "kurulKararNo": "2026/2210",
     "kurulKararTarihi": "2026-10-07",
     "baslik": "Kamuoyu Duyurusu (Veri İhlali Bildirimi) – Monnalisa Bebek Giyim San ve Tic AŞ",
     "kaynak": "KVKK Sitesi",
     "kaynakUrl": "https://www.kvkk.gov.tr/Icerik/9032/kamuoyu-duyurusu-veri-ihlali-bildirimi-monnalisa-bebek-giyim-san-ve-tic-as",
-    "eklenmeZamani": "2026-11-24T12:34:39.125075Z"
+    "eklenmeZamani": "2026-11-24T12:34:39.125075Z",
+    "ayristirmaYontemi": "kural\u002Bllm (deepseek-v4.1-flash)"
   },
   {
     "id": "kvkk-9031",
     "duyuruTarihi": "2026-10-07",
     "veriSorumlusu": "GIG Sigorta AŞ",
     "sektor": "Finans ve Sigorta",
-    "ihlalTuru": "Siber Saldırı",
-    "ihlalOzeti": "Veri sorumlusunun teknolojik alt yapı hizmeti, IVR kurulumu ve ses kayıtlarının arşivlenmesi konusunda hizmet aldığı veri işleyenin siber saldırıya maruz kaldığının 30.09.2026 tarihinde tespit edildiği",
+    "ihlalTuru": "Fidye Yazılımı",
+    "ihlalOzeti": "Veri sorumlusunun teknolojik altyapı, IVR kurulumu ve ses kayıtlarının arşivlenmesi hizmeti aldığı veri işleyenin siber saldırıya maruz kalması sonucu 1 günlük ses kayıt verileri şifrelenmiş, erişim sağlanmasına yönelik çalışmalar devam etmektedir.",
     "veriIsleyenKaynakli": true,
     "tespitTarihi": "2026-09-30",
+    "etkilenenKisiAciklama": "161 adet çağrıya ilişkin ses kaydına erişim sağlanamadığı; etkilenen kişi sayısı belirtilmemiş",
+    "etkilenenKisiGrubu": "Müşteriler",
     "veriKategorileri": [
       "Kimlik",
       "İletişim",
-      "Müşteri İşlem"
+      "Müşteri İşlem",
+      "Görsel ve İşitsel Kayıtlar"
     ],
-    "veriDetayi": "Müşterilere ait kimlik, iletişim ve müşteri işlem verilerinin",
+    "veriDetayi": "Müşterilere ait kimlik, iletişim ve müşteri işlem verileri ile 1 günlük ses kayıt verileri",
     "kurulKararNo": "2026/2195",
     "kurulKararTarihi": "2026-10-07",
     "baslik": "Kamuoyu Duyurusu (Veri İhlali Bildirimi) –GIG Sigorta AŞ",
     "kaynak": "KVKK Sitesi",
     "kaynakUrl": "https://www.kvkk.gov.tr/Icerik/9031/kamuoyu-duyurusu-veri-ihlali-bildirimi-gig-sigorta-as",
-    "eklenmeZamani": "2026-11-24T12:34:42.959527Z"
+    "eklenmeZamani": "2026-11-24T12:34:42.959527Z",
+    "ayristirmaYontemi": "kural\u002Bllm (deepseek-v4.1-flash)"
   },
   {
     "id": "kvkk-9030",
@@ -1121,23 +1197,27 @@
     "veriSorumlusu": "Procatcx Operasyon Yazılım ve Danışmanlık Hizmetleri Anonim Şirketi",
     "sektor": "Telekom ve Teknoloji",
     "ihlalTuru": "Fidye Yazılımı",
-    "ihlalOzeti": "Veri sorumlusu sistemlerine gerçekleştirilen fidye yazılımı saldırısı neticesinde kişisel veri ihlalinin meydana geldiği",
+    "ihlalOzeti": "Veri sorumlusu sistemlerine gerçekleştirilen fidye yazılımı saldırısı neticesinde kişisel veri ihlali meydana gelmiştir. Kişisel verilerin dışarıya aktarıldığına ilişkin henüz bir tespit bulunmamakta olup incelemeler devam etmektedir.",
     "veriIsleyenKaynakli": false,
     "ihlalBaslangicTarihi": "2026-09-30",
     "tespitTarihi": "2026-09-30",
-    "etkilenenKisiAciklama": "İhlalden etkilenen kişi ve kayıt sayısının henüz kesin olarak tespit edilemediği",
+    "etkilenenKisiAciklama": "İhlalden etkilenen kişi ve kayıt sayısı henüz kesin olarak tespit edilemedi",
+    "etkilenenKisiGrubu": "Çalışanlar, İş başvurusunda bulunmuş kişiler, Çağrı merkezini arayan veya aranan kişiler",
     "veriKategorileri": [
+      "Kimlik",
       "İletişim",
       "Özlük",
-      "Mesleki Deneyim"
+      "Mesleki Deneyim",
+      "Görsel ve İşitsel Kayıtlar"
     ],
-    "veriDetayi": "Veri sorumlusu çalışanlarına ait performans değerlendirme verileri ve insan kaynakları özlük bilgileri (özlük dosyalarındaki eski tip nüfus cüzdanı suretleri üzerinde bulunan veriler dahil olmak üzere), Veri sorumlusuna iş başvurusunda bulunmuş kişilere ait özgeçmişler (CV), Çağrı merkezi hizmetleri kapsamında, veri sorumlusunun çağrı merkezini arayan veya veri sorumlusu tarafından aranan kişilere ait çağrı detay kayıtları (CDR - başka herhangi bir kişisel veriyle ilişkilendirilmemiş arayan veya aranan telefon numarasından ibaret veriler) ve çağrı ses kayıtları",
+    "veriDetayi": "Çalışanlara ait performans değerlendirme verileri ve insan kaynakları özlük bilgileri (özlük dosyalarındaki eski tip nüfus cüzdanı suretleri üzerindeki veriler dahil), iş başvurusunda bulunmuş kişilere ait özgeçmişler (CV), çağrı merkezi kapsamında çağrı detay kayıtları (CDR - başka bir kişisel veriyle ilişkilendirilmemiş arayan/aranan telefon numarası) ve çağrı ses kayıtları",
     "kurulKararNo": "2026/2207",
     "kurulKararTarihi": "2026-10-07",
     "baslik": "Kamuoyu Duyurusu (Veri İhlali Bildirimi) – Procatcx Operasyon Yazılım ve Danışmanlık Hizmetleri Anonim Şirketi",
     "kaynak": "KVKK Sitesi",
     "kaynakUrl": "https://www.kvkk.gov.tr/Icerik/9030/kamuoyu-duyurusu-veri-ihlali-bildirimi-procatcx-operasyon-yazilim-ve-danismanlik-hizmetleri-anonim-sirketi",
-    "eklenmeZamani": "2026-11-24T12:34:46.772022Z"
+    "eklenmeZamani": "2026-11-24T12:34:46.772022Z",
+    "ayristirmaYontemi": "kural\u002Bllm (deepseek-v4.1-flash)"
   },
   {
     "id": "kvkk-9029",
@@ -1145,23 +1225,27 @@
     "veriSorumlusu": "Procat Teknoloji Danışmanlık Hizmetleri Anonim Şirketi",
     "sektor": "Telekom ve Teknoloji",
     "ihlalTuru": "Fidye Yazılımı",
-    "ihlalOzeti": "Veri sorumlusu sistemlerine gerçekleştirilen fidye yazılımı saldırısı neticesinde kişisel veri ihlalinin meydana geldiği",
+    "ihlalOzeti": "Veri sorumlusu sistemlerine gerçekleştirilen fidye yazılımı saldırısı neticesinde kişisel veri ihlali meydana gelmiştir. Kişisel verilerin dışarıya aktarıldığına ilişkin henüz bir tespit bulunmamakta olup incelemeler devam etmektedir.",
     "veriIsleyenKaynakli": false,
     "ihlalBaslangicTarihi": "2026-09-30",
     "tespitTarihi": "2026-09-30",
-    "etkilenenKisiAciklama": "İhlalden etkilenen kişi ve kayıt sayısının henüz kesin olarak tespit edilemediği",
+    "etkilenenKisiAciklama": "İhlalden etkilenen kişi ve kayıt sayısı henüz kesin olarak tespit edilemedi",
+    "etkilenenKisiGrubu": "Çalışanlar, İş başvurusunda bulunmuş kişiler, Çağrı merkezini arayan veya aranan kişiler",
     "veriKategorileri": [
+      "Kimlik",
       "İletişim",
       "Özlük",
-      "Mesleki Deneyim"
+      "Mesleki Deneyim",
+      "Görsel ve İşitsel Kayıtlar"
     ],
-    "veriDetayi": "Veri sorumlusu çalışanlarına ait performans değerlendirme verileri ve insan kaynakları özlük bilgileri (özlük dosyalarındaki eski tip nüfus cüzdanı suretleri üzerinde bulunan veriler dahil olmak üzere), Veri sorumlusuna iş başvurusunda bulunmuş kişilere ait özgeçmişler (CV), Çağrı merkezi hizmetleri kapsamında, veri sorumlusunun çağrı merkezini arayan veya veri sorumlusu tarafından aranan kişilere ait çağrı detay kayıtları (CDR- başka herhangi bir kişisel veriyle ilişkilendirilmemiş arayan veya aranan telefon numarasından ibaret veriler) ve çağrı ses kayıtları",
+    "veriDetayi": "Çalışanlara ait performans değerlendirme verileri ve insan kaynakları özlük bilgileri (özlük dosyalarındaki eski tip nüfus cüzdanı suretleri üzerindeki veriler dahil), iş başvurusunda bulunmuş kişilere ait özgeçmişler (CV), çağrı merkezi hizmetleri kapsamında çağrı detay kayıtları (CDR - başka bir kişisel veriyle ilişkilendirilmemiş arayan/aranan telefon numarası) ve çağrı ses kayıtları",
     "kurulKararNo": "2026/2206",
     "kurulKararTarihi": "2026-10-07",
     "baslik": "Kamuoyu Duyurusu (Veri İhlali Bildirimi) – Procat Teknoloji Danışmanlık Hizmetleri Anonim Şirketi",
     "kaynak": "KVKK Sitesi",
     "kaynakUrl": "https://www.kvkk.gov.tr/Icerik/9029/kamuoyu-duyurusu-veri-ihlali-bildirimi-procat-teknoloji-danismanlik-hizmetleri-anonim-sirketi",
-    "eklenmeZamani": "2026-11-24T12:34:49.098307Z"
+    "eklenmeZamani": "2026-11-24T12:34:49.098307Z",
+    "ayristirmaYontemi": "kural\u002Bllm (deepseek-v4.1-flash)"
   },
   {
     "id": "kvkk-9028",
@@ -1169,23 +1253,27 @@
     "veriSorumlusu": "PCX Operasyon Yazılım ve Danışmanlık Hizmetleri Anonim Şirketi",
     "sektor": "Telekom ve Teknoloji",
     "ihlalTuru": "Fidye Yazılımı",
-    "ihlalOzeti": "Veri sorumlusu sistemlerine gerçekleştirilen fidye yazılımı saldırısı neticesinde kişisel veri ihlalinin meydana geldiği",
+    "ihlalOzeti": "Veri sorumlusunun sistemlerine fidye yazılımı saldırısı gerçekleştirilmiş ve kişisel veri ihlali meydana gelmiştir. Kişisel verilerin dışarıya aktarıldığına ilişkin henüz bir tespit bulunmamakta olup incelemeler devam etmektedir.",
     "veriIsleyenKaynakli": false,
     "ihlalBaslangicTarihi": "2026-09-30",
     "tespitTarihi": "2026-09-30",
-    "etkilenenKisiAciklama": "İhlalden etkilenen kişi ve kayıt sayısının henüz kesin olarak tespit edilemediği",
+    "etkilenenKisiAciklama": "İhlalden etkilenen kişi ve kayıt sayısı henüz kesin olarak tespit edilemedi",
+    "etkilenenKisiGrubu": "Veri sorumlusu çalışanları, Veri sorumlusuna iş başvurusunda bulunmuş kişiler, Çağrı merkezini arayan veya veri sorumlusu tarafından aranan kişiler",
     "veriKategorileri": [
+      "Kimlik",
       "İletişim",
       "Özlük",
-      "Mesleki Deneyim"
+      "Mesleki Deneyim",
+      "Görsel ve İşitsel Kayıtlar"
     ],
-    "veriDetayi": "Veri sorumlusu çalışanlarına ait performans değerlendirme verileri ve insan kaynakları özlük bilgileri (özlük dosyalarındaki eski tip nüfus cüzdanı suretleri üzerinde bulunan veriler dahil olmak üzere), Veri sorumlusuna iş başvurusunda bulunmuş kişilere ait özgeçmişler (CV), Çağrı merkezi hizmetleri kapsamında, veri sorumlusunun çağrı merkezini arayan veya veri sorumlusu tarafından aranan kişilere ait çağrı detay kayıtları (CDR - başka herhangi bir kişisel veriyle ilişkilendirilmemiş arayan veya aranan telefon numarasından ibaret veriler) ve çağrı ses kayıtları",
+    "veriDetayi": "Çalışanlara ait performans değerlendirme verileri ve insan kaynakları özlük bilgileri (özlük dosyalarındaki eski tip nüfus cüzdanı suretleri üzerindeki veriler dahil), iş başvurusunda bulunmuş kişilere ait özgeçmişler (CV), çağrı merkezi kapsamında çağrı detay kayıtları (CDR - başka bir kişisel veriyle ilişkilendirilmemiş arayan/aranan telefon numarası) ve çağrı ses kayıtları",
     "kurulKararNo": "2026/2205",
     "kurulKararTarihi": "2026-10-07",
     "baslik": "Kamuoyu Duyurusu (Veri İhlali Bildirimi) – PCX Operasyon Yazılım ve Danışmanlık Hizmetleri Anonim Şirketi",
     "kaynak": "KVKK Sitesi",
     "kaynakUrl": "https://www.kvkk.gov.tr/Icerik/9028/kamuoyu-duyurusu-veri-ihlali-bildirimi-pcx-operasyon-yazilim-ve-danismanlik-hizmetleri-anonim-sirketi",
-    "eklenmeZamani": "2026-11-24T12:34:51.641627Z"
+    "eklenmeZamani": "2026-11-24T12:34:51.641627Z",
+    "ayristirmaYontemi": "kural\u002Bllm (deepseek-v4.1-flash)"
   },
   {
     "id": "kvkk-9027",
@@ -1193,23 +1281,28 @@
     "veriSorumlusu": "PCT Yazılım Danışmanlık Telekomünikasyon Pazarlama Ticaret Anonim Şirketi",
     "sektor": "Telekom ve Teknoloji",
     "ihlalTuru": "Fidye Yazılımı",
-    "ihlalOzeti": "Veri sorumlusu sistemlerine gerçekleştirilen fidye yazılımı saldırısı neticesinde kişisel veri ihlalinin meydana geldiği",
+    "ihlalOzeti": "Veri sorumlusu sistemlerine fidye yazılımı saldırısı gerçekleştirilmiş ve kişisel veri ihlali meydana gelmiştir. Kişisel verilerin dışarıya aktarıldığına ilişkin henüz bir tespit bulunmamakta olup incelemeler devam etmektedir.",
     "veriIsleyenKaynakli": false,
     "ihlalBaslangicTarihi": "2026-09-30",
     "tespitTarihi": "2026-09-30",
-    "etkilenenKisiAciklama": "İhlalden etkilenen kişi ve kayıt sayısının henüz kesin olarak tespit edilemediği",
+    "etkilenenKisiAciklama": "İhlalden etkilenen kişi ve kayıt sayısı henüz kesin olarak tespit edilemedi",
+    "etkilenenKisiGrubu": "Veri sorumlusu çalışanları, Veri sorumlusuna iş başvurusunda bulunmuş kişiler, Çağrı merkezini arayan veya veri sorumlusu tarafından aranan kişiler",
     "veriKategorileri": [
+      "Kimlik",
       "İletişim",
       "Özlük",
-      "Mesleki Deneyim"
+      "Müşteri İşlem",
+      "Mesleki Deneyim",
+      "Görsel ve İşitsel Kayıtlar"
     ],
-    "veriDetayi": "Veri sorumlusu çalışanlarına ait performans değerlendirme verileri ve insan kaynakları özlük bilgileri (özlük dosyalarındaki eski tip nüfus cüzdanı suretleri üzerinde bulunan veriler dahil olmak üzere), Veri sorumlusuna iş başvurusunda bulunmuş kişilere ait özgeçmişler (CV), Çağrı merkezi hizmetleri kapsamında, veri sorumlusunun çağrı merkezini arayan veya veri sorumlusu tarafından aranan kişilere ait çağrı detay kayıtları (CDR- başka herhangi bir kişisel veriyle ilişkilendirilmemiş arayan veya aranan telefon numarasından ibaret veriler) ve çağrı ses kayıtları",
+    "veriDetayi": "Çalışanlara ait performans değerlendirme verileri ve insan kaynakları özlük bilgileri (özlük dosyalarındaki eski tip nüfus cüzdanı suretleri üzerinde bulunan veriler dahil), iş başvurusunda bulunmuş kişilere ait özgeçmişler (CV), çağrı merkezi hizmetleri kapsamında çağrı detay kayıtları (CDR – başka bir kişisel veriyle ilişkilendirilmemiş arayan veya aranan telefon numarası) ve çağrı ses kayıtları",
     "kurulKararNo": "2026/2204",
     "kurulKararTarihi": "2026-10-07",
     "baslik": "Kamuoyu Duyurusu (Veri İhlali Bildirimi) – PCT Yazılım Danışmanlık Telekomünikasyon Pazarlama Ticaret Anonim Şirketi",
     "kaynak": "KVKK Sitesi",
     "kaynakUrl": "https://www.kvkk.gov.tr/Icerik/9027/kamuoyu-duyurusu-veri-ihlali-bildirimi-pct-yazilim-danismanlik-telekomunikasyon-pazarlama-ticaret-anonim-sirketi",
-    "eklenmeZamani": "2026-11-24T12:34:54.077182Z"
+    "eklenmeZamani": "2026-11-24T12:34:54.077182Z",
+    "ayristirmaYontemi": "kural\u002Bllm (deepseek-v4.1-flash)"
   },
   {
     "id": "kvkk-9023",
@@ -1217,25 +1310,26 @@
     "veriSorumlusu": "Akkoyunlar Otomotiv İletişim Tekstil San ve Dış Ticaret Anonim Şirketi",
     "sektor": "Perakende ve E-Ticaret",
     "ihlalTuru": "Siber Saldırı",
-    "ihlalOzeti": "Üçüncü parti uygulama kaynaklı zararlı yazılım yoluyla veri sorumlusunun siber saldırıya uğradığı",
+    "ihlalOzeti": "Üçüncü parti uygulama kaynaklı zararlı yazılım yoluyla veri sorumlusu siber saldırıya uğramıştır. İhlalin 2025 yılında çalışan personel ve şirket verileri ile güncelliğini yitirmiş eski dokümantasyonları kapsadığı anlaşılmıştır.",
     "veriIsleyenKaynakli": true,
     "ihlalBaslangicTarihi": "2026-09-23",
     "tespitTarihi": "2026-09-24",
     "etkilenenKisiSayisi": 1690,
-    "etkilenenKisiAciklama": "İhlalden etkilenen ilgili kişi sayısının tahmini 1.690 kişi olduğu, mükerrer kayıtlar bulunması sebebiyle detaylı incelemeye devam edildiği",
+    "etkilenenKisiAciklama": "tahmini 1.690 kişi; mükerrer kayıtlar bulunması sebebiyle detaylı inceleme devam ediyor",
     "etkilenenKisiGrubu": "Çalışanlar",
     "veriKategorileri": [
       "Kimlik",
       "İletişim",
       "Görsel ve İşitsel Kayıtlar"
     ],
-    "veriDetayi": "Kimlik, iletişim, görsel ve işitsel kayıtlar",
+    "veriDetayi": "2025 yılında çalışan personel ve şirket verileri ile güncelliğini yitirmiş eski dokümantasyonlar",
     "kurulKararNo": "2026/2138",
     "kurulKararTarihi": "2026-09-30",
     "baslik": "Kamuoyu Duyurusu (Veri İhlali Bildirimi) – Akkoyunlar Otomotiv İletişim Tekstil San ve Dış Ticaret Anonim Şirketi",
     "kaynak": "KVKK Sitesi",
     "kaynakUrl": "https://www.kvkk.gov.tr/Icerik/9023/kamuoyu-duyurusu-veri-ihlali-bildirimi-akkoyunlar-otomotiv-iletisim-tekstil-san-ve-dis-ticaret-anonim-sirketi",
-    "eklenmeZamani": "2026-11-24T12:34:56.479127Z"
+    "eklenmeZamani": "2026-11-24T12:34:56.479127Z",
+    "ayristirmaYontemi": "kural\u002Bllm (deepseek-v4.1-flash)"
   },
   {
     "id": "kvkk-9022",
@@ -1244,25 +1338,26 @@
     "webSitesi": "deveyuku.com",
     "sektor": "Perakende ve E-Ticaret",
     "ihlalTuru": "Yetkisiz Erişim",
-    "ihlalOzeti": "Veri sorumlusuna ait verilerin bulunduğu veri işleyen sistemlerindeki bir sunucuya yetkisiz erişim sağlanması sonucunda ihlalin gerçekleştiği",
+    "ihlalOzeti": "Veri sorumlusuna ait verilerin bulunduğu veri işleyen sistemlerindeki bir sunucuya yetkisiz erişim sağlanması sonucunda ihlal gerçekleşmiştir. İhlal, veri işleyenin 24.09.2026 tarihinde yaptığı bildirim üzerine tespit edilmiştir.",
     "veriIsleyenKaynakli": true,
     "tespitTarihi": "2026-09-24",
     "etkilenenKisiSayisi": 133031,
-    "etkilenenKisiAciklama": "İhlalden etkilenen ilgili kişi sayısının tahmini 133.031 olduğu",
-    "etkilenenKisiGrubu": "Aboneler/üyeler ve müşteriler/potansiyel müşteriler",
+    "etkilenenKisiAciklama": "tahmini 133.031 kişi",
+    "etkilenenKisiGrubu": "Aboneler/üyeler, Müşteriler/potansiyel müşteriler",
     "veriKategorileri": [
       "Kimlik",
       "İletişim",
       "Müşteri İşlem",
       "İşlem Güvenliği"
     ],
-    "veriDetayi": "Ad, soyad, telefon numarası, e-posta adresi, adres ve kullanıcı/yönetici giriş bilgileri ile sipariş ve teslimat bilgilerinin",
+    "veriDetayi": "Ad, soyad, telefon numarası, e-posta adresi, adres, kullanıcı/yönetici giriş bilgileri ile sipariş ve teslimat bilgileri",
     "kurulKararNo": "2026/2137",
     "kurulKararTarihi": "2026-09-30",
     "baslik": "Kamuoyu Duyurusu (Veri İhlali Bildirimi) – Deve Yükü Dayanıklı Tüketim Malları Limited Şirketi (https://www.deveyuku.com/)",
     "kaynak": "KVKK Sitesi",
     "kaynakUrl": "https://www.kvkk.gov.tr/Icerik/9022/kamuoyu-duyurusu-veri-ihlali-bildirimi-deve-yuku-dayanikli-tuketim-mallari-limited-sirketi-https-www-deveyuku-com",
-    "eklenmeZamani": "2026-11-24T12:35:00.582784Z"
+    "eklenmeZamani": "2026-11-24T12:35:00.582784Z",
+    "ayristirmaYontemi": "kural\u002Bllm (deepseek-v4.1-flash)"
   },
   {
     "id": "kvkk-9021",
@@ -1271,24 +1366,25 @@
     "webSitesi": "bambiayakkabi.com.tr",
     "sektor": "Perakende ve E-Ticaret",
     "ihlalTuru": "Yetkisiz Erişim",
-    "ihlalOzeti": "Veri sorumlusuna ait verilerin bulunduğu veri işleyen sistemlerindeki bir sunucuya yetkisiz erişim sağlanması sonucunda ihlalin gerçekleştiği",
+    "ihlalOzeti": "Veri sorumlusuna ait verilerin bulunduğu veri işleyen sistemlerindeki bir sunucuya yetkisiz erişim sağlanması sonucunda ihlal gerçekleşmiştir. İhlal, veri işleyenin 21.09.2026 tarihinde yaptığı bildirim üzerine tespit edilmiştir.",
     "veriIsleyenKaynakli": true,
     "tespitTarihi": "2026-09-21",
     "etkilenenKisiSayisi": 323052,
-    "etkilenenKisiAciklama": "Veri işleyenin bildirimine göre ihlalden etkilenen ilgili kişi sayısının tahmini 323.052 olduğu",
-    "etkilenenKisiGrubu": "Müşteriler/potansiyel müşteriler",
+    "etkilenenKisiAciklama": "Tahmini 323.052 ilgili kişi",
+    "etkilenenKisiGrubu": "Müşteriler, Potansiyel müşteriler",
     "veriKategorileri": [
       "Kimlik",
       "İletişim",
       "İşlem Güvenliği"
     ],
-    "veriDetayi": "İhlalden etkilenmiş olabilecek veri setinde isimler, telefon numaraları, e-posta adresleri ve MD5 ile hashlenmiş kullanıcı giriş",
+    "veriDetayi": "İsimler, telefon numaraları, e-posta adresleri ve MD5 ile hashlenmiş kullanıcı giriş bilgileri",
     "kurulKararNo": "2026/2137",
     "kurulKararTarihi": "2026-09-30",
     "baslik": "Kamuoyu Duyurusu (Veri İhlali Bildirimi) – Bambi Deri Mamülleri A.Ş. (www.bambiayakkabi.com.tr)",
     "kaynak": "KVKK Sitesi",
     "kaynakUrl": "https://www.kvkk.gov.tr/Icerik/9021/kamuoyu-duyurusu-veri-ihlali-bildirimi-bambi-deri-mamulleri-a-s-www-bambiayakkabi-com-tr",
-    "eklenmeZamani": "2026-11-24T12:35:02.934117Z"
+    "eklenmeZamani": "2026-11-24T12:35:02.934117Z",
+    "ayristirmaYontemi": "kural\u002Bllm (deepseek-v4.1-flash)"
   },
   {
     "id": "kvkk-9020",
@@ -1297,23 +1393,24 @@
     "webSitesi": "walkesport.com",
     "sektor": "Perakende ve E-Ticaret",
     "ihlalTuru": "Siber Saldırı",
-    "ihlalOzeti": "İhlalin, veri sorumlusunun e-ticaret altyapısına ilişkin hizmet sağlayıcısının sistemlerinde meydana gelen bir bilgi güvenliği olayı sonucu gerçekleştiği",
+    "ihlalOzeti": "Veri sorumlusunun e-ticaret altyapısına ilişkin hizmet sağlayıcısının sistemlerinde meydana gelen bir bilgi güvenliği olayı sonucu ihlal gerçekleşmiştir. İhlal, veri işleyenin veri sorumlusuna yaptığı bildirim üzerine tespit edilmiştir.",
     "veriIsleyenKaynakli": true,
     "etkilenenKisiSayisi": 3642,
-    "etkilenenKisiAciklama": "İhlalden etkilenen ilgili kişi sayısının 3.642 olduğu",
-    "etkilenenKisiGrubu": "Kullanıcılar ve aboneler/üyeler",
+    "etkilenenKisiAciklama": "3.642 ilgili kişi",
+    "etkilenenKisiGrubu": "Kullanıcılar, Aboneler/Üyeler",
     "veriKategorileri": [
       "Kimlik",
       "İletişim",
       "Müşteri İşlem"
     ],
-    "veriDetayi": "Kimlik (ad, soyad), iletişim (e-posta adresi, adres), müşteri işlem",
+    "veriDetayi": "Kimlik (ad, soyad), iletişim (e-posta adresi, adres) ve müşteri işlem kategorilerindeki kişisel veriler",
     "kurulKararNo": "2026/2137",
     "kurulKararTarihi": "2026-09-30",
     "baslik": "Kamuoyu Duyurusu (Veri İhlali Bildirimi) – Walke Spor Ürünleri Dış Ticaret A.Ş. (www.walkesport.com)",
     "kaynak": "KVKK Sitesi",
     "kaynakUrl": "https://www.kvkk.gov.tr/Icerik/9020/kamuoyu-duyurusu-veri-ihlali-bildirimi-walke-spor-urunleri-dis-ticaret-a-s-www-walkesport-com",
-    "eklenmeZamani": "2026-11-24T12:35:05.316187Z"
+    "eklenmeZamani": "2026-11-24T12:35:05.316187Z",
+    "ayristirmaYontemi": "kural\u002Bllm (deepseek-v4.1-flash)"
   },
   {
     "id": "kvkk-9019",
@@ -1322,24 +1419,25 @@
     "webSitesi": "unigen.com.tr/tr",
     "sektor": "Sanayi ve İnşaat",
     "ihlalTuru": "Zafiyet İstismarı",
-    "ihlalOzeti": "Veri sorumlusuna ait verilerin bulunduğu veri işleyen sistemlerindeki bir sunucuya, kullanılan üçüncü taraf yazılım kütüphanesindeki güvenlik zafiyetinin istismar edilmesi suretiyle yetkisiz erişim sağlanması sonucunda ihlalin gerçekleştiği",
+    "ihlalOzeti": "Veri sorumlusuna ait verilerin bulunduğu veri işleyen sistemlerindeki bir sunucuya, kullanılan üçüncü taraf yazılım kütüphanesindeki güvenlik zafiyetinin istismar edilmesi suretiyle yetkisiz erişim sağlanmıştır.",
     "veriIsleyenKaynakli": true,
     "tespitTarihi": "2026-09-24",
-    "etkilenenKisiSayisi": 27163,
-    "etkilenenKisiAciklama": "Veri işleyenin bildirimine göre; etkilenen nihai müşteri (son kullanıcı) sayısının 27.163, etkilenen yönetim paneli hesabı sayısının 11 olduğu",
-    "etkilenenKisiGrubu": "Çalışanlar, aboneler/üyeler ve müşteriler/potansiyel müşteriler",
+    "etkilenenKisiSayisi": 27174,
+    "etkilenenKisiAciklama": "27.163 nihai müşteri (son kullanıcı), 11 yönetim paneli hesabı",
+    "etkilenenKisiGrubu": "Çalışanlar, Aboneler/üyeler, Müşteriler/potansiyel müşteriler",
     "veriKategorileri": [
       "Kimlik",
       "İletişim",
       "İşlem Güvenliği"
     ],
-    "veriDetayi": "Mağaza müşterilerinin adı, soyadı posta adresi, e-posta adresi, telefon numarası (son kullanıcı), mağaza müşterilerinin saklanan şifre değerleri (son müşteri şifreleri), admin paneli kullanıcı hesapları ve saklanan şifre değerlerinin",
+    "veriDetayi": "Mağaza müşterilerinin adı, soyadı, posta adresi, e-posta adresi, telefon numarası (son kullanıcı) ve saklanan şifre değerleri; admin paneli kullanıcı hesapları ve saklanan şifre değerleri",
     "kurulKararNo": "2026/2137",
     "kurulKararTarihi": "2026-09-30",
     "baslik": "Kamuoyu Duyurusu (Veri İhlali Bildirimi) – Unigen Yapı Malzemeleri AŞ (https://www.unigen.com.tr/tr)",
     "kaynak": "KVKK Sitesi",
     "kaynakUrl": "https://www.kvkk.gov.tr/Icerik/9019/kamuoyu-duyurusu-veri-ihlali-bildirimi-unigen-yapi-malzemeleri-as-https-www-unigen-com-tr-tr",
-    "eklenmeZamani": "2026-11-24T12:35:07.685347Z"
+    "eklenmeZamani": "2026-11-24T12:35:07.685347Z",
+    "ayristirmaYontemi": "kural\u002Bllm (deepseek-v4.1-flash)"
   },
   {
     "id": "kvkk-9018",
@@ -1348,61 +1446,63 @@
     "webSitesi": "eceninbutigi.com",
     "sektor": "Perakende ve E-Ticaret",
     "ihlalTuru": "Siber Saldırı",
-    "ihlalOzeti": "İhlalin, veri sorumlusunun e-ticaret altyapısına ilişkin hizmet sağlayıcısının sistemlerinde meydana gelen bir veri güvenliği olayı sonucu gerçekleştiği",
+    "ihlalOzeti": "Veri sorumlusunun e-ticaret altyapısına ilişkin hizmet sağlayıcısının (veri işleyen) sistemlerinde meydana gelen bir veri güvenliği olayı sonucu ihlal gerçekleşmiştir. İhlal, veri işleyenin veri sorumlusuna yaptığı bildirim üzerine tespit edilmiştir.",
     "veriIsleyenKaynakli": true,
     "etkilenenKisiSayisi": 353811,
-    "etkilenenKisiAciklama": "İhlalden etkilenen ilgili kişi sayısının 353.811 olduğu",
-    "etkilenenKisiGrubu": "Müşteriler/potansiyel müşteriler",
+    "etkilenenKisiAciklama": "353.811 ilgili kişi",
+    "etkilenenKisiGrubu": "Müşteriler, Potansiyel müşteriler",
     "veriKategorileri": [
       "Kimlik",
       "İletişim",
       "İşlem Güvenliği"
     ],
-    "veriDetayi": "Ad, soyad, telefon numarası, e-posta adresi, adres ve (hash’li) parola bilgilerinin",
+    "veriDetayi": "Ad, soyad, telefon numarası, e-posta adresi, adres ve (hash\u0027li) parola bilgileri",
     "kurulKararNo": "2026/2137",
     "kurulKararTarihi": "2026-09-30",
     "baslik": "Kamuoyu Duyurusu (Veri İhlali Bildirimi) – Efece Ayakkabıcılık Mağazacılık Sanayi ve Dış Ticaret Limited Şirketi (https://www.eceninbutigi.com)",
     "kaynak": "KVKK Sitesi",
     "kaynakUrl": "https://www.kvkk.gov.tr/Icerik/9018/kamuoyu-duyurusu-veri-ihlali-bildirimi-efece-ayakkabicilik-magazacilik-sanayi-ve-dis-ticaret-limited-sirketi-https-www-eceninbutigi-com",
-    "eklenmeZamani": "2026-11-24T12:35:10.308497Z"
+    "eklenmeZamani": "2026-11-24T12:35:10.308497Z",
+    "ayristirmaYontemi": "kural\u002Bllm (deepseek-v4.1-flash)"
   },
   {
     "id": "kvkk-9017",
     "duyuruTarihi": "2026-09-30",
     "veriSorumlusu": "Ofix Ofis Malzemeleri AŞ",
-    "sektor": "Diğer",
+    "sektor": "Perakende ve E-Ticaret",
     "ihlalTuru": "Yetkisiz Erişim",
-    "ihlalOzeti": "Veri sorumlusu tarafından kullanılan Elasticsearch servisine, kimliği belirlenemeyen üçüncü bir kişi tarafından hukuka aykırı yollarla elde edilen kimlik bilgisi (anahtar) ile yetkisiz erişim gerçekleştirilerek müşteri kayıtlarındaki kişisel verilere ulaşılması suretiyle ihlalin gerçekleştiği",
+    "ihlalOzeti": "Veri sorumlusunun kullandığı Elasticsearch servisine, kimliği belirlenemeyen üçüncü bir kişi tarafından hukuka aykırı yollarla elde edilen kimlik bilgisi (anahtar) ile yetkisiz erişim gerçekleştirilerek müşteri kayıtlarındaki kişisel verilere ulaşılmıştır.",
     "veriIsleyenKaynakli": false,
     "ihlalBaslangicTarihi": "2026-09-15",
     "tespitTarihi": "2026-09-21",
     "etkilenenKisiSayisi": 183873,
-    "etkilenenKisiAciklama": "İhlalden etkilenen kişi sayısının 183.873 kişi olduğu",
+    "etkilenenKisiAciklama": "183.873 müşteri",
     "etkilenenKisiGrubu": "Müşteriler",
     "veriKategorileri": [
       "Kimlik",
       "İletişim"
     ],
-    "veriDetayi": "Kimlik (ad soyad) ve iletişim (e-posta adresi)",
+    "veriDetayi": "Kimlik (ad soyad) ve iletişim (e-posta adresi) verileri",
     "kurulKararNo": "2026/2139",
     "kurulKararTarihi": "2026-09-30",
     "baslik": "Kamuoyu Duyurusu (Veri İhlali Bildirimi) – Ofix Ofis Malzemeleri AŞ",
     "kaynak": "KVKK Sitesi",
     "kaynakUrl": "https://www.kvkk.gov.tr/Icerik/9017/kamuoyu-duyurusu-veri-ihlali-bildirimi-ofix-ofis-malzemeleri-as",
-    "eklenmeZamani": "2026-11-24T12:35:12.78089Z"
+    "eklenmeZamani": "2026-11-24T12:35:12.78089Z",
+    "ayristirmaYontemi": "kural\u002Bllm (deepseek-v4.1-flash)"
   },
   {
     "id": "kvkk-9016",
     "duyuruTarihi": "2026-09-30",
     "veriSorumlusu": "Spirit Cultural Exchange, Inc.",
-    "sektor": "Diğer",
+    "sektor": "Eğitim",
     "ihlalTuru": "Zafiyet İstismarı",
-    "ihlalOzeti": "Veri sorumlusunun internet sitesindeki başvuru yükleme alt sisteminde bulunan güvenlik açığı nedeniyle URL adreslerinde kimlik doğrulaması yapılamadığından, depolanan başvuru belgelerinin yetkisiz bir üçüncü kişi tarafından otomatik taleplerle ele geçirilerek veri ihlalinin gerçekleştiği",
+    "ihlalOzeti": "Veri sorumlusunun internet sitesindeki başvuru yükleme alt sisteminde bulunan güvenlik açığı nedeniyle URL adreslerinde kimlik doğrulaması yapılamamış, depolanan başvuru belgeleri yetkisiz bir üçüncü kişi tarafından otomatik taleplerle ele geçirilmiştir.",
     "veriIsleyenKaynakli": false,
     "ihlalBaslangicTarihi": "2026-09-04",
     "tespitTarihi": "2026-09-09",
     "etkilenenKisiSayisi": 7591,
-    "etkilenenKisiAciklama": "İhlalden etkilenen kişi sayısının 7.591 kişi olduğu",
+    "etkilenenKisiAciklama": "7.591 kişi",
     "etkilenenKisiGrubu": "Müşteriler",
     "veriKategorileri": [
       "Kimlik",
@@ -1416,7 +1516,8 @@
     "baslik": "Kamuoyu Duyurusu (Veri İhlali Bildirimi) – Spirit Cultural Exchange, Inc.",
     "kaynak": "KVKK Sitesi",
     "kaynakUrl": "https://www.kvkk.gov.tr/Icerik/9016/kamuoyu-duyurusu-veri-ihlali-bildirimi-spirit-cultural-exchange-inc",
-    "eklenmeZamani": "2026-11-24T12:35:15.660697Z"
+    "eklenmeZamani": "2026-11-24T12:35:15.660697Z",
+    "ayristirmaYontemi": "kural\u002Bllm (deepseek-v4.1-flash)"
   },
   {
     "id": "kvkk-9015",
@@ -1424,22 +1525,25 @@
     "veriSorumlusu": "Papara Menkul Değerler AŞ",
     "sektor": "Finans ve Sigorta",
     "ihlalTuru": "Oltalama / Sosyal Mühendislik",
-    "ihlalOzeti": "İhlalin 04.09.2026 tarihinde başladığı; 05.09.2026 tarihinde veri işleyen tarafından tespit edildiği; 06.09.2026 tarihinde sona erdiği; 18.09.2026 tarihinde veri sorumlusuna bildirildiği",
+    "ihlalOzeti": "Sosyal mühendislikle hazırlanmış oltalama e-postasının yurtdışındaki veri işleyen çalışanlarına gönderilmesiyle, veri işleyenin Okta çok faktörlü tek oturum açma (SSO) platformuna yetkisiz erişim sağlanmıştır. Verilerin dışarı çıkarılıp çıkarılmadığı henüz teyit edilmemiştir.",
     "veriIsleyenKaynakli": true,
     "ihlalBaslangicTarihi": "2026-09-04",
     "ihlalBitisTarihi": "2026-09-06",
     "tespitTarihi": "2026-09-05",
+    "etkilenenKisiAciklama": "Etkilenen kişi sayısı duyuruda belirtilmemiş",
+    "etkilenenKisiGrubu": "Müşteriler",
     "veriKategorileri": [
       "Kimlik",
       "İletişim",
       "Finans"
     ],
-    "veriDetayi": "Müşterilere ait ad, soyad, e-posta, telefon, adres, yatırım profili, vergi statüsü (müşterinin FATCA kuralları çerçevesinde belirlenen vergi statüsü) bilgisi",
+    "veriDetayi": "Müşterilere ait ad, soyad, e-posta, telefon, adres, yatırım profili ve vergi statüsü (FATCA kapsamında belirlenen) bilgileri; erişilen veriler şifrelenmiş olup banka bilgileri ve finansal hizmetlere erişim bilgileri yer almamaktadır.",
     "kurulKararNo": "2026/2144",
     "kurulKararTarihi": "2026-09-30",
     "baslik": "Kamuoyu Duyurusu (Veri İhlali Bildirimi) –Papara Menkul Değerler AŞ",
     "kaynak": "KVKK Sitesi",
     "kaynakUrl": "https://www.kvkk.gov.tr/Icerik/9015/kamuoyu-duyurusu-veri-ihlali-bildirimi-papara-menkul-degerler-as",
-    "eklenmeZamani": "2026-11-24T12:35:18.466514Z"
+    "eklenmeZamani": "2026-11-24T12:35:18.466514Z",
+    "ayristirmaYontemi": "kural\u002Bllm (deepseek-v4.1-flash)"
   }
 ]

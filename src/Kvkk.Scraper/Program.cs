@@ -22,6 +22,7 @@ switch (komut)
     {
         // Ayrıştırma kuralları iyileşince arşivdeki KVKK kayıtlarını kayıtlı tam metinlerden yeniden üretir.
         var arsiv = Arsiv.Yukle(Path.Combine(veri, "ihlaller.json"));
+        var llmSonuclari = LlmSonuclari.Yukle(Path.Combine(veri, "llm-sonuclari.json"));
         var n = 0;
         for (var k = 0; k < arsiv.Kayitlar.Count; k++)
         {
@@ -34,13 +35,21 @@ switch (komut)
             var yeni = KvkkAyristirici.Ayristir(eski.Id.Replace("kvkk-", ""), eski.KaynakUrl ?? "", eski.Baslik, null, maddeler, govde);
             yeni.DuyuruTarihi = eski.DuyuruTarihi;
             yeni.EklenmeZamani = eski.EklenmeZamani;
+            // Daha önce alınmış LLM sonucu varsa tekrar uygulanır (yeniden istek atılmaz).
+            if (llmSonuclari.TryGetValue(yeni.Id, out var llmSonuc)) llmSonuc.Uygula(yeni, llmSonuc.Model ?? "llm");
             arsiv.Kayitlar[k] = yeni;
             n++;
         }
         arsiv.Kaydet(Path.Combine(veri, "ihlaller.json"));
-        Console.WriteLine($"{n} kayıt yeniden ayrıştırıldı.");
+        Console.WriteLine($"{n} kayıt yeniden ayrıştırıldı ({arsiv.Kayitlar.Count(x => llmSonuclari.ContainsKey(x.Id))} tanesine kayıtlı LLM sonucu uygulandı).");
         return 0;
     }
+
+    case "llm-karsilastir":
+        // Arşive yazmaz: LLM sonuçlarını önbelleğe alır ve kural ile yan yana HTML rapor üretir.
+        return await LlmKarsilastirma.CalistirAsync(veri,
+            args.ElementAtOrDefault(1) ?? "llm-onbellek.json",
+            args.ElementAtOrDefault(2) ?? "llm-rapor.html");
 
     case "test":
         foreach (var f in Directory.GetFiles(args[1], "*.html").Order())

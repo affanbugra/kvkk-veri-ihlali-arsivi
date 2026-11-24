@@ -17,6 +17,16 @@ GitHub Actions (günde 2 kez: 09:17 ve 18:17 TR)
 - **Alarm:** Üst üste 4 çalışma (yaklaşık 2 gün) başarısız olursa iş kırmızıya düşer ve GitHub e-posta gönderir.
 - **Bot kontrolü aşılmaz:** KVKK sitesi tarayıcı kontrolü döndürürse çekici o çalışmayı atlar, kontrolü aşmaya çalışmaz.
 
+## LLM ile zenginleştirme (isteğe bağlı)
+
+Kurallar kesin alanları (tarih, karar no, firma) çıkarır. Yorum gerektiren alanlar (ihlal türü, etkilenen kişi dökümü ve toplamı, kişi grubu, veri kategorileri, sektör) ayrıca OpenAI uyumlu bir LLM'e sorulur. Şu an EVREN (`deepseek-v4.1-flash`) kullanılıyor.
+
+- Ayarlar GitHub'da: **Secrets** → `LLM_API_KEY`; **Variables** → `LLM_BASE_URL`, `LLM_MODEL`, `LLM_EKSTRA` (isteğe bağlı, servis-özel parametreler). Anahtar değişirse sadece bunlar güncellenir; kod değişmez.
+- LLM'in verdiği her değer doğrulanır (sayı ve tarihler metinde geçmeli, kategoriler sabit listeden olmalı); tutmayan alan kural sonucuyla kalır.
+- Sonuçlar `data/llm-sonuclari.json` dosyasında saklanır; her kayıt LLM'e bir kez gönderilir.
+- LLM ayarı yoksa, servis yanıt vermezse ya da kota biterse sistem kurallarla devam eder; LLM'den geçemeyen kayıtlar sonraki çalışmalarda tekrar denenir. LLM adımı en fazla 10 dakika sürer ve çekim/yayını geciktirmez.
+- Yerelde denemek için: `LLM_API_KEY`, `LLM_BASE_URL`, `LLM_MODEL` ortam değişkenlerini tanımlayıp `dotnet run --project src/Kvkk.Scraper -- llm-karsilastir onbellek.json rapor.html` (arşive yazmaz, kural ↔ LLM karşılaştırma raporu üretir).
+
 ## Proje yapısı
 
 | Klasör | İçerik |

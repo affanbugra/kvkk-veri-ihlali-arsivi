@@ -43,6 +43,9 @@ public class Ihlal
     public string? KaynakUrl { get; set; }
 
     public DateTime EklenmeZamani { get; set; }
+
+    /// <summary>"kural" ya da "kural+llm (model adı)": yorum gerektiren alanların nasıl çıkarıldığı.</summary>
+    public string? AyristirmaYontemi { get; set; }
 }
 
 /// <summary>Son çekim çalışmasının durumu (dashboard'daki "güncel" satırı bunu gösterir).</summary>
