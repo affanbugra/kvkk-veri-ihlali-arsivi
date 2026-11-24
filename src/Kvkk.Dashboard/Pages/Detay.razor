@@ -5,62 +5,62 @@
 @inject NavigationManager Nav
 @inject IJSRuntime JS
 
-<PageTitle>@(kayit?.VeriSorumlusu ?? "Kayıt") · KVKK Veri İhlali Arşivi</PageTitle>
+<PageTitle>@(kayit?.VeriSorumlusu ?? "Kayıt") · KVKK İhlal Arşivi</PageTitle>
 
-<nav class="geri"><a href="">← Tüm bildirimler</a></nav>
+<Ust Durum="Veri.Durum" />
 
 @if (!Veri.Yuklendi)
 {
-    <p class="bilgi">Kayıt yükleniyor…</p>
+    <p class="yukleniyor">Yükleniyor…</p>
 }
 else if (kayit is null)
 {
-    <h1>Kayıt bulunamadı</h1>
-    <p class="bilgi">"@Id" numaralı bir kayıt arşivde yok. Bağlantı hatalı olabilir; <a href="">tüm bildirimlere</a> dönüp arayabilirsiniz.</p>
+    <section class="detay-ust">
+        <a class="geri" href="">← Tüm kayıtlar</a>
+        <h1>Kayıt bulunamadı</h1>
+    </section>
 }
 else
 {
-    <header class="detay-ust">
-        <p class="ust-bilgi">KVKK duyurusu · @(kayit.DuyuruTarihi?.ToString("d MMMM yyyy", VeriServisi.Tr) ?? Yok)</p>
-        <h1>@kayit.VeriSorumlusu</h1>
-        <p class="ust-bilgi">
-            @(kayit.Sektor ?? Yok) · @(kayit.IhlalTuru ?? Yok)
-            @if (kayit.WebSitesi is not null) { <text> · @kayit.WebSitesi</text> }
+    <section class="detay-ust">
+        <a class="geri" href="">← Tüm kayıtlar</a>
+        <p class="meta">
+            <span>@(kayit.DuyuruTarihi?.ToString("d MMMM yyyy", VeriServisi.Tr) ?? "—")</span>
+            <span>@(kayit.IhlalTuru ?? "—")</span>
+            <span>@(kayit.Sektor ?? "—")</span>
+            @if (kayit.WebSitesi is not null) { <span>@kayit.WebSitesi</span> }
         </p>
-        <div class="detay-butonlar">
-            <button class="birincil" @onclick="Indir">Bu kaydı Excel'e aktar</button>
+        <h1>@kayit.VeriSorumlusu</h1>
+        <div class="eylemler">
+            <button class="birincil" @onclick="Indir">Excel'e aktar</button>
             @if (kayit.KaynakUrl is not null)
             {
-                <a class="ikincil" href="@kayit.KaynakUrl" target="_blank" rel="noopener">Orijinal duyuru</a>
+                <a class="baglanti" href="@kayit.KaynakUrl" target="_blank" rel="noopener"
+                   title="KVKK duyuruları 60 gün sonra kaldırılabilir">Orijinal duyuru ↗</a>
             }
         </div>
-        @if (kayit.KaynakUrl is not null && kayit.Kaynak == "KVKK Sitesi")
-        {
-            <p class="not">KVKK duyuruları yaklaşık 60 gün sonra siteden kaldırıldığı için orijinal bağlantı çalışmayabilir. Duyurunun tam metni aşağıda arşivlenmiştir.</p>
-        }
-    </header>
+    </section>
 
     <div class="detay-govde">
         <dl class="alanlar">
-            <Alan Ad="İhlal özeti" Deger="@kayit.IhlalOzeti" Genis="true" />
-            <Alan Ad="İhlal başlangıç tarihi" Deger="@T(kayit.IhlalBaslangicTarihi)" />
-            <Alan Ad="İhlal bitiş tarihi" Deger="@T(kayit.IhlalBitisTarihi)" />
-            <Alan Ad="Tespit tarihi" Deger="@T(kayit.TespitTarihi)" />
-            <Alan Ad="Etkilenen kişi sayısı" Deger="@kayit.EtkilenenKisiSayisi?.ToString("N0", VeriServisi.Tr)" Aciklama="@kayit.EtkilenenKisiAciklama" />
-            <Alan Ad="Etkilenen kişi grubu" Deger="@kayit.EtkilenenKisiGrubu" />
-            <Alan Ad="Veri işleyen / tedarikçi kaynaklı" Deger="@(kayit.VeriIsleyenKaynakli switch { true => "Evet", false => "Hayır", _ => null })" />
-            <Alan Ad="Etkilenen veri kategorileri" Deger="@(kayit.VeriKategorileri.Count > 0 ? string.Join(", ", kayit.VeriKategorileri) : null)" Genis="true" />
-            <Alan Ad="Etkilenen veri detayı" Deger="@kayit.VeriDetayi" Genis="true" />
-            <Alan Ad="Kurul kararı" Deger="@(kayit.KurulKararNo is null ? null : $"{T(kayit.KurulKararTarihi)} tarih ve {kayit.KurulKararNo} sayılı karar")" />
+            <Alan Ad="Özet" Deger="@kayit.IhlalOzeti" Genis="true" />
+            <Alan Ad="Başlangıç" Deger="@T(kayit.IhlalBaslangicTarihi)" />
+            <Alan Ad="Bitiş" Deger="@T(kayit.IhlalBitisTarihi)" />
+            <Alan Ad="Tespit" Deger="@T(kayit.TespitTarihi)" />
+            <Alan Ad="Etkilenen kişi" Deger="@kayit.EtkilenenKisiSayisi?.ToString("N0", VeriServisi.Tr)" Aciklama="@(kayit.EtkilenenKisiSayisi is null ? kayit.EtkilenenKisiAciklama : null)" />
+            <Alan Ad="Kişi grubu" Deger="@kayit.EtkilenenKisiGrubu" />
+            <Alan Ad="Tedarikçi kaynaklı" Deger="@(kayit.VeriIsleyenKaynakli switch { true => "Evet", false => "Hayır", _ => null })" />
+            <Alan Ad="Veri kategorileri" Deger="@(kayit.VeriKategorileri.Count > 0 ? string.Join(", ", kayit.VeriKategorileri) : null)" Genis="true" />
+            <Alan Ad="Veri detayı" Deger="@kayit.VeriDetayi" Genis="true" />
+            <Alan Ad="Kurul kararı" Deger="@(kayit.KurulKararNo is null ? null : $"{kayit.KurulKararNo} · {T(kayit.KurulKararTarihi)}")" />
             <Alan Ad="Kaynak" Deger="@kayit.Kaynak" />
-            <Alan Ad="Arşive eklenme" Deger="@kayit.EklenmeZamani.ToString("dd.MM.yyyy")" />
         </dl>
 
-        <section class="tam-metin">
-            <h2>Duyurunun tam metni</h2>
+        <article class="tam-metin">
+            <h2>Duyuru metni</h2>
             @if (metin is null)
             {
-                <p class="yok">Bu kayıt için tam metin arşivde yok.</p>
+                <p class="soluk">—</p>
             }
             else
             {
@@ -70,7 +70,7 @@ else
                     else { <p>@p</p> }
                 }
             }
-        </section>
+        </article>
     </div>
 }
 

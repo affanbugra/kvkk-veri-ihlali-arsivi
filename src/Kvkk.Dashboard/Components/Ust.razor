@@ -1,0 +1,30 @@
+@using Kvkk.Core
+@using Kvkk.Dashboard.Services
+
+<header class="ust">
+    <a class="marka" href="">KVKK İhlal Arşivi</a>
+    @if (Durum is not null)
+    {
+        var tamam = Durum.Basarili && Durum.ArsivdeOlanSayisi >= Durum.SitedekiDuyuruSayisi;
+        <span class="durum @(tamam ? null : "uyari")" role="status"
+              title="@(tamam ? $"KVKK sitesindeki {Durum.SitedekiDuyuruSayisi} duyurunun tamamı arşivde" : Durum.Hata)">
+            <span class="nokta" aria-hidden="true"></span>
+            @(tamam ? "Güncel" : "Kontrol bekliyor") · @Yerel(Durum.SonKontrol)
+        </span>
+    }
+</header>
+
+@code {
+    [Parameter] public CekimDurumu? Durum { get; set; }
+
+    static readonly TimeZoneInfo Istanbul = Bul();
+
+    static TimeZoneInfo Bul()
+    {
+        try { return TimeZoneInfo.FindSystemTimeZoneById("Europe/Istanbul"); }
+        catch { return TimeZoneInfo.CreateCustomTimeZone("TRT", TimeSpan.FromHours(3), "TRT", "TRT"); }
+    }
+
+    static string Yerel(DateTime utc) =>
+        TimeZoneInfo.ConvertTimeFromUtc(DateTime.SpecifyKind(utc, DateTimeKind.Utc), Istanbul).ToString("dd.MM.yyyy HH:mm", VeriServisi.Tr);
+}

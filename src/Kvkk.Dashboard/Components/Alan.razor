@@ -1,10 +1,9 @@
-@* Detay sayfasındaki tek bir alan; boş değerler "Belirtilmemiş" olarak gösterilir. *@
+@* Detay sayfasındaki tek bir alan; boş değer "—" (varsa duyurudaki açıklama) olarak gösterilir. *@
 <div class="alan @(Genis ? "genis" : null)">
     <dt>@Ad</dt>
     <dd>
-        @if (string.IsNullOrWhiteSpace(Deger)) { <span class="yok">Belirtilmemiş</span> }
+        @if (string.IsNullOrWhiteSpace(Deger)) { <span class="soluk">@(string.IsNullOrWhiteSpace(Aciklama) ? "—" : Aciklama)</span> }
         else { @Deger }
-        @if (!string.IsNullOrWhiteSpace(Aciklama) && Aciklama != Deger) { <small>@Aciklama</small> }
     </dd>
 </div>
 
