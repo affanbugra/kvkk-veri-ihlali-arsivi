@@ -7,7 +7,12 @@
 
 <PageTitle>@(kayit?.VeriSorumlusu ?? "Kayıt") · KVKK İhlal Arşivi</PageTitle>
 
-<Ust Durum="Veri.Durum" />
+<nav class="kirinti" aria-label="Konum">
+    <a class="geri-dugme" href="" aria-label="Bildirimlere dön"><Ikon Ad="geri" Boyut="18" /></a>
+    <a href="">Bildirimler</a>
+    <span aria-hidden="true">/</span>
+    <span class="aktif">@(kayit?.VeriSorumlusu ?? "Kayıt")</span>
+</nav>
 
 @if (!Veri.Yuklendi)
 {
@@ -15,49 +20,59 @@
 }
 else if (kayit is null)
 {
-    <section class="detay-ust">
-        <a class="geri" href="">← Tüm kayıtlar</a>
-        <h1>Kayıt bulunamadı</h1>
-    </section>
+    <div class="kart bos"><p>Kayıt bulunamadı.</p><a class="dugme ikincil" href="">Bildirimlere dön</a></div>
 }
 else
 {
-    <section class="detay-ust">
-        <a class="geri" href="">← Tüm kayıtlar</a>
-        <p class="meta">
-            <span>@(kayit.DuyuruTarihi?.ToString("d MMMM yyyy", VeriServisi.Tr) ?? "—")</span>
-            <span>@(kayit.IhlalTuru ?? "—")</span>
-            <span>@(kayit.Sektor ?? "—")</span>
-            @if (kayit.WebSitesi is not null) { <span>@kayit.WebSitesi</span> }
-        </p>
-        <h1>@kayit.VeriSorumlusu</h1>
-        <div class="eylemler">
-            <button class="birincil" @onclick="Indir">Excel'e aktar</button>
+    <section class="bant">
+        <div class="bant-ic">
+            <span class="bant-hap"><Ikon Ad="takvim" Boyut="14" /> @(kayit.DuyuruTarihi?.ToString("d MMMM yyyy", VeriServisi.Tr) ?? "—")</span>
+            <h1>@kayit.VeriSorumlusu</h1>
+            <p>@(kayit.IhlalTuru ?? "—") · @(kayit.Sektor ?? "—")@(kayit.WebSitesi is null ? "" : $" · {kayit.WebSitesi}")</p>
+        </div>
+        <div class="bant-eylem">
+            <button class="dugme beyaz" @onclick="Indir"><Ikon Ad="indir" Boyut="16" /> Excel</button>
             @if (kayit.KaynakUrl is not null)
             {
-                <a class="baglanti" href="@kayit.KaynakUrl" target="_blank" rel="noopener"
-                   title="KVKK duyuruları 60 gün sonra kaldırılabilir">Orijinal duyuru ↗</a>
+                <a class="dugme saydam" href="@kayit.KaynakUrl" target="_blank" rel="noopener" title="KVKK duyuruları 60 gün sonra kaldırılabilir">
+                    <Ikon Ad="dis-baglanti" Boyut="16" /> Orijinal
+                </a>
             }
         </div>
     </section>
 
-    <div class="detay-govde">
-        <dl class="alanlar">
-            <Alan Ad="Özet" Deger="@kayit.IhlalOzeti" Genis="true" />
-            <Alan Ad="Başlangıç" Deger="@T(kayit.IhlalBaslangicTarihi)" />
-            <Alan Ad="Bitiş" Deger="@T(kayit.IhlalBitisTarihi)" />
-            <Alan Ad="Tespit" Deger="@T(kayit.TespitTarihi)" />
-            <Alan Ad="Etkilenen kişi" Deger="@kayit.EtkilenenKisiSayisi?.ToString("N0", VeriServisi.Tr)" Aciklama="@(kayit.EtkilenenKisiSayisi is null ? kayit.EtkilenenKisiAciklama : null)" />
-            <Alan Ad="Kişi grubu" Deger="@kayit.EtkilenenKisiGrubu" />
-            <Alan Ad="Tedarikçi kaynaklı" Deger="@(kayit.VeriIsleyenKaynakli switch { true => "Evet", false => "Hayır", _ => null })" />
-            <Alan Ad="Veri kategorileri" Deger="@(kayit.VeriKategorileri.Count > 0 ? string.Join(", ", kayit.VeriKategorileri) : null)" Genis="true" />
-            <Alan Ad="Veri detayı" Deger="@kayit.VeriDetayi" Genis="true" />
-            <Alan Ad="Kurul kararı" Deger="@(kayit.KurulKararNo is null ? null : $"{kayit.KurulKararNo} · {T(kayit.KurulKararTarihi)}")" />
-            <Alan Ad="Kaynak" Deger="@kayit.Kaynak" />
-        </dl>
+    <div class="detay-izgara">
+        <section class="kart">
+            <div class="kutucuklar">
+                <Kutucuk Ikon="saat" Ad="Başlangıç" Deger="@T(kayit.IhlalBaslangicTarihi)" />
+                <Kutucuk Ikon="saat" Ad="Bitiş" Deger="@T(kayit.IhlalBitisTarihi)" />
+                <Kutucuk Ikon="ara" Ad="Tespit" Deger="@T(kayit.TespitTarihi)" />
+                <Kutucuk Ikon="kisiler" Ad="Etkilenen kişi" Deger="@kayit.EtkilenenKisiSayisi?.ToString("N0", VeriServisi.Tr)" Vurgulu="@(kayit.EtkilenenKisiSayisi is not null)" />
+                <Kutucuk Ikon="kamyon" Ad="Tedarikçi kaynaklı" Deger="@(kayit.VeriIsleyenKaynakli switch { true => "Evet", false => "Hayır", _ => null })" />
+                <Kutucuk Ikon="tokmak" Ad="Kurul kararı" Deger="@kayit.KurulKararNo" />
+            </div>
 
-        <article class="tam-metin">
-            <h2>Duyuru metni</h2>
+            <dl class="satirlar">
+                <div><dt>Özet</dt><dd>@(kayit.IhlalOzeti ?? "—")</dd></div>
+                <div><dt>Kişi grubu</dt><dd>@(kayit.EtkilenenKisiGrubu ?? "—")</dd></div>
+                @if (kayit.EtkilenenKisiSayisi is null && kayit.EtkilenenKisiAciklama is not null)
+                {
+                    <div><dt>Kişi sayısı</dt><dd>@kayit.EtkilenenKisiAciklama</dd></div>
+                }
+                <div>
+                    <dt>Veri kategorileri</dt>
+                    <dd>
+                        @if (kayit.VeriKategorileri.Count == 0) { <span class="soluk">—</span> }
+                        else { <span class="haplar">@foreach (var k in kayit.VeriKategorileri) { <span class="hap">@k</span> }</span> }
+                    </dd>
+                </div>
+                <div><dt>Veri detayı</dt><dd>@(kayit.VeriDetayi ?? "—")</dd></div>
+                <div><dt>Kaynak</dt><dd>@kayit.Kaynak</dd></div>
+            </dl>
+        </section>
+
+        <article class="kart metin-kart">
+            <h2><Ikon Ad="belge" Boyut="16" /> Duyuru metni</h2>
             @if (metin is null)
             {
                 <p class="soluk">—</p>

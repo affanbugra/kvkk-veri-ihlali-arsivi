@@ -1,5 +1,60 @@
 @inherits LayoutComponentBase
+@using Kvkk.Dashboard.Services
+@inject VeriServisi Veri
 
-<main class="sayfa">
-    @Body
-</main>
+<div class="kabuk">
+    <aside class="yan">
+        <a class="marka" href="">
+            <span class="logo"><Ikon Ad="kilit" Boyut="17" Kalinlik="2.2" /></span>
+            <span>KVKK İhlal Arşivi</span>
+        </a>
+
+        <nav>
+            <p class="yan-baslik">Arşiv</p>
+            <NavLink class="yan-oge" href="" Match="NavLinkMatch.All">
+                <Ikon Ad="izgara" /> <span>Bildirimler</span>
+                @if (Veri.Yuklendi) { <span class="sayi-rozet">@Veri.Tumu.Count</span> }
+            </NavLink>
+
+            <p class="yan-baslik">Veri</p>
+            <a class="yan-oge" href="data/ihlaller.json" download><Ikon Ad="parantez" /> <span>JSON indir</span></a>
+            <a class="yan-oge" href="data/ihlaller.db" download><Ikon Ad="veritabani" /> <span>SQLite indir</span></a>
+
+            <p class="yan-baslik">Kaynak</p>
+            <a class="yan-oge" href="https://www.kvkk.gov.tr/veri-ihlali-bildirimi" target="_blank" rel="noopener">
+                <Ikon Ad="dis-baglanti" /> <span>kvkk.gov.tr</span>
+            </a>
+        </nav>
+
+        @if (Veri.Durum is { } d)
+        {
+            var tamam = d.Basarili && d.ArsivdeOlanSayisi >= d.SitedekiDuyuruSayisi;
+            <div class="durum-kart @(tamam ? null : "uyari")" title="@(tamam ? null : d.Hata)">
+                <Ikon Ad="@(tamam ? "onay" : "uyari")" Boyut="16" />
+                <div>
+                    <strong>@(tamam ? "Arşiv güncel" : "Kontrol bekliyor")</strong>
+                    <span>@Yerel(d.SonKontrol)</span>
+                </div>
+            </div>
+        }
+    </aside>
+
+    <main class="icerik">
+        @Body
+    </main>
+</div>
+
+@code {
+    protected override async Task OnInitializedAsync() => await Veri.YukleAsync();
+
+    static readonly TimeZoneInfo Istanbul = Bul();
+
+    static TimeZoneInfo Bul()
+    {
+        try { return TimeZoneInfo.FindSystemTimeZoneById("Europe/Istanbul"); }
+        catch { return TimeZoneInfo.CreateCustomTimeZone("TRT", TimeSpan.FromHours(3), "TRT", "TRT"); }
+    }
+
+    static string Yerel(DateTime utc) =>
+        TimeZoneInfo.ConvertTimeFromUtc(DateTime.SpecifyKind(utc, DateTimeKind.Utc), Istanbul).ToString("d MMMM, HH:mm", VeriServisi.Tr);
+}

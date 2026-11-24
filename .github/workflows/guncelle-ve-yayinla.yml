@@ -13,7 +13,7 @@ permissions:
   contents: write           # data/ klasöründeki değişiklikleri kaydetmek için
   pages: write
   id-token: write
-  actions: read             # yayın adımının yüklenen site paketini okuyabilmesi için
+  actions: read
 
 concurrency:
   group: guncelle-ve-yayinla
@@ -56,14 +56,11 @@ jobs:
           git commit -m "Veri güncellemesi: $yeni yeni duyuru"
           git push
 
-  yayinla:
+  derle:
     needs: guncelle
     # Güncelleme başarısız olsa bile site (mevcut veriyle) yayınlanır.
     if: ${{ !cancelled() }}
     runs-on: ubuntu-latest
-    environment:
-      name: github-pages
-      url: ${{ steps.dagit.outputs.page_url }}
     steps:
       - uses: actions/checkout@v7
         with:
@@ -87,6 +84,15 @@ jobs:
       - uses: actions/upload-pages-artifact@v5
         with:
           path: publish/wwwroot
+
+  yayinla:
+    needs: derle
+    if: ${{ !cancelled() && needs.derle.result == 'success' }}
+    runs-on: ubuntu-latest
+    environment:
+      name: github-pages
+      url: ${{ steps.dagit.outputs.page_url }}
+    steps:
       - id: dagit
         uses: actions/deploy-pages@v5
 

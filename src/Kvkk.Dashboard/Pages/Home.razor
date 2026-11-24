@@ -5,9 +5,17 @@
 @inject NavigationManager Nav
 @inject IJSRuntime JS
 
-<PageTitle>KVKK İhlal Arşivi</PageTitle>
+<PageTitle>Bildirimler · KVKK İhlal Arşivi</PageTitle>
 
-<Ust Durum="Veri.Durum" />
+<header class="sayfa-bas">
+    <h1>Bildirimler</h1>
+    <div class="segment" role="group" aria-label="Dönem">
+        @foreach (var (ad, gun) in Donemler)
+        {
+            <button class="@(AktifDonem == ad ? "aktif" : null)" aria-pressed="@(AktifDonem == ad ? "true" : "false")" @onclick="() => DonemSec(ad, gun)">@ad</button>
+        }
+    </div>
+</header>
 
 @if (!Veri.Yuklendi)
 {
@@ -15,96 +23,113 @@
 }
 else if (Veri.Hata is not null)
 {
-    <p class="yukleniyor hata">Veri yüklenemedi. Sayfayı yenileyin.</p>
+    <p class="yukleniyor">Veri yüklenemedi. Sayfayı yenileyin.</p>
 }
 else
 {
-    <h1 class="gizli">KVKK veri ihlali bildirimleri</h1>
-
-    <section class="ozet">
-        <div class="donem" role="group" aria-label="Dönem">
-            @foreach (var (ad, gun) in Donemler)
-            {
-                <button class="@(AktifDonem == ad ? "aktif" : null)" aria-pressed="@(AktifDonem == ad ? "true" : "false")" @onclick="() => DonemSec(ad, gun)">@ad</button>
-            }
+    <section class="ust-izgara">
+        <div class="istatistikler">
+            <div class="istatistik">
+                <span class="ikon-kutu"><Ikon Ad="belge" Boyut="16" /></span>
+                <span class="etiket">Bildirim</span>
+                <strong>@Sonuc.Count.ToString("N0", Tr)</strong>
+            </div>
+            <div class="istatistik">
+                <span class="ikon-kutu"><Ikon Ad="kisiler" Boyut="16" /></span>
+                <span class="etiket">Etkilenen kişi</span>
+                <strong title="@SayiliBildirim bildirimde sayı belirtilmiş">@BilinenKisi.ToString("N0", Tr)</strong>
+            </div>
+            <div class="istatistik">
+                <span class="ikon-kutu"><Ikon Ad="kamyon" Boyut="16" /></span>
+                <span class="etiket">Tedarikçi kaynaklı</span>
+                <strong>%@TedarikciOrani</strong>
+            </div>
+            <div class="istatistik">
+                <span class="ikon-kutu"><Ikon Ad="kalkan" Boyut="16" /></span>
+                <span class="etiket">En sık tür</span>
+                <strong class="kelime">@(EnSikTur ?? "—")</strong>
+            </div>
         </div>
-        <dl class="rakamlar">
-            <div><dt>Bildirim</dt><dd>@Sonuc.Count.ToString("N0", Tr)</dd></div>
-            <div><dt>Etkilenen kişi</dt><dd title="@SayiliBildirim bildirimde sayı var">@BilinenKisi.ToString("N0", Tr)</dd></div>
-            <div><dt>Tedarikçi kaynaklı</dt><dd>%@TedarikciOrani</dd></div>
-            <div><dt>En sık tür</dt><dd class="kelime">@(EnSikTur ?? "—")</dd></div>
-        </dl>
+
+        <div class="kart grafik-kart">
+            <div class="sekmeler" role="tablist">
+                <button role="tab" aria-selected="@(sekme == "aylik" ? "true" : "false")" class="@(sekme == "aylik" ? "aktif" : null)" @onclick="@(() => sekme = "aylik")"><Ikon Ad="grafik" Boyut="15" /> Aylık</button>
+                <button role="tab" aria-selected="@(sekme == "tur" ? "true" : "false")" class="@(sekme == "tur" ? "aktif" : null)" @onclick="@(() => sekme = "tur")"><Ikon Ad="kalkan" Boyut="15" /> Tür</button>
+                <button role="tab" aria-selected="@(sekme == "sektor" ? "true" : "false")" class="@(sekme == "sektor" ? "aktif" : null)" @onclick="@(() => sekme = "sektor")"><Ikon Ad="bina" Boyut="15" /> Sektör</button>
+            </div>
+            <div class="grafik-govde" role="tabpanel">
+                @switch (sekme)
+                {
+                    case "tur": <CubukGrafik Veriler="TurDagilimi" Secili="@F.Tur" Secildi="TurSec" />; break;
+                    case "sektor": <CubukGrafik Veriler="SektorDagilimi" Secili="@F.Sektor" Secildi="SektorSec" />; break;
+                    default: <AylikGrafik Kayitlar="Sonuc" />; break;
+                }
+            </div>
+        </div>
     </section>
 
-    <section class="grafikler">
-        <figure class="aylik">
-            <figcaption>Aylık</figcaption>
-            <AylikGrafik Kayitlar="Sonuc" />
-        </figure>
-        <figure>
-            <figcaption>İhlal türü</figcaption>
-            <CubukGrafik Veriler="TurDagilimi" Secili="@F.Tur" Secildi="TurSec" />
-        </figure>
-        <figure>
-            <figcaption>Sektör</figcaption>
-            <CubukGrafik Veriler="SektorDagilimi" Secili="@F.Sektor" Secildi="SektorSec" />
-        </figure>
-    </section>
+    <section class="kart liste-kart">
+        <div class="liste-bas">
+            <h2>Kayıtlar <span class="rozet">@Sonuc.Count.ToString("N0", Tr)</span></h2>
+            <div class="liste-eylem">
+                <select class="sade" aria-label="Sıralama" value="@F.Siralama" @onchange="e => { F.Siralama = Enum.Parse<Siralama>(e.Value!.ToString()!); Degisti(); }">
+                    <option value="@Siralama.YeniOnce">En yeni</option>
+                    <option value="@Siralama.EskiOnce">En eski</option>
+                    <option value="@Siralama.EnCokEtkilenen">En çok etkilenen</option>
+                    <option value="@Siralama.FirmaAdi">A–Z</option>
+                </select>
+                @if (Veri.Secili.Count > 0)
+                {
+                    <button class="dugme ikincil" disabled="@indiriliyor" @onclick="SecilenleriIndir">Seçilenler (@Veri.Secili.Count)</button>
+                    <button class="ikon-dugme" title="Seçimi kaldır" aria-label="Seçimi kaldır" @onclick="() => Veri.Secili.Clear()"><Ikon Ad="carpi" Boyut="16" /></button>
+                }
+                <button class="dugme birincil" disabled="@(indiriliyor || Sonuc.Count == 0)" @onclick="ListeyiIndir">
+                    <Ikon Ad="indir" Boyut="16" /> @(indiriliyor ? "Hazırlanıyor…" : "Excel")
+                </button>
+            </div>
+        </div>
 
-    <section class="liste">
         <div class="arac">
-            <input class="ara" type="search" placeholder="Ara" aria-label="Ara" value="@F.Arama"
-                   @oninput="e => { F.Arama = e.Value?.ToString() ?? string.Empty; Degisti(); }" />
+            <label class="ara">
+                <Ikon Ad="ara" Boyut="16" />
+                <input type="search" placeholder="Firma, site veya olay ara" aria-label="Ara" value="@F.Arama"
+                       @oninput="e => { F.Arama = e.Value?.ToString() ?? string.Empty; Degisti(); }" />
+            </label>
             <select aria-label="İhlal türü" value="@F.Tur" @onchange="e => { F.Tur = e.Value?.ToString() ?? string.Empty; Degisti(); }">
-                <option value="">Tüm türler</option>
+                <option value="">Tür</option>
                 @foreach (var t in Secenekler(x => x.IhlalTuru ?? "Diğer")) { <option value="@t">@t</option> }
             </select>
             <select aria-label="Sektör" value="@F.Sektor" @onchange="e => { F.Sektor = e.Value?.ToString() ?? string.Empty; Degisti(); }">
-                <option value="">Tüm sektörler</option>
+                <option value="">Sektör</option>
                 @foreach (var t in Secenekler(x => x.Sektor ?? "Diğer")) { <option value="@t">@t</option> }
             </select>
             <select aria-label="Veri kategorisi" value="@F.Kategori" @onchange="e => { F.Kategori = e.Value?.ToString() ?? string.Empty; Degisti(); }">
-                <option value="">Tüm veriler</option>
+                <option value="">Veri</option>
                 @foreach (var t in Veri.Tumu.SelectMany(x => x.VeriKategorileri).Distinct().Order(StringComparer.Create(Tr, true))) { <option value="@t">@t</option> }
             </select>
             @if (KaynakSayisi > 1)
             {
                 <select aria-label="Kaynak" value="@F.Kaynak" @onchange="e => { F.Kaynak = e.Value?.ToString() ?? string.Empty; Degisti(); }">
-                    <option value="">Tüm kaynaklar</option>
+                    <option value="">Kaynak</option>
                     @foreach (var t in Secenekler(x => x.Kaynak)) { <option value="@t">@t</option> }
                 </select>
             }
             <span class="tarihler">
                 <input type="date" aria-label="Başlangıç tarihi" value="@F.Baslangic?.ToString("yyyy-MM-dd")" @onchange="e => { F.Baslangic = TarihOku(e.Value); AktifDonem = null; Degisti(); }" />
-                <span aria-hidden="true">–</span>
                 <input type="date" aria-label="Bitiş tarihi" value="@F.Bitis?.ToString("yyyy-MM-dd")" @onchange="e => { F.Bitis = TarihOku(e.Value); AktifDonem = null; Degisti(); }" />
             </span>
             @if (!F.BosMu)
             {
-                <button class="baglanti" @onclick="Temizle">Temizle</button>
+                <button class="metin-dugme" @onclick="Temizle">Temizle</button>
             }
-        </div>
-
-        <div class="baslik-satiri">
-            <span class="sayac">@Sonuc.Count.ToString("N0", Tr) kayıt</span>
-            <select class="sirala" aria-label="Sıralama" value="@F.Siralama" @onchange="e => { F.Siralama = Enum.Parse<Siralama>(e.Value!.ToString()!); Degisti(); }">
-                <option value="@Siralama.YeniOnce">En yeni</option>
-                <option value="@Siralama.EskiOnce">En eski</option>
-                <option value="@Siralama.EnCokEtkilenen">En çok etkilenen</option>
-                <option value="@Siralama.FirmaAdi">A–Z</option>
-            </select>
-            <span class="bosluk"></span>
-            @if (Veri.Secili.Count > 0)
-            {
-                <button class="baglanti" @onclick="() => Veri.Secili.Clear()">Seçimi kaldır</button>
-                <button class="ikincil" disabled="@indiriliyor" @onclick="SecilenleriIndir">Seçilenleri aktar (@Veri.Secili.Count)</button>
-            }
-            <button class="birincil" disabled="@(indiriliyor || Sonuc.Count == 0)" @onclick="ListeyiIndir">@(indiriliyor ? "Hazırlanıyor…" : "Excel'e aktar")</button>
         </div>
 
         @if (Sonuc.Count == 0)
         {
-            <p class="bos">Sonuç yok. <button class="baglanti" @onclick="Temizle">Filtreleri temizle</button></p>
+            <div class="bos">
+                <p>Sonuç bulunamadı.</p>
+                <button class="dugme ikincil" @onclick="Temizle">Filtreleri temizle</button>
+            </div>
         }
         else
         {
@@ -117,7 +142,7 @@ else
                             <th>Veri sorumlusu</th>
                             <th>Tür</th>
                             <th>Sektör</th>
-                            <th class="sag">Kişi</th>
+                            <th class="sag">Etkilenen</th>
                             <th>Veriler</th>
                         </tr>
                     </thead>
@@ -129,9 +154,9 @@ else
                                 <td class="sec" @onclick:stopPropagation="true">
                                     <input type="checkbox" aria-label="@($"{i.VeriSorumlusu} seç")" checked="@secili" @onchange="() => Degistir(i.Id)" />
                                 </td>
-                                <td class="tarih">@i.DuyuruTarihi?.ToString("dd.MM.yy")</td>
+                                <td class="tarih">@i.DuyuruTarihi?.ToString("dd.MM.yyyy")</td>
                                 <td class="firma"><a href="ihlal/@i.Id" @onclick:stopPropagation="true">@i.VeriSorumlusu</a></td>
-                                <td>@(i.IhlalTuru ?? "—")</td>
+                                <td><span class="hap">@(i.IhlalTuru ?? "—")</span></td>
                                 <td class="soluk">@(i.Sektor ?? "—")</td>
                                 <td class="sag sayi">@(i.EtkilenenKisiSayisi?.ToString("N0", Tr) ?? "—")</td>
                                 <td class="soluk veriler">@(i.VeriKategorileri.Count == 0 ? "—" : string.Join(", ", i.VeriKategorileri))</td>
@@ -144,23 +169,18 @@ else
             @if (SayfaSayisi > 1)
             {
                 <nav class="sayfalama" aria-label="Sayfalar">
-                    <button class="ikincil" aria-label="Önceki sayfa" disabled="@(sayfa == 1)" @onclick="() => sayfa--">←</button>
-                    <span>@sayfa / @SayfaSayisi</span>
-                    <button class="ikincil" aria-label="Sonraki sayfa" disabled="@(sayfa == SayfaSayisi)" @onclick="() => sayfa++">→</button>
+                    <span class="soluk">@((sayfa - 1) * SayfaBoyu + 1)–@Math.Min(sayfa * SayfaBoyu, Sonuc.Count) / @Sonuc.Count</span>
+                    <button class="ikon-dugme" aria-label="Önceki sayfa" disabled="@(sayfa == 1)" @onclick="() => sayfa--"><Ikon Ad="sol" Boyut="16" /></button>
+                    <button class="ikon-dugme" aria-label="Sonraki sayfa" disabled="@(sayfa == SayfaSayisi)" @onclick="() => sayfa++"><Ikon Ad="sag" Boyut="16" /></button>
                 </nav>
             }
         }
     </section>
-
-    <footer class="son">
-        <span>Veri: <a href="data/ihlaller.json" download>JSON</a> · <a href="data/ihlaller.db" download>SQLite</a></span>
-        <span>Kaynak: <a href="https://www.kvkk.gov.tr/veri-ihlali-bildirimi" target="_blank" rel="noopener">kvkk.gov.tr</a></span>
-    </footer>
 }
 
 @code {
     static readonly System.Globalization.CultureInfo Tr = VeriServisi.Tr;
-    const int SayfaBoyu = 50;
+    const int SayfaBoyu = 25;
     static readonly (string ad, int? gun)[] Donemler = [("30 gün", 30), ("90 gün", 90), ("1 yıl", 365), ("Tümü", null)];
 
     Filtre F => Veri.Filtre;
@@ -168,6 +188,7 @@ else
     List<Ihlal> Sonuc = [];
     int sayfa = 1;
     bool indiriliyor;
+    string sekme = "aylik";
 
     protected override async Task OnInitializedAsync()
     {
