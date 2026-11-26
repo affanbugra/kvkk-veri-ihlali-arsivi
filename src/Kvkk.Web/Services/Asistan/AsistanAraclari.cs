@@ -1,114 +1,25 @@
 using System.Globalization;
-using System.Net;
-using System.Text;
 using System.Text.Json;
 using System.Text.Json.Nodes;
 using Kvkk.Core;
 
-namespace Kvkk.Web.Services;
+namespace Kvkk.Web.Services.Asistan;
 
 /// <summary>
-/// Arşiv verisi üzerinde konuşan sohbet asistanı.
-/// LLM veriyi doğrudan görmez; "araç" çağırır (kayıt arama, istatistik, kayıt detayı).
-/// Araçlar sunucuda, gerçek arşiv verisi üzerinde çalışır; sayılar LLM'den değil koddan gelir.
-/// LLM'e istekler sunucudan yapılır (<see cref="LlmIstemcisi"/>); API anahtarı tarayıcıya hiç gitmez.
+/// Asistanın kullandığı araçlar: kayıt arama, istatistik ve kayıt detayı.
+/// LLM veriyi doğrudan görmez; bu araçları çağırır. Araçlar sunucuda, gerçek arşiv verisi üzerinde çalışır;
+/// sayılar LLM'den değil buradan gelir.
 /// </summary>
-public class Asistan(LlmIstemcisi llm, VeriServisi veri)
+public class AsistanAraclari(ArsivDeposu depo)
 {
-    const int EnFazlaTur = 6;
     static readonly CultureInfo Tr = VeriServisi.Tr;
-
-    public List<SohbetMesaji> Mesajlar { get; } = [];
-
-    /// <summary>Yanıt beklenirken bulunan kayıtlar: cevap yazılmadan önce kullanıcıya hemen gösterilir.</summary>
-    public List<Ihlal> BulunanKayitlar { get; } = [];
-    public int BulunanToplam { get; private set; }
-    readonly JsonArray gecmis = [];   // LLM'e giden tam geçmiş (araç çağrıları dahil)
-
-    public void Temizle() { Mesajlar.Clear(); gecmis.Clear(); }
-
-    /// <summary>Soruyu yanıtlar. <paramref name="adim"/> ile "kayıtlar aranıyor…" gibi ara durumlar bildirilir.</summary>
-    public async Task SorAsync(string soru, Func<string, Task> adim)
-    {
-        Mesajlar.Add(new(true, soru));
-        BulunanKayitlar.Clear();
-        BulunanToplam = 0;
-        gecmis.Add(new JsonObject { ["role"] = "user", ["content"] = soru });
-
-        try
-        {
-            for (var tur = 0; tur < EnFazlaTur; tur++)
-            {
-                var mesajlar = new JsonArray { new JsonObject { ["role"] = "system", ["content"] = SistemMetni() } };
-                foreach (var m in gecmis) mesajlar.Add(m!.DeepClone());
-
-                using var yanit = await GonderAsync(new JsonObject { ["messages"] = mesajlar, ["tools"] = Araclar() }, adim);
-                if (yanit.StatusCode is HttpStatusCode.Unauthorized or HttpStatusCode.Forbidden)
-                    throw new AsistanHatasi("Yapay zekâ servisi anahtarı kabul etmedi. LLM ayarlarını kontrol edin.");
-                if (!yanit.IsSuccessStatusCode)
-                    throw new AsistanHatasi(yanit.StatusCode == HttpStatusCode.TooManyRequests
-                        ? "Yapay zekâ servisi şu an yoğun. Birkaç saniye sonra tekrar deneyin."
-                        : "Yapay zekâ servisine ulaşılamadı. Biraz sonra tekrar deneyin.");
-
-                var kok = JsonNode.Parse(await yanit.Content.ReadAsStringAsync())!;
-                var mesaj = kok["choices"]?[0]?["message"]?.AsObject() ?? throw new AsistanHatasi("Beklenmeyen bir yanıt alındı.");
-                var cagrilar = mesaj["tool_calls"] as JsonArray;
-
-                if (cagrilar is null || cagrilar.Count == 0)
-                {
-                    var metin = mesaj["content"]?.GetValue<string>()?.Trim();
-                    if (string.IsNullOrEmpty(metin)) metin = "Bu soruya bir yanıt üretemedim. Soruyu farklı şekilde sorabilir misiniz?";
-                    gecmis.Add(new JsonObject { ["role"] = "assistant", ["content"] = metin });
-                    Mesajlar.Add(new(false, metin));
-                    return;
-                }
-
-                gecmis.Add(new JsonObject { ["role"] = "assistant", ["content"] = mesaj["content"]?.DeepClone(), ["tool_calls"] = cagrilar.DeepClone() });
-                foreach (var c in cagrilar)
-                {
-                    var ad = c?["function"]?["name"]?.GetValue<string>() ?? "";
-                    var arg = ArgumanOku(c?["function"]?["arguments"]?.GetValue<string>());
-                    await adim(AdimMetni(ad, arg));
-                    var sonuc = await AracCalistirAsync(ad, arg);
-                    gecmis.Add(new JsonObject
-                    {
-                        ["role"] = "tool",
-                        ["tool_call_id"] = c?["id"]?.GetValue<string>(),
-                        ["content"] = sonuc.ToJsonString(Arsiv.Json),
-                    });
-                }
-                await adim("Yanıt hazırlanıyor…");
-            }
-            throw new AsistanHatasi("Yanıt çok uzun sürdü. Soruyu daha dar sorabilir misiniz?");
-        }
-        catch (AsistanHatasi ex) { Mesajlar.Add(new(false, ex.Message, Hata: true)); }
-        catch (TaskCanceledException) { Mesajlar.Add(new(false, "Yapay zekâ servisi şu an çok yavaş yanıt veriyor. Biraz sonra tekrar deneyin.", Hata: true)); }
-        catch (Exception) { Mesajlar.Add(new(false, "Bir hata oluştu. Biraz sonra tekrar deneyin.", Hata: true)); }
-    }
-
-    /// <summary>Servis yoğun (429), geçici hata (502/503/504) ya da zaman aşımında bir kez daha dener.</summary>
-    async Task<HttpResponseMessage> GonderAsync(JsonObject govde, Func<string, Task> adim)
-    {
-        for (var deneme = 1; ; deneme++)
-        {
-            try
-            {
-                var yanit = await llm.GonderAsync(govde);
-                var gecici = (int)yanit.StatusCode is 429 or 502 or 503 or 504;
-                if (!gecici || deneme == 2) return yanit;
-                yanit.Dispose();
-            }
-            catch (TaskCanceledException) when (deneme == 1) { }
-            await adim("Servis yoğun, tekrar deneniyor…");
-            await Task.Delay(TimeSpan.FromSeconds(4));
-        }
-    }
 
     // ---- Sistem talimatı -----------------------------------------------------
 
-    string SistemMetni()
+    public string SistemMetni()
     {
-        var tumu = veri.Tumu;
+        depo.GerekirseYenile();
+        var tumu = depo.Kayitlar;
         var tarihler = tumu.Where(x => x.DuyuruTarihi is not null).Select(x => x.DuyuruTarihi!.Value).ToList();
         var canli = tumu.Where(x => x.Kaynak == "KVKK Sitesi" && x.DuyuruTarihi is not null).Select(x => x.DuyuruTarihi!.Value).DefaultIfEmpty().Min();
         return $"""
@@ -118,6 +29,7 @@ public class Asistan(LlmIstemcisi llm, VeriServisi veri)
             KVKK sitesi {Tarih(canli)} tarihinden beri eksiksiz takip ediliyor; öncesi sadece arşive eklenen eski kayıtlar kadardır.
 
             Kurallar:
+            - Her zaman Türkçe yaz. Araç çağırmadan önce "arıyorum" gibi bir açıklama yazma; doğrudan aracı çağır.
             - Veriye SADECE araçlarla eriş. Sayı, firma, tarih asla uydurma; hepsi araç sonuçlarından gelmeli.
             - Gerekirse birden fazla araç çağır (ör. sektör filtresi + metin araması). Sektör ve ihlal türü otomatik çıkarıldığı için
               sektör sorularında metin aramasını da kullan (ör. bankacılık için sektor="Finans ve Sigorta" ve metin="bank").
@@ -148,7 +60,7 @@ public class Asistan(LlmIstemcisi llm, VeriServisi veri)
         ["tedarikci_kaynakli"] = Tip("boolean", "Sadece veri işleyen / tedarikçi kaynaklı ihlaller (true) ya da olmayanlar (false)"),
     };
 
-    static JsonArray Araclar()
+    public static JsonArray Tanimlar()
     {
         var ara = Filtreler();
         ara["siralama"] = Liste(["yeni", "eski", "kisi"], "Sıralama: yeni (varsayılan), eski ya da kisi (en çok etkilenen önce)");
@@ -193,15 +105,16 @@ public class Asistan(LlmIstemcisi llm, VeriServisi veri)
 
     // ---- Araçların çalıştırılması -------------------------------------------
 
-    async Task<JsonNode> AracCalistirAsync(string ad, JsonObject a)
+    /// <param name="bulunanlar">Aramada bulunan kayıt kimlikleri buraya eklenir (cevap yazılmadan önce gösterilir).</param>
+    public JsonNode Calistir(string ad, JsonObject a, List<string> bulunanlar)
     {
         try
         {
             return ad switch
             {
-                "kayit_ara" => KayitAra(a),
+                "kayit_ara" => KayitAra(a, bulunanlar),
                 "istatistik" => Istatistik(a),
-                "kayit_detay" => await KayitDetayAsync(a),
+                "kayit_detay" => KayitDetay(a),
                 _ => new JsonObject { ["hata"] = $"Bilinmeyen araç: {ad}" },
             };
         }
@@ -210,7 +123,7 @@ public class Asistan(LlmIstemcisi llm, VeriServisi veri)
 
     IEnumerable<Ihlal> Filtrele(JsonObject a)
     {
-        IEnumerable<Ihlal> q = veri.Tumu;
+        IEnumerable<Ihlal> q = depo.Kayitlar;
         if (Metin(a, "sektor") is { } s) q = q.Where(x => string.Equals(x.Sektor, s, StringComparison.OrdinalIgnoreCase));
         if (Metin(a, "ihlal_turu") is { } t) q = q.Where(x => string.Equals(x.IhlalTuru, t, StringComparison.OrdinalIgnoreCase));
         if (Metin(a, "veri_kategorisi") is { } k) q = q.Where(x => x.VeriKategorileri.Contains(k, StringComparer.OrdinalIgnoreCase));
@@ -230,7 +143,7 @@ public class Asistan(LlmIstemcisi llm, VeriServisi veri)
         return q;
     }
 
-    JsonNode KayitAra(JsonObject a)
+    JsonNode KayitAra(JsonObject a, List<string> bulunanlar)
     {
         var liste = Filtrele(a).ToList();
         IEnumerable<Ihlal> sirali = Metin(a, "siralama") switch
@@ -242,9 +155,7 @@ public class Asistan(LlmIstemcisi llm, VeriServisi veri)
         var limit = a["limit"] is JsonValue lv && lv.TryGetValue<int>(out var l) ? Math.Clamp(l, 1, 50) : 12;
         var secilen = sirali.Take(limit).ToList();
 
-        // Kullanıcıya hemen gösterilecek kayıtlar (yanıt yazılmayı beklemeden)
-        BulunanToplam = Math.Max(BulunanToplam, liste.Count);
-        foreach (var k in secilen.Where(k => BulunanKayitlar.All(b => b.Id != k.Id)).Take(12 - BulunanKayitlar.Count)) BulunanKayitlar.Add(k);
+        foreach (var k in secilen) if (!bulunanlar.Contains(k.Id) && bulunanlar.Count < 12) bulunanlar.Add(k.Id);
         return new JsonObject
         {
             ["toplam_eslesen"] = liste.Count,
@@ -299,20 +210,20 @@ public class Asistan(LlmIstemcisi llm, VeriServisi veri)
         };
     }
 
-    async Task<JsonNode> KayitDetayAsync(JsonObject a)
+    JsonNode KayitDetay(JsonObject a)
     {
         var id = Metin(a, "id");
-        var kayit = id is null ? null : veri.Bul(id);
+        var kayit = id is null ? null : depo.Kayitlar.FirstOrDefault(x => x.Id == id);
         if (kayit is null) return new JsonObject { ["hata"] = $"'{id}' kimlikli kayıt bulunamadı." };
         var dugum = JsonSerializer.SerializeToNode(kayit, Arsiv.Json)!.AsObject();
-        var metin = await veri.MetinAsync(kayit.Id);
+        var metin = depo.Metin(kayit.Id);
         dugum["duyuru_metni"] = metin is null ? null : Kisalt(metin, 6000);
         return dugum;
     }
 
     // ---- Yardımcılar ---------------------------------------------------------
 
-    static JsonObject ArgumanOku(string? s)
+    public static JsonObject ArgumanOku(string? s)
     {
         try { return JsonNode.Parse(string.IsNullOrWhiteSpace(s) ? "{}" : s)?.AsObject() ?? []; }
         catch (JsonException) { return []; }
@@ -330,7 +241,7 @@ public class Asistan(LlmIstemcisi llm, VeriServisi veri)
     static string? Kisalt(string? s, int n) => s is null || s.Length <= n ? s : s[..n] + "…";
 
     /// <summary>Kullanıcıya gösterilen ara adım: "Kayıtlar aranıyor · sektör: Finans ve Sigorta, metin: bank"</summary>
-    static string AdimMetni(string ad, JsonObject a)
+    public static string AdimMetni(string ad, JsonObject a)
     {
         var parcalar = a.Where(p => p.Value is not null && p.Key is not "limit" and not "siralama")
             .Select(p => $"{p.Key.Replace('_', ' ')}: {p.Value}").ToList();
@@ -344,7 +255,5 @@ public class Asistan(LlmIstemcisi llm, VeriServisi veri)
         };
     }
 }
-
-public record SohbetMesaji(bool Kullanici, string Metin, bool Hata = false);
 
 public class AsistanHatasi(string mesaj) : Exception(mesaj);

@@ -8,3 +8,6 @@ obj/
 
 *.db
 publish/
+
+# Kullanıcı sohbetleri (yerel)
+App_Data/

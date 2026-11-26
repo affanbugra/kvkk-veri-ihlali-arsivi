@@ -5,7 +5,7 @@
     <meta charset="utf-8" />
     <meta name="viewport" content="width=device-width, initial-scale=1.0" />
     <base href="/" />
-    <title>KVKK İhlal Arşivi</title>
+    <title>KVKK Veri İhlal Arşivi</title>
     <meta name="robots" content="noindex, nofollow" />
     <ResourcePreloader />
     <link rel="preconnect" href="https://fonts.googleapis.com" />
@@ -14,16 +14,21 @@
     <link rel="stylesheet" href="https://unpkg.com/open-props@1.7.23/open-props.min.css" />
     <link rel="stylesheet" href="@Assets["app.css"]" />
     <link rel="stylesheet" href="@Assets["Kvkk.Web.styles.css"]" />
-    <link rel="icon" type="image/png" href="@Assets["icon-192.png"]" />
+    <link rel="icon" type="image/svg+xml" href="@Assets["logo.svg"]" />
     <ImportMap />
     <HeadOutlet @rendermode="InteractiveServer" />
 </head>
 
 <body>
-    <Routes @rendermode="InteractiveServer" />
+    <Routes @rendermode="InteractiveServer" Istemci="@(HttpContext?.Items["istemci"] as string)" />
     <ReconnectModal />
     <script src="@Assets["js/indir.js"]"></script>
+    <script src="@Assets["js/sohbet.js"]"></script>
     <script src="@Assets["_framework/blazor.web.js"]"></script>
 </body>
 
 </html>
+
+@code {
+    [CascadingParameter] public HttpContext? HttpContext { get; set; }
+}

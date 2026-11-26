@@ -22,10 +22,30 @@ public static partial class MiniMarkdown
             if (acikListe is not null) { sb.Append($"</{acikListe}>"); acikListe = null; }
         }
 
-        foreach (var hamSatir in metin.Replace("\r", "").Split('\n'))
+        var satirlar = metin.Replace("\r", "").Split('\n');
+        for (var i = 0; i < satirlar.Length; i++)
         {
-            var satir = hamSatir.TrimEnd();
+            var satir = satirlar[i].TrimEnd();
             if (satir.Trim().Length == 0) { ListeyiKapat(); continue; }
+
+            // Tablo: "| a | b |" satırı + "|---|---|" ayırıcı satırı
+            if (satir.TrimStart().StartsWith('|') && i + 1 < satirlar.Length && TabloAyiriciRegex().IsMatch(satirlar[i + 1]))
+            {
+                ListeyiKapat();
+                sb.Append("<table><thead><tr>");
+                foreach (var h in Hucreler(satir)) sb.Append("<th>").Append(SatirIci(h)).Append("</th>");
+                sb.Append("</tr></thead><tbody>");
+                i += 2;
+                for (; i < satirlar.Length && satirlar[i].TrimStart().StartsWith('|'); i++)
+                {
+                    sb.Append("<tr>");
+                    foreach (var h in Hucreler(satirlar[i])) sb.Append("<td>").Append(SatirIci(h)).Append("</td>");
+                    sb.Append("</tr>");
+                }
+                i--;
+                sb.Append("</tbody></table>");
+                continue;
+            }
 
             var madde = MaddeRegex().Match(satir);
             var sirali = SiraliRegex().Match(satir);
@@ -52,6 +72,9 @@ public static partial class MiniMarkdown
         return new MarkupString(sb.ToString());
     }
 
+    static IEnumerable<string> Hucreler(string satir) =>
+        satir.Trim().Trim('|').Split('|').Select(h => h.Trim());
+
     static string SatirIci(string s)
     {
         s = WebUtility.HtmlEncode(s);
@@ -70,6 +93,7 @@ public static partial class MiniMarkdown
         return s;
     }
 
+    [GeneratedRegex(@"^\s*\|?\s*:?-{3,}:?\s*(\|\s*:?-{3,}:?\s*)*\|?\s*$")] private static partial Regex TabloAyiriciRegex();
     [GeneratedRegex(@"^\s*[-*•]\s+(.*)$")] private static partial Regex MaddeRegex();
     [GeneratedRegex(@"^\s*\d+[.)]\s+(.*)$")] private static partial Regex SiraliRegex();
     [GeneratedRegex(@"^\s*#{1,4}\s+(.*)$")] private static partial Regex BaslikRegex();

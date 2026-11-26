@@ -2,6 +2,7 @@ using System.Globalization;
 using Kvkk.Scraper;
 using Kvkk.Web.Components;
 using Kvkk.Web.Services;
+using Kvkk.Web.Services.Asistan;
 
 CultureInfo.DefaultThreadCurrentCulture = CultureInfo.DefaultThreadCurrentUICulture = VeriServisi.Tr;
 
@@ -25,8 +26,10 @@ if (File.Exists(llmDosyasi))
 builder.Services.AddRazorComponents().AddInteractiveServerComponents();
 builder.Services.AddSingleton<ArsivDeposu>();
 builder.Services.AddScoped<VeriServisi>();
-builder.Services.AddScoped<Asistan>();
 builder.Services.AddSingleton<LlmIstemcisi>();
+builder.Services.AddSingleton<AsistanAraclari>();
+builder.Services.AddSingleton<SohbetDeposu>();
+builder.Services.AddSingleton<AsistanMotoru>();
 // Yapay zekâ servisi yoğunken yanıt 100 sn'yi aşabiliyor.
 builder.Services.AddHttpClient("llm", c => c.Timeout = TimeSpan.FromMinutes(3));
 
@@ -40,6 +43,25 @@ if (!app.Environment.IsDevelopment())
 app.UseStatusCodePagesWithReExecute("/not-found", createScopeForStatusCodePages: true);
 app.UseHttpsRedirection();
 app.UseAntiforgery();
+
+// Sohbetlerin kime ait olduğu: kurumda giriş yapılmışsa Windows/AD kullanıcı adı, yerelde kalıcı bir tarayıcı çerezi.
+app.Use(async (ctx, next) =>
+{
+    string? istemci = ctx.User.Identity?.IsAuthenticated == true ? ctx.User.Identity.Name : null;
+    if (istemci is null)
+    {
+        if (!ctx.Request.Cookies.TryGetValue("kvkk_istemci", out istemci) || !Guid.TryParseExact(istemci, "N", out _))
+        {
+            istemci = Guid.NewGuid().ToString("N");
+            ctx.Response.Cookies.Append("kvkk_istemci", istemci, new CookieOptions
+            {
+                HttpOnly = true, SameSite = SameSiteMode.Lax, IsEssential = true, MaxAge = TimeSpan.FromDays(365),
+            });
+        }
+    }
+    ctx.Items["istemci"] = istemci;
+    await next();
+});
 
 app.MapStaticAssets();
 app.MapRazorComponents<App>().AddInteractiveServerRenderMode();
