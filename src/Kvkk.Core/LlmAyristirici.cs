@@ -238,7 +238,9 @@ public class LlmSonuc
         if (VeriDetayi is not null) i.VeriDetayi = VeriDetayi;
         if (VeriIsleyenKaynakli is not null) i.VeriIsleyenKaynakli = VeriIsleyenKaynakli;
         if (Sektor is not null && (i.Sektor is null || i.Sektor == "Diğer")) i.Sektor = Sektor;
-        i.AyristirmaYontemi = $"kural+llm ({Model ?? model})";
+        // Kural adımından geçmemiş kayıtlar (eski arşiv aktarımları) sadece LLM ile doldurulmuş olur.
+        var kuralVar = i.AyristirmaYontemi?.StartsWith("kural") == true;
+        i.AyristirmaYontemi = $"{(kuralVar ? "kural+llm" : "llm")} ({Model ?? model})";
     }
 }
 

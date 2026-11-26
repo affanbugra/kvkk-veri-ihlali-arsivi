@@ -44,7 +44,7 @@ public class Ihlal
 
     public DateTime EklenmeZamani { get; set; }
 
-    /// <summary>"kural" ya da "kural+llm (model adı)": yorum gerektiren alanların nasıl çıkarıldığı.</summary>
+    /// <summary>"kural", "kural+llm (model adı)" ya da "llm (model adı)" (kural adımından geçmemiş eski arşiv kayıtları): yorum gerektiren alanların nasıl çıkarıldığı.</summary>
     public string? AyristirmaYontemi { get; set; }
 }
 

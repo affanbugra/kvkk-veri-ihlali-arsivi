@@ -19,7 +19,6 @@ public class Guncelleyici(string veriKlasoru)
 
     string JsonYolu => Path.Combine(veriKlasoru, "ihlaller.json");
     string DurumYolu => Path.Combine(veriKlasoru, "durum.json");
-    string MetinKlasoru => Path.Combine(veriKlasoru, "metinler");
     string LlmYolu => Path.Combine(veriKlasoru, "llm-sonuclari.json");
     const int LlmCalismaBasinaEnFazla = 10;   // bir çalışmada LLM'e gönderilecek en fazla kayıt (yeni + geride kalanlar)
     static readonly TimeSpan LlmSureSiniri = TimeSpan.FromMinutes(10);   // LLM ne kadar yavaş olursa olsun çekim/yayın gecikmesin
@@ -55,7 +54,7 @@ public class Guncelleyici(string veriKlasoru)
                     var html = await GetAsync(oge.Url);
                     var d = KvkkSayfa.Detay(html) ?? throw new Exception("duyuru içeriği okunamadı");
                     var ihlal = KvkkAyristirici.Ayristir(oge.IcerikNo, oge.Url, d.Baslik, d.YayinTarihi ?? oge.TarihMetni, d.Maddeler, d.TamMetin);
-                    MetniKaydet(ihlal, d.TamMetin);
+                    MetinDosyasi.Yaz(veriKlasoru, ihlal, d.TamMetin);
                     if (arsiv.Ekle(ihlal).eklendi)
                     {
                         durum.BuCalismadaEklenen++;
@@ -96,8 +95,10 @@ public class Guncelleyici(string veriKlasoru)
     }
 
     /// <summary>
-    /// Henüz LLM'den geçmemiş KVKK kayıtlarını (önce en yeniler) LLM ile zenginleştirir.
-    /// LLM ayarı yoksa, servis yanıt vermezse ya da kota bittiyse sessizce atlanır; kayıtlar kural sonucuyla kalır
+    /// Henüz LLM'den geçmemiş ve tam metni olan kayıtları LLM ile zenginleştirir.
+    /// Sıra: önce KVKK sitesinden gelen yeni kayıtlar, sonra eski arşiv kayıtları (webrecord.media, archive.org...);
+    /// her grup içinde en yeniler önce. Böylece eski kayıt yığını yeni duyuruların işlenmesini geciktirmez.
+    /// LLM ayarı yoksa, servis yanıt vermezse ya da kota bittiyse sessizce atlanır; kayıtlar olduğu gibi kalır
     /// ve sonraki çalışmalarda tekrar denenir.
     /// </summary>
     async Task LlmIleZenginlestirAsync(Arsiv arsiv)
@@ -107,12 +108,14 @@ public class Guncelleyici(string veriKlasoru)
 
         var sonuclar = LlmSonuclari.Yukle(LlmYolu);
         var adaylar = arsiv.Kayitlar
-            .Where(x => x.Kaynak == "KVKK Sitesi" && !sonuclar.ContainsKey(x.Id) && File.Exists(Path.Combine(MetinKlasoru, $"{x.Id}.txt")))
-            .OrderByDescending(x => x.DuyuruTarihi)
+            .Where(x => !sonuclar.ContainsKey(x.Id) && !string.IsNullOrWhiteSpace(LlmKarsilastirma.Metin(veriKlasoru, x.Id)))
+            .OrderByDescending(x => x.Kaynak == "KVKK Sitesi")
+            .ThenByDescending(x => x.DuyuruTarihi)
             .Take(LlmCalismaBasinaEnFazla)
             .ToList();
+        var eskiSayisi = adaylar.Count(x => x.Kaynak != "KVKK Sitesi");
         if (adaylar.Count == 0) return;
-        Console.WriteLine($"LLM ({llm.Model}): {adaylar.Count} kayıt işlenecek.");
+        Console.WriteLine($"LLM ({llm.Model}): {adaylar.Count} kayıt işlenecek ({adaylar.Count - eskiSayisi} KVKK, {eskiSayisi} eski arşiv).");
 
         using var sure = new CancellationTokenSource(LlmSureSiniri);
         try
@@ -175,22 +178,6 @@ public class Guncelleyici(string veriKlasoru)
                 await Task.Delay(TimeSpan.FromSeconds(5 * deneme));
             }
         }
-    }
-
-    void MetniKaydet(Ihlal i, string tamMetin)
-    {
-        Directory.CreateDirectory(MetinKlasoru);
-        var no = i.Id.Replace("kvkk-", "");
-        var icerik = $"""
-            {i.Baslik}
-            Yayınlanma Tarihi: {i.DuyuruTarihi:dd.MM.yyyy}
-            Kaynak: {i.KaynakUrl}
-            Arşivlenme: {DateTime.UtcNow:dd.MM.yyyy HH:mm} UTC
-
-            {tamMetin}
-
-            """;
-        File.WriteAllText(Path.Combine(MetinKlasoru, $"{i.Id}.txt"), icerik, new UTF8Encoding(false));
     }
 
     static HttpClient YeniIstemci()
