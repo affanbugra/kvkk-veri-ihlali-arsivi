@@ -121,7 +121,7 @@ dotnet run --project src/Kvkk.Scraper -- wayback 20     # en fazla 20 kayıt (de
 - archive.org'u yormamak için istekler arasında 4,5 sn beklenir; ilk çalıştırma yaklaşık bir saat sürer. Yanıtlar `~/.cache/kvkk-arsiv/wayback` klasörüne önbelleklenir (`KVKK_ONBELLEK` ile değiştirilebilir); tekrar çalıştırmada aynı sayfa ikinci kez indirilmez.
 - KVKK'nın bot kontrolü sayfasını kaydetmiş kopyalar boyutundan tanınır ve atlanır.
 
-**İlk aktarım (Kasım 2026):** archive.org'dan 422 eski duyuru eklendi (2018–2026; 417'si tam metinli, 5'i yalnız liste bilgisiyle). Tam metinli 417 kaydın yorum gerektiren alanları EVREN'e gönderilmeden, metinler tek tek okunarak (Claude) dolduruldu ve `elle-uygula` ile eklendi; bu kayıtlarda ayrıştırma yöntemi `kural+llm (claude-opus-5-5)` yazar.
+**İlk aktarım (Kasım 2026):** archive.org'dan 423 eski duyuru eklendi (2018–2026; 418'i tam metinli, 5'i yalnız liste bilgisiyle). Kopyası otomatik açılamayan bir duyurunun (kvkk-8910) metni kopyadan elle alındı. Tam metinli 418 kaydın yorum gerektiren alanları EVREN'e gönderilmeden, metinler tek tek okunarak (Claude) dolduruldu ve `elle-uygula` ile eklendi; bu kayıtlarda ayrıştırma yöntemi `kural+llm (claude-opus-5-5)` yazar.
 
 ### Dışarıda hazırlanmış ayrıştırma sonuçları (`elle-uygula` komutu)
 
@@ -138,7 +138,7 @@ dotnet run --project src/Kvkk.Scraper -- elle-uygula <klasör> [model adı]
 
 **`Kvkk.Core` içindeki `Arsiv` sınıfını kullanın**: aynı kayıt (aynı Id veya aynı firma + aynı duyuru tarihi) ikinci kez eklenmez.
 
-**İş bölümü:** Aktarımın görevi sadece veriyi toplayıp eklemektir; kaynakta olan alanları doldurun, gerisini boş bırakın. İhlal türü, veri kategorileri, sektör, kişi dökümü gibi alanlar sonradan bu repodaki botun LLM adımıyla, her gün azar azar (önce yeni KVKK kayıtları, sonra eski arşiv kayıtları) doldurulur. Projenin LLM anahtarı paylaşılmaz; aktarım için LLM gerekmez.
+**İş bölümü:** Aktarımın görevi veriyi toplayıp eklemektir; kaynakta olan alanları doldurun, gerisini boş bırakın. Metni olan kayıtların yorum gerektiren alanları (ihlal türü, veri kategorileri, sektör, kişi dökümü) sonradan doldurulur: ya botun LLM adımı her gün azar azar (önce yeni KVKK kayıtları), ya da toplu aktarımlarda metinler okunarak hazırlanıp `elle-uygula` ile. Projenin LLM anahtarı paylaşılmaz; aktarım için LLM gerekmez.
 
 ```csharp
 using Kvkk.Core;

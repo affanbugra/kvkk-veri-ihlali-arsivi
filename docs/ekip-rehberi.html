@@ -86,7 +86,7 @@
 <div class="bant">
   <span class="hap">Ekip rehberi · Kasım 2026</span>
   <h1>KVKK İhlal Arşivi</h1>
-  <p>Proje ne yapıyor, nasıl çalışıyor ve 2. aşamada (eski kayıtların eklenmesi) senin ne yapman gerekiyor.</p>
+  <p>Proje ne yapıyor, nasıl çalışıyor; 2. aşamada (eski kayıtların eklenmesi) neler yapıldı ve ne kaldı.</p>
 </div>
 
 <section>
@@ -100,9 +100,9 @@
       <p class="soluk" style="margin:4px 0 0">KVKK sitesindeki duyurular günde 2 kez otomatik arşivleniyor ve uygulamada gösteriliyor.</p>
     </div>
     <div class="vurgu-kutu">
-      <div class="kart-baslik" style="color:var(--kirmizi-koyu)">2. aşama · senin görevin</div>
-      <div class="kart-deger">Siteden silinmiş eski kayıtları toplamak</div>
-      <p style="margin:4px 0 0">Ekim 2024 – Eylül 2026 arası ve öncesi. Sadece topla ve ekle; kategorize etmeyi sistemin LLM'i yapar.</p>
+      <div class="kart-baslik" style="color:var(--kirmizi-koyu)">2. aşama · archive.org tamamlandı</div>
+      <div class="kart-deger">423 eski duyuru eklendi (2018–2026)</div>
+      <p style="margin:4px 0 0">Ömer'in <code>wayback</code> aktarıcısıyla toplandı, 418'i tam metinli ve ayrıştırılmış. Kalan: webrecord.media'da archive.org'da olmayan duyuru var mı kontrolü.</p>
     </div>
   </div>
 </section>
@@ -121,9 +121,9 @@
   <ul class="duz">
     <li><b>Hiçbir şey kaçmaz:</b> Her çalışma sitedeki tüm listeyi arşivle karşılaştırır; bir gün aksarsa sonraki çalışma eksiği tamamlar.</li>
     <li><b>Alarm:</b> ~2 gün üst üste veri alınamazsa GitHub e-posta gönderir.</li>
-    <li><b>Kapsam çubuğu:</b> Uygulamanın sol altında gri kısım = senin ekleyeceğin arşiv kayıtları, yeşil kısım = KVKK'dan canlı çekilenler. Sen veri ekledikçe gri kısım kendiliğinden dolar.</li>
+    <li><b>Kapsam çubuğu:</b> Uygulamanın sol altında gri kısım = eski arşiv kayıtları (archive.org vb.), yeşil kısım = KVKK'dan canlı çekilenler. Yeni kaynaktan kayıt eklendikçe gri kısım kendiliğinden dolar.</li>
     <li><b>Ayrıştırma (iki katman):</b> Kesin alanlar (tarih, karar no, firma) kurallarla (regex) çıkarılır. Yorum gerektirenler (ihlal türü, "140.000 öğrenci + 4.500 personel" gibi kişi dökümü ve toplamı, kişi grubu, veri kategorileri, sektör) bir LLM'e (EVREN · deepseek-v4.1-flash) sorulur. LLM'in her cevabı metne karşı doğrulanır; tutmayan alan kural sonucuyla kalır. Bulunamayan alan sitede "—", Excel'de "Belirtilmemiş" görünür.</li>
-    <li><b>LLM azar azar ve bir kez çalışır:</b> Her çalışmada LLM'den geçmemiş en fazla 10 kayıt işlenir (önce en yeniler, sonra eski arşiv kayıtları), toplam süre 10 dakikayla sınırlıdır. Sonuç <code>data/llm-sonuclari.json</code>'a yazılır; aynı kayıt bir daha gönderilmez. LLM yanıt vermezse sistem kurallarla devam eder, kayıt sonraki çalışmada tekrar denenir.</li>
+    <li><b>LLM azar azar ve bir kez çalışır:</b> Her çalışmada LLM'den geçmemiş en fazla 10 kayıt işlenir (önce yeni KVKK kayıtları, sonra varsa eski arşiv kayıtları; archive.org'dan gelen 418 kayıt zaten işlenmiş olarak eklendi), toplam süre 10 dakikayla sınırlıdır. Sonuç <code>data/llm-sonuclari.json</code>'a yazılır; aynı kayıt bir daha gönderilmez. LLM yanıt vermezse sistem kurallarla devam eder, kayıt sonraki çalışmada tekrar denenir.</li>
   </ul>
 </section>
 
@@ -172,27 +172,21 @@
 </section>
 
 <section>
-  <h2><span class="no">5</span> 2. aşama: senin yapman gerekenler</h2>
-  <p>Hedef: KVKK sitesinden silinmiş eski duyuruları, mevcut kayıtlarla <b>aynı formatta</b> <code>data/ihlaller.json</code>'a eklemek. Senin işin <b>sadece veriyi toplamak ve eklemek</b>: kaynakta ne varsa onu yaz. Tür, kategori, sektör gibi alanları sınıflandırmak zorunda değilsin; eklenen kayıtlar sistemin LLM'i tarafından her gün azar azar işlenir. Eklenen kayıtlar sitede hemen görünür.</p>
+  <h2><span class="no">5</span> 2. aşama: yapılanlar ve kalan iş</h2>
+  <p>Hedef: KVKK sitesinden silinmiş eski duyuruları, mevcut kayıtlarla <b>aynı formatta</b> <code>data/ihlaller.json</code>'a eklemek.</p>
 
   <ol class="adimlar">
-    <li><b>Projeyi kur ve çalıştır</b>
-      .NET 10 SDK'yı kur, repoyu klonla, <code>scripts/yerel-calistir.sh</code> ile uygulamayı localhost:5080'de aç. Bir kaydın JSON'una ve uygulamadaki görünümüne bak.</li>
-    <li><b>Kaynakları incele</b>
-      <b>webrecord.media/kvkk-veri-ihlalleri</b>: Ekim 2024 – Eylül 2026 arası; firma, tarih, tür, kişi sayısı, veri türleri var.<br>
-      <b>archive.org</b>: KVKK duyuru sayfalarının eski kopyaları olabilir; bulunursa en değerli kaynak bu (tam metin).<br>
-      GitHub'da daha önce yapılmış benzer projeler / diğer haber siteleri de olabilir.</li>
-    <li><b>Aktarım kodunu yaz</b>
-      Önerim: <code>Kvkk.Scraper</code>'a yeni bir komut ekle (örn. <code>ice-aktar-webrecord</code>). Kayıtları <code>Ihlal</code> nesnesine çevir ve <b>mutlaka <code>Arsiv.Ekle(...)</code> ile ekle</b>; aynı kayıt (aynı id ya da aynı firma + aynı tarih) iki kez girmez. Kaynakta duyuruya ait ne kadar metin varsa <code>data/metinler/{id}.txt</code> olarak kaydet; LLM bu metinden çalışır, ne kadar çok metin o kadar iyi sonuç.</li>
-    <li><b>archive.org'da orijinal KVKK sayfası bulursan</b>
-      HTML'i mevcut ayrıştırıcıya ver: <code>KvkkSayfa.Detay(html)</code> + <code>KvkkAyristirici.Ayristir(...)</code>. Güncel kayıtlarla birebir aynı alanlar çıkar. Tam metni <code>data/metinler/{id}.txt</code> olarak kaydet; detay sayfasında görünür.</li>
-    <li><b>Kontrol et</b>
-      Yerelde siteyi aç: tabloda "Kaynak" sütunu ve filtresi kendiliğinden çıkar. Rastgele 5–10 kaydı orijinal kaynağıyla karşılaştır.</li>
-    <li><b>Gönder</b>
-      Yeni bir branch aç, değişiklikleri commit'le, Pull Request oluştur. Birlikte bakıp birleştiririz; birleşince kayıtlar uygulamada görünür.</li>
+    <li><b>archive.org aktarımı (tamamlandı)</b>
+      <code>dotnet run --project src/Kvkk.Scraper -- wayback</code> komutu archive.org'daki KVKK duyuru kopyalarını ve eski liste sayfalarını tarar; KVKK'nın üç site tasarımını da okur. İlk çalıştırmada 444 duyuru bulundu: 21'i hâlâ KVKK sitesinde olduğu için günlük bota bırakıldı, <b>423'ü eklendi</b> (418 tam metinli, 5'i yalnız liste bilgisiyle). Tekrar çalıştırmak güvenlidir; arşivde olanlar atlanır.</li>
+    <li><b>Ayrıştırma (tamamlandı)</b>
+      Tam metinli 418 kaydın yorum gerektiren alanları (tür, kişi sayısı ve dökümü, kişi grubu, veri kategorileri, sektör, tarihler) EVREN'e gönderilmeden, metinler tek tek okunarak (Claude) dolduruldu ve <code>elle-uygula</code> komutuyla eklendi. Her değer LLM cevaplarıyla aynı doğrulamadan geçti (sayı ve tarihler metinde geçmeli, kategoriler sabit listeden). Bu kayıtlarda ayrıştırma yöntemi <code>kural+llm (claude-opus-5-5)</code> yazar.</li>
+    <li><b>Kalan: webrecord.media kontrolü</b>
+      <b>webrecord.media/kvkk-veri-ihlalleri</b> Ekim 2024 – Eylül 2026 arasını kapsıyor. Bu dönemin duyurularının çoğu artık arşivde; orada olup arşivde olmayan duyuru varsa eklenmeli. Önerim: <code>Kvkk.Scraper</code>'a bir komut (örn. <code>ice-aktar-webrecord</code>), kayıtları <b>mutlaka <code>Arsiv.Ekle(...)</code> ile ekle</b>; aynı kayıt (aynı id ya da aynı firma + aynı tarih) iki kez girmez.</li>
+    <li><b>Kontrol et ve gönder</b>
+      Yerelde uygulamayı aç (<code>scripts/yerel-calistir.sh</code> → localhost:5080), rastgele 5–10 kaydı orijinal kaynağıyla karşılaştır. Yeni bir branch'te commit'le ve Pull Request aç.</li>
   </ol>
 
-  <pre class="kod"><span class="y">// Örnek: bir webrecord kaydını arşive eklemek</span>
+  <pre class="kod"><span class="y">// Örnek: başka bir kaynaktan bir kaydı arşive eklemek</span>
 var arsiv = Arsiv.Yukle(<span class="s">"data/ihlaller.json"</span>);
 
 var kayit = new Ihlal
@@ -204,7 +198,7 @@ var kayit = new Ihlal
     Kaynak = <span class="s">"webrecord.media"</span>,
     KaynakUrl = <span class="s">"https://..."</span>,
 };
-<span class="y">// Tür, kategori, sektör vb. yazmana gerek yok: sistemin LLM'i sonradan doldurur.</span>
+<span class="y">// Tür, kategori, sektör vb. yazmana gerek yok: metni varsa sistem sonradan doldurur.</span>
 
 arsiv.Ekle(kayit);
 arsiv.Kaydet(<span class="s">"data/ihlaller.json"</span>);</pre>
@@ -213,7 +207,7 @@ arsiv.Kaydet(<span class="s">"data/ihlaller.json"</span>);</pre>
 <section>
   <h2><span class="no">6</span> Dikkat edilecekler</h2>
   <div class="iki">
-    <div class="kutu"><div class="kart-deger">Uydurma veri yok</div><p class="soluk" style="margin:4px 0 0">Bilinmeyen alanı boş bırak. Tahmin etme; sınıflandırmayı sistemin LLM'i yapar.</p></div>
+    <div class="kutu"><div class="kart-deger">Uydurma veri yok</div><p class="soluk" style="margin:4px 0 0">Bilinmeyen alanı boş bırak. Tahmin etme; sınıflandırma metinden ayrıca yapılır.</p></div>
     <div class="kutu"><div class="kart-deger">Nazik tarama</div><p class="soluk" style="margin:4px 0 0">İstekler arasında 1–2 sn bekle. Siteler bot koruması gösterirse aşmaya çalışma, bize sor.</p></div>
     <div class="kutu"><div class="kart-deger">Öncelik sırası</div><p class="soluk" style="margin:4px 0 0">Aynı duyuru birden fazla yerde varsa önce tam metinli kaynağı (archive.org) ekle.</p></div>
     <div class="vurgu-kutu"><div class="kart-deger" style="color:var(--kirmizi-koyu)">API anahtarı paylaşılmaz</div><p style="margin:4px 0 0">Projenin EVREN anahtarı kişiseldir ve kullanım şartları paylaşımı yasaklar. Aktarım için LLM gerekmez; kendi denemelerin için e-Devlet ile kendi EVREN anahtarını alabilirsin.</p></div>
