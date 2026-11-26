@@ -1,0 +1,27 @@
+Kamuoyu Duyurusu (Veri İhlali Bildirimi) – Doğanay Ürgüplüoğlu (https://www.redgalaxygame.space)
+Yayınlanma Tarihi: 05.08.2026
+Kaynak: https://web.archive.org/web/20260818014809/https://www.kvkk.gov.tr/Icerik/8893/kamuoyu-duyurusu-veri-ihlali-bildirimi-doganay-urgupluoglu-https-www-redgalaxygame-space
+Özgün adres: https://www.kvkk.gov.tr/Icerik/8893/kamuoyu-duyurusu-veri-ihlali-bildirimi-doganay-urgupluoglu-https-www-redgalaxygame-space
+Arşivlenme: 26.11.2026 11:49 UTC
+
+Bilindiği üzere, 6698 sayılı Kişisel Verilerin Korunması Kanunu’nun “Veri güvenliğine ilişkin yükümlülükler” başlıklı 12’nci maddesinin (5) numaralı fıkrası “İşlenen kişisel verilerin kanuni olmayan yollarla başkaları tarafından elde edilmesi hâlinde, veri sorumlusu bu durumu en kısa sürede ilgilisine ve Kurula bildirir. Kurul, gerekmesi hâlinde bu durumu, kendi internet sitesinde ya da uygun göreceği başka bir yöntemle ilan edebilir.” hükmünü amirdir.
+
+Veri sorumlusu sıfatını haiz Doğanay Ürgüplüoğlu tarafından Kurula iletilen veri ihlal bildiriminde özetle;
+
+• İhlalin 02.08.2026-03.08.2026 tarihleri arasında gerçekleştiği, 03.08.2026 tarihinde tespit edildiği,
+
+• İhlalin, veri sorumlusunun sistemlerine daha önce sınırlı erişim yetkisi verilmiş eski bir ekip üyesinin, kendisine tanınan yetkinin sınırlarını aşarak sunucu tarafındaki yazılım depolarına erişim sağlaması, veritabanını yetkisiz şekilde kopyalayıp ticari amaçla kullanması ve akabinde veritabanını silmesi suretiyle gerçekleştiği,
+
+• İhlalden etkilenen ilgili kişi grubunun; çalışanlar, kullanıcılar, aboneler ve müşteriler/potansiyel müşteriler olduğu,
+
+• İhlalden etkilenen kişisel verilerin; e-posta adresleri, kullanıcı adları, parola özetleri (hash), parola sıfırlama kodları, IP adresleri ile cihaz ve işletim sistemi bilgileri, kullanıcılar arası özel mesajlar, oyun içi genel sohbet, Google Play satın alma kayıtları, Xsolla ödeme kayıtları, iç yazışmalar ve işlem kayıtları, envanter, ilerleme ve oyun içi işlem kayıtları olduğu,
+
+• İhlalden etkilenen ilgili kişi sayısının 7.507 olduğu,
+
+• İlgili kişilerin; “doganayurgupluoglu@gmail.com” e-posta adresi, internet sitesi “https://www.redgalaxygame.space/”, oyun istemcisi veya resmî Discord topluluk sunucusu “https://discord.gg/redgalaxy” üzerinden ihlal hakkında bilgi alabilecekleri
+
+bilgilerine yer verilmiştir.
+
+Konuya ilişkin inceleme devam etmekle birlikte, Kişisel Verileri Koruma Kurulunun 05.08.2026 tarih ve 2026/1636 sayılı Kararı ile söz konusu veri ihlali bildiriminin Kurumun internet sitesinde ilan edilmesine karar verilmiştir.
+
+Kamuoyuna saygıyla duyurulur.

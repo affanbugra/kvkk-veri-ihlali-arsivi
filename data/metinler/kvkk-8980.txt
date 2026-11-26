@@ -1,0 +1,25 @@
+Kamuoyu Duyurusu (Veri İhlali Bildirimi) – Taşkınırmak Giyim Sanayi ve Ticaret Anonim Şirketi
+Yayınlanma Tarihi: 16.09.2026
+Kaynak: https://web.archive.org/web/20261006185015/https://www.kvkk.gov.tr/Icerik/8980/kamuoyu-duyurusu-veri-ihlali-bildirimi-taskinirmak-giyim-sanayi-ve-ticaret-anonim-sirketi
+Özgün adres: https://www.kvkk.gov.tr/Icerik/8980/kamuoyu-duyurusu-veri-ihlali-bildirimi-taskinirmak-giyim-sanayi-ve-ticaret-anonim-sirketi
+Arşivlenme: 26.11.2026 11:53 UTC
+
+Bilindiği üzere, 6698 sayılı Kişisel Verilerin Korunması Kanunu’nun “Veri güvenliğine ilişkin yükümlülükler” başlıklı 12’nci maddesinin (5) numaralı fıkrası “İşlenen kişisel verilerin kanuni olmayan yollarla başkaları tarafından elde edilmesi hâlinde, veri sorumlusu bu durumu en kısa sürede ilgilisine ve Kurula bildirir. Kurul, gerekmesi hâlinde bu durumu, kendi internet sitesinde ya da uygun göreceği başka bir yöntemle ilan edebilir.” hükmünü amirdir.
+
+Veri sorumlusu sıfatını haiz Taşkınırmak Giyim Sanayi ve Ticaret Anonim Şirketi tarafından Kurula iletilen veri ihlal bildiriminde özetle;
+
+• Veri sorumlusuna ait verilerin bulunduğu veri işleyen sistemlerindeki bir sunucuya yetkisiz erişim sağlanması sonucunda ihlalin gerçekleştiği,
+
+• Ad, soyadı, telefon numarası, e-posta adresi, adres, hash’lenmiş parola ve yönetim paneli hesap bilgilerinin ihlalden etkilendiği,
+
+• İhlalden etkilenen ilgili kişi gruplarının; çalışanlar, aboneler/üyeler, müşteriler ve potansiyel müşteriler olduğu,
+
+• İhlalden etkilenen ilgili kişi sayısının 29.265 olduğu,
+
+• İlgili kişilerin e-posta (kvkk@imza.com.tr), telefon (0212 231 20 12), kayıtlı elektronik posta (imza@hs05.kep.tr) ve web sitesi (www.imza.com.tr) aracılığıyla ihlal hakkında bilgi alabilecekleri
+
+bilgilerine yer verilmiştir.
+
+Konuya ilişkin inceleme devam etmekle birlikte, Kişisel Verileri Koruma Kurulunun 16.09.2026 tarih ve 2026/2039 sayılı Kararı ile söz konusu veri ihlali bildiriminin Kurumun internet sitesinde ilan edilmesine karar verilmiştir.
+
+Kamuoyuna saygıyla duyurulur.

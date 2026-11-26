@@ -1,0 +1,25 @@
+Kamuoyu Duyurusu (Veri İhlali Bildirimi) – Ficosa International Otomotiv San. ve Tic. AŞ
+Yayınlanma Tarihi: 29.12.2020
+Kaynak: https://web.archive.org/web/20201230150105/https://www.kvkk.gov.tr/Icerik/6851/Kamuoyu-Duyurusu-Veri-Ihlali-Bildirimi-Ficosa-International-Otomotiv-San-ve-Tic-AS
+Özgün adres: https://www.kvkk.gov.tr/Icerik/6851/Kamuoyu-Duyurusu-Veri-Ihlali-Bildirimi-Ficosa-International-Otomotiv-San-ve-Tic-AS
+Arşivlenme: 26.11.2026 11:28 UTC
+
+Bilindiği üzere, 6698 sayılı Kişisel Verilerin Korunması Kanununun “Veri güvenliğine ilişkin yükümlülükler” başlıklı 12 nci maddesinin (5) numaralı fıkrası “İşlenen kişisel verilerin kanuni olmayan yollarla başkaları tarafından elde edilmesi hâlinde, veri sorumlusu bu durumu en kısa sürede ilgilisine ve Kurula bildirir. Kurul, gerekmesi hâlinde bu durumu, kendi internet sitesinde ya da uygun göreceği başka bir yöntemle ilan edebilir.” hükmünü amirdir.
+
+Veri sorumlusu sıfatını haiz olan Ficosa International Otomotiv San. ve Tic. AŞ tarafından Kurumumuza gönderilen kişisel veri ihlali bildiriminde özetle;
+
+• Veri sorumlusunun sunucularına 16.12.2020 tarihinde fidye saldırısının gerçekleştirildiği ve dosyaların şifrelendiği,
+
+• İhlalin log kayıtlarında bir problem olduğunun fark edilmesiyle tespit edildiği,
+
+• İhlalden etkilenen kişisel verilerin; ad, soyadı, e-posta ve/veya telefon numarası olduğu ancak bilişim incelemesinin devam ettiği,
+
+• İhlalden çalışanların, müşterilerin, tedarikçiler ve hizmet sağlayıcıların etkilendiği
+
+• İhlalden tahmini 1084 kişinin etkilendiği, incelemenin devam ettiği dolayısıyla kişi ve kayıt sayısının tam olarak bilinmediği,
+
+ifade edilmiştir.
+
+Konuya ilişkin inceleme devam etmekle birlikte, Kişisel Verileri Koruma Kurulunun 29.12.2020 tarih ve 2020/1011 sayılı Kararı ile söz konusu veri ihlali bildiriminin Kurumun internet sayfasında ilan edilmesine karar verilmiştir.
+
+Kamuoyuna saygıyla duyurulur.

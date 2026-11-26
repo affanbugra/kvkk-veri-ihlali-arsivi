@@ -1,0 +1,27 @@
+Kamuoyu Duyurusu (Veri İhlali Bildirimi) – Baltaş Eksen Seçme Değerlendirme Eğitim ve Org. Tic. AŞ
+Yayınlanma Tarihi: 24.06.2026
+Kaynak: https://web.archive.org/web/20260727105914/https://www.kvkk.gov.tr/Icerik/8781/kamuoyu-duyurusu-veri-ihlali-bildirimi-baltas-eksen-secme-degerlendirme-egitim-ve-org-tic-as
+Özgün adres: https://www.kvkk.gov.tr/Icerik/8781/kamuoyu-duyurusu-veri-ihlali-bildirimi-baltas-eksen-secme-degerlendirme-egitim-ve-org-tic-as
+Arşivlenme: 26.11.2026 11:48 UTC
+
+Bilindiği üzere, 6698 sayılı Kişisel Verilerin Korunması Kanununun “Veri güvenliğine ilişkin yükümlülükler” başlıklı 12 nci maddesinin (5) numaralı fıkrası “İşlenen kişisel verilerin kanuni olmayan yollarla başkaları tarafından elde edilmesi hâlinde, veri sorumlusu bu durumu en kısa sürede ilgilisine ve Kurula bildirir. Kurul, gerekmesi hâlinde bu durumu, kendi internet sitesinde ya da uygun göreceği başka bir yöntemle ilan edebilir.” hükmünü amirdir.
+
+Veri sorumlusu sıfatını haiz Baltaş Eksen Seçme Değerlendirme Eğitim ve Org. Tic. AŞ tarafından Kurula iletilen veri ihlal bildiriminde özetle;
+
+• Veri sorumlusunun SQL Injection saldırısına maruz kaldığı,
+
+• İhlalin 03-08.06.2026 tarihleri arasında gerçekleştiği ve 16.06.2026 tarihinde tespit edildiği,
+
+• Teknik incelemenin devam ettiği, etkilenen veri kategorilerinin kesin olarak belirlenemediği,
+
+• Mevcut delil bulgularına göre; web uygulamasına kayıtlı kullanıcılara ait kimlik ve iletişim verileri, oturum ve erişim logları (işlem güvenliği), SharePoint klasöründe yer alan kurumsal dosyalar kapsamında müşteri/iş ortağına ait bilgilerin (müşteri işlem) ihlalden etkilenmiş olabileceği,
+
+• İhlalden etkilenen ilgili kişi gruplarının; çalışanlar, kullanıcılar, müşteriler ve potansiyel müşteriler ile henüz bilinmeyen diğer kişiler olabileceği
+
+• İhlalden etkilenen kişi ve kayıt sayısının henüz bilinmediği
+
+bilgilerine yer verilmiştir.
+
+Konuya ilişkin inceleme devam etmekle birlikte, Kişisel Verileri Koruma Kurulunun 24.06.2026 tarih ve 2026/1264 sayılı Kararı ile söz konusu veri ihlali bildiriminin Kurumun internet sitesinde ilan edilmesine karar verilmiştir.
+
+Kamuoyuna saygıyla duyurulur.

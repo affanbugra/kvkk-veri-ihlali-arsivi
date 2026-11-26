@@ -1,0 +1,27 @@
+Kamuoyu Duyurusu (Veri İhlali Bildirimi) – Yakupoğlu Tekstil ve Deri Sanayi Ticaret A.Ş.
+Yayınlanma Tarihi: 02.09.2026
+Kaynak: https://web.archive.org/web/20261006191201/https://www.kvkk.gov.tr/Icerik/8923/kamuoyu-duyurusu-veri-ihlali-bildirimi-yakupoglu-tekstil-ve-deri-sanayi-ticaret-a-s
+Özgün adres: https://www.kvkk.gov.tr/Icerik/8923/kamuoyu-duyurusu-veri-ihlali-bildirimi-yakupoglu-tekstil-ve-deri-sanayi-ticaret-a-s
+Arşivlenme: 26.11.2026 11:50 UTC
+
+Bilindiği üzere, 6698 sayılı Kişisel Verilerin Korunması Kanunu’nun “Veri güvenliğine ilişkin yükümlülükler” başlıklı 12’nci maddesinin (5) numaralı fıkrası “İşlenen kişisel verilerin kanuni olmayan yollarla başkaları tarafından elde edilmesi hâlinde, veri sorumlusu bu durumu en kısa sürede ilgilisine ve Kurula bildirir. Kurul, gerekmesi hâlinde bu durumu, kendi internet sitesinde ya da uygun göreceği başka bir yöntemle ilan edebilir.” hükmünü amirdir.
+
+Veri sorumlusu sıfatını haiz Yakupoğlu Tekstil ve Deri Sanayi Ticaret A.Ş. tarafından Kurula iletilen veri ihlali bildiriminde özetle;
+
+• Veri sorumlusunun e-ticaret faaliyetine ilişkin tüm bilişim altyapısı, uygulama yazılımı ve sunucu/bulut hizmeti kapsamında hizmet aldığı veri işleyeninin sistemleri içerisinde bulunan bir sunucuya yetkisiz erişim sağlanması sonucu ihlalin gerçekleştiği,
+
+• İhlalin, veri işleyenin veri sorumlusuna 27.08.2026 tarihinde bildirmesiyle tespit edildiği,
+
+• İhlalden kimlik, iletişim ve işlem güvenliği kategorilerindeki; ad, soyad, e-posta adresi, adres, telefon numarası, kullanıcı giriş bilgilerinin (hash’li) etkilendiğinin belirtildiği,
+
+• İhlalden etkilenen ilgili kişi sayısı ve kayıt sayısının net olarak belirlenemediği,
+
+• İhlalden etkilenen ilgili kişi gruplarının kullanıcılar ve müşteriler olduğu,
+
+• İlgili kişilerin, veri sorumlusunun yakupoglutekstil@hs01.kep.tr KEP adresi ve 0312 398 12 13 numaralı telefon aracılığıyla ihlal hakkında bilgi alabilecekleri
+
+bilgilerine yer verilmiştir.
+
+Konuya ilişkin inceleme devam etmekle birlikte, Kişisel Verileri Koruma Kurulunun 02.09.2026 tarih ve 2026/1887 sayılı Kararı ile söz konusu veri ihlali bildiriminin Kurumun internet sitesinde ilan edilmesine karar verilmiştir.
+
+Kamuoyuna saygıyla duyurulur.

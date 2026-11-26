@@ -1,0 +1,31 @@
+Kamuoyu Duyurusu (Veri İhlali Bildirimi) – Telcoset İleri Teknoloji Stratejik İş Geliştirme Danışmanlık A.Ş.
+Yayınlanma Tarihi: 28.09.2023
+Kaynak: https://web.archive.org/web/20230929061157/https://www.kvkk.gov.tr/Icerik/7717/Kamuoyu-Duyurusu-Veri-Ihlali-Bildirimi-Telcoset-Ileri-Teknoloji-Stratejik-Is-Gelistirme-Danismanlik-A-S-
+Özgün adres: https://www.kvkk.gov.tr/Icerik/7717/Kamuoyu-Duyurusu-Veri-Ihlali-Bildirimi-Telcoset-Ileri-Teknoloji-Stratejik-Is-Gelistirme-Danismanlik-A-S-
+Arşivlenme: 26.11.2026 11:39 UTC
+
+Bilindiği üzere, 6698 sayılı Kişisel Verilerin Korunması Kanunu’nun “Veri güvenliğine ilişkin yükümlülükler” başlıklı 12’nci maddesinin (5) numaralı fıkrası “İşlenen kişisel verilerin kanuni olmayan yollarla başkaları tarafından elde edilmesi hâlinde, veri sorumlusu bu durumu en kısa sürede ilgilisine ve Kurula bildirir. Kurul, gerekmesi hâlinde bu durumu, kendi internet sitesinde ya da uygun göreceği başka bir yöntemle ilan edebilir.” hükmünü amirdir.
+
+Veri sorumlusu sıfatını haiz olan Telcoset İleri Teknoloji Stratejik İş Geliştirme Danışmanlık A.Ş tarafından Kurula iletilen veri ihlal bildiriminde özetle;
+
+• İhlalin, 15 Ekim 2022 tarihinde veri sorumlusu sistemlerine fidye yazılımı saldırısı bulunulması şeklinde gerçekleştiği,
+
+• Yedekler üzerinden sisteme tekrardan erişimin sağlanması ve herhangi bir veri sızıntısının yaşanmadığının düşünülmesi sebebiyle veri ihlal bildiriminde bulunulmadığı,
+
+• Tehdit istihbaratı faaliyeti kapsamında bazı bilgilerin saldırganlar tarafından ele geçirildiği ve internette satıldığı veya satılmaya çalışıldığı yönünde 18.09.2023 tarihinde istihbarat alındığı,
+
+• Yapılan incelmelerde söz konusu tarihlerde uğranılan siber saldırıya ilişkin verilerin dark web’de yer aldığının görüldüğü,
+
+• İhlalden kişisel verilerden “kimlik, iletişim, özlük, hukuki işlem, işlem güvenliği, mesleki deneyim verileri” ile özel nitelikli kişisel verilerden “sağlık bilgisi ve ceza mahkumiyeti ve güvenlik tedbiri verilerinin” etkilendiği,
+
+• İhlalden etkilenen ilgili kişi gruplarının çalışanlar, tüzel kişi (müşteri, potansiyel müşteri ve tedarikçi) çalışanları, tedarikçiler, tedarikçi yetkilileri olduğu,
+
+• İhlalden etkilenen kişi sayısına yönelik çalışmaların halen devam ettiği ancak tahmini kişi sayısının 1000’in üzerinde olduğu,
+
+• İlgili kişilerin veri ihlaliyle ilgili olarak kvkk@telcoset.com.tr e-posta adresinden bilgi alabilecekleri
+
+bilgilerine yer verilmiştir.
+
+Konuya ilişkin inceleme devam etmekle birlikte, Kişisel Verileri Koruma Kurulunun 28.09.2023 tarih ve 2023/1684 sayılı Kararı ile söz konusu veri ihlali bildiriminin Kurumun internet sitesinde ilan edilmesine karar verilmiştir.
+
+Kamuoyuna saygıyla duyurulur.

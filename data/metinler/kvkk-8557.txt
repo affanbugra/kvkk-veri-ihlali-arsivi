@@ -1,0 +1,23 @@
+Kamuoyu Duyurusu (Veri İhlali Bildirimi) – Beyçelik Holding A.Ş. ve Grup Şirketleri
+Yayınlanma Tarihi: 11.12.2025
+Kaynak: https://web.archive.org/web/20260124152855/https://www.kvkk.gov.tr/Icerik/8557/kamuoyu-duyurusu-veri-ihlali-bildirimi-beycelik-holding-a-s-ve-grup-sirketleri
+Özgün adres: https://www.kvkk.gov.tr/Icerik/8557/kamuoyu-duyurusu-veri-ihlali-bildirimi-beycelik-holding-a-s-ve-grup-sirketleri
+Arşivlenme: 26.11.2026 11:45 UTC
+
+Bilindiği üzere, 6698 sayılı Kişisel Verilerin Korunması Kanununun “Veri güvenliğine ilişkin yükümlülükler” başlıklı 12 nci maddesinin (5) numaralı fıkrası “İşlenen kişisel verilerin kanuni olmayan yollarla başkaları tarafından elde edilmesi hâlinde, veri sorumlusu bu durumu en kısa sürede ilgilisine ve Kurula bildirir. Kurul, gerekmesi hâlinde bu durumu, kendi internet sitesinde ya da uygun göreceği başka bir yöntemle ilan edebilir.” hükmünü amirdir.
+
+Veri sorumlusu sıfatını haiz; Beyçelik Holding AŞ, Bak Enerji Üretimi AŞ, Ber Enerji Üretim AŞ, BEWEN Enerji AŞ, Beyçelik Elawan Yenilenebilir Enerji Üretim AŞ, Beyçelik Gestamp Otomotiv Sanayi AŞ, Beyçelik Gestamp Şasi Otomotiv Sanayi AŞ, Beyçelik Gestamp Teknoloji ve Kalıp Sanayi AŞ, Beyçelik Sigorta Aracılık Hizmetleri Anonim Şirketi, Çelikform Gestamp Otomotiv AŞ, Gesbey Enerji Türbini Kule Üretim San. Tic. AŞ, Gescrap Turkey Metal San. Tic. AŞ, Sabaş Elektrik Üretim AŞ, Warmhaus Isıtma ve Soğutma Sistemleri San. Tic. AŞ, YGT Elektrik Üretim AŞ tarafından Kuruma intikal eden veri ihlal bildirimlerinde özetle:
+
+• İhlalin Beyçelik Gestamp Otomotiv Sanayi AŞ’nin sunucularına 04.12.2025 tarihinde fidye yazılımı yüklenerek sistemlerinin şifrelenmesi sonucu gerçekleştiği,
+
+• İhlalden etkilenen ilgili kişi gruplarının henüz bilinmediği,
+
+• Saldırıya uğrayan sunucular bünyesinde tutulan kişisel veri kategorilerinin ayrıştırılmasının teknik olarak bu aşamada mümkün olmadığı, incelemelerin devam ettiği
+
+• İhlalden etkilenen kişi sayısının henüz tespit edilemediği incelemelerin devam ettiği
+
+bilgilerine yer verilmiştir.
+
+Konuya ilişkin inceleme devam etmekle birlikte, Kişisel Verileri Koruma Kurulunun 11/12/2025 tarih ve 2025/2385 Kararı ile söz konusu veri ihlal bildirimlerinin Kurumun internet sitesinde ilan edilmesine karar verilmiştir.
+
+Kamuoyuna saygıyla duyurulur.

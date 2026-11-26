@@ -1,0 +1,29 @@
+Kamuoyu Duyurusu (Veri İhlali Bildirimi) – Sakarya Üniversitesi Teknoloji Geliştirme Bölgeleri Yönetici A.Ş.
+Yayınlanma Tarihi: 02.09.2026
+Kaynak: https://web.archive.org/web/20260909060605/https://www.kvkk.gov.tr/Icerik/8913/kamuoyu-duyurusu-veri-ihlali-bildirimi-sakarya-universitesi-teknoloji-gelistirme-bolgeleri-yonetici-a-s
+Özgün adres: https://www.kvkk.gov.tr/Icerik/8913/kamuoyu-duyurusu-veri-ihlali-bildirimi-sakarya-universitesi-teknoloji-gelistirme-bolgeleri-yonetici-a-s
+Arşivlenme: 26.11.2026 11:49 UTC
+
+Bilindiği üzere, 6698 sayılı Kişisel Verilerin Korunması Kanununun “Veri güvenliğine ilişkin yükümlülükler” başlıklı 12 nci maddesinin (5) numaralı fıkrası “İşlenen kişisel verilerin kanuni olmayan yollarla başkaları tarafından elde edilmesi hâlinde, veri sorumlusu bu durumu en kısa sürede ilgilisine ve Kurula bildirir. Kurul, gerekmesi hâlinde bu durumu, kendi internet sitesinde ya da uygun göreceği başka bir yöntemle ilan edebilir.” hükmünü amirdir.
+
+Veri sorumlusu sıfatını haiz Sakarya Üniversitesi Teknoloji Geliştirme Bölgeleri Yönetici A.Ş tarafından Kurula iletilen veri ihlali bildiriminde özetle;
+
+• 28 Ağustos 2026 günü Sakarya Üniversitesi Teknoloji Geliştirme Bölgesi'nde yer alan fiziki sunucuya kimliği belirsiz kişi veya kişilerce siber saldırı gerçekleştirildiği; sunucu içerisindeki dosyaların siber saldırganlar tarafından şifrelendiği ve sisteme fidye talebi içeren bir mesaj bırakıldığı,
+
+• Saldırıya ilişkin tespitlerin yapılması adına siber güvenlik/adli bilişim alanında uzman dış kaynaklardan teknik destek alınması süreci başlatıldığı,
+
+• Veri sorumlusunun sunucu içindeki verilere erişiminin tamamen kesildiği; şu aşamada saldırganların verileri sistem dışına sızdırıp sızdırmadığına ilişkin teknik tespit yapılamadığı,
+
+• İhlalden etkilenen kişisel veri kategorilerinin; kimlik, iletişim, özlük, işlem güvenliği ve mesleki deneyim verileri bulunduğu,
+
+• İhlalden etkilenen ilgili kişi gruplarının çalışanlar, kullanıcılar ve öğrenciler olduğu,
+
+• İhlalden etkilenen ilgili kişi sayısının tahmini 1500 olduğu,
+
+• İlgili kişilerin iletisim@sakaryateknokent.com e-posta adresinden veya 0264 346 0202 telefon numarasından ihlal ile ilgili bilgi alabileceği
+
+bilgilerine yer verilmiştir.
+
+Konuya ilişkin inceleme devam etmekle birlikte, Kişisel Verileri Koruma Kurulunun 02.09.2026 tarih ve 2026/1913 sayılı Kararı ile söz konusu veri ihlal bildiriminin Kurumun internet sitesinde ilan edilmesine karar verilmiştir.
+
+Kamuoyuna saygıyla duyurulur.

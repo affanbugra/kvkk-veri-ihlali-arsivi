@@ -1,0 +1,25 @@
+Kamuoyu Duyurusu (Veri İhlali Bildirimi) – Puzmo Oyuncak İç ve Dış Tic. Ltd. Şti (http://www.cantadolu.com)
+Yayınlanma Tarihi: 23.09.2026
+Kaynak: https://web.archive.org/web/20261002083647/https://www.kvkk.gov.tr/Icerik/9002/kamuoyu-duyurusu-veri-ihlali-bildirimi-puzmo-oyuncak-ic-ve-dis-tic-ltd-sti-http-www-cantadolu-com
+Özgün adres: https://www.kvkk.gov.tr/Icerik/9002/kamuoyu-duyurusu-veri-ihlali-bildirimi-puzmo-oyuncak-ic-ve-dis-tic-ltd-sti-http-www-cantadolu-com
+Arşivlenme: 26.11.2026 11:54 UTC
+
+Bilindiği üzere, 6698 sayılı Kişisel Verilerin Korunması Kanunu’nun “Veri güvenliğine ilişkin yükümlülükler” başlıklı 12’nci maddesinin (5) numaralı fıkrası “İşlenen kişisel verilerin kanuni olmayan yollarla başkaları tarafından elde edilmesi hâlinde, veri sorumlusu bu durumu en kısa sürede ilgilisine ve Kurula bildirir. Kurul, gerekmesi hâlinde bu durumu, kendi internet sitesinde ya da uygun göreceği başka bir yöntemle ilan edebilir.” hükmünü amirdir.
+
+Veri sorumlusu sıfatını haiz Puzmo Oyuncak İç ve Dış Tic. Ltd. Şti tarafından Kurula iletilen veri ihlal bildiriminde özetle;
+
+• İhlalin, veri sorumlusunun hizmet aldığı tarafın sistemlerinde bulunan bir yazılım açığından faydalanılarak kişisel verilere yetkisiz erişim sağlanması sonucu gerçekleştiği,
+
+• İhlalin, veri işleyenin veri sorumlusuna 14.09.2026 tarihinde bildirmesiyle tespit edildiği,
+
+• İhlalden ad, soyad, telefon numarası, adres, e-posta adresi ve hash’lenmiş şifre bilgilerinin etkilendiğinin belirtildiği,
+
+• İhlalden 274 nihai müşterinin (son kullanıcı) ve 2 yönetim paneli hesabı sahibinin etkilendiği,
+
+• İhlalden etkilenen ilgili kişi gruplarının müşteriler/potansiyel müşteriler olduğu
+
+bilgilerine yer verilmiştir.
+
+Konuya ilişkin inceleme devam etmekle birlikte, Kişisel Verileri Koruma Kurulunun 23.09.2026 tarih ve 2026/2081 sayılı Kararı ile söz konusu veri ihlali bildiriminin Kurumun internet sitesinde ilan edilmesine karar verilmiştir.
+
+Kamuoyuna saygıyla duyurulur.

@@ -1,0 +1,39 @@
+Kamuoyu Duyurusu (Veri İhlali Bildirimi) – Mopaş Marketcilik Gıda San. ve Tic. A.Ş.
+Yayınlanma Tarihi: 20.05.2026
+Kaynak: https://web.archive.org/web/20260602105936/https://www.kvkk.gov.tr/Icerik/8756/kamuoyu-duyurusu-veri-ihlali-bildirimi-mopas-marketcilik-gida-san-ve-tic-a-s
+Özgün adres: https://www.kvkk.gov.tr/Icerik/8756/kamuoyu-duyurusu-veri-ihlali-bildirimi-mopas-marketcilik-gida-san-ve-tic-a-s
+Arşivlenme: 26.11.2026 11:47 UTC
+
+Bilindiği üzere, 6698 sayılı Kişisel Verilerin Korunması Kanununun “Veri güvenliğine ilişkin yükümlülükler” başlıklı 12 nci maddesinin (5) numaralı fıkrası “İşlenen kişisel verilerin kanuni olmayan yollarla başkaları tarafından elde edilmesi hâlinde, veri sorumlusu bu durumu en kısa sürede ilgilisine ve Kurula bildirir. Kurul, gerekmesi hâlinde bu durumu, kendi internet sitesinde ya da uygun göreceği başka bir yöntemle ilan edebilir.” hükmünü amirdir.
+
+Veri sorumlusu sıfatını haiz Mopaş Marketcilik Gıda San. ve Tic. A.Ş. tarafından Kurula iletilen veri ihlali bildiriminde özetle;
+
+• İhlalin 13.05.2026-16.05.2026 tarihleri arasında gerçekleştiği, 15.05.2026 tarihinde tespit edildiği,
+
+• İhlalin, veri sorumlusunun fidye yazılımına maruz kalmasıyla gerçekleştiği, bununla birlikte olayın; yalnızca zararlı yazılım çalıştırılması değil, aynı zamanda yetkisiz erişim ve yetkinin kötüye kullanımını içeren kapsamlı bir siber saldırı olarak değerlendirilmiş olduğu,
+
+• İhlalden çalışanlar, müşteriler ve tedarikçi yetkilisi/çalışanlarının etkilendiği,
+
+• Sistemlere erişim teknik olarak kısıtlandığından dolayı ihlalden etkilenen ilgili kişi sayısının henüz tespit edilemediği, sayının netleştirilmesine ilişkin çalışmaların devam ettiği,
+
+• İhlalden;
+
+• Tedarikçi yetkilisi/çalışanına ilişkin kimlik (ad, soyad, T.C. kimlik no) ve iletişim bilgileri (telefon, e-posta, adres),
+
+• Çalışanlara ilişkin görev bilgisi, kıdem süresi, maaş bilgisi, özlük bilgileri (sağlık ve ceza mahkumiyeti gibi özel nitelikli kişisel verilerin hiçbir şekilde dijital sistemlerde işlenmediği, fiziksel özlük dosyalarında kilitli dolaplarda muhafaza edildiğinden söz konusu verilerin ihlalden etkilenmediği),
+
+• Müşterilere ve potansiyel müşterilere ilişkin müşteri işlem (sipariş ve destek) bilgilerinin etkilendiği,
+
+• İhlale ilişkin detayların henüz netleştirilemediği, incelemelerin devam ettiği
+
+• Siber saldırı sonrası sunucu ve iletişim altyapısının yedeklerden güvenli bir şekilde faal hale getirilmesini müteakip, ilgili kişilerin meydana gelen veri ihlali hakkında detaylı bilgi edinebilmeleri ve Kanun kapsamındaki haklarını kullanabilmeleri amacıyla aşağıdaki iletişim kanalları tahsis edileceği:
+
+• Kurumsal İnternet Adresi: Şirket Web Sitesi Adresi – www.mopas.com.tr
+
+• E-Posta Adresi: KVKK veya İletişim E-Posta Adresi - destek@mopas.com.tr
+
+bilgilerine yer verilmiştir.
+
+Konuya ilişkin inceleme devam etmekle birlikte, Kişisel Verileri Koruma Kurulunun 20.05.2026 tarih ve 2026/1097 sayılı Kararı ile söz konusu veri ihlali bildiriminin Kurumun internet sayfasında ilan edilmesine karar verilmiştir.
+
+Kamuoyuna saygıyla duyurulur.

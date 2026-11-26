@@ -1,0 +1,25 @@
+Kamuoyu Duyurusu (Veri İhlali Bildirimi) – Emsa Enerji Pazarlama ve Dış Ticaret Anonim Şirketi
+Yayınlanma Tarihi: 05.08.2026
+Kaynak: https://web.archive.org/web/20260909054717/https://www.kvkk.gov.tr/Icerik/8890/kamuoyu-duyurusu-veri-ihlali-bildirimi-emsa-enerji-pazarlama-ve-dis-ticaret-anonim-sirketi
+Özgün adres: https://www.kvkk.gov.tr/Icerik/8890/kamuoyu-duyurusu-veri-ihlali-bildirimi-emsa-enerji-pazarlama-ve-dis-ticaret-anonim-sirketi
+Arşivlenme: 26.11.2026 11:48 UTC
+
+Bilindiği üzere, 6698 sayılı Kişisel Verilerin Korunması Kanununun “Veri güvenliğine ilişkin yükümlülükler” başlıklı 12 nci maddesinin (5) numaralı fıkrası “İşlenen kişisel verilerin kanuni olmayan yollarla başkaları tarafından elde edilmesi hâlinde, veri sorumlusu bu durumu en kısa sürede ilgilisine ve Kurula bildirir. Kurul, gerekmesi hâlinde bu durumu, kendi internet sitesinde ya da uygun göreceği başka bir yöntemle ilan edebilir.” hükmünü amirdir.
+
+Veri sorumlusu sıfatını haiz olan Emsa Enerji Pazarlama ve Dış Ticaret Anonim Şirketi tarafından Kurula iletilen veri ihlal bildiriminde özetle;
+
+• İhlalin 25.07.2026 tarihinde tespit edildiği,
+
+• Veri sorumlusunun kullandığı merkezi bilgi işlem altyapısında bazı sistemlere erişilememesi üzerine yapılan kontrollerde, sanallaştırma altyapısı, merkezi depolama sistemleri ve birden fazla yedekleme bileşeninin şifrelenerek erişilemez hale geldiği,
+
+• İhlalden etkilenen kişisel veri kategorilerinin; kimlik, iletişim, lokasyon, özlük, hukuki işlem, müşteri işlem, fiziksel mekan güvenliği, işlem güvenliği, risk yönetimi, finans, mesleki deneyim, görsel ve işitsel kayıtlar olduğu,
+
+• İhlalden etkilenen ilgili kişi gruplarının; çalışanlar, kullanıcılar, öğrenciler ve müşteriler ve potansiyel müşteriler olduğu,
+
+• İhlalden etkilenen ilgili kişi sayısının henüz belirlenemediği
+
+bilgilerine yer verilmiştir.
+
+Konuya ilişkin inceleme devam etmekle birlikte, Kişisel Verileri Koruma Kurulunun 05.08.2026 tarih ve 2026/1623 sayılı Kararı ile söz konusu veri ihlali bildiriminin Kurumun internet sitesinde ilan edilmesine karar verilmiştir.
+
+Kamuoyuna saygıyla duyurulur.

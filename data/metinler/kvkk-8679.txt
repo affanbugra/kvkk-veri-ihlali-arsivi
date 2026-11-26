@@ -1,0 +1,27 @@
+Kamuoyu Duyurusu (Veri İhlali Bildirimi) – Civil Mağazacılık A.Ş.
+Yayınlanma Tarihi: 04.03.2026
+Kaynak: https://web.archive.org/web/20260304183710/https://www.kvkk.gov.tr/Icerik/8679/kamuoyu-duyurusu-veri-ihlali-bildirimi-civil-magazacilik-a-s
+Özgün adres: https://www.kvkk.gov.tr/Icerik/8679/kamuoyu-duyurusu-veri-ihlali-bildirimi-civil-magazacilik-a-s
+Arşivlenme: 26.11.2026 11:46 UTC
+
+Bilindiği üzere, 6698 sayılı Kişisel Verilerin Korunması Kanununun “Veri güvenliğine ilişkin yükümlülükler” başlıklı 12 nci maddesinin (5) numaralı fıkrası “İşlenen kişisel verilerin kanuni olmayan yollarla başkaları tarafından elde edilmesi hâlinde, veri sorumlusu bu durumu en kısa sürede ilgilisine ve Kurula bildirir. Kurul, gerekmesi hâlinde bu durumu, kendi internet sitesinde ya da uygun göreceği başka bir yöntemle ilan edebilir.” hükmünü amirdir.
+
+Veri sorumlusu sıfatını haiz Civil Mağazacılık AŞ tarafından Kurula iletilen veri ihlal bildiriminde özetle;
+
+• Siber saldırganlarca veri sorumlusu CRM sisteminin çalıştığı 1 adet Windows Server üzerinde bulunan veritabanlarına, yönetici (Administrator) ve veritabanı seviyesinde bir hesap kullanılarak erişim sağlandığı ve ilgili veritabanı içeriklerinin sistem dışına aktarıldığı,
+
+• İhlalin 12.02.2026 tarihinde başladığı ve 28.02.2026 tarihinde tespit edildiği,
+
+• Veri ihlalinden etkilenen kişisel verilerin; kimlik (ad, soyad, T.C. kimlik no), iletişim (telefon, e-posta, adres) bilgileri olduğu,
+
+• Veri ihlalinden etkilenen kişi sayısının tahmini 4.500.000 kişi olabileceği,
+
+• İhlalden etkilenen ilgili kişi grubunun; çalışanlar ve müşteriler olduğu,
+
+• İlgili kişilerin, veri sorumlusuna ait “civilkvkk@civil.com.tr” adresi aracılığıyla veri ihlali hakkında bilgi alabileceği
+
+bilgilerine yer verilmiştir.
+
+Konuya ilişkin inceleme devam etmekle birlikte, Kişisel Verileri Koruma Kurulunun 04.03.2026 tarih ve 2026/454 sayılı Kararı ile söz konusu veri ihlal bildiriminin Kurumun internet sitesinde ilan edilmesine karar verilmiştir.
+
+Kamuoyuna saygıyla duyurulur.

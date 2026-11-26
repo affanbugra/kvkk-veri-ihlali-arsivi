@@ -59,7 +59,7 @@ Asistan sayfası (`/asistan`) arşiv üzerinde soru cevaplar. Sayılar ve kayıt
 | Klasör | İçerik |
 |---|---|
 | `src/Kvkk.Core` | Veri modeli (`Ihlal`), KVKK metin ayrıştırıcı, sınıflandırıcı, `Arsiv` (kayıt ekleme / tekrar kontrolü) |
-| `src/Kvkk.Scraper` | Komut satırı aracı: `guncelle`, `wayback`, `sqlite`, `yeniden-ayristir`, `llm-karsilastir`, `test` |
+| `src/Kvkk.Scraper` | Komut satırı aracı: `guncelle`, `wayback`, `elle-uygula`, `sqlite`, `yeniden-ayristir`, `llm-karsilastir`, `test` |
 | `src/Kvkk.Web` | Blazor Web App (sunucu taraflı): bildirimler, grafikler, Excel raporu, kayıt detayı, asistan |
 | `data/` | Arşiv verisi (botun güncellediği tek klasör) |
 | `scripts/` | Yerel çalıştırma betiği |
@@ -90,6 +90,8 @@ Boş alanlar arayüzde "—", Excel raporunda **"Belirtilmemiş"** olarak göste
 | Ayrıştırma yöntemi | `kural`, `kural+llm (model)` ya da eski arşiv kayıtlarında `llm (model)` |
 | Kaynak, kaynak URL, iç erişim linki | Kayıt bilgisi; iç erişim linki = uygulamadaki `/ihlal/{id}` sayfası |
 
+Veri kategorileri KVKK'nın kategorileridir; özel nitelikli olanlar (sağlık, ceza mahkûmiyeti, biyometrik, ırk ve etnik köken, siyasi düşünce, din ve inanç, kılık ve kıyafet, dernek/vakıf/sendika üyeliği, cinsel hayat, genetik) "(Özel Nitelikli)" ekiyle yazılır. KVKK bunları duyurularda sabit kalıpla belirttiği için kuralın bulduğu özel nitelikli kategoriler LLM sonucu uygulandığında da korunur.
+
 Yeni bir yazım kalıbı ya da yanlış sınıflandırma görülürse `src/Kvkk.Core/Siniflandirici.cs` dosyasına bir satır eklemek ve `yeniden-ayristir` çalıştırmak yeterli.
 
 ## Kuruma geçiş notları
@@ -119,7 +121,22 @@ dotnet run --project src/Kvkk.Scraper -- wayback 20     # en fazla 20 kayıt (de
 - archive.org'u yormamak için istekler arasında 4,5 sn beklenir; ilk çalıştırma yaklaşık bir saat sürer. Yanıtlar `~/.cache/kvkk-arsiv/wayback` klasörüne önbelleklenir (`KVKK_ONBELLEK` ile değiştirilebilir); tekrar çalıştırmada aynı sayfa ikinci kez indirilmez.
 - KVKK'nın bot kontrolü sayfasını kaydetmiş kopyalar boyutundan tanınır ve atlanır.
 
-### Başka kaynaklardan ekleme **`Kvkk.Core` içindeki `Arsiv` sınıfını kullanın**: aynı kayıt (aynı Id veya aynı firma + aynı duyuru tarihi) ikinci kez eklenmez.
+**İlk aktarım (Kasım 2026):** archive.org'dan 422 eski duyuru eklendi (2018–2026; 417'si tam metinli, 5'i yalnız liste bilgisiyle). Tam metinli 417 kaydın yorum gerektiren alanları EVREN'e gönderilmeden, metinler tek tek okunarak (Claude) dolduruldu ve `elle-uygula` ile eklendi; bu kayıtlarda ayrıştırma yöntemi `kural+llm (claude-opus-5-5)` yazar.
+
+### Dışarıda hazırlanmış ayrıştırma sonuçları (`elle-uygula` komutu)
+
+```bash
+dotnet run --project src/Kvkk.Scraper -- elle-uygula <klasör> [model adı]
+```
+
+- Klasördeki her `*.json` dosyası `{ "kayıt id": { LLM ile aynı alanlar: ihlal_turu, veri_kategorileri, etkilenen_kisi_toplam... } }` biçimindedir.
+- Her değer LLM cevaplarıyla aynı doğrulamadan geçer (sayı ve tarihler metinde geçmeli, kategoriler sabit listeden olmalı); düşen alanlar listelenir.
+- Sonuçlar `data/llm-sonuclari.json`'a yazılır; günlük bot bu kayıtları LLM'e bir daha göndermez, `yeniden-ayristir` de onları tekrar uygular.
+- `etkilenen_kisi_toplam` bilerek `null` verilip döküm yazılmışsa (kayıt sayısı, üst sınır, "belirlenemedi") kuralın yakaladığı sayı da kaldırılır.
+
+### Başka kaynaklardan ekleme
+
+**`Kvkk.Core` içindeki `Arsiv` sınıfını kullanın**: aynı kayıt (aynı Id veya aynı firma + aynı duyuru tarihi) ikinci kez eklenmez.
 
 **İş bölümü:** Aktarımın görevi sadece veriyi toplayıp eklemektir; kaynakta olan alanları doldurun, gerisini boş bırakın. İhlal türü, veri kategorileri, sektör, kişi dökümü gibi alanlar sonradan bu repodaki botun LLM adımıyla, her gün azar azar (önce yeni KVKK kayıtları, sonra eski arşiv kayıtları) doldurulur. Projenin LLM anahtarı paylaşılmaz; aktarım için LLM gerekmez.
 

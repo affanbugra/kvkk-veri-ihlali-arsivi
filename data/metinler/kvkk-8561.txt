@@ -1,0 +1,27 @@
+Kamuoyu Duyurusu (Veri İhlali Bildirimi) – Balıkesir Uludağ Turizm Taş. İnş. Tic. Ltd Şti.
+Yayınlanma Tarihi: 11.12.2025
+Kaynak: https://web.archive.org/web/20251212161407/https://www.kvkk.gov.tr/Icerik/8561/kamuoyu-duyurusu-veri-ihlali-bildirimi-balikesir-uludag-turizm-tas-ins-tic-ltd-sti
+Özgün adres: https://www.kvkk.gov.tr/Icerik/8561/kamuoyu-duyurusu-veri-ihlali-bildirimi-balikesir-uludag-turizm-tas-ins-tic-ltd-sti
+Arşivlenme: 26.11.2026 11:45 UTC
+
+Bilindiği üzere, 6698 sayılı Kişisel Verilerin Korunması Kanunu’nun “Veri güvenliğine ilişkin yükümlülükler” başlıklı 12’nci maddesinin (5) numaralı fıkrası “İşlenen kişisel verilerin kanuni olmayan yollarla başkaları tarafından elde edilmesi hâlinde, veri sorumlusu bu durumu en kısa sürede ilgilisine ve Kurula bildirir. Kurul, gerekmesi hâlinde bu durumu, kendi internet sitesinde ya da uygun göreceği başka bir yöntemle ilan edebilir.” hükmünü amirdir.
+
+Veri sorumlusu sıfatını haiz Balıkesir Uludağ Turizm Taş. İnş. Tic. Ltd Şti. tarafından Kurula iletilen veri ihlal bildiriminde özetle;
+
+• İhlalin 01.12.2025-05.12.2025 tarihleri arasında gerçekleştiği, 06.12.2025 tarihinde saat 15.52’de tespit edildiği,
+
+• İhlalin, veri sorumlusunun portal yönetim giriş sayfasındaki yetkili kullanıcı hesabına yönelik gerçekleştirilen brute-force (kaba kuvvet) saldırısı sonucunda sisteme yetkisiz erişim sağlanmasıyla gerçekleştiği,
+
+• Yetkisiz erişim yapan kişilerin, şirkete ait bilgilerin ele geçirildiği iddiasında bulunarak SMS ile şirket yöneticilerine bildirimde bulunduğu,
+
+• İhlalden etkilenen ilgili kişi sayısının tam olarak bilinmediği, ancak saldırgan tarafından 10 milyondan fazla verinin ele geçirildiğinin iddia edildiği,
+
+• İhlalden etkilenen ilgili kişi grubunun; çalışanlar, aboneler/üyeler ve müşteriler olduğu,
+
+• Veri sorumlusu tarafından ihlalden etkilenen kişisel veri kategorilerinin kimlik ve iletişim bilgileri olduğunun belirtildiği, ancak saldırgan tarafından; veri sorumlusuna ait otobüs seferleri (kalkılan/inilen otogar, tarih, saat), otobüs seferlerindeki yolcuların kişisel verileri, SMS veri logları, tüm üyelere ait T.C. kimlik numarası, telefon numarası, ad, soyad, şifre ve üye numarası ile iş başvuru logları, çalışan bilgileri ve kayıp eşya verilerinin elde edildiğinin iddia edilmekte olduğu
+
+bilgilerine yer verilmiştir.
+
+Konuya ilişkin inceleme devam etmekle birlikte, Kişisel Verileri Koruma Kurulunun 11.12.2025 tarih ve 2025/2391 sayılı Kararı ile söz konusu veri ihlali bildiriminin Kurumun internet sitesinde ilan edilmesine karar verilmiştir.
+
+Kamuoyuna saygıyla duyurulur.

@@ -1,0 +1,27 @@
+Kamuoyu Duyurusu (Veri İhlali Bildirimi) – Garanti Finansal Kiralama A.Ş.
+Yayınlanma Tarihi: 04.03.2026
+Kaynak: https://web.archive.org/web/20260304183430/https://www.kvkk.gov.tr/Icerik/8677/kamuoyu-duyurusu-veri-ihlali-bildirimi-garanti-finansal-kiralama-a-s
+Özgün adres: https://www.kvkk.gov.tr/Icerik/8677/kamuoyu-duyurusu-veri-ihlali-bildirimi-garanti-finansal-kiralama-a-s
+Arşivlenme: 26.11.2026 11:46 UTC
+
+Bilindiği üzere, 6698 sayılı Kişisel Verilerin Korunması Kanununun “Veri güvenliğine ilişkin yükümlülükler” başlıklı 12 nci maddesinin (5) numaralı fıkrası “İşlenen kişisel verilerin kanuni olmayan yollarla başkaları tarafından elde edilmesi hâlinde, veri sorumlusu bu durumu en kısa sürede ilgilisine ve Kurula bildirir. Kurul, gerekmesi hâlinde bu durumu, kendi internet sitesinde ya da uygun göreceği başka bir yöntemle ilan edebilir.” hükmünü amirdir.
+
+Veri sorumlusu sıfatını haiz Garanti Finansal Kiralama AŞ tarafından Kurula iletilen veri ihlal bildirimlerinde özetle;
+
+• Veri sorumlusunun bir çalışanının içerisinde müşteri bilgileri de bulunan birtakım dokümanları kendi kişisel e-posta adresine 22.12.2025 tarihinde gönderme girişiminin, kullanılan veri sızıntısı önleme sistemi (Data Loss Prevention-DLP) tarafından engellenerek raporlandığı,
+
+• Bunun üzerine bahse konu çalışanın DLP tarafından engellenemeyen başka e-maillerinin olabileceği hususunda şüphe meydana geldiği,
+
+• Yapılan inceleme sonucunda bahse konu çalışanın, veri sorumlusu müşterilerine ait unvan, müşteri numarası, müşterinin satın almak istediği ekipman, ekipmanın kullanım amacı, peşinat oranı/satıcıya ödeme şekli, teminat bilgisi, faaliyet ve ortaklık bilgileri, müşteri hakkında şirket görüşü, borçluluk ve kredi skoru, müşterinin çalıştığı diğer finansal kurumlar, güncel finansal performans ve ciro bilgileri, müşteri numarası, unvan, segment, ikamet ettikleri il/ilçe, bağlı olunan şube/bölge bilgisi, güncel risk ve gecikmiş borç bakiyeleri, toplam işlem hacmi, aktif ve toplam sözleşme sayısı, maksimum risk tutarı ve müşteri risk durumu bilgilerini kurumsal e-posta adresinden şahsi e-posta adresine birden çok seferde iletmesi ile ihlalin gerçekleştiğinin tespit edildiği,
+
+• İhlalden etkilenen ilgili kişi sayısının 5664 olduğu,
+
+• Veri sorumlusunun internet sitesi üzerindeki https://www.garantibbvaleasing.com.tr/assets/i-lgili-kis-i-bilgilendirmeleri.pdf adresinden ilgili kişilere bildirim sağlandığı,
+
+• İlgili kişilerin www.garantibbvaleasing.com.tr adresli internet sitesi, şubeler ve çağrı merkezi üzerinden ihlal ile ilgili bilgi alabileceği
+
+bilgilerine yer verilmiştir.
+
+Konuya ilişkin inceleme devam etmekle birlikte, Kişisel Verileri Koruma Kurulunun 04.03.2026 tarih ve 2026/406 sayılı Kararı ile söz konusu veri ihlal bildiriminin Kurumun internet sayfasında ilan edilmesine karar verilmiştir.
+
+Kamuoyuna saygıyla duyurulur.

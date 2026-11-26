@@ -1,0 +1,29 @@
+Kamuoyu Duyurusu (Veri İhlali Bildirimi) – Creditwest Faktoring A.Ş.
+Yayınlanma Tarihi: 04.07.2024
+Kaynak: https://web.archive.org/web/20240705092424/https://kvkk.gov.tr/Icerik/7924/Kamuoyu-Duyurusu-Veri-Ihlali-Bildirimi-Creditwest-Faktoring-A-S-
+Özgün adres: https://kvkk.gov.tr/Icerik/7924/Kamuoyu-Duyurusu-Veri-Ihlali-Bildirimi-Creditwest-Faktoring-A-S-
+Arşivlenme: 26.11.2026 11:42 UTC
+
+Bilindiği üzere, 6698 sayılı Kişisel Verilerin Korunması Kanununun “Veri güvenliğine ilişkin yükümlülükler” başlıklı 12 nci maddesinin (5) numaralı fıkrası “İşlenen kişisel verilerin kanuni olmayan yollarla başkaları tarafından elde edilmesi hâlinde, veri sorumlusu bu durumu en kısa sürede ilgilisine ve Kurula bildirir. Kurul, gerekmesi hâlinde bu durumu, kendi internet sitesinde ya da uygun göreceği başka bir yöntemle ilan edebilir.” hükmünü amirdir.
+
+Veri sorumlusu sıfatını haiz olan Creditwest Faktoring A.Ş. tarafından Kuruma gönderilen kişisel veri ihlali bildiriminde özetle;
+
+• İhlalin; veri sorumlusu sunucularına yapılan saldırı neticesinde gerçekleştiği, ihlal ile ilgili olarak teknik analiz sürecinin devam ettiği,
+
+• İhlalin SOC izleme uyarısı alınması sonucu tespit edildiği,
+
+• İhlalden etkilenen kişi sayısının henüz tespit edilemediği,
+
+• İhlalin; 27.06.2024 tarihinde başladığı ve yine aynı tarihte sona erdiği,
+
+• İhlalden etkilenen kişisel veri kategorilerinin kimlik, iletişim, lokasyon, özlük, müşteri işlem bilgileri olduğu,
+
+• İhlalden etkilenen kişi grubunun çalışanlar ve müşteriler olduğu
+
+• İlgili kişilerin www.creditwest.com.tr, veri sorumlusu telefon hatları ve e-posta yoluyla bilgi alabileceği
+
+ifade edilmiştir.
+
+Konuya ilişkin inceleme devam etmekle birlikte, Kişisel Verileri Koruma Kurulunun 04.07.2024 tarih ve 2024/1088 sayılı Kararı ile söz konusu veri ihlali bildiriminin Kurumun internet sitesinde ilan edilmesine karar verilmiştir.
+
+Kamuoyuna saygıyla duyurulur.

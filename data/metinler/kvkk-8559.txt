@@ -1,0 +1,31 @@
+Kamuoyu Duyurusu (Veri İhlali Bildirimi) – DMR Otomotiv Kiralama Sanayi Ve Ticaret Limited Şirketi
+Yayınlanma Tarihi: 11.12.2025
+Kaynak: https://web.archive.org/web/20251212020824/https://www.kvkk.gov.tr/Icerik/8559/kamuoyu-duyurusu-veri-ihlali-bildirimi-dmr-otomotiv-kiralama-sanayi-ve-ticaret-limited-sirketi
+Özgün adres: https://www.kvkk.gov.tr/Icerik/8559/kamuoyu-duyurusu-veri-ihlali-bildirimi-dmr-otomotiv-kiralama-sanayi-ve-ticaret-limited-sirketi
+Arşivlenme: 26.11.2026 11:45 UTC
+
+Bilindiği üzere, 6698 sayılı Kişisel Verilerin Korunması Kanununun “Veri güvenliğine ilişkin yükümlülükler” başlıklı 12 nci maddesinin (5) numaralı fıkrası “İşlenen kişisel verilerin kanuni olmayan yollarla başkaları tarafından elde edilmesi hâlinde, veri sorumlusu bu durumu en kısa sürede ilgilisine ve Kurula bildirir. Kurul, gerekmesi hâlinde bu durumu, kendi internet sitesinde ya da uygun göreceği başka bir yöntemle ilan edebilir.” hükmünü amirdir.
+
+Veri sorumlusu sıfatını haiz DMR Otomotiv Kiralama Sanayi Ve Ticaret Limited Şirketi tarafından Kurula iletilen veri ihlal bildiriminde özetle;
+
+• Veri sorumlusunun 07.12.2025 tarihinde fidye yazılımı saldırısına maruz kaldığı,
+
+• İhlalin veri sorumlusunun grup şirketi Dem İlaç Sanayi ve Ticaret A.Ş nezdinde gerçekleştiği,
+
+• Siber tehdit aktörünün yaklaşık 1 TB hacminde olan hassas datayı da ele geçirdiği iddiasında bulunduğu,
+
+• İhlal hakkında araştırmaların veri sorumlusu bünyesinde devam ettiği,
+
+• İhlalden etkilenen ilgili kişi gruplarının, çalışanlar, kullanıcılar, müşteriler/potansiyel müşteriler olduğu,
+
+• Tehdit aktörü tarafından tüm sistemlerine erişildiği belirtildiği için etkilenmiş olabilecek kişisel verilerin geniş kapsamda belirtildiği; bu bağlamda etkilenen verilerin kimlik, iletişim, lokasyon, özlük, hukuki işlem, müşteri işlem, fiziksel mekan güvenliği, işlem güvenliği, risk yönetimi, finans, mesleki deneyim, pazarlama, görsel ve işitsel kayıtlar, sağlık bilgileri, ceza mahkumiyeti ve güvenlik tedbirleri olabileceği,
+
+• İhlalden etkilenen kişi sayısının henüz tespit edilemediği; araştırmanın devam ettiği;
+
+• İlgili kişilerin www.demilac.com.tr veya çağrı merkezi üzerinden bilgi alabileceği,
+
+bilgilerine yer verilmiştir.
+
+Konuya ilişkin inceleme devam etmekle birlikte, Kişisel Verileri Koruma Kurulunun 11.12.2025 tarih ve 2025/2388 sayılı Kararı ile söz konusu veri ihlal bildiriminin Kurumun internet sayfasında ilan edilmesine karar verilmiştir.
+
+Kamuoyuna saygıyla duyurulur.

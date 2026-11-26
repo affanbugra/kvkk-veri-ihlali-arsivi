@@ -1,0 +1,33 @@
+Kamuoyu Duyurusu (Veri İhlali Bildirimi) – Eurail B.V.
+Yayınlanma Tarihi: 27.01.2026
+Kaynak: https://web.archive.org/web/20260129114804/https://www.kvkk.gov.tr/Icerik/8600/kamuoyu-duyurusu-veri-ihlali-bildirimi-eurail-b-v
+Özgün adres: https://www.kvkk.gov.tr/Icerik/8600/kamuoyu-duyurusu-veri-ihlali-bildirimi-eurail-b-v
+Arşivlenme: 26.11.2026 11:45 UTC
+
+Bilindiği üzere, 6698 sayılı Kişisel Verilerin Korunması Kanunu’nun “Veri güvenliğine ilişkin yükümlülükler” başlıklı 12’nci maddesinin (5) numaralı fıkrası “İşlenen kişisel verilerin kanuni olmayan yollarla başkaları tarafından elde edilmesi hâlinde, veri sorumlusu bu durumu en kısa sürede ilgilisine ve Kurula bildirir. Kurul, gerekmesi hâlinde bu durumu, kendi internet sitesinde ya da uygun göreceği başka bir yöntemle ilan edebilir.” hükmünü amirdir.
+
+Veri sorumlusu sıfatını haiz Eurail B.V. tarafından Kurula iletilen veri ihlal bildiriminde özetle;
+
+• Veri sorumlusunun, Hollanda’da kurulmuş ve faaliyet göstermekte olduğu, dünya genelinde seyahat biletlerinin satışı için bir acentelik dağıtım modeli kullandığı,
+
+• Veri sorumlusunun, hizmetlerini kullanan müşterilerin kişisel verileri ile ilgili olarak bazı durumlarda veri sorumlusu (veya bazı durumlarda ise veri işleyen olarak) hareket edebildiği,
+
+• İhlalin 26.12.2025 tarihinde başladığı ve 05.01.2026 tarihinde tespit edildiği,
+
+• İhlalin; veri sorumlusu sistemlerine yapılan siber saldırı neticesinde gerçekleştiği,
+
+• İhlalden etkilenen kişisel verilerin; kimlik (ad-soyad - cinsiyet - doğum tarihi ve/veya yaş, pasaport numarası - pasaportun hangi ülkede düzenlendiği ve geçerlilik tarihi), iletişim (adres ve ikamet yeri - e-posta adresi - telefon numarası), müşteri işlem (tren yolculuklarına ilişkin seyahat bilgileri (ülke, şehir, seyahat tarih ve saatleri dâhil)) verileri olduğu,
+
+• İhlalden etkilenen Türkiye’de mukim 8.823 kişinin etkilendiği,
+
+• İhlalden etkilenen ilgili kişi grubunun tren bileti satın alan müşteriler olduğu,
+
+• İhlal ile ilgili teknik inceleme ve ek araştırmaların halen devam ettiği,
+
+• İlgili kişilerin, veri ihlali ile ilgili bilgi almak için privacyhelp@eurail.com e-posta adresi üzerinden iletişime geçebilecekleri
+
+bilgilerine yer verilmiştir.
+
+Konuya ilişkin inceleme devam etmekle birlikte, Kişisel Verileri Koruma Kurulunun 27.01.2026 tarih ve 2026/103 sayılı Kararı ile söz konusu veri ihlali bildiriminin Kurumun internet sitesinde ilan edilmesine karar verilmiştir.
+
+Kamuoyuna saygıyla duyurulur.

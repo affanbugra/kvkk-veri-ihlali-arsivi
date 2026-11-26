@@ -1,0 +1,29 @@
+Kamuoyu Duyurusu (Veri İhlali Bildirimi) – Lizay Kuyumculuk Ticaret Anonim Şirketi
+Yayınlanma Tarihi: 23.05.2024
+Kaynak: https://web.archive.org/web/20240524030159/https://www.kvkk.gov.tr/Icerik/7913/Kamuoyu-Duyurusu-Veri-Ihlali-Bildirimi-Lizay-Kuyumculuk-Ticaret-Anonim-Sirketi
+Özgün adres: https://www.kvkk.gov.tr/Icerik/7913/Kamuoyu-Duyurusu-Veri-Ihlali-Bildirimi-Lizay-Kuyumculuk-Ticaret-Anonim-Sirketi
+Arşivlenme: 26.11.2026 11:41 UTC
+
+Bilindiği üzere, 6698 sayılı Kişisel Verilerin Korunması Kanununun “Veri güvenliğine ilişkin yükümlülükler” başlıklı 12 nci maddesinin (5) numaralı fıkrası “İşlenen kişisel verilerin kanuni olmayan yollarla başkaları tarafından elde edilmesi hâlinde, veri sorumlusu bu durumu en kısa sürede ilgilisine ve Kurula bildirir. Kurul, gerekmesi hâlinde bu durumu, kendi internet sitesinde ya da uygun göreceği başka bir yöntemle ilan edebilir.” hükmünü amirdir.
+
+Veri sorumlusu sıfatını haiz Lizay Kuyumculuk Ticaret Anonim Şirketi tarafından Kurula iletilen veri ihlal bildiriminde özetle;
+
+• İhlalin 20.04.2024 tarihinde başladığı ve aynı gün tespit edildiği,
+
+• Veri sorumlusunun Tekrom Teknoloji A.Ş.’den (T-Soft) e-ticaret altyapısı hizmeti almakta olduğu ve T-Soft tarafından sağlanan yönetim paneline sızılması ile veri sorumlusu nezdindeki verilerin ele geçirildiği,
+
+• İhlalin, veri sorumlusu sistemlerinde kayıtlı bir kullanıcı adı ve şifresinin elde edilerek sistemde kayıtlı diğer kullanıcılara ait verilerin ele geçirilmesi neticesinde gerçekleştiği,
+
+• Siber saldırganın veri sorumlusuna gönderdiği e-posta ile ihlalin tespit edildiği,
+
+• İhlalden etkilenen ilgili kişi gruplarının; aboneler/üyeler, müşteriler ve potansiyel müşteriler olduğu,
+
+• İhlalden etkilenen kişi sayısının 34.602 olduğu,
+
+• İhlalden etkilenen kişisel veri kategorilerinin; kimlik, iletişim ve lokasyon olduğu
+
+bilgilerine yer verilmiştir.
+
+Konuya ilişkin inceleme devam etmekle birlikte, Kişisel Verileri Koruma Kurulunun 23.05.2024 tarih ve 2024/876 sayılı Kararı ile söz konusu veri ihlal bildiriminin Kurumun internet sitesinde ilan edilmesine karar verilmiştir.
+
+Kamuoyuna saygıyla duyurulur.

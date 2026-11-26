@@ -1,0 +1,25 @@
+Kamuoyu Duyurusu (Veri İhlali Bildirimi) – Elektrik Mühendisleri Odası
+Yayınlanma Tarihi: 02.09.2026
+Kaynak: https://web.archive.org/web/20261006191742/https://www.kvkk.gov.tr/Icerik/8949/kamuoyu-duyurusu-veri-ihlali-bildirimi-elektrik-muhendisleri-odasi
+Özgün adres: https://www.kvkk.gov.tr/Icerik/8949/kamuoyu-duyurusu-veri-ihlali-bildirimi-elektrik-muhendisleri-odasi
+Arşivlenme: 26.11.2026 11:51 UTC
+
+Bilindiği üzere, 6698 sayılı Kişisel Verilerin Korunması Kanununun “Veri güvenliğine ilişkin yükümlülükler” başlıklı 12 nci maddesinin (5) numaralı fıkrası “İşlenen kişisel verilerin kanuni olmayan yollarla başkaları tarafından elde edilmesi hâlinde, veri sorumlusu bu durumu en kısa sürede ilgilisine ve Kurula bildirir. Kurul, gerekmesi hâlinde bu durumu, kendi internet sitesinde ya da uygun göreceği başka bir yöntemle ilan edebilir.” hükmünü amirdir.
+
+Veri sorumlusu sıfatını haiz olan Elektrik Mühendisleri Odası tarafından Kurula iletilen veri ihlali bildiriminde özetle;
+
+• 08.2026 tarihinde başlayan ve 30.08.2026 tarihinde sona eren ihlalin veri, sorumlusunun e-posta hizmetinin durmasıyla 28.08.2026 tarihinde tespit edildiği,
+
+• Veri sorumlusunun kullandığı sistemlerin fidye yazılımı saldırısına maruz kalması neticesinde ihlalin gerçekleştiği,
+
+• İhlalden etkilenen ilgili kişi gruplarının çalışanlar ve aboneler/üyeler olduğu,
+
+• İhlalden etkilenen kişisel verilerin; e-posta hesapları, parola ve kullanıcıların ad-soyad bilgileri olduğu,
+
+• İhlalden etkilenen ilgili kişi sayısının 58.600 olduğu
+
+bilgilerine yer verilmiştir.
+
+Konuya ilişkin inceleme devam etmekle birlikte, Kişisel Verileri Koruma Kurulunun 02.09.2026 tarih ve 2026/1878 sayılı Kararı ile söz konusu veri ihlali bildiriminin Kurumun internet sitesinde ilan edilmesine karar verilmiştir.
+
+Kamuoyuna saygıyla duyurulur.

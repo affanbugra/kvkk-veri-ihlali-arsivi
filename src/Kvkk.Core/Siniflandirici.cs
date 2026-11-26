@@ -48,6 +48,13 @@ public static class Siniflandirici
         ("Sağlık (Özel Nitelikli)", R(@"sağlık|muayene|tahlil|teşhis|\btanı\b|reçete|engellilik|hasta")),
         ("Ceza Mahkûmiyeti (Özel Nitelikli)", R(@"ceza mahk|adli sicil")),
         ("Biyometrik (Özel Nitelikli)", R(@"biyometrik|parmak izi")),
+        ("Irk ve Etnik Köken (Özel Nitelikli)", R(@"\bırk\b|\bırkı\b|etnik köken")),
+        ("Siyasi Düşünce (Özel Nitelikli)", R(@"siyasi düşünce")),
+        ("Din ve İnanç (Özel Nitelikli)", R(@"felsefi inanç|\bmezhep|dini inanç|\bdin,")),
+        ("Kılık ve Kıyafet (Özel Nitelikli)", R(@"kılık[ \-]+(ve )?kıyafet")),
+        ("Dernek, Vakıf, Sendika Üyeliği (Özel Nitelikli)", R(@"sendika üyeli|dernek üyeli|vakıf üyeli|sendika bilgi")),
+        ("Cinsel Hayat (Özel Nitelikli)", R(@"cinsel hayat")),
+        ("Genetik (Özel Nitelikli)", R(@"genetik veri")),
     ];
 
     public static List<string> VeriKategorileri(string metin)

@@ -1,0 +1,27 @@
+Kamuoyu Duyurusu (Veri İhlali Bildirimi) – Ondokuz Mayıs Üniversitesi
+Yayınlanma Tarihi: 13.05.2026
+Kaynak: https://web.archive.org/web/20260515085158/https://www.kvkk.gov.tr/Icerik/8748/kamuoyu-duyurusu-veri-ihlali-bildirimi-ondokuz-mayis-universitesi
+Özgün adres: https://www.kvkk.gov.tr/Icerik/8748/kamuoyu-duyurusu-veri-ihlali-bildirimi-ondokuz-mayis-universitesi
+Arşivlenme: 26.11.2026 11:47 UTC
+
+Bilindiği üzere, 6698 sayılı Kişisel Verilerin Korunması Kanununun “Veri güvenliğine ilişkin yükümlülükler” başlıklı 12 nci maddesinin (5) numaralı fıkrası “İşlenen kişisel verilerin kanuni olmayan yollarla başkaları tarafından elde edilmesi hâlinde, veri sorumlusu bu durumu en kısa sürede ilgilisine ve Kurula bildirir. Kurul, gerekmesi hâlinde bu durumu, kendi internet sitesinde ya da uygun göreceği başka bir yöntemle ilan edebilir.” hükmünü amirdir.
+
+Veri sorumlusu sıfatını haiz Ondokuz Mayıs Üniversitesi tarafından Kurula iletilen veri ihlal bildiriminde özetle;
+
+• İhlalin 04.05.2026 tarihinde başladığı ve sona erdiği,
+
+• Veri sorumlusu bünyesinde hastane bilgi yönetim ve otomasyon yazılımının mobil uygulamasından kaynaklı bir yazılım açıklığı nedeniyle veri sorumlusuna kimliği belirsiz kişi/kişiler tarafından yapılan bildirimler ile 08.05.2026 tarihinde ihlalin tespit edildiği,
+
+• Veri sorumlusu bünyesinde bir hastane yazılımında yer alan açık nedeniyle kimliği belirsiz kişi/kişiler tarafından kişisel veri sorguları yapılması ile ihlalin gerçekleştiği,
+
+• İhlalden etkilenen ilgili kişi grubunun hastalar olduğu,
+
+• Veri sorumlusunun log kayıtlarına göre, kimlik ve demografik verilerin sorgulanmış olduğunun tespit edildiği,
+
+• İhlalden etkilenen ilgili kişi sayısının 3.044 olduğu
+
+bilgilerine yer verilmiştir.
+
+Konuya ilişkin inceleme devam etmekle birlikte, Kişisel Verileri Koruma Kurulunun 13.05.2026 tarih ve 2026/1023 sayılı Kararı ile söz konusu veri ihlal bildiriminin Kurumun internet sitesinde ilan edilmesine karar verilmiştir.
+
+Kamuoyuna saygıyla duyurulur.

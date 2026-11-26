@@ -1,0 +1,25 @@
+Kamuoyu Duyurusu (Veri İhlali Bildirimi) – Bold LLC
+Yayınlanma Tarihi: 24.07.2025
+Kaynak: https://web.archive.org/web/20250728084649/https://www.kvkk.gov.tr/Icerik/8344/Kamuoyu-Duyurusu-Veri-Ihlali-Bildirimi-Bold-LLC
+Özgün adres: https://www.kvkk.gov.tr/Icerik/8344/Kamuoyu-Duyurusu-Veri-Ihlali-Bildirimi-Bold-LLC
+Arşivlenme: 26.11.2026 11:44 UTC
+
+Bilindiği üzere, 6698 sayılı Kişisel Verilerin Korunması Kanununun “Veri güvenliğine ilişkin yükümlülükler” başlıklı 12 nci maddesinin (5) numaralı fıkrası “İşlenen kişisel verilerin kanuni olmayan yollarla başkaları tarafından elde edilmesi hâlinde, veri sorumlusu bu durumu en kısa sürede ilgilisine ve Kurula bildirir. Kurul, gerekmesi hâlinde bu durumu, kendi internet sitesinde ya da uygun göreceği başka bir yöntemle ilan edebilir.” hükmünü amirdir.
+
+Veri sorumlusu sıfatını haiz olan Bold LLC tarafından Kurula iletilen veri ihlal bildiriminde özetle;
+
+• Porto Riko’da çevrimiçi iş arama hizmeti veren veri sorumlusunun kullanıcıların özgeçmişlerini düzenlerken gerçek zamanlı olarak ön izlemelerine olanak tanıyan yeni bir özelliğin yetkisiz erişime açık olduğunun 12 Temmuz 2025 tarihinde tespit edildiği,
+
+• Dahili incelemeler sonucunda, olayın 10 Mart 2023 tarihinde, sunucu ortamının daha hızlı performans için anonimleştirilmiş verileri önbelleğe almak üzere görüntülenebilir hale geldiği, bu açık dolayısıyla sadece 1 defa yetkisiz erişimin gerçekleştiği,
+
+• İhlalden anonim hale getirilmiş isim, iletişim ve özgeçmiş verilerinin etkilendiği, her özgeçmişte yer alan kişisel verilerin niteliği ve kapsamı, kullanıcıların hangi bilgileri ekleyeceğini belirlemesine bağlı olarak önemli ölçüde değişiklik gösterdiği, bazı özgeçmişler yalnızca ad ve soyad gibi temel tanımlayıcılar içerebilirken, diğerleri iletişim bilgileri, istihdam geçmişi, eğitim geçmişi veya bazı durumlarda fotoğraflar veya gönüllü olarak açıklanan diğer bilgiler gibi ek kişisel bilgiler içerebildiği. Gerekli incelemelerin devam ettiği,
+
+• İhlalden etkilenen ilgili kişi gruplarının kullanıcılar ve aboneler/üyeler olduğu,
+
+• İhlalden etkilenen ilgili kişi sayısının 3168 olduğu
+
+bilgilerine yer verilmiştir.
+
+Konuya ilişkin inceleme devam etmekle birlikte, Kişisel Verileri Koruma Kurulunun 24.07.2025 tarih ve 2025/1356 sayılı Kararı ile söz konusu veri ihlali bildiriminin Kurumun internet sitesinde ilan edilmesine karar verilmiştir.
+
+Kamuoyuna saygıyla duyurulur.

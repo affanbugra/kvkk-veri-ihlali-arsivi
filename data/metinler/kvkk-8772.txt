@@ -1,0 +1,27 @@
+Kamuoyu Duyurusu (Veri İhlali Bildirimi) – Beyoğlu Çikolata Sanayi Ticaret Anonim Şirketi
+Yayınlanma Tarihi: 10.06.2026
+Kaynak: https://web.archive.org/web/20260727102110/https://www.kvkk.gov.tr/Icerik/8772/kamuoyu-duyurusu-veri-ihlali-bildirimi-beyoglu-cikolata-sanayi-ticaret-anonim-sirketi
+Özgün adres: https://www.kvkk.gov.tr/Icerik/8772/kamuoyu-duyurusu-veri-ihlali-bildirimi-beyoglu-cikolata-sanayi-ticaret-anonim-sirketi
+Arşivlenme: 26.11.2026 11:47 UTC
+
+Bilindiği üzere, 6698 sayılı Kişisel Verilerin Korunması Kanununun “Veri güvenliğine ilişkin yükümlülükler” başlıklı 12 nci maddesinin (5) numaralı fıkrası “İşlenen kişisel verilerin kanuni olmayan yollarla başkaları tarafından elde edilmesi hâlinde, veri sorumlusu bu durumu en kısa sürede ilgilisine ve Kurula bildirir. Kurul, gerekmesi hâlinde bu durumu, kendi internet sitesinde ya da uygun göreceği başka bir yöntemle ilan edebilir.” hükmünü amirdir.
+
+Veri sorumlusu sıfatını haiz Beyoğlu Çikolata Sanayi Ticaret Anonim Şirketi tarafından Kurula iletilen veri ihlal bildiriminde özetle;
+
+• Veri sorumlusunun başka bir şirketten güvenlik sistemi desteği almakta ve verilerin bu şirketin bulut sisteminde yedeklenmekte olduğu; ilgili bulut sisteminde verilerin yedeklenmesi sırasında siber saldırganların sistemlere yetkisiz erişim sağladığı ve veritabanını fidye yazılımı ile şifrelediğinin tespit edildiği; olayın kök nedenine ilişkin teknik analizlerin devam etmekte olduğu,
+
+• İhlalin, 01.06.2026 tarihinde çalışma saatleri içerisinde ERP yazılımına giriş yapılamaması üzerine tespit edildiği,
+
+• İhlalden etkilenen kişisel veri kategorilerinin; kimlik, iletişim, özlük, müşteri işlem, finans, mesleki deneyim, pazarlama ve sağlık bilgileri olduğu,
+
+• Veri sorumlusu tarafından verilere erişim sağlanamaması ve fiziki olarak veri tutulmaması nedenleriyle ihlalden etkilenen kişi sayısının bu aşamada bilinemediği,
+
+• İhlalden etkilenen ilgili kişi gruplarının müşteriler ve potansiyel müşteriler ile çalışanlar olduğu,
+
+• Kişisel veri ihlali hakkında bilgi almak isteyen kişilerin info@beyoglucikolata.com adresine mail atarak veri sorumlusuna ulaşabileceği,
+
+bilgilerine yer verilmiştir.
+
+Konuya ilişkin inceleme devam etmekle birlikte, Kişisel Verileri Koruma Kurulunun 10.06.2026 tarih ve 2026/1207 sayılı Kararı ile söz konusu veri ihlal bildiriminin Kurumun internet sitesinde ilan edilmesine karar verilmiştir.
+
+Kamuoyuna saygıyla duyurulur.

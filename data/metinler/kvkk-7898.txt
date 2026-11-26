@@ -1,0 +1,75 @@
+Kamuoyu Duyurusu (Veri İhlali Bildirimi) – Tekrom Teknoloji A.Ş. (“T-Soft”)’den Hizmet Alan Veri Sorumluları Hk.
+Yayınlanma Tarihi: 02.05.2024
+Kaynak: https://web.archive.org/web/20240502223642/https://www.kvkk.gov.tr/Icerik/7898/Kamuoyu-Duyurusu-Veri-Ihlali-Bildirimi-Tekrom-Teknoloji-A-S-T-Soft-den-Hizmet-Alan-Veri-Sorumlulari-Hk-
+Özgün adres: https://www.kvkk.gov.tr/Icerik/7898/Kamuoyu-Duyurusu-Veri-Ihlali-Bildirimi-Tekrom-Teknoloji-A-S-T-Soft-den-Hizmet-Alan-Veri-Sorumlulari-Hk-
+Arşivlenme: 26.11.2026 11:41 UTC
+
+Bilindiği üzere, 6698 sayılı Kişisel Verilerin Korunması Kanununun “Veri güvenliğine ilişkin yükümlülükler” başlıklı 12 nci maddesinin (5) numaralı fıkrası “İşlenen kişisel verilerin kanuni olmayan yollarla başkaları tarafından elde edilmesi hâlinde, veri sorumlusu bu durumu en kısa sürede ilgilisine ve Kurula bildirir. Kurul, gerekmesi hâlinde bu durumu, kendi internet sitesinde ya da uygun göreceği başka bir yöntemle ilan edebilir.” hükmünü amirdir.
+
+Veri sorumlusu sıfatını haiz aşağıda listede adı geçen veri sorumluları tarafından Kurula iletilen veri ihlal bildirimlerinin değerlendirilmesi neticesinde özetle;
+
+4.235
+
+Bilinmiyor
+
+5.000
+
+65.536
+
+9.300
+
+39.973
+
+17.330
+
+800
+
+50.000-100.000 arası
+
+1.404
+
+40.770
+
+Bilinmiyor
+
+Bilinmiyor
+
+Bilinmiyor
+
+Bilinmiyor
+
+77.310
+
+8.694
+
+90.000
+
+Bilinmiyor
+
+29.997
+
+Bilinmiyor
+
+298.906
+
+Bilinmiyor
+
+11.177
+
+Bilinmiyor
+
+• Veri işleyen konumudaki Tekrom Teknoloji Anonim Şirketi ("T-soft") tarafından veri sorumlularına sağlanan yönetim paneline sızılması yöntemi ile veri sorumluları nezdindeki verilerin ele geçirildiği,
+
+• İhlalin, siber saldırgan veri sorumlusu sistemlerinde kayıtlı bir kullanıcı adı ve şifresinin elde edilerek sistemde kayıtlı diğer kullanıcılara ait verilerin ele geçirilmesi neticesinde gerçekleştiği,
+
+• Veri sorumlularının T-Soft’tan E-Ticaret altyapısı ile ilgili hizmet aldığı,
+
+• İhlal her bir veri sorumlusu tarafından farklı tarihlerde tespit edilmiş olmakla birlikte, gelen bildirimlerden ihlalin genel olarak 20 Nisan 2024 tarihinden sonra tespit edildiği,
+
+• İhlalden etkilenen ilgili kişi gruplarının çalışanlar, kullanıcılar, aboneler, müşteriler olmak üzere veri sorumluları açısından farklılık arz ettiği, ortak etkilenen ilgili kişi grubunun ise müşteriler olduğu
+
+anlaşılmıştır.
+
+Konuya ilişkin inceleme devam etmekle birlikte, Kişisel Verileri Koruma Kurulunun 24/04/2024 tarihli ve sırasıyla 2024/697-698-699-700-701-702-703-704-705-706-707-708-709-710-711-712-713-714-715-716-717-718-719-720-721 Kararları ile söz konusu veri ihlal bildirimlerinin Kurumun internet sitesinde ilan edilmesine karar verilmiştir.
+
+Kamuoyuna saygıyla duyurulur.

@@ -1,0 +1,27 @@
+Kamuoyu Duyurusu (Veri İhlali Bildirimi) – Baydöner Restoranları A.Ş.
+Yayınlanma Tarihi: 12.03.2026
+Kaynak: https://web.archive.org/web/20260313185954/https://www.kvkk.gov.tr/Icerik/8687/kamuoyu-duyurusu-veri-ihlali-bildirimi-baydoner-restoranlari-a-s
+Özgün adres: https://www.kvkk.gov.tr/Icerik/8687/kamuoyu-duyurusu-veri-ihlali-bildirimi-baydoner-restoranlari-a-s
+Arşivlenme: 26.11.2026 11:46 UTC
+
+Bilindiği üzere, 6698 sayılı Kişisel Verilerin Korunması Kanunu’nun “Veri güvenliğine ilişkin yükümlülükler” başlıklı 12’nci maddesinin (5) numaralı fıkrası “İşlenen kişisel verilerin kanuni olmayan yollarla başkaları tarafından elde edilmesi hâlinde, veri sorumlusu bu durumu en kısa sürede ilgilisine ve Kurula bildirir. Kurul, gerekmesi hâlinde bu durumu, kendi internet sitesinde ya da uygun göreceği başka bir yöntemle ilan edebilir.” hükmünü amirdir.
+
+Veri sorumlusu sıfatını haiz Baydöner Restoranları A.Ş. tarafından Kurula iletilen veri ihlal bildiriminde özetle;
+
+• İhlalin 15.02.2026 tarihinde başladığı, 08.03.2026 tarihinde tespit edildiği,
+
+• İhlalin; veri sorumlusu tedarikçi firması tarafından geliştirilen, yönetilen ve aynı zamanda host edilen Müşteri Hizmetleri ve Çağrı Merkezi yönetimi platformunda yer alan bilgilerin yetkisiz kişiler tarafından ele geçirilmesi sonucu gerçekleştiği,
+
+• İhlal edilen kişisel verilerin; ad-soyad, telefon numarası, e-posta adresi, T.C. kimlik numarası, uygulama parolaları ve sipariş/teslimat bilgileri olduğu,
+
+• İhlalden etkilenen kişi grubunun kullanıcılar olduğu,
+
+• Sistemde bulunan kişi sayısının 1.490.789 olduğu, kaç kişinin etkilendiğinin bilinmediği,
+
+• İlgili kişilerin, veri ihlali ile ilgili bilgi almak için kvk@apazgroup.com adresinin iletişim adresi olarak kararlaştırıldığı, ilgili kişilere yapılan e-posta bildirimde ve internet sitesi duyurusunda bu adresin bildirildiği, bunun yanında Çağrı Merkezi numarasının da iletişim için kullanıldığı
+
+bilgilerine yer verilmiştir.
+
+Konuya ilişkin inceleme devam etmekle birlikte, Kişisel Verileri Koruma Kurulunun 12.03.2026 tarih ve 2026/523 sayılı Kararı ile söz konusu veri ihlali bildiriminin Kurumun internet sitesinde ilan edilmesine karar verilmiştir.
+
+Kamuoyuna saygıyla duyurulur.

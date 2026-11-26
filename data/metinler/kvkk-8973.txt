@@ -1,0 +1,27 @@
+Kamuoyu Duyurusu (Veri İhlali Bildirimi) – Desa Deri Sanayi ve Ticaret A.Ş.
+Yayınlanma Tarihi: 16.09.2026
+Kaynak: https://web.archive.org/web/20261006192341/https://www.kvkk.gov.tr/Icerik/8973/kamuoyu-duyurusu-veri-ihlali-bildirimi-desa-deri-sanayi-ve-ticaret-a-s
+Özgün adres: https://www.kvkk.gov.tr/Icerik/8973/kamuoyu-duyurusu-veri-ihlali-bildirimi-desa-deri-sanayi-ve-ticaret-a-s
+Arşivlenme: 26.11.2026 11:53 UTC
+
+Bilindiği üzere, 6698 sayılı Kişisel Verilerin Korunması Kanunu’nun “Veri güvenliğine ilişkin yükümlülükler” başlıklı 12’nci maddesinin (5) numaralı fıkrası “İşlenen kişisel verilerin kanuni olmayan yollarla başkaları tarafından elde edilmesi hâlinde, veri sorumlusu bu durumu en kısa sürede ilgilisine ve Kurula bildirir. Kurul, gerekmesi hâlinde bu durumu, kendi internet sitesinde ya da uygun göreceği başka bir yöntemle ilan edebilir.” hükmünü amirdir.
+
+Veri sorumlusu sıfatını haiz Desa Deri Sanayi ve Ticaret A.Ş. tarafından Kurula iletilen veri ihlal bildiriminde özetle;
+
+• Veri sorumlusuna ait verilerin bulunduğu veri işleyen sistemlerindeki bir sunucuya, kullanılan üçüncü taraf yazılım kütüphanesindeki güvenlik zafiyetinin istismar edilmesi suretiyle yetkisiz erişim sağlanması sonucunda ihlalin gerçekleştiği,
+
+• İhlalin, veri işleyenin veri sorumlusuna 10.09.2026 tarihinde bildirmesiyle tespit edildiği,
+
+• İhlalden ad, soyad, e-posta adresi, hesap doğrulama bilgilerinin (saklanan şifre değerleri) etkilendiğinin belirtildiği,
+
+• İhlalden etkilenen ilgili kişi sayısının henüz tespit edilemediği,
+
+• İhlalden etkilenen ilgili kişi gruplarının müşteriler ve kullanıcılar olduğu,
+
+• İlgili kişilerin; veri sorumlusunun internet sitesi üzerinde yayınlanan duyuru üzerinden ve müşteri hizmetleri iletişim kanalları aracılığıyla ihlal hakkında bilgi alabilecekleri
+
+bilgilerine yer verilmiştir.
+
+Konuya ilişkin inceleme devam etmekle birlikte, Kişisel Verileri Koruma Kurulunun 16.09.2026 tarih ve 2026/2039 sayılı Kararı ile söz konusu veri ihlali bildiriminin Kurumun internet sitesinde ilan edilmesine karar verilmiştir.
+
+Kamuoyuna saygıyla duyurulur.

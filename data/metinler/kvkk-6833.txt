@@ -1,0 +1,27 @@
+Kamuoyu Duyurusu (Veri İhlali Bildirimi) – UPİ Trans Dış Ticaret AŞ
+Yayınlanma Tarihi: 06.11.2020
+Kaynak: https://web.archive.org/web/20201109164047/https://www.kvkk.gov.tr/Icerik/6833/Kamuoyu-Duyurusu-Veri-Ihlali-Bildirimi-UPI-Trans-Dis-Ticaret-AS
+Özgün adres: https://www.kvkk.gov.tr/Icerik/6833/Kamuoyu-Duyurusu-Veri-Ihlali-Bildirimi-UPI-Trans-Dis-Ticaret-AS
+Arşivlenme: 26.11.2026 11:28 UTC
+
+Bilindiği üzere, 6698 sayılı Kişisel Verilerin Korunması Kanununun “Veri güvenliğine ilişkin yükümlülükler” başlıklı 12 nci maddesinin (5) numaralı fıkrası “İşlenen kişisel verilerin kanuni olmayan yollarla başkaları tarafından elde edilmesi hâlinde, veri sorumlusu bu durumu en kısa sürede ilgilisine ve Kurula bildirir. Kurul, gerekmesi hâlinde bu durumu, kendi internet sitesinde ya da uygun göreceği başka bir yöntemle ilan edebilir.” hükmünü amirdir.
+
+Veri sorumlusu sıfatını haiz olan UPİ Trans Dış Ticaret AŞ tarafından Kurumumuza gönderilen kişisel veri ihlali bildiriminde özetle;
+
+• İhlalin; Şirket sunucularının siber saldırı (fidye yazılımı) sonucu şifrelenmesi ve verilere ulaşılamaması şeklinde gerçekleştiği,
+
+• İhlalin 29.10.2020 tarihinde saat 10:00’da gerçekleştiği ve aynı tarihte tespit edildiği,
+
+• İhlalden etkilenen kişisel verilerin; kimlik, iletişim, özlük, hukuki işlem, müşteri işlem, finans, pazarlama verileri ile görsel ve işitsel kayıtlar olduğu,
+
+• İhlalden etkilenen özel nitelikli kişisel verilerin; felsefi inanç, din, mezhep ve diğer inançlar, sağlık bilgileri ile ceza mahkûmiyeti ve güvenlik tedbirlerine ilişkin veriler olduğu,
+
+• İhlalden çalışanlar, kullanıcılar, müşteriler ve potansiyel müşteriler ile henüz tespit edilemeyen kişilerin etkilendiği,
+
+• İhlalden tahmini 50 kişinin etkilendiği, ancak kişi sayısının tam olarak tespit edilemediği
+
+ifade edilmiştir.
+
+Konuya ilişkin inceleme devam etmekle birlikte, Kişisel Verileri Koruma Kurulunun 06.11.2020 tarih ve 2020/848 sayılı Kararı ile söz konusu veri ihlali bildiriminin Kurumun internet sayfasında ilan edilmesine karar verilmiştir.
+
+Kamuoyuna saygıyla duyurulur.

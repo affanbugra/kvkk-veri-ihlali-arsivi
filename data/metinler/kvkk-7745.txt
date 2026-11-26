@@ -1,0 +1,27 @@
+Kamuoyu Duyurusu (Veri İhlali Bildirimi) – Türkiye Ziraat Odaları Birliği
+Yayınlanma Tarihi: 30.11.2023
+Kaynak: https://web.archive.org/web/20231201055700/https://www.kvkk.gov.tr/Icerik/7745/Kamuoyu-Duyurusu-Veri-Ihlali-Bildirimi-Turkiye-Ziraat-Odalari-Birligi
+Özgün adres: https://www.kvkk.gov.tr/Icerik/7745/Kamuoyu-Duyurusu-Veri-Ihlali-Bildirimi-Turkiye-Ziraat-Odalari-Birligi
+Arşivlenme: 26.11.2026 11:40 UTC
+
+Bilindiği üzere, 6698 sayılı Kişisel Verilerin Korunması Kanununun “Veri güvenliğine ilişkin yükümlülükler” başlıklı 12 nci maddesinin (5) numaralı fıkrası “İşlenen kişisel verilerin kanuni olmayan yollarla başkaları tarafından elde edilmesi hâlinde, veri sorumlusu bu durumu en kısa sürede ilgilisine ve Kurula bildirir. Kurul, gerekmesi hâlinde bu durumu, kendi internet sitesinde ya da uygun göreceği başka bir yöntemle ilan edebilir.” hükmünü amirdir.
+
+Veri sorumlusu sıfatını haiz Türkiye Ziraat Odaları Birliği tarafından Kurula iletilen kişisel veri ihlali bildirimlerinde özetle;
+
+• İhlalin 20.11.2023 tarihinde meydana geldiği ve 21.11.2023 tarihinde tespit edildiği,
+
+• Ziraat Odaları Bilgi Sisteminde (ZOBİS) kayıtlı bir kullanıcının hesap bilgileri kullanılarak farklı IP adreslerinden MERNİS web servis sorgulamarı gerçekleştirdiği,
+
+• Sorgulamda kullanılan TC Kimlik Numaralarının ZOBİS veritabanında tutulmayan numaralar olduğu,
+
+• İhlalden etkilenen ilgili kişi grubunun henüz tespit edilemediği,
+
+• İhlalden etkilenen verilerin; kimlik verileri olduğu,
+
+• İhlalden etkilenen ilgili kişi sayısının 162.000 olduğu
+
+bilgilerine yer verilmiştir.
+
+Konuya ilişkin inceleme devam etmekle birlikte, Kişisel Verileri Koruma Kurulunun 30.11.2023 tarih ve 2023/2045 sayılı Kararı ile söz konusu veri ihlal bildiriminin Kurumun internet sayfasında ilan edilmesine karar verilmiştir.
+
+Kamuoyuna saygıyla duyurulur.

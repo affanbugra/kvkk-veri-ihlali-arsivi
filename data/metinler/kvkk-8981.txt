@@ -1,0 +1,27 @@
+Kamuoyu Duyurusu (Veri İhlali Bildirimi) – Valmenti Mağazacılık Ticaret Limited Şirketi
+Yayınlanma Tarihi: 16.09.2026
+Kaynak: https://web.archive.org/web/20261006184919/https://www.kvkk.gov.tr/Icerik/8981/kamuoyu-duyurusu-veri-ihlali-bildirimi-valmenti-magazacilik-ticaret-limited-sirketi
+Özgün adres: https://www.kvkk.gov.tr/Icerik/8981/kamuoyu-duyurusu-veri-ihlali-bildirimi-valmenti-magazacilik-ticaret-limited-sirketi
+Arşivlenme: 26.11.2026 11:53 UTC
+
+Bilindiği üzere, 6698 sayılı Kişisel Verilerin Korunması Kanunu’nun “Veri güvenliğine ilişkin yükümlülükler” başlıklı 12’nci maddesinin (5) numaralı fıkrası “İşlenen kişisel verilerin kanuni olmayan yollarla başkaları tarafından elde edilmesi hâlinde, veri sorumlusu bu durumu en kısa sürede ilgilisine ve Kurula bildirir. Kurul, gerekmesi hâlinde bu durumu, kendi internet sitesinde ya da uygun göreceği başka bir yöntemle ilan edebilir.” hükmünü amirdir.
+
+Veri sorumlusu sıfatını haiz Valmenti Mağazacılık Ticaret Limited Şirketi tarafından Kurula iletilen veri ihlal bildiriminde özetle;
+
+• Veri sorumlusuna, veri işleyen tarafından yapılan bildirim üzerine yetkisiz erişim sağlanması sonucunda ihlalin gerçekleştiği,
+
+• İhlalin, veri işleyenin veri sorumlusuna 10.09.2026 tarihinde bildirmesiyle tespit edildiği,
+
+• İhlalden etkilenmiş olabilecek veri setinde isimler, telefon numaraları, e-posta adresleri ve MD5 ile hashlenmiş kullanıcı giriş bilgilerinin yer aldığı,
+
+• İhlalden etkilenen ilgili kişi sayısının 32.292 olduğu,
+
+• İhlalden etkilenen ilgili kişi gruplarının müşteriler/potansiyel müşteriler olduğu,
+
+• İlgili kişilerin; veri sorumlusunun web sitesi https://www.valmenti.com/, info@valmenti.com e-posta adresi, 0850 245 9191 telefon numarası üzerinden ihlal hakkında bilgi alabilecekleri
+
+bilgilerine yer verilmiştir.
+
+Konuya ilişkin inceleme devam etmekle birlikte, Kişisel Verileri Koruma Kurulunun 16.09.2026 tarih ve 2026/2039 sayılı Kararı ile söz konusu veri ihlali bildiriminin Kurumun internet sitesinde ilan edilmesine karar verilmiştir.
+
+Kamuoyuna saygıyla duyurulur.

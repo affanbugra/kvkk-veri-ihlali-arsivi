@@ -1,0 +1,25 @@
+Kamuoyu Duyurusu (Veri İhlali Bildirimi) – Şikayetvar Bilişim Anonim Şirketi
+Yayınlanma Tarihi: 12.03.2026
+Kaynak: https://web.archive.org/web/20260313111124/https://www.kvkk.gov.tr/Icerik/8686/kamuoyu-duyurusu-veri-ihlali-bildirimi-sikayetvar-bilisim-anonim-sirketi
+Özgün adres: https://www.kvkk.gov.tr/Icerik/8686/kamuoyu-duyurusu-veri-ihlali-bildirimi-sikayetvar-bilisim-anonim-sirketi
+Arşivlenme: 26.11.2026 11:46 UTC
+
+Bilindiği üzere, 6698 sayılı Kişisel Verilerin Korunması Kanunu’nun “Veri güvenliğine ilişkin yükümlülükler” başlıklı 12’nci maddesinin (5) numaralı fıkrası “İşlenen kişisel verilerin kanuni olmayan yollarla başkaları tarafından elde edilmesi hâlinde, veri sorumlusu bu durumu en kısa sürede ilgilisine ve Kurula bildirir. Kurul, gerekmesi hâlinde bu durumu, kendi internet sitesinde ya da uygun göreceği başka bir yöntemle ilan edebilir.” hükmünü amirdir.
+
+Veri sorumlusu sıfatını haiz Şikayetvar Bilişim Anonim Şirketi tarafından Kurula iletilen veri ihlali bildiriminde özetle;
+
+• İhlalin 24.04.2025-26.04.2025 tarihleri arasında gerçekleştiği ve 02.03.2026 tarihinde tespit edildiği,
+
+• Veri sorumlusu tarafından müşteriye sağlanan geçerli erişim yetkilerinin/API anahtarlarının (www.sikayetplus.com alan adlı web sitesi için) üçüncü taraf kişilerce ele geçirilmesi ve kişisel verilere yetkisiz bir şekilde erişilmesi neticesinde kişisel veri ihlalinin meydana geldiği,
+
+• İhlalden 212.523 kullanıcının etkilendiği,
+
+• İhlalden etkilenen kişisel verilerin ad, soyadı, TCKN, telefon numarası ve e-posta adresi bilgileri olduğu,
+
+• İlgili kişilerin “kvkk@sikayetvar.com” e-posta adresi aracılığıyla ihlal hakkında bilgi alabilecekleri
+
+bilgilerine yer verilmiştir.
+
+Konuya ilişkin inceleme devam etmekle birlikte, Kişisel Verileri Koruma Kurulu’nun 12.03.2026 tarihli ve 2026/518 sayılı Kararı ile söz konusu veri ihlal bildiriminin Kurumun internet sitesinde ilan edilmesine karar verilmiştir.
+
+Kamuoyuna saygıyla duyurulur.

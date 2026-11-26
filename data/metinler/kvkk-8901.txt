@@ -1,0 +1,23 @@
+Kamuoyu Duyurusu (Veri İhlali Bildirimi) – Çorum Belediye Başkanlığı
+Yayınlanma Tarihi: 12.08.2026
+Kaynak: https://web.archive.org/web/20260818014839/https://www.kvkk.gov.tr/Icerik/8901/kamuoyu-duyurusu-veri-ihlali-bildirimi-corum-belediye-baskanligi
+Özgün adres: https://www.kvkk.gov.tr/Icerik/8901/kamuoyu-duyurusu-veri-ihlali-bildirimi-corum-belediye-baskanligi
+Arşivlenme: 26.11.2026 11:49 UTC
+
+Bilindiği üzere, 6698 sayılı Kişisel Verilerin Korunması Kanununun “Veri güvenliğine ilişkin yükümlülükler” başlıklı 12 nci maddesinin (5) numaralı fıkrası “İşlenen kişisel verilerin kanuni olmayan yollarla başkaları tarafından elde edilmesi hâlinde, veri sorumlusu bu durumu en kısa sürede ilgilisine ve Kurula bildirir. Kurul, gerekmesi hâlinde bu durumu, kendi internet sitesinde ya da uygun göreceği başka bir yöntemle ilan edebilir.” hükmünü amirdir.
+
+Veri sorumlusu sıfatını haiz olan Çorum Belediye Başkanlığı tarafından Kuruma gönderilen kişisel veri ihlali bildiriminde özetle;
+
+• Veri sorumlusunun yazılımları üzerinden verilere yetkisiz erişim sağlandığı,
+
+• T.C. Cumhurbaşkanlığı Siber Güvenlik Daire Başkanlığı Ulusal Siber Olaylara Müdahale Merkezi tarafından paylaşılan ekran görüntüsü aracılığıyla ihlalin 02.08.2026 tarihinde tespit edildiği,
+
+• İhlal neticesinde Mükelleflere ait T.C. Kimlik Numarası, ad soyad, cep telefonu ve adres bilgilerinin üçüncü şahıslar tarafından kopyalandığı iddiasının bulunduğu,
+
+• İhlalden etkilenen ilgili kişi sayısının tahmini olarak 200.000 olduğu
+
+bilgilerine yer verilmiştir.
+
+Konuya ilişkin inceleme devam etmekle birlikte, Kişisel Verileri Koruma Kurulunun 12.08.2026 tarih ve 2026/1663 sayılı Kararı ile söz konusu veri ihlali bildiriminin Kurumun internet sayfasında ilan edilmesine karar verilmiştir.
+
+Kamuoyuna saygıyla duyurulur.

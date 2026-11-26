@@ -1,0 +1,33 @@
+Kamuoyu Duyurusu (Veri İhlali Bildirimi) – Aker Mağazacılık Tekstil Ticaret ve Sanayi Anonim Şirketi
+Yayınlanma Tarihi: 23.05.2024
+Kaynak: https://web.archive.org/web/20240524032336/https://www.kvkk.gov.tr/Icerik/7914/Kamuoyu-Duyurusu-Veri-Ihlali-Bildirimi-Aker-Magazacilik-Tekstil-Ticaret-ve-Sanayi-Anonim-Sirketi
+Özgün adres: https://www.kvkk.gov.tr/Icerik/7914/Kamuoyu-Duyurusu-Veri-Ihlali-Bildirimi-Aker-Magazacilik-Tekstil-Ticaret-ve-Sanayi-Anonim-Sirketi
+Arşivlenme: 26.11.2026 11:41 UTC
+
+Bilindiği üzere, 6698 sayılı Kişisel Verilerin Korunması Kanununun “Veri güvenliğine ilişkin yükümlülükler” başlıklı 12 nci maddesinin (5) numaralı fıkrası “İşlenen kişisel verilerin kanuni olmayan yollarla başkaları tarafından elde edilmesi hâlinde, veri sorumlusu bu durumu en kısa sürede ilgilisine ve Kurula bildirir. Kurul, gerekmesi hâlinde bu durumu, kendi internet sitesinde ya da uygun göreceği başka bir yöntemle ilan edebilir.” hükmünü amirdir.
+
+Veri sorumlusu sıfatını haiz Aker Mağazacılık Tekstil Ticaret ve Sanayi Anonim Şirketi tarafından Kurula iletilen veri ihlal bildiriminde özetle;
+
+• İhlalin başlama tarihinin bilinmediği, 24.04.2024 tarihinde sona erdiği,
+
+• Veri sorumlusunun, 2021 yılından bu yana T-Soft uygulama yazılımı üzerinden Tekrom Teknoloji A.Ş.’den (veri işleyen) hizmet aldığı,
+
+• Bir siber saldırganın, veri sorumlusunun kullandığı T-Soft uygulamasındaki üyelerin verilerini (e-posta adresi/şifreler dahil) ele geçirdiğine dair veri sorumlusuna bir mesaj gönderdiği ve bu mesajın bir veri sorumlusu çalışanı tarafından görülmesi üzerine ihlalin 24.04.2024 tarihinde tespit edildiği,
+
+• İhlalden etkilenen ilgili kişi gruplarının; çalışanlar ve müşteriler olduğu,
+
+• İhlalden 8’i çalışan olmak üzere yaklaşık 25.735 kişinin etkilendiği,
+
+• İhlalden etkilenen kişisel veri kategorilerinin; Çalışanlar için kimlik (ad, soyadı), iletişim (e-posta adresi, cep telefonu numarası), Müşteriler için kimlik (ad, soyadı, TCKN), iletişim (e-posta adresi, cep telefonu numarası), işlem güvenliği ve müşteri işlem bilgileri olduğu,
+
+• Çalışanlar için kimlik (ad, soyadı), iletişim (e-posta adresi, cep telefonu numarası),
+
+• Müşteriler için kimlik (ad, soyadı, TCKN), iletişim (e-posta adresi, cep telefonu numarası), işlem güvenliği ve müşteri işlem bilgileri olduğu,
+
+• İlgili kişilerin; veri sorumlusunun web sitesi (www.aker.com.tr), Aker Mağazacılık Çağrı Merkezi (444 25 37) ve veri sorumlusunun e-posta adresi (destek@aker.com.tr) aracılığıyla veri ihlali hakkında bilgi alabilecekleri
+
+bilgilerine yer verilmiştir.
+
+Konuya ilişkin inceleme devam etmekle birlikte, Kişisel Verileri Koruma Kurulunun 23.05.2024 tarih ve 2024/875 sayılı Kararı ile söz konusu veri ihlal bildiriminin Kurumun internet sitesinde ilan edilmesine karar verilmiştir.
+
+Kamuoyuna saygıyla duyurulur.

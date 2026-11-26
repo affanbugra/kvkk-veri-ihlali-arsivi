@@ -1,0 +1,21 @@
+Kamuoyu Duyurusu (Veri İhlali Bildirimi) – Locco Elektronik Mağazacılık ve Ticaret Ltd. Şti.
+Yayınlanma Tarihi: 16.09.2026
+Kaynak: https://web.archive.org/web/20261006192106/https://www.kvkk.gov.tr/Icerik/8964/kamuoyu-duyurusu-veri-ihlali-bildirimi-locco-elektronik-magazacilik-ve-ticaret-ltd-sti
+Özgün adres: https://www.kvkk.gov.tr/Icerik/8964/kamuoyu-duyurusu-veri-ihlali-bildirimi-locco-elektronik-magazacilik-ve-ticaret-ltd-sti
+Arşivlenme: 26.11.2026 11:52 UTC
+
+Bilindiği üzere, 6698 sayılı Kişisel Verilerin Korunması Kanunu’nun “Veri güvenliğine ilişkin yükümlülükler” başlıklı 12’nci maddesinin (5) numaralı fıkrası “İşlenen kişisel verilerin kanuni olmayan yollarla başkaları tarafından elde edilmesi hâlinde, veri sorumlusu bu durumu en kısa sürede ilgilisine ve Kurula bildirir. Kurul, gerekmesi hâlinde bu durumu, kendi internet sitesinde ya da uygun göreceği başka bir yöntemle ilan edebilir.” hükmünü amirdir.
+
+Veri sorumlusu sıfatını haiz Locco Elektronik Mağazacılık ve Ticaret Ltd. Şti. tarafından Kurula iletilen veri ihlal bildiriminde özetle;
+
+• Web sitelerinin barındığı veri işleyen sunucularında bulunan ilgili kişilere ait ad, soyad, e-posta adresi, telefon numarası, adres bilgileri ile hash’li biçimde saklanan kullanıcı giriş bilgilerinin ele geçirilmiş olabileceğinin değerlendirildiği,
+
+• Veri işleyen bildirimine göre 517.306 ilgili kişinin etkilendiği,
+
+• İhlalden etkilenen ilgili kişi gruplarının çalışanlar ve kullanıcılar olduğu
+
+bilgilerine yer verilmiştir.
+
+Konuya ilişkin inceleme devam etmekle birlikte, Kişisel Verileri Koruma Kurulunun 16.09.2026 tarih ve 2026/2039 sayılı Kararı ile söz konusu veri ihlali bildiriminin Kurumun internet sitesinde ilan edilmesine karar verilmiştir.
+
+Kamuoyuna saygıyla duyurulur.

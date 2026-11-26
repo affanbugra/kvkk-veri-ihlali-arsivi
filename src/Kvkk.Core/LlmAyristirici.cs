@@ -47,7 +47,11 @@ public sealed partial class LlmAyristirici : IDisposable
     public static readonly string[] Kategoriler =
         ["Kimlik", "İletişim", "Lokasyon", "Özlük", "Hukuki İşlem", "Müşteri İşlem", "Finans", "Fiziksel Mekan Güvenliği",
          "İşlem Güvenliği", "Risk Yönetimi", "Mesleki Deneyim", "Pazarlama", "Görsel ve İşitsel Kayıtlar",
-         "Sağlık (Özel Nitelikli)", "Ceza Mahkûmiyeti (Özel Nitelikli)", "Biyometrik (Özel Nitelikli)"];
+         "Sağlık (Özel Nitelikli)", "Ceza Mahkûmiyeti (Özel Nitelikli)", "Biyometrik (Özel Nitelikli)",
+         // KVKK m.6'daki diğer özel nitelikli veriler
+         "Irk ve Etnik Köken (Özel Nitelikli)", "Siyasi Düşünce (Özel Nitelikli)", "Din ve İnanç (Özel Nitelikli)",
+         "Kılık ve Kıyafet (Özel Nitelikli)", "Dernek, Vakıf, Sendika Üyeliği (Özel Nitelikli)", "Cinsel Hayat (Özel Nitelikli)",
+         "Genetik (Özel Nitelikli)"];
 
     public static readonly string[] Sektorler =
         ["Kamu", "Sağlık", "Eğitim", "Finans ve Sigorta", "Turizm ve Konaklama", "Ulaşım ve Lojistik", "Gıda ve Restoran",
@@ -79,7 +83,8 @@ public sealed partial class LlmAyristirici : IDisposable
         - Fidye yazılımı / verilerin şifrelenmesi → "Fidye Yazılımı". Oltalama, sosyal mühendislik → "Oltalama / Sosyal Mühendislik".
         - Sadece "hizmet sağlayıcının / veri işleyenin sistemlerinde bir veri (bilgi) güvenliği olayı" gibi genel bir ifade varsa → "Siber Saldırı".
         - Kategoriler: ad, soyad, T.C. kimlik no → Kimlik; e-posta, telefon, adres → İletişim; parola, giriş bilgileri, log → İşlem Güvenliği;
-          sipariş, rezervasyon, işlem bilgisi → Müşteri İşlem; banka, kart, fatura → Finans; sağlık, tahlil, reçete → Sağlık (Özel Nitelikli).
+          sipariş, rezervasyon, işlem bilgisi → Müşteri İşlem; banka, kart, fatura → Finans; sağlık, tahlil, reçete → Sağlık (Özel Nitelikli);
+          ırk, etnik köken, din, mezhep, sendika/dernek üyeliği, kılık-kıyafet, cinsel hayat, genetik → ilgili "(Özel Nitelikli)" kategori.
         - Tarihler ve sayılar metindekiyle birebir aynı olmalı.
         """;
 
@@ -181,7 +186,27 @@ public sealed partial class LlmAyristirici : IDisposable
     static DateOnly? MetindeGecenTarih(string? deger, string metin)
     {
         if (deger is null || !DateOnly.TryParseExact(deger.Trim(), "dd.MM.yyyy", CultureInfo.InvariantCulture, DateTimeStyles.None, out var t)) return null;
-        return metin.Contains(t.ToString("dd.MM.yyyy", CultureInfo.InvariantCulture)) ? t : null;
+        return MetindeTarihVar(t, metin) ? t : null;
+    }
+
+    static readonly string[] Aylar = ["Ocak", "Şubat", "Mart", "Nisan", "Mayıs", "Haziran", "Temmuz", "Ağustos", "Eylül", "Ekim", "Kasım", "Aralık"];
+
+    /// <summary>
+    /// Tarih metinde şu yazımlardan biriyle geçiyor mu: 07.06.2020, 7.6.2020, 07/06/2020, 07-06-2020, "7 Haziran 2020",
+    /// ya da bir aralığın ucu olarak "22-29 Aralık 2018" / "22 Kasım - 3 Aralık 2018".
+    /// </summary>
+    public static bool MetindeTarihVar(DateOnly t, string metin)
+    {
+        var inv = CultureInfo.InvariantCulture;
+        foreach (var ayrac in new[] { ".", "/", "-" })
+            if (metin.Contains(t.ToString($"dd{ayrac}MM{ayrac}yyyy", inv)) || Regex.IsMatch(metin, $@"(?<!\d){t.Day}{Regex.Escape(ayrac)}0?{t.Month}{Regex.Escape(ayrac)}{t.Year}(?!\d)"))
+                return true;
+        var ay = Aylar[t.Month - 1];
+        // "7 Haziran 2020", "07 Haziran 2020", "22-29 Haziran 2020" (her iki uç), "7 Haziran - 3 Temmuz 2020" (ilk uç)
+        return Regex.IsMatch(metin, $@"(?<!\d)0?{t.Day}\s+{ay}\w*\s+{t.Year}", RegexOptions.IgnoreCase)
+            || Regex.IsMatch(metin, $@"(?<!\d)0?{t.Day}\s*[-–]\s*\d{{1,2}}\s+{ay}\w*\s+{t.Year}", RegexOptions.IgnoreCase)
+            || Regex.IsMatch(metin, $@"(?<!\d)\d{{1,2}}\s*[-–]\s*0?{t.Day}\s+{ay}\w*\s+{t.Year}", RegexOptions.IgnoreCase)
+            || Regex.IsMatch(metin, $@"(?<!\d)0?{t.Day}\s+{ay}\w*\s*[-–]\s*\d{{1,2}}\s+\w+\s+{t.Year}", RegexOptions.IgnoreCase);
     }
 
     /// <summary>"140.000 öğrenci ve 4.500 personel" → {140000, 4500}</summary>
@@ -220,6 +245,12 @@ public class LlmSonuc
     public string? Model { get; set; }
 
     /// <summary>
+    /// Metni okuyan değerlendirme, metindeki sayının etkilenen kişi sayısı olmadığına karar verdi
+    /// (kayıt sayısı, üst sınır, "belirlenemedi"...). true ise kuralın yakaladığı sayı da kaldırılır.
+    /// </summary>
+    public bool? KisiSayisiYok { get; set; }
+
+    /// <summary>
     /// Kural sonucunun üzerine, doğrulanmış LLM alanlarını yazar. Firma, karar no gibi kesin alanlara dokunmaz.
     /// İstisnalar (karşılaştırma raporundan): LLM "Diğer" derken kural somut bir tür bulduysa kural kalır;
     /// sektörde kural bir sektör bulduysa o kalır, LLM sadece "Diğer"in yerini doldurur.
@@ -232,9 +263,14 @@ public class LlmSonuc
         if (IhlalBitisTarihi is not null) i.IhlalBitisTarihi = IhlalBitisTarihi;
         if (TespitTarihi is not null) i.TespitTarihi = TespitTarihi;
         if (EtkilenenKisiSayisi is not null) i.EtkilenenKisiSayisi = EtkilenenKisiSayisi;
+        else if (KisiSayisiYok == true) i.EtkilenenKisiSayisi = null;
         if (EtkilenenKisiDokum is not null) i.EtkilenenKisiAciklama = EtkilenenKisiDokum;
         if (EtkilenenKisiGrubu is not null) i.EtkilenenKisiGrubu = EtkilenenKisiGrubu;
-        if (VeriKategorileri.Count > 0) i.VeriKategorileri = VeriKategorileri;
+        // Kuralın bulduğu özel nitelikli kategoriler korunur: KVKK bunları sabit kalıpla yazar ("özel nitelikli kişisel
+        // verilerin ırk ve etnik köken…"), kural güvenilirdir; LLM listesi bunları atlamış olabilir.
+        if (VeriKategorileri.Count > 0)
+            i.VeriKategorileri = VeriKategorileri.Union(i.VeriKategorileri.Where(k => k.EndsWith("(Özel Nitelikli)")))
+                .OrderBy(k => Array.IndexOf(LlmAyristirici.Kategoriler, k)).ToList();
         if (VeriDetayi is not null) i.VeriDetayi = VeriDetayi;
         if (VeriIsleyenKaynakli is not null) i.VeriIsleyenKaynakli = VeriIsleyenKaynakli;
         if (Sektor is not null && (i.Sektor is null || i.Sektor == "Diğer")) i.Sektor = Sektor;

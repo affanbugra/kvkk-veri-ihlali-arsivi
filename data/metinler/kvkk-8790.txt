@@ -1,0 +1,27 @@
+Kamuoyu Duyurusu (Veri İhlali Bildirimi) – Wowoo Dijital Hizmetler Limited Şirketi
+Yayınlanma Tarihi: 01.07.2026
+Kaynak: https://web.archive.org/web/20260818014406/https://www.kvkk.gov.tr/Icerik/8790/kamuoyu-duyurusu-veri-ihlali-bildirimi-wowoo-dijital-hizmetler-limited-sirketi
+Özgün adres: https://www.kvkk.gov.tr/Icerik/8790/kamuoyu-duyurusu-veri-ihlali-bildirimi-wowoo-dijital-hizmetler-limited-sirketi
+Arşivlenme: 26.11.2026 11:48 UTC
+
+Bilindiği üzere, 6698 sayılı Kişisel Verilerin Korunması Kanununun “Veri güvenliğine ilişkin yükümlülükler” başlıklı 12 nci maddesinin (5) numaralı fıkrası “İşlenen kişisel verilerin kanuni olmayan yollarla başkaları tarafından elde edilmesi hâlinde, veri sorumlusu bu durumu en kısa sürede ilgilisine ve Kurula bildirir. Kurul, gerekmesi hâlinde bu durumu, kendi internet sitesinde ya da uygun göreceği başka bir yöntemle ilan edebilir.” hükmünü amirdir.
+
+Veri sorumlusu sıfatını haiz Wowoo Dijital Hizmetler Limited Şirketi tarafından Kurula iletilen veri ihlal bildiriminde özetle;
+
+• Veri sorumlusunun yapay zekâ destekli içerik üretimi ve içerik analizi alanında hizmet sunan bir yapay zekâ teknoloji şirketi olduğu,
+
+• Olaya ilişkin araştırmaları devam etmekte birlikte, mevcut veriler ışığında, veri ihlalinin sahip olunan bazı mobil uygulamaları etkilediği ve veri tabanına erişimde kullanılan bir hesabın parolasını yetkisiz kişilerce ele geçirilmesi sonucu yaşandığının tespit edildiği,
+
+• Parola bilgisini ele geçiren kişi veya kişilerin, akabinde yönetici hesap bilgileriyle ana veri tabanına bağlanarak uygulama kullanıcılarına ait kişisel verileri yetkisiz şekilde ele geçirdiği,
+
+• Veri tabanından kullanıcılara ait kişisel verilerin çekilmesinin 20 Haziran 2026 tarihinde gerçekleştiği,
+
+• İhlalden etkilenen ilgili kişi grubunun kullanıcılar olduğu,
+
+• İhlalden etkilenen kişisel veriler ve kişi sayısının tespitine dair çalışmalarının devam ettiği
+
+bilgilerine yer verilmiştir.
+
+Konuya ilişkin inceleme devam etmekle birlikte, Kişisel Verileri Koruma Kurulunun 01.07.2026 tarih ve 2026/1352 sayılı Kararı ile söz konusu veri ihlal bildiriminin Kurumun internet sitesinde ilan edilmesine karar verilmiştir.
+
+Kamuoyuna saygıyla duyurulur.

@@ -1,0 +1,29 @@
+Kamuoyu Duyurusu (Veri İhlali Bildirimi) – NSB MED. SAĞ. HİZ. TİC. AŞ
+Yayınlanma Tarihi: 25.03.2026
+Kaynak: https://web.archive.org/web/20260325224916/https://www.kvkk.gov.tr/Icerik/8715/kamuoyu-duyurusu-veri-ihlali-bildirimi-nsb-med-sag-hiz-tic-as
+Özgün adres: https://www.kvkk.gov.tr/Icerik/8715/kamuoyu-duyurusu-veri-ihlali-bildirimi-nsb-med-sag-hiz-tic-as
+Arşivlenme: 26.11.2026 11:47 UTC
+
+Bilindiği üzere, 6698 sayılı Kişisel Verilerin Korunması Kanununun “Veri güvenliğine ilişkin yükümlülükler” başlıklı 12 nci maddesinin (5) numaralı fıkrası “İşlenen kişisel verilerin kanuni olmayan yollarla başkaları tarafından elde edilmesi hâlinde, veri sorumlusu bu durumu en kısa sürede ilgilisine ve Kurula bildirir. Kurul, gerekmesi hâlinde bu durumu, kendi internet sitesinde ya da uygun göreceği başka bir yöntemle ilan edebilir.” hükmünü amirdir.
+
+Veri sorumlusu sıfatını haiz NSB Med. Sağ. Hiz. Tic. AŞ tarafından Kurula iletilen veri ihlal bildiriminde özetle;
+
+• İhlalin 09.03.2026 tarihinde başladığı ve aynı gün tespit edildiği,
+
+• Veri sorumlusunun halihazırda kullandığı yazılıma bir siber saldırı gerçekleştiği,
+
+• Saldırı sonrası verilerin siber saldırganlarca ele geçirildiği, fakat verinin büyüklüğü hakkında tespit yapılamadığı,
+
+• İhlalden etkilenen kişisel verilerin sağlık bilgileri olduğu,
+
+• İhlalden etkilenen kişi sayısının tespit edilemediği,
+
+• İhlalden etkilenen ilgili kişi grubunun; hastalar olduğu,
+
+• İlgili kişilerin, veri sorumlusuna ait tatvancanhastanesi.com.tr internet sitesinden ve 04348278200 numaralı çağrı merkezi aracılığıyla veri ihlali hakkında bilgi alabileceği
+
+bilgilerine yer verilmiştir.
+
+Konuya ilişkin inceleme devam etmekle birlikte, Kişisel Verileri Koruma Kurulunun 25.03.2026 tarih ve 2026/555 sayılı Kararı ile söz konusu veri ihlal bildiriminin Kurumun internet sitesinde ilan edilmesine karar verilmiştir.
+
+Kamuoyuna saygıyla duyurulur.

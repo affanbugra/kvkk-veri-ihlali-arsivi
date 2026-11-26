@@ -1,0 +1,29 @@
+Kamuoyu Duyurusu (Veri İhlali Bildirimi) – Docplanner Teknoloji AŞ
+Yayınlanma Tarihi: 27.01.2026
+Kaynak: https://web.archive.org/web/20260129125034/https://www.kvkk.gov.tr/Icerik/8602/kamuoyu-duyurusu-veri-ihlali-bildirimi-docplanner-teknoloji-as
+Özgün adres: https://www.kvkk.gov.tr/Icerik/8602/kamuoyu-duyurusu-veri-ihlali-bildirimi-docplanner-teknoloji-as
+Arşivlenme: 26.11.2026 11:46 UTC
+
+Bilindiği üzere, 6698 sayılı Kişisel Verilerin Korunması Kanununun “Veri güvenliğine ilişkin yükümlülükler” başlıklı 12 nci maddesinin (5) numaralı fıkrası “İşlenen kişisel verilerin kanuni olmayan yollarla başkaları tarafından elde edilmesi hâlinde, veri sorumlusu bu durumu en kısa sürede ilgilisine ve Kurula bildirir. Kurul, gerekmesi hâlinde bu durumu, kendi internet sitesinde ya da uygun göreceği başka bir yöntemle ilan edebilir.” hükmünü amirdir.
+
+Veri sorumlusu sıfatını haiz Docplanner Teknoloji Anonim Şirketi tarafından Kurula iletilen veri ihlal bildiriminde özetle;
+
+• İhlalin 08.01.2026 tarihinde başladığı ve 15.01.2026 tarihinde tespit edildiği,
+
+• İhlalin; veri işleyen tarafından geliştirilen ve sağlanan kurumsal blog, duyurular ve bilgilendirmeler gibi şirket içi iletişim ve bilgi paylaşımı işlevlerinin yanı sıra, belirli insan kaynakları fonksiyonlarını destekleyen yazılımın kod tabanında bulunan, dosyalara ve üstünyazı önişlemcisi komut dosyalarına erişim gerçekleştirmesi ve bu erişimler yoluyla uygulamanın işleyişinin değiştirilmesi şeklinde gerçekleştiği,
+
+• Veri sorumlusu sisteminde muhafaza edilen kişisel verilere erişim sağlanıp sağlanmadığı ve Olay’a sebebiyet veren kişi tarafından bu kişisel veriler üzerinde kopyalama vb. herhangi bir işlem yapılıp yapılmadığının henüz doğrulanamadığı, ancak veri gizliliğinin ihlal edilmiş olabileceğinin değerlendirildiği,
+
+• İhlalden etkilenen ilgili kişi gruplarının çalışanlar ve eski çalışanlar olduğu,
+
+• İhlalden etkilenen kişisel verilerin kimlik (ad, soyad), iletişim (e-posta adresi ve telefon numarası) verileri olabileceği,
+
+• İhlalden etkilenen ilgili kişi sayısının 525 olduğu,
+
+• İlgili kişiler veri ihlali ile ilgili olarak "KVKK@docplanner.com" üzerinden bilgi alabilecekleri
+
+bilgilerine yer verilmiştir.
+
+Konuya ilişkin inceleme devam etmekle birlikte, Kişisel Verileri Koruma Kurulunun 27.01.2026 tarih ve 2026/136 sayılı Kararı ile söz konusu veri ihlali bildiriminin Kurumun internet sitesinde ilan edilmesine karar verilmiştir.
+
+Kamuoyuna saygıyla duyurulur.

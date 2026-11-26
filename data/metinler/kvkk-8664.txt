@@ -1,0 +1,25 @@
+Kamuoyu Duyurusu (Veri İhlali Bildirimi) – TÜRKKEP Kayıtlı Elektronik Posta Hizmetleri Sanayi ve Anonim Şirketi
+Yayınlanma Tarihi: 18.02.2026
+Kaynak: https://web.archive.org/web/20260219105851/https://www.kvkk.gov.tr/Icerik/8664/kamuoyu-duyurusu-veri-ihlali-bildirimi-turkkep-kayitli-elektronik-posta-hizmetleri-sanayi-ve-anonim-sirketi
+Özgün adres: https://www.kvkk.gov.tr/Icerik/8664/kamuoyu-duyurusu-veri-ihlali-bildirimi-turkkep-kayitli-elektronik-posta-hizmetleri-sanayi-ve-anonim-sirketi
+Arşivlenme: 26.11.2026 11:46 UTC
+
+Bilindiği üzere, 6698 sayılı Kişisel Verilerin Korunması Kanunu’nun “Veri güvenliğine ilişkin yükümlülükler” başlıklı 12’nci maddesinin (5) numaralı fıkrası “İşlenen kişisel verilerin kanuni olmayan yollarla başkaları tarafından elde edilmesi hâlinde, veri sorumlusu bu durumu en kısa sürede ilgilisine ve Kurula bildirir. Kurul, gerekmesi hâlinde bu durumu, kendi internet sitesinde ya da uygun göreceği başka bir yöntemle ilan edebilir.” hükmünü amirdir.
+
+Veri sorumlusu sıfatını haiz TÜRKKEP Kayıtlı Elektronik Posta Hizmetleri Sanayi ve Anonim Şirketi tarafından Kurula iletilen veri ihlal bildiriminde özetle;
+
+• İhlalin 10.02.2026-16.02.2026 tarihleri arasında gerçekleştiği, 15.02.2026 tarihinde tespit edildiği,
+
+• Veri sorumlusunun servislerine yönelik yapılan siber saldırı neticesinde uygulama kullanıcılarının listesine yetkisiz erişim sağlandığı,
+
+• İhlalden etkilenen kişisel verilerin ad, soyad, kullanıcı adı, şifre (hashli), e-posta, telefon numarası, müşteri adı, T.C./Vergi kimlik numarası, şirket adı, şehir, ticaret sicil no olduğu,
+
+• İhlalden etkilenen ilgili kişi sayısının tahmini olarak 8.170 olduğu, etkilenen ilgili kişi sayısının net olarak tespitine yönelik çalışmaların devam ettiği,
+
+• İhlalden etkilenen ilgili kişi grubunun kullanıcılar olduğu
+
+bilgilerine yer verilmiştir.
+
+Konuya ilişkin inceleme devam etmekle birlikte, Kişisel Verileri Koruma Kurulunun 18.02.2026 tarih ve 2026/360 sayılı Kararı ile söz konusu veri ihlali bildiriminin Kurumun internet sitesinde ilan edilmesine karar verilmiştir.
+
+Kamuoyuna saygıyla duyurulur.

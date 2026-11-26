@@ -1,0 +1,27 @@
+Kamuoyu Duyurusu (Veri İhlali Bildirimi) – Altunizade Sağlık Hizmetleri San. Tic. A.Ş.
+Yayınlanma Tarihi: 29.07.2026
+Kaynak: https://web.archive.org/web/20260818014643/https://www.kvkk.gov.tr/Icerik/8839/kamuoyu-duyurusu-veri-ihlali-bildirimi-altunizade-saglik-hizmetleri-san-tic-a-s
+Özgün adres: https://www.kvkk.gov.tr/Icerik/8839/kamuoyu-duyurusu-veri-ihlali-bildirimi-altunizade-saglik-hizmetleri-san-tic-a-s
+Arşivlenme: 26.11.2026 11:48 UTC
+
+Bilindiği üzere, 6698 sayılı Kişisel Verilerin Korunması Kanununun “Veri güvenliğine ilişkin yükümlülükler” başlıklı 12 nci maddesinin (5) numaralı fıkrası “İşlenen kişisel verilerin kanuni olmayan yollarla başkaları tarafından elde edilmesi hâlinde, veri sorumlusu bu durumu en kısa sürede ilgilisine ve Kurula bildirir. Kurul, gerekmesi hâlinde bu durumu, kendi internet sitesinde ya da uygun göreceği başka bir yöntemle ilan edebilir.” hükmünü amirdir.
+
+Veri sorumlusu sıfatını haiz Altunizade Sağlık Hizmetleri San. Tic. A.Ş. tarafından Kurula iletilen veri ihlal bildiriminde özetle;
+
+• İhlalin 11.07.2026 tarihinde başladığı ve 20.07.2026 tarihinde tespit edildiği,
+
+• Veri sorumlusu sistemlerine fidye yazılımı saldırısı yapılarak verilerin şifrelendiği, verilerin dışarıya aktarılıp aktarılmadığına ilişkin incelemelere devam edildiği,
+
+• İhlalden etkilenen ilgili kişi grubunun; çalışanlar ve hastalar olduğu,
+
+• İhlalden etkilenen kişisel veri kategorilerinin; kimlik ve sağlık verileri olduğu,
+
+• İhlalden etkilenen ilgili kişi sayısının tespit edilemediği,
+
+• İlgili kişilerin, veri sorumlusuna ait e-posta adresi ve telefon aracılığıyla veri ihlali hakkında bilgi alabileceği
+
+bilgilerine yer verilmiştir.
+
+Konuya ilişkin inceleme devam etmekle birlikte, Kişisel Verileri Koruma Kurulunun 29.07.2026 tarih ve 2026/1556 sayılı Kararı ile söz konusu veri ihlal bildiriminin Kurumun internet sitesinde ilan edilmesine karar verilmiştir.
+
+Kamuoyuna saygıyla duyurulur.

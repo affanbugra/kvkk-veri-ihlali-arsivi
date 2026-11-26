@@ -1,0 +1,29 @@
+Kamuoyu Duyurusu (Veri İhlali Bildirimi) – Özbeyler Sağlık ve Özel Hastahane Medikal İthalat İhracat Sanayi ve Ticaret Anonim Şirketi
+Yayınlanma Tarihi: 27.01.2026
+Kaynak: https://web.archive.org/web/20260128122830/https://www.kvkk.gov.tr/Icerik/8604/kamuoyu-duyurusu-veri-ihlali-bildirimi-ozbeyler-saglik-ve-ozel-hastahane-medikal-ithalat-ihracat-sanayi-ve-ticaret-anonim-sirketi
+Özgün adres: https://www.kvkk.gov.tr/Icerik/8604/kamuoyu-duyurusu-veri-ihlali-bildirimi-ozbeyler-saglik-ve-ozel-hastahane-medikal-ithalat-ihracat-sanayi-ve-ticaret-anonim-sirketi
+Arşivlenme: 26.11.2026 11:46 UTC
+
+Bilindiği üzere, 6698 sayılı Kişisel Verilerin Korunması Kanunu’nun “Veri güvenliğine ilişkin yükümlülükler” başlıklı 12’nci maddesinin (5) numaralı fıkrası “İşlenen kişisel verilerin kanuni olmayan yollarla başkaları tarafından elde edilmesi hâlinde, veri sorumlusu bu durumu en kısa sürede ilgilisine ve Kurula bildirir. Kurul, gerekmesi hâlinde bu durumu, kendi internet sitesinde ya da uygun göreceği başka bir yöntemle ilan edebilir.” hükmünü amirdir.
+
+Veri sorumlusu sıfatını haiz Özbeyler Sağlık ve Özel Hastahane Medikal İthalat İhracat Sanayi ve Ticaret Anonim Şirketi tarafından Kurula iletilen veri ihlal bildiriminde özetle;
+
+• İhlalin 20.01.2026 tarihinde gerçekleştiği ve 20.01.2026 tarihinde tespit edildiği,
+
+• İhlalin kaynağının fidye yazılımı saldırısı olduğu,
+
+• Sanallaştırma altyapısında yer alan sunuculara erişim sağlanamaması üzerine gerçekleştirilen incelemelerde sunucular üzerindeki sistem dosyalarının fidye yazılımı uzantıları ile şifrelendiğinin tespit edildiği,
+
+• İhlalden etkilenen kişisel veri kategorilerinin; kimlik, iletişim, özlük, fiziksel mekan güvenliği, işlem güvenliği, finans, mesleki deneyim, görsel işitsel kayıtlar ile özel nitelikli kişisel verilerden ırk ve etnik köken, felsefi inanç, din, mezhep ve diğer inançlar, kılık/kıyafet, sağlık bilgileri, cinsel hayat, ceza mahkumiyeti ve güvenlik tedbirleri ile biyometrik veriler olduğu, ayrıca ünvan, imza bilgileri, çocuk sayısı ve yaş bilgileri, medeni hal, askerlik durumu ve seyahat bilgilerinin de etkilenen kişisel veriler arasında yer aldığı,
+
+• İhlalden etkilenen ilgili kişi gruplarının çalışanlar, öğrenciler, müşteri ve potansiyel müşteriler, hastalar olduğu, ayrıca yapılan mevcut tespitler kapsamında; çalışan adayı, çalışan yakını, dışarıdan hizmet veren doktor, misafir, hasta yakını, hizmet veren kişi temsilcisi, referans, donör, görgü tanığı, kamu kurum çalışanı, kimliği kaybolan kişi, hissedar/ortak, potansiyel ürün veya hizmet alıcısı, stajyer, tedarikçi çalışanı, tedarikçi yetkilisi, ürün veya hizmet alan kişi, veli/vasi/temsilci, ziyaretçi, kamera kaydı alınan kişi ve diğer ilgili kişi gruplarına ait kişisel verilere de erişim sağlanmış olabileceğinin belirlendiği,
+
+• İhlalden etkilenen ilgili kişi sayısının henüz tespit edilemediği, tespite yönelik incelemelerin devam ettiği,
+
+• İlgili kişilerin, veri ihlali ile ilgili bilgi almak için veri sorumlusunun resmî internet sitesi, kurumsal sosyal medya hesapları, çağrı merkezi, şirket merkezinde yer alan danışma birimi ve “info@korfezhastanesi.com” e-posta adresi üzerinden iletişime geçebilecekleri
+
+bilgilerine yer verilmiştir.
+
+Konuya ilişkin inceleme devam etmekle birlikte, Kişisel Verileri Koruma Kurulunun 27.01.2026 tarih ve 2026/138 sayılı Kararı ile söz konusu veri ihlali bildiriminin Kurumun internet sitesinde ilan edilmesine karar verilmiştir.
+
+Kamuoyuna saygıyla duyurulur.

@@ -1,0 +1,29 @@
+Kamuoyu Duyurusu (Veri İhlali Bildirimi) – Hyundai Motor Türkiye Otomotiv AŞ
+Yayınlanma Tarihi: 05.08.2026
+Kaynak: https://web.archive.org/web/20260806135734/https://www.kvkk.gov.tr/Icerik/8894/kamuoyu-duyurusu-veri-ihlali-bildirimi-hyundai-motor-turkiye-otomotiv-as
+Özgün adres: https://www.kvkk.gov.tr/Icerik/8894/kamuoyu-duyurusu-veri-ihlali-bildirimi-hyundai-motor-turkiye-otomotiv-as
+Arşivlenme: 26.11.2026 11:49 UTC
+
+Bilindiği üzere, 6698 sayılı Kişisel Verilerin Korunması Kanununun “Veri güvenliğine ilişkin yükümlülükler” başlıklı 12 nci maddesinin (5) numaralı fıkrası “İşlenen kişisel verilerin kanuni olmayan yollarla başkaları tarafından elde edilmesi hâlinde, veri sorumlusu bu durumu en kısa sürede ilgilisine ve Kurula bildirir. Kurul, gerekmesi hâlinde bu durumu, kendi internet sitesinde ya da uygun göreceği başka bir yöntemle ilan edebilir.” hükmünü amirdir.
+
+Veri sorumlusu sıfatını haiz Hyundai Motor Türkiye Otomotiv AŞ tarafından Kurula iletilen veri ihlal bildiriminde özetle;
+
+• Veri sorumlusunun web uygulamasında bulunan bir SQL Injection açığının istismar edilmesi ile veri ihlalinin gerçekleştiği,
+
+• İhlalin Hyundai Group Security Operation Center aracılığı ile 01.08.2026 tarihinde öğrenildiği,
+
+• Veri işleyen konumundaki Baltaş Eksen Seçme Değerlendirme Eğitim ve Org. Tic. A.Ş.'ye konunun sorulması üzerine 03.08.2026 tarihinde ihlalin varlığının veri sorumlusuna bildirildiği,
+
+• İhlalden etkilenen ilgili kişi gruplarının; çalışan ve çalışan adayları olduğu,
+
+• İhlalden etkilenen kişisel verilerin; ad-soyad, e-posta, Hogan/BEYT değerlendirme sonuçları (kişilik envanteri verileri), kullanıcı adı, şifre, ünvan verileri olduğu,
+
+• İhlalden etkilenen ilgili kişi sayısının net olarak belirlenemediği, ancak en fazla 422 kişinin etkilenmiş olabileceği,
+
+• İhlalden etkilenen ilgili kişilerin info@hyundai.com.tr ve dpo@hyundai.com.tr üzerinden veri sorumlusu ile iletişime geçerek bilgi alabilecekleri
+
+bilgilerine yer verilmiştir.
+
+Konuya ilişkin inceleme devam etmekle birlikte, Kişisel Verileri Koruma Kurulunun 05.08.2026 tarih ve 2026/1634 sayılı Kararı ile söz konusu veri ihlali bildiriminin Kurumun internet sitesinde ilan edilmesine karar verilmiştir.
+
+Kamuoyuna saygıyla duyurulur.

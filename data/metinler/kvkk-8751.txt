@@ -1,0 +1,27 @@
+Kamuoyu Duyurusu (Veri İhlali Bildirimi) – Best Western International, Inc.
+Yayınlanma Tarihi: 13.05.2026
+Kaynak: https://web.archive.org/web/20260513233353/https://www.kvkk.gov.tr/Icerik/8751/kamuoyu-duyurusu-veri-ihlali-bildirimi-best-western-international-inc
+Özgün adres: https://www.kvkk.gov.tr/Icerik/8751/kamuoyu-duyurusu-veri-ihlali-bildirimi-best-western-international-inc
+Arşivlenme: 26.11.2026 11:47 UTC
+
+Bilindiği üzere, 6698 sayılı Kişisel Verilerin Korunması Kanununun “Veri güvenliğine ilişkin yükümlülükler” başlıklı 12 nci maddesinin (5) numaralı fıkrası “İşlenen kişisel verilerin kanuni olmayan yollarla başkaları tarafından elde edilmesi hâlinde, veri sorumlusu bu durumu en kısa sürede ilgilisine ve Kurula bildirir. Kurul, gerekmesi hâlinde bu durumu, kendi internet sitesinde ya da uygun göreceği başka bir yöntemle ilan edebilir.” hükmünü amirdir.
+
+Veri sorumlusu sıfatını haiz Best Western International, Inc. tarafından Kurula iletilen veri ihlali bildiriminde özetle;
+
+• İhlalin 14.10.2025-23.04.2026 tarihleri arasında gerçekleştiği ve 23.04.2026 tarihinde tespit edildiği,
+
+• Sosyal mühendislik saldırısı ile ele geçirilen bir hesap kullanılarak veri sorumlusunun kullandığı bir online uygulamaya yetkisiz kişi/kişilerce erişim sağlandığı,
+
+• İhlalden etkilenen ilgili kişi gruplarının müşteriler/potansiyel müşteriler olduğu,
+
+• İlk belirlemelere göre Türkiye’den 10.785 kişinin ihlalden etkilendiği,
+
+• İhlalden isim, e-posta adresi, telefon numarası ve adres verilerinin etkilendiği; ayrıca rezervasyona ilişkin ek bilgilerin (konaklama yerinin konumu, rezervasyon tarihleri, özel istekler vb.) de erişilebilir olduğu,
+
+• İlgili kişilerin, veri sorumlusunun müşteri hizmetleri temsilcisini arayarak ihlal hakkında bilgi alabilecekleri
+
+bilgilerine yer verilmiştir.
+
+Konuya ilişkin inceleme devam etmekle birlikte, Kişisel Verileri Koruma Kurulunun 13.05.2026 tarih ve 2026/1024 sayılı Kararı ile söz konusu veri ihlal bildiriminin Kurumun internet sitesinde ilan edilmesine karar verilmiştir.
+
+Kamuoyuna saygıyla duyurulur.

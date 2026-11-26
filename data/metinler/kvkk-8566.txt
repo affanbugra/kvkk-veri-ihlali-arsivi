@@ -1,0 +1,29 @@
+Kamuoyu Duyurusu (Veri İhlali Bildirimi) – Uludağ Elektrik Dağıtım AŞ
+Yayınlanma Tarihi: 25.12.2025
+Kaynak: https://web.archive.org/web/20251225221521/https://www.kvkk.gov.tr/Icerik/8566/kamuoyu-duyurusu-veri-ihlali-bildirimi-uludag-elektrik-dagitim-as
+Özgün adres: https://www.kvkk.gov.tr/Icerik/8566/kamuoyu-duyurusu-veri-ihlali-bildirimi-uludag-elektrik-dagitim-as
+Arşivlenme: 26.11.2026 11:45 UTC
+
+Bilindiği üzere, 6698 sayılı Kişisel Verilerin Korunması Kanunu’nun “Veri güvenliğine ilişkin yükümlülükler” başlıklı 12’nci maddesinin (5) numaralı fıkrası “İşlenen kişisel verilerin kanuni olmayan yollarla başkaları tarafından elde edilmesi hâlinde, veri sorumlusu bu durumu en kısa sürede ilgilisine ve Kurula bildirir. Kurul, gerekmesi hâlinde bu durumu, kendi internet sitesinde ya da uygun göreceği başka bir yöntemle ilan edebilir.” hükmünü amirdir.
+
+Veri sorumlusu sıfatını haiz Uludağ Elektrik Dağıtım AŞ tarafından Kurula iletilen veri ihlal bildiriminde özetle;
+
+• İhlalin 05.08.2025 tarihinde gerçekleştiği ve 18.08.2025 tarihinde tespit edildiği,
+
+• Dark web üzerinde tehdit aktörlerinin dosya paylaşımı amacıyla kullandığı bir platformda veri sorumlusu abonelerinin bilgilerini içeren bir veri setinin tespit edildiği,
+
+• Söz konusu veri setinde; bir aboneye ilişkin abone numarası, ad-soyadı, kısmi adres, tüketim bilgileri, sayaç bilgileri gibi çoğu teknik veri olmakla birlikte kişisel veri de içeren 57 veri kategorisinin bulunduğu ve verilerin sistemde tutulan kayıtlarla örtüştüğü,
+
+• Yaşanan ihlalin kök nedeninin; yalnızca log-in olarak, şifre ve her seferinde alınması gereken SMS doğrulama koduyla giriş yapılabilen sisteme kötü niyetli tehdit aktörleri tarafından hukuka aykırı yollarla giriş yapılmasının olduğu,
+
+• İhlalden etkilenen ilgili kişi sayısının tam olarak belirlenemediği, ancak gerçekleştirilen sorgu sayısının 899.890 olduğu,
+
+• İhlalden etkilenen ilgili kişi grubunun; aboneler/üyeler olduğu,
+
+• İlgili kişilerin, veri ihlali ile ilgili bilgi almak için dpo@uedas.com.tr e-posta adresi üzerinden iletişime geçebilecekleri
+
+bilgilerine yer verilmiştir.
+
+Konuya ilişkin inceleme devam etmekle birlikte, Kişisel Verileri Koruma Kurulunun 25.12.2025 tarih ve 2025/2443 sayılı Kararı ile söz konusu veri ihlali bildiriminin Kurumun internet sitesinde ilan edilmesine karar verilmiştir.
+
+Kamuoyuna saygıyla duyurulur.

@@ -1,0 +1,25 @@
+Kamuoyu Duyurusu (Veri İhlali Bildirimi) – Çiğdem Kaya (Ortobella Comfort Medikal Sağlık Ürünleri)
+Yayınlanma Tarihi: 16.09.2026
+Kaynak: https://web.archive.org/web/20261006192317/https://www.kvkk.gov.tr/Icerik/8972/kamuoyu-duyurusu-veri-ihlali-bildirimi-cigdem-kaya-ortobella-comfort-medikal-saglik-urunleri
+Özgün adres: https://www.kvkk.gov.tr/Icerik/8972/kamuoyu-duyurusu-veri-ihlali-bildirimi-cigdem-kaya-ortobella-comfort-medikal-saglik-urunleri
+Arşivlenme: 26.11.2026 11:53 UTC
+
+Bilindiği üzere, 6698 sayılı Kişisel Verilerin Korunması Kanunu’nun “Veri güvenliğine ilişkin yükümlülükler” başlıklı 12’nci maddesinin (5) numaralı fıkrası “İşlenen kişisel verilerin kanuni olmayan yollarla başkaları tarafından elde edilmesi hâlinde, veri sorumlusu bu durumu en kısa sürede ilgilisine ve Kurula bildirir. Kurul, gerekmesi hâlinde bu durumu, kendi internet sitesinde ya da uygun göreceği başka bir yöntemle ilan edebilir.” hükmünü amirdir.
+
+Veri sorumlusu sıfatını haiz Çiğdem Kaya (Ortobella Comfort Medikal Sağlık Ürünleri) tarafından Kurula iletilen veri ihlal bildiriminde özetle;
+
+• Veri sorumlusunun altyapı hizmeti aldığı veri işleyenin sistemlerinin belirli bir alanına üçüncü taraflarca yetkisiz erişim sağlanması sonucunda ihlalin meydana geldiği,
+
+• İhlalden etkilenen ilgili kişi gruplarının; kullanıcılar, aboneler/üyeler olduğu,
+
+• İhlalden etkilenen ilgili kişi sayısının 874 olduğu,
+
+• İhlalden etkilenen kişisel verilerin; üyelere ait ad-soyadı, e-posta adresi, telefon numarası, adres bilgisi ve sistemde şifrelenmiş (hash'lenmiş) parola bilgileri ile kullanıcı hesaplarına ilişkin oturum/parola verilerinden oluştuğu,
+
+• İlgili kişilerin e-posta (destek@ortobella.com / ortobella@hotmail.com), telefon (0 538 930 51 66) ve web sitesi (www.ortobella.com) aracılığıyla ihlal hakkında bilgi alabilecekleri
+
+bilgilerine yer verilmiştir.
+
+Konuya ilişkin inceleme devam etmekle birlikte, Kişisel Verileri Koruma Kurulunun 16.09.2026 tarih ve 2026/2039 sayılı Kararı ile söz konusu veri ihlali bildiriminin Kurumun internet sitesinde ilan edilmesine karar verilmiştir.
+
+Kamuoyuna saygıyla duyurulur.

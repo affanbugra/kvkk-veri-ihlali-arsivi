@@ -1,0 +1,25 @@
+Kamuoyu Duyurusu (Veri İhlali Bildirimi) – Codeway Dijital Hizmetler Anonim Şirketi
+Yayınlanma Tarihi: 27.01.2026
+Kaynak: https://web.archive.org/web/20260128212233/https://www.kvkk.gov.tr/Icerik/8603/kamuoyu-duyurusu-veri-ihlali-bildirimi-codeway-dijital-hizmetler-anonim-sirketi
+Özgün adres: https://www.kvkk.gov.tr/Icerik/8603/kamuoyu-duyurusu-veri-ihlali-bildirimi-codeway-dijital-hizmetler-anonim-sirketi
+Arşivlenme: 26.11.2026 11:46 UTC
+
+Bilindiği üzere, 6698 sayılı Kişisel Verilerin Korunması Kanunu’nun “Veri güvenliğine ilişkin yükümlülükler” başlıklı 12’nci maddesinin (5) numaralı fıkrası “İşlenen kişisel verilerin kanuni olmayan yollarla başkaları tarafından elde edilmesi hâlinde, veri sorumlusu bu durumu en kısa sürede ilgilisine ve Kurula bildirir. Kurul, gerekmesi hâlinde bu durumu, kendi internet sitesinde ya da uygun göreceği başka bir yöntemle ilan edebilir.” hükmünü amirdir.
+
+Veri sorumlusu sıfatını haiz Codeway Dijital Hizmetler Anonim Şirketi tarafından Kurula iletilen veri ihlal bildiriminde özetle;
+
+• İhlalin 15.01.2026-20.01.2026 tarihleri arasında gerçekleştiği, 20.01.2026 tarihinde tespit edildiği,
+
+• İhlalin, “Chat & Ask AI” adlı mobil uygulamasının veri tabanı (Firestore) ve dosya depolama (Storage) altyapısı olarak kullanılan Google Firebase servisleri üzerindeki yetkilendirme yapılandırmasındaki zafiyet sebebiyle saldırganın/saldırganların kullanıcı verilerine ve dosya havuzuna erişim hakkı elde etmesiyle ihlalin gerçekleştiği,
+
+• Teknik zafiyetin giderilmesinin akabinde veri ihlali olayına ilişkin iç kontrol ve denetim çalışmalarının ve araştırmaların halihazırda devam etmekte olduğu,
+
+• İhlalden kullanıcılara ait e-posta adresi, uygulamaya kayıt esnasında seçilen takma isim ve uygulamayı kullanım esnasında uygulama ile paylaştıkları gönderi içeriklerinin etkilendiği,
+
+• İhlalden yaklaşık 3.700 kişinin etkilendiğinin değerlendirildiği, sayının netleştirilmesine ilişkin çalışmaların devam ettiği
+
+bilgilerine yer verilmiştir.
+
+Konuya ilişkin inceleme devam etmekle birlikte, Kişisel Verileri Koruma Kurulunun 27.01.2026 tarih ve 2026/139 sayılı Kararı ile söz konusu veri ihlali bildiriminin Kurumun internet sitesinde ilan edilmesine karar verilmiştir.
+
+Kamuoyuna saygıyla duyurulur.

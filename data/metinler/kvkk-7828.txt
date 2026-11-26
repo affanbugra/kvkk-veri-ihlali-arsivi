@@ -1,0 +1,29 @@
+Kamuoyu Duyurusu (Veri İhlali Bildirimi) – Public Library of Science (“PLOS”)
+Yayınlanma Tarihi: 22.02.2024
+Kaynak: https://web.archive.org/web/20240226070521/https://www.kvkk.gov.tr/Icerik/7828/Kamuoyu-Duyurusu-Veri-Ihlali-Bildirimi-Public-Library-of-Science-PLOS-
+Özgün adres: https://www.kvkk.gov.tr/Icerik/7828/Kamuoyu-Duyurusu-Veri-Ihlali-Bildirimi-Public-Library-of-Science-PLOS-
+Arşivlenme: 26.11.2026 11:40 UTC
+
+Bilindiği üzere, 6698 sayılı Kişisel Verilerin Korunması Kanununun “Veri güvenliğine ilişkin yükümlülükler” başlıklı 12 nci maddesinin (5) numaralı fıkrası “İşlenen kişisel verilerin kanuni olmayan yollarla başkaları tarafından elde edilmesi hâlinde, veri sorumlusu bu durumu en kısa sürede ilgilisine ve Kurula bildirir. Kurul, gerekmesi hâlinde bu durumu, kendi internet sitesinde ya da uygun göreceği başka bir yöntemle ilan edebilir.” hükmünü amirdir.
+
+Veri sorumlusu sıfatını haiz olan Public Library of Science (“PLOS”) tarafından Kurula iletilen veri ihlal bildiriminde özetle;
+
+• Veri sorumlusunun açık içerik lisansı altında bilim, teknoloji, tıp ve diğer bilimsel literatürdeki açık erişimli dergileri ve araştırmaları yayımlayan bir yayıncı kuruluş olduğu,
+
+• Ankara Şehir Hastanesi Enfeksiyon Hastalıkları ve Klinik Mikrobiyoloji bölümünde bir yazarın Public Library of Science (“PLOS”)'a yayınlanması için bir makale gönderdiği,
+
+• Gönderilen makalede yazarın kişisel verilerin anonimleştirilmiş bir versiyonunu sunmayı amaçladığı ancak söz konusu makale dosyasının araştırma çalışmasında yer alan kişilere ait verilerin anonimleştirme yapılmadan çevrimiçi olarak internette açık bir şekilde yayımlandığı,
+
+• İhlalin 31.01.2024 tarihinde gerçekleştiği ve 15.02.2024 tarihinde tespit edildiği,
+
+• İhlalden etkilenen kişilerin tıbbi bir araştırma çalışmasının parçası olduğu,
+
+• İhlalden “isim, yaş, cinsiyet” verisi ile özel nitelikli kişisel verilerden “tedavi yeri, tıbbi bilgileri, reçete edilen ilaçlar, alınan tıbbi prosedürler” verilerinin etkilendiği,
+
+• İhlalden etkilenen kişi sayısının 893 olduğu
+
+bilgilerine yer verilmiştir.
+
+Konuya ilişkin inceleme devam etmekle birlikte, Kişisel Verileri Koruma Kurulunun 22.02.2024 tarih ve 2024/321 sayılı Kararı ile söz konusu veri ihlali bildiriminin Kurumun internet sitesinde ilan edilmesine karar verilmiştir.
+
+Kamuoyuna saygıyla duyurulur.

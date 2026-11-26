@@ -1,0 +1,27 @@
+Kamuoyu Duyurusu (Veri İhlali Bildirimi) – Nobel İlaç Sanayii ve Ticaret Anonim Şirketi
+Yayınlanma Tarihi: 01.07.2026
+Kaynak: https://web.archive.org/web/20260818014223/https://www.kvkk.gov.tr/Icerik/8789/kamuoyu-duyurusu-veri-ihlali-bildirimi-nobel-ilac-sanayii-ve-ticaret-anonim-sirketi
+Özgün adres: https://www.kvkk.gov.tr/Icerik/8789/kamuoyu-duyurusu-veri-ihlali-bildirimi-nobel-ilac-sanayii-ve-ticaret-anonim-sirketi
+Arşivlenme: 26.11.2026 11:48 UTC
+
+Bilindiği üzere, 6698 sayılı Kişisel Verilerin Korunması Kanununun “Veri güvenliğine ilişkin yükümlülükler” başlıklı 12 nci maddesinin (5) numaralı fıkrası “İşlenen kişisel verilerin kanuni olmayan yollarla başkaları tarafından elde edilmesi hâlinde, veri sorumlusu bu durumu en kısa sürede ilgilisine ve Kurula bildirir. Kurul, gerekmesi hâlinde bu durumu, kendi internet sitesinde ya da uygun göreceği başka bir yöntemle ilan edebilir.” hükmünü amirdir.
+
+Veri sorumlusu sıfatını haiz Nobel İlaç Sanayii ve Ticaret Anonim Şirketi tarafından Kurula iletilen veri ihlal bildiriminde özetle;
+
+• İhlalin, veri sorumlusunun seçme ve yerleştirme süreçleri kapsamında kullanılan değerlendirme, kişilik envanteri ve yetenek testlerine ilişkin hizmetleri sağlayan veri işleyenin sistemlerinde meydana geldiği,
+
+• Veri işleyen tarafından yürütülen teknik incelemeler neticesinde, internet uygulamasında bulunan bir zafiyetin harici bir aktör tarafından istismar edilerek sisteme yetkisiz erişim sağlandığı ve sonrasında bazı dosyalara erişildiğinin anlaşıldığı,
+
+• Bu kapsamda taraflarıyla bağlantılı kişisel verilerin de etkilenmiş olabileceğinin değerlendirildiği; olaya ilişkin adli bilişim incelemeleri ve log analizleri halen devam etmekte olup, erişim sağlanan dosyaların kapsamı ile kişisel veriler üzerindeki etkinin boyutuna ilişkin kesin tespit çalışmalarının sürdürüldüğü,
+
+• Veri işleyen tarafından paylaşılan ilk değerlendirmelere göre mevcut bulgular çerçevesinde, ihlalden etkilenmiş olabilecek kişisel verileri kategorilerinin; kimlik, iletişim, özlük ve mesleki deneyim verileri olduğunun anlaşıldığı,
+
+• Etkilenen ilgili kişilerin çalışanlar ve çalışan adayları olduğu; kişi sayısının tespitine yönelik çalışmaların devam ettiği,
+
+• İlgili kişilerin kvkk@nobel.com.tr adresi üzerinden konu ile ilgili veri sorumlusuyla iletişime geçebileceği
+
+bilgilerine yer verilmiştir.
+
+Konuya ilişkin inceleme devam etmekle birlikte, Kişisel Verileri Koruma Kurulunun 01.07.2026 tarih ve 2026/1347 sayılı Kararı ile söz konusu veri ihlal bildiriminin Kurumun internet sitesinde ilan edilmesine karar verilmiştir.
+
+Kamuoyuna saygıyla duyurulur.

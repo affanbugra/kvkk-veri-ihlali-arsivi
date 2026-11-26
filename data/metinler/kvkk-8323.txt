@@ -1,0 +1,29 @@
+Kamuoyu Duyurusu (Veri İhlali Bildirimi) – Manulaş Manisa Ulaşım Hizmetleri Makina Sanayi ve Ticaret A.Ş.
+Yayınlanma Tarihi: 03.06.2025
+Kaynak: https://web.archive.org/web/20250603221758/https://www.kvkk.gov.tr/Icerik/8323/Kamuoyu-Duyurusu-Veri-Ihlali-Bildirimi-Manulas-Manisa-Ulasim-Hizmetleri-Makina-Sanayi-ve-Ticaret-A-S-
+Özgün adres: https://www.kvkk.gov.tr/Icerik/8323/Kamuoyu-Duyurusu-Veri-Ihlali-Bildirimi-Manulas-Manisa-Ulasim-Hizmetleri-Makina-Sanayi-ve-Ticaret-A-S-
+Arşivlenme: 26.11.2026 11:44 UTC
+
+Bilindiği üzere, 6698 sayılı Kişisel Verilerin Korunması Kanununun “Veri güvenliğine ilişkin yükümlülükler” başlıklı 12 nci maddesinin (5) numaralı fıkrası “İşlenen kişisel verilerin kanuni olmayan yollarla başkaları tarafından elde edilmesi hâlinde, veri sorumlusu bu durumu en kısa sürede ilgilisine ve Kurula bildirir. Kurul, gerekmesi hâlinde bu durumu, kendi internet sitesinde ya da uygun göreceği başka bir yöntemle ilan edebilir.” hükmünü amirdir.
+
+Veri sorumlusu sıfatını haiz Manulaş Manisa Ulaşım Hizmetleri Makina Sanayi ve Ticaret A.Ş. tarafından Kurula iletilen veri ihlali bildiriminde özetle;
+
+• Veri sorumlusu sistemlerine gerçekleştirilen siber saldırı (fidye yazılımı saldırısı) neticesinde ihlalin meydana geldiği,
+
+• İhlalin 25.05.2025 tarihinde gerçekleştiği ve aynı gün tespit edildiği,
+
+• Siber saldırı neticesinde verilerin dışarıya aktarılıp aktarılmadığının henüz tespit edilemediği,
+
+• İhlalden etkilenen ilgili kişi gruplarının; aboneler/üyeler olduğu,
+
+• Veri ihlalinden etkilenen kişi/kayıt sayısının 1.268.222 olduğu ancak sistem içerisinde çok sayıda mükerrer kayıt bulunması sebebiyle ihlalden etkilenen gerçek kişi sayısının muhtemelen çok daha az olduğu,
+
+• İhlalden etkilenen kişisel verilerin; ad, soyadı, T.C. kimlik numarası, doğum tarihi, cinsiyet, telefon numarası, e-posta adresi, açık adres, meslek bilgisi (öğretmen/ polis/öğrenci vb.), plaka no, fotoğraf ve sağlık bilgileri (engellilik bilgisi, engellilik oranı) olduğu,
+
+• İlgili kişilerin; veri sorumlusunun web sitesi (https://manulas.com.tr/), telefon numarası (0 236 232 19 00) veya e-posta adresi (info@manulas.com.tr) aracılığıyla ihlal hakkında bilgi alabilecekleri
+
+bilgilerine yer verilmiştir.
+
+Konuya ilişkin inceleme devam etmekle birlikte, Kişisel Verileri Koruma Kurulunun 03.06.2025 tarih ve 2025/999 sayılı Kararı ile söz konusu veri ihlal bildiriminin Kurumun internet sitesinde ilan edilmesine karar verilmiştir.
+
+Kamuoyuna saygıyla duyurulur.

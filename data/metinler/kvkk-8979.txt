@@ -1,0 +1,21 @@
+Kamuoyu Duyurusu (Veri İhlali Bildirimi) – Mersin Mana Tarım Sanayi ve Ticaret Ltd. Şti.
+Yayınlanma Tarihi: 16.09.2026
+Kaynak: https://web.archive.org/web/20261006184929/https://www.kvkk.gov.tr/Icerik/8979/kamuoyu-duyurusu-veri-ihlali-bildirimi-mersin-mana-tarim-sanayi-ve-ticaret-ltd-sti
+Özgün adres: https://www.kvkk.gov.tr/Icerik/8979/kamuoyu-duyurusu-veri-ihlali-bildirimi-mersin-mana-tarim-sanayi-ve-ticaret-ltd-sti
+Arşivlenme: 26.11.2026 11:53 UTC
+
+Bilindiği üzere, 6698 sayılı Kişisel Verilerin Korunması Kanunu’nun “Veri güvenliğine ilişkin yükümlülükler” başlıklı 12’nci maddesinin (5) numaralı fıkrası “İşlenen kişisel verilerin kanuni olmayan yollarla başkaları tarafından elde edilmesi hâlinde, veri sorumlusu bu durumu en kısa sürede ilgilisine ve Kurula bildirir. Kurul, gerekmesi hâlinde bu durumu, kendi internet sitesinde ya da uygun göreceği başka bir yöntemle ilan edebilir.” hükmünü amirdir.
+
+Veri sorumlusu sıfatını haiz Mersin Mana Tarım Sanayi ve Ticaret Ltd. Şti. tarafından Kurula iletilen veri ihlal bildiriminde özetle;
+
+• İhlalin, veri işleyen tarafından kullanılan üçüncü taraf bir yazılım kütüphanesinde bulunan güvenlik zafiyetinden kaynaklandığı ve kişisel verilerin yer aldığı veri tabanlarına yetkisiz erişim sağlandığı,
+
+• Ad-soyad, e-posta adresi, telefon numarası ve hash'lenmiş parola bilgilerinin ihlalden etkilendiğinin doğrulandığı; adres bilgisinin ihlalden etkilenip etkilenmediğinin tespiti için veri işleyenden ayrıntılı bilgi talep edildiği,
+
+• İhlalden etkilenen ilgili kişi sayısının 695 olduğu,
+
+bilgilerine yer verilmiştir.
+
+Konuya ilişkin inceleme devam etmekle birlikte, Kişisel Verileri Koruma Kurulunun 16.09.2026 tarih ve 2026/2039 sayılı Kararı ile söz konusu veri ihlali bildiriminin Kurumun internet sitesinde ilan edilmesine karar verilmiştir.
+
+Kamuoyuna saygıyla duyurulur.

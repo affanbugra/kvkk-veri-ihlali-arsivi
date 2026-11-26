@@ -1,0 +1,25 @@
+Kamuoyu Duyurusu (Veri İhlali Bildirimi) – MNT Tekstil Gıda İnş Tur. San. Tic. Ltd. Şti.
+Yayınlanma Tarihi: 02.09.2026
+Kaynak: https://web.archive.org/web/20261006191542/https://www.kvkk.gov.tr/Icerik/8938/kamuoyu-duyurusu-veri-ihlali-bildirimi-mnt-tekstil-gida-ins-tur-san-tic-ltd-sti
+Özgün adres: https://www.kvkk.gov.tr/Icerik/8938/kamuoyu-duyurusu-veri-ihlali-bildirimi-mnt-tekstil-gida-ins-tur-san-tic-ltd-sti
+Arşivlenme: 26.11.2026 11:51 UTC
+
+Bilindiği üzere, 6698 sayılı Kişisel Verilerin Korunması Kanunu’nun “Veri güvenliğine ilişkin yükümlülükler” başlıklı 12’nci maddesinin (5) numaralı fıkrası “İşlenen kişisel verilerin kanuni olmayan yollarla başkaları tarafından elde edilmesi hâlinde, veri sorumlusu bu durumu en kısa sürede ilgilisine ve Kurula bildirir. Kurul, gerekmesi hâlinde bu durumu, kendi internet sitesinde ya da uygun göreceği başka bir yöntemle ilan edebilir.” hükmünü amirdir.
+
+Veri sorumlusu sıfatını haiz MNT Tekstil Gıda İnş Tur. San. Tic. Ltd. Şti. tarafından Kurula iletilen veri ihlali bildiriminde özetle;
+
+• Veri sorumlusuna ait verilerin bulunduğu veri işleyen sistemlerindeki bir sunucuya yetkisiz erişim sağlanması sonucunda ihlalin gerçekleştiği,
+
+• İhlalin, veri işleyenin veri sorumlusuna bildirmesiyle tespit edildiği,
+
+• İhlalden kimlik, iletişim ve işlem güvenliği kategorilerindeki; ad, soyad, e-posta adresi, adres, telefon numarası, kullanıcı giriş bilgilerinin (hash’li) etkilendiğinin belirtildiği,
+
+• İhlalden etkilenen ilgili kişi sayısı ve kayıt sayısının net olarak belirlenemediği,
+
+• İhlalden etkilenen ilgili kişi gruplarının müşteriler olduğu,
+
+bilgilerine yer verilmiştir.
+
+Konuya ilişkin inceleme devam etmekle birlikte, Kişisel Verileri Koruma Kurulunun 02.09.2026 tarih ve 2026/1895 sayılı Kararı ile söz konusu veri ihlali bildiriminin Kurumun internet sitesinde ilan edilmesine karar verilmiştir.
+
+Kamuoyuna saygıyla duyurulur.

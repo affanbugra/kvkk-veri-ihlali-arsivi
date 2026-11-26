@@ -53,6 +53,57 @@ switch (komut)
         return await new WaybackAktarici(veri, WaybackAktarici.VarsayilanOnbellek())
             .CalistirAsync(int.TryParse(args.ElementAtOrDefault(1), out var enFazla) ? enFazla : null);
 
+    case "elle-uygula":
+    {
+        // Dışarıda (ör. Claude ile) hazırlanmış ayrıştırma sonuçlarını arşive uygular. Girdi: klasördeki *.json dosyaları,
+        // her biri { "kayıt id": { LLM ile aynı alanlar (ihlal_turu, veri_kategorileri...) } }.
+        // Her değer LLM sonuçlarıyla aynı doğrulamadan geçer (sayı/tarih metinde geçmeli, kategoriler sabit listeden);
+        // sonuçlar llm-sonuclari.json'a yazılır, böylece günlük bot bu kayıtları LLM'e tekrar göndermez.
+        var klasor = args.ElementAtOrDefault(1) ?? throw new ArgumentException("kullanım: elle-uygula <json klasörü> [model adı]");
+        var modelAdi = args.ElementAtOrDefault(2) ?? "claude-opus-5-5";
+        var arsiv = Arsiv.Yukle(Path.Combine(veri, "ihlaller.json"));
+        var llmYolu = Path.Combine(veri, "llm-sonuclari.json");
+        var sonuclar = LlmSonuclari.Yukle(llmYolu);
+        int uygulanan = 0, atlanan = 0, reddedilenAlan = 0;
+        foreach (var dosya in Directory.GetFiles(klasor, "*.json").Order())
+        {
+            var girdi = System.Text.Json.Nodes.JsonNode.Parse(File.ReadAllText(dosya))!.AsObject();
+            foreach (var (id, deger) in girdi)
+            {
+                var kayit = arsiv.Kayitlar.FirstOrDefault(x => x.Id == id);
+                var metin = LlmKarsilastirma.Metin(veri, id);
+                if (kayit is null || string.IsNullOrWhiteSpace(metin) || deger is not System.Text.Json.Nodes.JsonObject j)
+                {
+                    atlanan++; Console.WriteLine($"  - {id}: arşivde ya da metni yok, atlandı"); continue;
+                }
+                var sonuc = LlmAyristirici.Dogrula(j, metin);
+                // Doğrulamada düşen tarihler de raporlansın (Dogrula sessizce boş bırakır)
+                foreach (var (alan, ad) in new[] { ("ihlal_baslangic_tarihi", "başlangıç"), ("ihlal_bitis_tarihi", "bitiş"), ("tespit_tarihi", "tespit") })
+                    if (j[alan] is System.Text.Json.Nodes.JsonValue v && v.ToString() is { Length: > 0 } t && t != "null"
+                        && (ad switch { "başlangıç" => sonuc.IhlalBaslangicTarihi, "bitiş" => sonuc.IhlalBitisTarihi, _ => sonuc.TespitTarihi }) is null)
+                        sonuc.Reddedilenler.Add($"{ad} tarihi {t} metinde yok");
+                sonuc.Model = modelAdi;
+                // Metni okuyan değerlendirme kişi sayısını bilerek boş bıraktıysa (kayıt sayısı, üst sınır, "belirlenemedi")
+                // kuralın yakaladığı sayı da kaldırılır; açıklama dökümde kalır. Karar sonuçta saklanır, yeniden-ayristir'de de geçerli.
+                if (j.ContainsKey("etkilenen_kisi_toplam") && j["etkilenen_kisi_toplam"] is null && sonuc.EtkilenenKisiDokum is not null)
+                {
+                    sonuc.KisiSayisiYok = true;
+                    if (kayit.EtkilenenKisiSayisi is not null)
+                        Console.WriteLine($"  ~ {id}: kural kişi sayısı {kayit.EtkilenenKisiSayisi:N0} kaldırıldı ({sonuc.EtkilenenKisiDokum})");
+                }
+                sonuc.Uygula(kayit, modelAdi);
+                sonuclar[id] = sonuc;
+                uygulanan++;
+                reddedilenAlan += sonuc.Reddedilenler.Count;
+                foreach (var r in sonuc.Reddedilenler) Console.WriteLine($"  ! {id}: {r}");
+            }
+        }
+        LlmSonuclari.Kaydet(llmYolu, sonuclar);
+        arsiv.Kaydet(Path.Combine(veri, "ihlaller.json"));
+        Console.WriteLine($"Uygulanan: {uygulanan}, atlanan: {atlanan}, doğrulamada düşen alan: {reddedilenAlan}.");
+        return 0;
+    }
+
     case "llm-karsilastir":
         // Arşive yazmaz: LLM sonuçlarını önbelleğe alır ve kural ile yan yana HTML rapor üretir.
         return await LlmKarsilastirma.CalistirAsync(veri,

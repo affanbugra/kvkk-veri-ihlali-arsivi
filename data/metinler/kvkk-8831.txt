@@ -1,0 +1,25 @@
+Kamuoyu Duyurusu (Veri İhlali Bildirimi) – Global Bilgisayar Kontrol Sistemleri San. ve Tic. A.Ş.
+Yayınlanma Tarihi: 22.07.2026
+Kaynak: https://web.archive.org/web/20260818014509/https://www.kvkk.gov.tr/Icerik/8831/kamuoyu-duyurusu-veri-ihlali-bildirimi-global-bilgisayar-kontrol-sistemleri-san-ve-tic-a-s
+Özgün adres: https://www.kvkk.gov.tr/Icerik/8831/kamuoyu-duyurusu-veri-ihlali-bildirimi-global-bilgisayar-kontrol-sistemleri-san-ve-tic-a-s
+Arşivlenme: 26.11.2026 11:48 UTC
+
+Bilindiği üzere, 6698 sayılı Kişisel Verilerin Korunması Kanununun “Veri güvenliğine ilişkin yükümlülükler” başlıklı 12 nci maddesinin (5) numaralı fıkrası “İşlenen kişisel verilerin kanuni olmayan yollarla başkaları tarafından elde edilmesi hâlinde, veri sorumlusu bu durumu en kısa sürede ilgilisine ve Kurula bildirir. Kurul, gerekmesi hâlinde bu durumu, kendi internet sitesinde ya da uygun göreceği başka bir yöntemle ilan edebilir.” hükmünü amirdir.
+
+Veri sorumlusu sıfatını haiz Global Bilgisayar Kontrol Sistemleri San. ve Tic. A.Ş. tarafından Kurula iletilen veri ihlal bildiriminde özetle;
+
+• İhlalin; siber saldırı sonucu veri sorumlusunun uygulama altyapısındaki bir yetkilendirme zafiyetinin istismar edilmesi suretiyle yetkisiz erişim gerçekleştirilmesi kaynaklı olduğu,
+
+• Erişimin, veritabanının tamamını değil, bir bölümünü kapsadığı, ilgili uç noktanın sayfalama yapmadığını ve tek çağrıda en fazla 1.000 kaydın temel profil bilgisini döndürebildiği, bu sayede toplam veri tabanının %1'inden azının temel profil verisinin etkilendiği,
+
+• İhlalden etkilenen ilgili kişi gruplarının; çalışanlar, kullanıcılar ve hastalar olduğu,
+
+• İhlalden etkilenen kişisel verilerin; ad-soyad, telefon numarası, e-posta adresi ve kullanıcıların sistemdeki rolleri olduğu,
+
+• İhlalden 1.000 standart kullanıcı ve 22 personel olmak üzere toplam 1.022 kişinin etkilendiği
+
+bilgilerine yer verilmiştir.
+
+Konuya ilişkin inceleme devam etmekle birlikte, Kişisel Verileri Koruma Kurulunun 22.07.2026 tarih ve 2026/1492 sayılı Kararı ile söz konusu veri ihlal bildiriminin Kurumun internet sitesinde ilan edilmesine karar verilmiştir.
+
+Kamuoyuna saygıyla duyurulur.

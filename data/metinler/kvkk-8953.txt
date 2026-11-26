@@ -1,0 +1,27 @@
+Kamuoyu Duyurusu (Veri İhlali Bildirimi) – Çiçek İç Giyim Tic. ve San. A.Ş.
+Yayınlanma Tarihi: 09.09.2026
+Kaynak: https://web.archive.org/web/20260915152654/https://www.kvkk.gov.tr/Icerik/8953/kamuoyu-duyurusu-veri-ihlali-bildirimi-cicek-ic-giyim-tic-ve-san-a-s
+Özgün adres: https://www.kvkk.gov.tr/Icerik/8953/kamuoyu-duyurusu-veri-ihlali-bildirimi-cicek-ic-giyim-tic-ve-san-a-s
+Arşivlenme: 26.11.2026 11:52 UTC
+
+Bilindiği üzere, 6698 sayılı Kişisel Verilerin Korunması Kanunu’nun “Veri güvenliğine ilişkin yükümlülükler” başlıklı 12’nci maddesinin (5) numaralı fıkrası “İşlenen kişisel verilerin kanuni olmayan yollarla başkaları tarafından elde edilmesi hâlinde, veri sorumlusu bu durumu en kısa sürede ilgilisine ve Kurula bildirir. Kurul, gerekmesi hâlinde bu durumu, kendi internet sitesinde ya da uygun göreceği başka bir yöntemle ilan edebilir.” hükmünü amirdir.
+
+Veri sorumlusu sıfatını haiz Çiçek İç Giyim Tic. ve San. A.Ş. tarafından Kurula iletilen veri ihlal bildiriminde özetle;
+
+• Veri sorumlusuna ait verilerin bulunduğu veri işleyen sistemlerindeki bir sunucuya yetkisiz erişim sağlanması sonucunda ihlalin gerçekleştiği,
+
+• İhlalin, veri işleyenin veri sorumlusuna 27.08.2026 tarihinde bildirmesiyle tespit edildiği,
+
+• İhlalden kimlik, iletişim ve işlem güvenliği kategorilerindeki; ad, soyad, e-posta adresi, adres, telefon numarası, kullanıcı giriş bilgilerinin (hash’li) etkilendiğinin belirtildiği,
+
+• İhlalden etkilenen kişi sayısı ve kayıt sayısının net olarak belirlenemediği,
+
+• İhlalden etkilenen ilgili kişi grubunun aboneler/üyeler olduğu,
+
+• İlgili kişilerin, kvkk@cicekicgiyim.com e-posta adresi aracılığıyla ihlal hakkında bilgi alabilecekleri
+
+bilgilerine yer verilmiştir.
+
+Konuya ilişkin inceleme devam etmekle birlikte, Kişisel Verileri Koruma Kurulunun 09.09.2026 tarih ve 2026/1976 sayılı Kararı ile söz konusu veri ihlali bildiriminin Kurumun internet sitesinde ilan edilmesine karar verilmiştir.
+
+Kamuoyuna saygıyla duyurulur.

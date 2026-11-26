@@ -1,0 +1,29 @@
+Kamuoyu Duyurusu (Veri İhlali Bildirimi) – Diana Otel Yatırımları ve İşletmeciliği Anonim Şirketi
+Yayınlanma Tarihi: 29.07.2026
+Kaynak: https://web.archive.org/web/20260818014535/https://www.kvkk.gov.tr/Icerik/8838/kamuoyu-duyurusu-veri-ihlali-bildirimi-diana-otel-yatirimlari-ve-isletmeciligi-anonim-sirketi
+Özgün adres: https://www.kvkk.gov.tr/Icerik/8838/kamuoyu-duyurusu-veri-ihlali-bildirimi-diana-otel-yatirimlari-ve-isletmeciligi-anonim-sirketi
+Arşivlenme: 26.11.2026 11:48 UTC
+
+Bilindiği üzere, 6698 sayılı Kişisel Verilerin Korunması Kanununun “Veri güvenliğine ilişkin yükümlülükler” başlıklı 12 nci maddesinin (5) numaralı fıkrası “İşlenen kişisel verilerin kanuni olmayan yollarla başkaları tarafından elde edilmesi hâlinde, veri sorumlusu bu durumu en kısa sürede ilgilisine ve Kurula bildirir. Kurul, gerekmesi hâlinde bu durumu, kendi internet sitesinde ya da uygun göreceği başka bir yöntemle ilan edebilir.” hükmünü amirdir.
+
+Veri sorumlusu sıfatını haiz Diana Otel Yatırımları ve İşletmeciliği Anonim Şirketi tarafından Kurula iletilen veri ihlal bildiriminde özetle;
+
+• İhlalin 14.07.2026 tarihinde gerçekleştiği ve 27.07.2026 tarihinde tespit edildiği,
+
+• Veri işleyeni tarafından veri sorumlusuna iletilen teknik bulgular uyarınca rezervasyon motoru altyapısına ele geçirilmiş meşru kullanıcı bilgileri kullanılarak erişim sağlandığı ve erişim sırasında bir kısım rezervasyon kaydına ait kişisel verilere ulaşıldığının tespit edildiği,
+
+• Kullanıcı bilgilerinin ne şekilde ele geçirildiğine ilişkin teknik incelemenin devam ettiği,
+
+• İhlal kapsamında erişilen kişisel verilerin; rezervasyon sahibinin ad ve soyadı, e-posta adresi, telefon numarası, rezervasyon numarası, giriş çıkış tarihleri, oda tipi, misafir sayısı, alınan ek hizmetler ve rezervasyon tutarı bilgileri olduğu,
+
+• İhlalden etkilenen ilgili kişi grubunun müşteri ve potansiyeli müşteriler olduğu,
+
+• İhlalden etkilenen ilgili kişi sayısının 103 olduğu,
+
+• İlgili kişilerin kvkk@palomahotels.com, kvkk@clubmarvy.com ve kvkk@palomafinesse.com e-posta adresleri üzerinden ihlal hakkında bilgi alabilecekleri
+
+bilgilerine yer verilmiştir.
+
+Konuya ilişkin inceleme devam etmekle birlikte, Kişisel Verileri Koruma Kurulunun 29.07.2026 tarih ve 2026/1564 sayılı Kararı ile söz konusu veri ihlal bildiriminin Kurumun internet sayfasında ilan edilmesine karar verilmiştir.
+
+Kamuoyuna saygıyla duyurulur.

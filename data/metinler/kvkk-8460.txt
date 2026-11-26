@@ -1,0 +1,27 @@
+Kamuoyu Duyurusu (Veri İhlali Bildirimi) – Cleverbridge GmbH
+Yayınlanma Tarihi: 09.10.2025
+Kaynak: https://web.archive.org/web/20251011101628/https://www.kvkk.gov.tr/Icerik/8460/Kamuoyu-Duyurusu-Veri-Ihlali-Bildirimi-Cleverbridge-GmbH
+Özgün adres: https://www.kvkk.gov.tr/Icerik/8460/Kamuoyu-Duyurusu-Veri-Ihlali-Bildirimi-Cleverbridge-GmbH
+Arşivlenme: 26.11.2026 11:45 UTC
+
+Bilindiği üzere, 6698 sayılı Kişisel Verilerin Korunması Kanunu’nun “Veri güvenliğine ilişkin yükümlülükler” başlıklı 12’nci maddesinin (5) numaralı fıkrası “İşlenen kişisel verilerin kanuni olmayan yollarla başkaları tarafından elde edilmesi hâlinde, veri sorumlusu bu durumu en kısa sürede ilgilisine ve Kurula bildirir. Kurul, gerekmesi hâlinde bu durumu, kendi internet sitesinde ya da uygun göreceği başka bir yöntemle ilan edebilir.” hükmünü amirdir.
+
+Veri sorumlusu sıfatını haiz Cleverbridge GmbH (Tunisstraße 19-23 50667 Cologne, Germany) tarafından Kurula iletilen veri ihlal bildiriminde özetle;
+
+• İhlalin 10.09.2025 tarihinde gerçekleştiği ve 15.09.2025 tarihinde tespit edildiği,
+
+• Veri sorumlusunun müşteri veri tabanına yetkisiz erişim sonucu ihlalin gerçekleştiği,
+
+• Bilinmeyen bir IP Adresi tarafından API'nin alışılmadık bir şekilde kullanıldığının fark edilmesi üzerine API'nin bilgi güvenliği ekibi tarafından engellendiği,
+
+• İhlalden etkilenen kişisel verilerin isim, şirket, e-posta, ödeme yöntemi, kartın son 4 hanesi, kartın son kullanma tarihi, satın alınan ürünlerin fiyatlandırma ayrıntıları, tekrarlayan faturalandırma ayrıntıları olduğu,
+
+• İhlalden etkilenen ilgili kişi grubunun müşteriler ve potansiyel müşteriler olduğu
+
+• İhlalden etkilenen ilgili kişi sayısının 1235 olduğu
+
+bilgilerine yer verilmiştir.
+
+Konuya ilişkin inceleme devam etmekle birlikte, Kişisel Verileri Koruma Kurulunun 09.10.2025 tarih ve 2025/1911 sayılı Kararı ile söz konusu veri ihlali bildiriminin Kurumun internet sitesinde ilan edilmesine karar verilmiştir.
+
+Kamuoyuna saygıyla duyurulur.

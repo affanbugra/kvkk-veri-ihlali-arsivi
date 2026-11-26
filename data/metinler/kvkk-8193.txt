@@ -1,0 +1,31 @@
+Kamuoyu Duyurusu (Veri İhlali Bildirimi) – Anadolu Anonim Türk Sigorta Şirketi
+Yayınlanma Tarihi: 06.03.2025
+Kaynak: https://web.archive.org/web/20250307133037/https://www.kvkk.gov.tr/Icerik/8193/Kamuoyu-Duyurusu-Veri-Ihlali-Bildirimi-Anadolu-Anonim-Turk-Sigorta-Sirketi
+Özgün adres: https://www.kvkk.gov.tr/Icerik/8193/Kamuoyu-Duyurusu-Veri-Ihlali-Bildirimi-Anadolu-Anonim-Turk-Sigorta-Sirketi
+Arşivlenme: 26.11.2026 11:43 UTC
+
+Bilindiği üzere, 6698 sayılı Kişisel Verilerin Korunması Kanununun “Veri güvenliğine ilişkin yükümlülükler” başlıklı 12 nci maddesinin (5) numaralı fıkrası “İşlenen kişisel verilerin kanuni olmayan yollarla başkaları tarafından elde edilmesi hâlinde, veri sorumlusu bu durumu en kısa sürede ilgilisine ve Kurula bildirir. Kurul, gerekmesi hâlinde bu durumu, kendi internet sitesinde ya da uygun göreceği başka bir yöntemle ilan edebilir.” hükmünü amirdir.
+
+Veri sorumlusu sıfatını haiz Anadolu Anonim Türk Sigorta Şirketi tarafından Kurula iletilen veri ihlali bildiriminde özetle;
+
+• İhlalin 25.02.2025-26.02.2025 tarihleri arasında gerçekleştiği ve 26.02.2025 tarihinde tespit edildiği,
+
+• Veri sorumlusu bünyesinde; poliçelere ilişkin dokümanların poliçe üretildiğinde otomatik olarak iletilmesini sağlayan bir geliştirme gerçekleştirildiği ve bu geliştirmenin 25.02.2025 tarihinde canlı ortama alındığı,
+
+• Yaklaşık 2 gün boyunca hem bireysel sağlık hem de grup sağlık ürünlerine ilişkin gönderimlerin otomatik olarak sağlandığı,
+
+• Grup sağlık ürünü alan bazı müşterilere ait hastalık verilerinin (hastalık mektubu), poliçede kapsam dışı tutulmasına rağmen bu müşterileri sigorta ettiren şirketlere iletilmesi neticesinde ihlalin gerçekleştiği,
+
+• İhlalden etkilenen ilgili kişi grubunun müşteriler olduğu,
+
+• İhlalden 242 kişinin etkilendiği,
+
+• İhlalden etkilenen kişisel verilerin; ad, soyadı, sigortalı adresi, poliçe numarası ve sağlık bilgileri olduğu,
+
+• İlgili kişilerin; veri sorumlusunun çağrı merkezi, müşteri iletişim platformu ve diğer iletişim kanalları aracılığıyla ihlal ile ilgili bilgi alabilecekleri
+
+bilgilerine yer verilmiştir.
+
+Konuya ilişkin inceleme devam etmekle birlikte, Kişisel Verileri Koruma Kurulunun 06.03.2025 tarih ve 2025/467 sayılı Kararı ile söz konusu veri ihlali bildiriminin Kurumun internet sitesinde ilan edilmesine karar verilmiştir.
+
+Kamuoyuna saygıyla duyurulur.

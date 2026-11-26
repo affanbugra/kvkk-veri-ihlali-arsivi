@@ -1,0 +1,29 @@
+Kamuoyu Duyurusu (Veri İhlali Bildirimi) – Cordamed Biomedikal Mühendislik A.Ş.
+Yayınlanma Tarihi: 25.03.2026
+Kaynak: https://web.archive.org/web/20260327083938/https://www.kvkk.gov.tr/Icerik/8712/kamuoyu-duyurusu-veri-ihlali-bildirimi-cordamed-biomedikal-muhendislik-a-s
+Özgün adres: https://www.kvkk.gov.tr/Icerik/8712/kamuoyu-duyurusu-veri-ihlali-bildirimi-cordamed-biomedikal-muhendislik-a-s
+Arşivlenme: 26.11.2026 11:47 UTC
+
+Bilindiği üzere, 6698 sayılı Kişisel Verilerin Korunması Kanununun “Veri güvenliğine ilişkin yükümlülükler” başlıklı 12 nci maddesinin (5) numaralı fıkrası “İşlenen kişisel verilerin kanuni olmayan yollarla başkaları tarafından elde edilmesi hâlinde, veri sorumlusu bu durumu en kısa sürede ilgilisine ve Kurula bildirir. Kurul, gerekmesi hâlinde bu durumu, kendi internet sitesinde ya da uygun göreceği başka bir yöntemle ilan edebilir.” hükmünü amirdir.
+
+Veri sorumlusu sıfatını haiz Cordamed Biomedikal Mühendislik A.Ş. tarafından Kurula iletilen veri ihlali bildiriminde özetle;
+
+• İhlalin 27.02.2026-07.03.2026 tarihleri arasında gerçekleştiği ve 06.03.2026 tarihinde tespit edildiği,
+
+• Veri sorumlusunun, Intuitive Surgical Operations Inc.’nin (“Intuitive”) ürünlerinin Türkiye dağıtıcısı olduğu,
+
+• Intuitive’in bir çalışanına ait oturum açma bilgilerinin siber saldırgan/saldırganlar tarafından ele geçirilmesi ve kişisel verilere yetkisiz bir şekilde erişilmesi neticesinde veri ihlalinin meydana geldiği,
+
+• İhlalden etkilenen ilgili kişi gruplarının çalışanlar, kullanıcılar ve müşteriler olduğu; bu kişilere ek olarak tıbbi cihaz şikâyetlerinde yer alan hastalara ait verilerin de ihlale konu olduğu ancak bu veriler takma adla gizlenmiş (psödonimleştirilmiş) olduğundan hastaların kimliğinin herhangi bir ek veri olmaksızın tespit edilmesinin mümkün olmadığı,
+
+• İhlalden etkilenen kişi sayısının henüz bilinmediği,
+
+• İhlalden etkilenen kişisel veri kategorilerinin; kimlik, iletişim, lokasyon, mesleki deneyim ve sağlık bilgileri olduğu,
+
+• İlgili kişilerin e-posta aracılığıyla ihlal hakkında bilgi alabilecekleri
+
+bilgilerine yer verilmiştir.
+
+Konuya ilişkin inceleme devam etmekle birlikte, Kişisel Verileri Koruma Kurulunun 25.03.2026 tarih ve 2026/558 sayılı Kararı ile söz konusu veri ihlal bildiriminin Kurumun internet sitesinde ilan edilmesine karar verilmiştir.
+
+Kamuoyuna saygıyla duyurulur.

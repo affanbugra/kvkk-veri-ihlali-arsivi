@@ -1,0 +1,29 @@
+Kamuoyu Duyurusu (Veri İhlali Bildirimi) – Yeni Mağazacılık Anonim Şirketi (“Eve Kozmetik”)
+Yayınlanma Tarihi: 16.09.2026
+Kaynak: https://web.archive.org/web/20261006184141/https://www.kvkk.gov.tr/Icerik/8982/kamuoyu-duyurusu-veri-ihlali-bildirimi-yeni-magazacilik-anonim-sirketi-eve-kozmetik
+Özgün adres: https://www.kvkk.gov.tr/Icerik/8982/kamuoyu-duyurusu-veri-ihlali-bildirimi-yeni-magazacilik-anonim-sirketi-eve-kozmetik
+Arşivlenme: 26.11.2026 11:53 UTC
+
+Bilindiği üzere, 6698 sayılı Kişisel Verilerin Korunması Kanunu’nun “Veri güvenliğine ilişkin yükümlülükler” başlıklı 12’nci maddesinin (5) numaralı fıkrası “İşlenen kişisel verilerin kanuni olmayan yollarla başkaları tarafından elde edilmesi hâlinde, veri sorumlusu bu durumu en kısa sürede ilgilisine ve Kurula bildirir. Kurul, gerekmesi hâlinde bu durumu, kendi internet sitesinde ya da uygun göreceği başka bir yöntemle ilan edebilir.” hükmünü amirdir.
+
+Veri sorumlusu sıfatını haiz Yeni Mağazacılık Anonim Şirketi (“Eve Kozmetik”) tarafından Kurula iletilen veri ihlal bildiriminde özetle;
+
+• Veri sorumlusuna ait verilerin bulunduğu veri işleyen sistemlerindeki bir sunucuya, kullanılan üçüncü taraf yazılım kütüphanesindeki güvenlik zafiyetinin istismar edilmesi suretiyle yetkisiz erişim sağlanması sonucunda ihlalin gerçekleştiği,
+
+• İhlalin, veri işleyenin veri sorumlusuna 10.09.2026 tarihinde bildirmesiyle tespit edildiği,
+
+• Eve Mağazacılık A.Ş.(“Eve Kozmetik”)’nin Yeni Mağazacılık A.Ş. ile birleşmiş olmasına rağmen sistemlerinin ayrı tutulduğu, Eve Kozmetik’in hizmet aldığı taraf nezdinde kişisel veri ihlali gerçekleşmiş olduğundan ihlalin yalnızca Eve Kozmetik müşterilerine ait kişisel verileri etkilediği,
+
+• İhlalden ad, soyad, e-posta adresi, telefon numarası bilgilerinin etkilendiğinin belirtildiği,
+
+• İhlalden etkilenen ilgili kişi sayısının 6.263.305 olduğu,
+
+• İhlalden etkilenen ilgili kişi grubunun müşteriler olduğu,
+
+• İlgili kişilerin; veri sorumlusunun web sitesi https://www.eveshop.com.tr/ üzerinden, kvkkbildirim@eveshop.com.tr e-posta adresi aracılığıyla ihlal hakkında bilgi alabilecekleri
+
+bilgilerine yer verilmiştir.
+
+Konuya ilişkin inceleme devam etmekle birlikte, Kişisel Verileri Koruma Kurulunun 16.09.2026 tarih ve 2026/2039 sayılı Kararı ile söz konusu veri ihlali bildiriminin Kurumun internet sitesinde ilan edilmesine karar verilmiştir.
+
+Kamuoyuna saygıyla duyurulur.

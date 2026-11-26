@@ -1,0 +1,25 @@
+Kamuoyu Duyurusu (Veri İhlali Bildirimi) – Acer Sales International SA
+Yayınlanma Tarihi: 18.03.2021
+Kaynak: https://web.archive.org/web/20210423134731/https://www.kvkk.gov.tr/Icerik/6908/Kamuoyu-Duyurusu-Veri-Ihlali-Bildirimi-Acer-Sales-International-SA
+Özgün adres: https://www.kvkk.gov.tr/Icerik/6908/Kamuoyu-Duyurusu-Veri-Ihlali-Bildirimi-Acer-Sales-International-SA
+Arşivlenme: 26.11.2026 11:29 UTC
+
+Bilindiği üzere, 6698 sayılı Kişisel Verilerin Korunması Kanununun “Veri güvenliğine ilişkin yükümlülükler” başlıklı 12 nci maddesinin (5) numaralı fıkrası “İşlenen kişisel verilerin kanuni olmayan yollarla başkaları tarafından elde edilmesi hâlinde, veri sorumlusu bu durumu en kısa sürede ilgilisine ve Kurula bildirir. Kurul, gerekmesi hâlinde bu durumu, kendi internet sitesinde ya da uygun göreceği başka bir yöntemle ilan edebilir.” hükmünü amirdir.
+
+Veri sorumlusu sıfatını haiz olan Acer Sales International SA tarafından Kuruma gönderilen kişisel veri ihlali bildiriminde özetle;
+
+• İhlalin, veri sorumlusunun, EMEA Bölgesindeki (Avrupa, Ortadoğu, Afrika– Türkiye de dahil) yerel sunucularına 14.03.2021 tarihinde bir fidye yazılımı saldırısı yapılarak EMEA Bölgesinde kullanılan sistemlerde bulunan verilerin yaklaşık yarısının şifrelenmesi sonucu gerçekleştiği,
+
+• İhlalin nedeni, sonuçları ve ilgili kişiler üzerinde potansiyel etkileri hakkında veri sorumlusu nezdinde araştırmaların devam ettiği,
+
+• İhlalden etkilen kişi grubunun müşteriler olduğu,
+
+• İhlalden, kimlik, iletişim, müşteri işlem ve finans verilerinin etkilendiği,
+
+• İhlalden etkilenen kişi sayısının tespit edilemediği
+
+ifade edilmiştir.
+
+Konuya ilişkin inceleme devam etmekle birlikte, Kişisel Verileri Koruma Kurulunun 18.03.2021 tarih ve 2021/271 sayılı Kararı ile söz konusu veri ihlali bildiriminin Kurumun internet sayfasında ilan edilmesine karar verilmiştir.
+
+Kamuoyuna saygıyla duyurulur.
