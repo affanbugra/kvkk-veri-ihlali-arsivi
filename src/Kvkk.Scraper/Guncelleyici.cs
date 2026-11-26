@@ -96,8 +96,10 @@ public class Guncelleyici(string veriKlasoru)
     }
 
     /// <summary>
-    /// Henüz LLM'den geçmemiş KVKK kayıtlarını (önce en yeniler) LLM ile zenginleştirir.
-    /// LLM ayarı yoksa, servis yanıt vermezse ya da kota bittiyse sessizce atlanır; kayıtlar kural sonucuyla kalır
+    /// Henüz LLM'den geçmemiş ve tam metni olan kayıtları LLM ile zenginleştirir.
+    /// Sıra: önce KVKK sitesinden gelen yeni kayıtlar, sonra eski arşiv kayıtları (webrecord.media, archive.org...);
+    /// her grup içinde en yeniler önce. Böylece eski kayıt yığını yeni duyuruların işlenmesini geciktirmez.
+    /// LLM ayarı yoksa, servis yanıt vermezse ya da kota bittiyse sessizce atlanır; kayıtlar olduğu gibi kalır
     /// ve sonraki çalışmalarda tekrar denenir.
     /// </summary>
     async Task LlmIleZenginlestirAsync(Arsiv arsiv)
@@ -107,12 +109,14 @@ public class Guncelleyici(string veriKlasoru)
 
         var sonuclar = LlmSonuclari.Yukle(LlmYolu);
         var adaylar = arsiv.Kayitlar
-            .Where(x => x.Kaynak == "KVKK Sitesi" && !sonuclar.ContainsKey(x.Id) && File.Exists(Path.Combine(MetinKlasoru, $"{x.Id}.txt")))
-            .OrderByDescending(x => x.DuyuruTarihi)
+            .Where(x => !sonuclar.ContainsKey(x.Id) && !string.IsNullOrWhiteSpace(LlmKarsilastirma.Metin(veriKlasoru, x.Id)))
+            .OrderByDescending(x => x.Kaynak == "KVKK Sitesi")
+            .ThenByDescending(x => x.DuyuruTarihi)
             .Take(LlmCalismaBasinaEnFazla)
             .ToList();
+        var eskiSayisi = adaylar.Count(x => x.Kaynak != "KVKK Sitesi");
         if (adaylar.Count == 0) return;
-        Console.WriteLine($"LLM ({llm.Model}): {adaylar.Count} kayıt işlenecek.");
+        Console.WriteLine($"LLM ({llm.Model}): {adaylar.Count} kayıt işlenecek ({adaylar.Count - eskiSayisi} KVKK, {eskiSayisi} eski arşiv).");
 
         using var sure = new CancellationTokenSource(LlmSureSiniri);
         try

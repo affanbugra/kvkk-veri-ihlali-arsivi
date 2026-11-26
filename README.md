@@ -68,7 +68,7 @@ Boş alanlar arayüzde "—", Excel raporunda **"Belirtilmemiş"** olarak göste
 | Etkilenen kişi grubu, veri kategorileri, veri detayı, ihlal özeti | Kural + LLM |
 | İhlal türü, veri işleyen/tedarikçi kaynaklı mı | Anahtar kelimeler (`Siniflandirici.cs`) + LLM |
 | Sektör | Firma adından tahmin (`Siniflandirici.cs`); kural "Diğer" derse LLM |
-| Ayrıştırma yöntemi | `kural` ya da `kural+llm (model)` |
+| Ayrıştırma yöntemi | `kural`, `kural+llm (model)` ya da eski arşiv kayıtlarında `llm (model)` |
 | Kaynak, kaynak URL, iç erişim linki | Kayıt bilgisi; iç erişim linki = uygulamadaki `/ihlal/{id}` sayfası |
 
 Yeni bir yazım kalıbı ya da yanlış sınıflandırma görülürse `src/Kvkk.Core/Siniflandirici.cs` dosyasına bir satır eklemek ve `yeniden-ayristir` çalıştırmak yeterli.
@@ -107,6 +107,7 @@ var (eklendi, _) = arsiv.Ekle(kayit);
 arsiv.Kaydet("data/ihlaller.json");
 ```
 
-- Kaynakta duyuruya ait ne kadar metin varsa `data/metinler/{Id}.txt` olarak kaydedin; detay sayfasında gösterilir ve LLM bu metinden çalışır.
+- Kaynakta duyuruya ait ne kadar metin varsa `data/metinler/{Id}.txt` olarak kaydedin; detay sayfasında gösterilir ve LLM bu metinden çalışır. Metni olmayan kayıt LLM'e gönderilmez.
+- Metin dosyası KVKK kayıtlarıyla aynı biçimde olmalı: önce boş satırsız bir başlık bloğu (başlık, yayınlanma tarihi, kaynak, arşivlenme), **bir boş satır**, sonra duyuru metni. LLM ilk boş satıra kadarki kısmı başlık sayıp atlar; başlıksız yazılan dosyada ilk paragraf kaybolur.
 - archive.org'da KVKK'nın orijinal sayfası bulunursa HTML'i `KvkkSayfa.Detay(...)` + `KvkkAyristirici.Ayristir(...)` ile, güncel kayıtlarla birebir aynı şekilde işlenebilir.
 - Bilinmeyen alanları boş (null) bırakın; uydurma değer girmeyin.
