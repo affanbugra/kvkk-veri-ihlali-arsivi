@@ -98,6 +98,14 @@ jobs:
             echo "::error::SITE_SIFRESI tanımlı değil; şifresiz yayın yapılmaz."
             exit 1
           fi
+          # Yapıştırırken araya giren boşluk / fazladan satırlar temizlenir: token tek parça, hesap kimliği 32 karakter.
+          CLOUDFLARE_API_TOKEN="$(printf '%s' "$CLOUDFLARE_API_TOKEN" | tr -d '\r' | grep -oE '[A-Za-z0-9_-]{30,}' | head -1)"
+          CLOUDFLARE_ACCOUNT_ID="$(printf '%s' "$CLOUDFLARE_ACCOUNT_ID" | grep -oiE '[a-f0-9]{32}' | head -1)"
+          export CLOUDFLARE_API_TOKEN CLOUDFLARE_ACCOUNT_ID
+          if [ -z "$CLOUDFLARE_API_TOKEN" ] || [ -z "$CLOUDFLARE_ACCOUNT_ID" ]; then
+            echo "::error::CLOUDFLARE_API_TOKEN ya da CLOUDFLARE_ACCOUNT_ID geçerli bir değer içermiyor."
+            exit 1
+          fi
           cd cloudflare   # functions/ (giriş kapısı ve asistan aracısı) bu klasörde
           npx --yes wrangler@4 pages project create "$PROJE" --production-branch main >/dev/null 2>&1 || true
           for ad in SITE_SIFRESI LLM_API_KEY LLM_BASE_URL LLM_MODEL LLM_EKSTRA; do
