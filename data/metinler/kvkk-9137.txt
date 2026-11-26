@@ -1,0 +1,38 @@
+Kamuoyu Duyurusu (Veri İhlali Bildirimi) – Merck Sharp Dohme İlaçları Limited Şirketi
+Yayınlanma Tarihi: 25.11.2026
+Kaynak: https://www.kvkk.gov.tr/Icerik/9137/kamuoyu-duyurusu-veri-ihlali-bildirimi-merck-sharp-dohme-ilaclari-limited-sirketi
+Arşivlenme: 26.11.2026 23:50 UTC
+
+Bilindiği üzere, 6698 sayılı Kişisel Verilerin Korunması Kanununun “Veri güvenliğine ilişkin yükümlülükler” başlıklı 12 nci maddesinin (5) numaralı fıkrası “İşlenen kişisel verilerin kanuni olmayan yollarla başkaları tarafından elde edilmesi hâlinde, veri sorumlusu bu durumu en kısa sürede ilgilisine ve Kurula bildirir. Kurul, gerekmesi hâlinde bu durumu, kendi internet sitesinde ya da uygun göreceği başka bir yöntemle ilan edebilir.” hükmünü amirdir.
+
+Veri sorumlusu sıfatını haiz Merck Sharp Dohme İlaçları Limited Şirketi tarafından Kurula iletilen veri ihlal bildiriminde özetle;
+
+• 2 Kasım 2026 tarihinde veri işleyenin, veri sorumlusunun (MSD Türkiye) bağlı bulunduğu ABD’deki şirkete (MSD) potansiyel bir veri ihlali konusunda bildirimde bulunduğu,
+
+• Potansiyel ihlalde yetkisiz erişim sağlandığı ve MSD sponsorluğunda yürütülen 5 klinik araştırmanın yedekleme dosyalarının ele geçirildiğinin belirtildiği,
+
+• MSD tarafından yürütülen incelemeler çerçevesinde, veri sorumlusunun Türkiye’de sponsorluğunu yürüttüğü 2 klinik araştırmanın veri ihlalinden etkilendiğinin tespit edildiği,
+
+• İhlalden etkilenen ilgili kişi gruplarının katılımcılar (gönüllü), sorumlu araştırmacılar ve saha personeli olduğu,
+
+• İhlalden etkilenen kişisel verileri kategorilerinin kimlik, iletişim, mesleki deneyim, sağlık bilgileri olduğu,
+
+• Klinik araştırmalara katılan katılımcılara (gönüllü) ait veriler bakımından, tamamı pseudonym (kodlanmış) olmak üzere; Kimlik verileri: Takma adlandırılmış çalışma kimlik numaraları (tarama numarası ve randomizasyon/atama numarası). Temel kişisel bilgiler: Doğum tarihi, yaş ve cinsiyet. Sağlık verileri: Doz belirleme, kohort ataması veya rastgeleleştirme amacıyla kullanılan klinik bilgiler (kilo, onkolojik ve hematolojik özellikler dâhil) ile tedavi ve doz uygulamalarına ilişkin bilgiler. Çalışmaya katılım verileri: bilgilendirilmiş onam tarihi, tarama, rastgele atama, ziyaret, çalışma sonlandırma ve tamamlama tarihleri ve ilaç temini kayıtları.
+
+• Kimlik verileri: Takma adlandırılmış çalışma kimlik numaraları (tarama numarası ve randomizasyon/atama numarası).
+
+• Temel kişisel bilgiler: Doğum tarihi, yaş ve cinsiyet.
+
+• Sağlık verileri: Doz belirleme, kohort ataması veya rastgeleleştirme amacıyla kullanılan klinik bilgiler (kilo, onkolojik ve hematolojik özellikler dâhil) ile tedavi ve doz uygulamalarına ilişkin bilgiler.
+
+• Çalışmaya katılım verileri: bilgilendirilmiş onam tarihi, tarama, rastgele atama, ziyaret, çalışma sonlandırma ve tamamlama tarihleri ve ilaç temini kayıtları.
+
+olduğu,
+
+• İhlalden etkilenen ilgili kişi sayısının 80 araştırma katılımcısı ve 26 sorumlu araştırmacı/ saha personeli olmak üzere 106 olduğu ancak ihlalden etkilenen kişi ve kayıt sayısına ilişkin kesin bir rakam henüz mevcut olmadığı
+
+bilgilerine yer verilmiştir.
+
+Konuya ilişkin inceleme devam etmekle birlikte, Kişisel Verileri Koruma Kurulunun 25.11.2026 tarih ve 2026/2530 sayılı Kararı ile söz konusu veri ihlali bildiriminin Kurumun internet sitesinde ilan edilmesine karar verilmiştir.
+
+Kamuoyuna saygıyla duyurulur.

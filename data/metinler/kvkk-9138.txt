@@ -1,0 +1,26 @@
+Kamuoyu Duyurusu (Veri İhlali Bildirimi) – GDS Eğitim Danışmanlık ve Teknoloji AŞ
+Yayınlanma Tarihi: 25.11.2026
+Kaynak: https://www.kvkk.gov.tr/Icerik/9138/kamuoyu-duyurusu-veri-ihlali-bildirimi-gds-egitim-danismanlik-ve-teknoloji-as
+Arşivlenme: 26.11.2026 23:50 UTC
+
+Bilindiği üzere, 6698 sayılı Kişisel Verilerin Korunması Kanununun “Veri güvenliğine ilişkin yükümlülükler” başlıklı 12 nci maddesinin (5) numaralı fıkrası “İşlenen kişisel verilerin kanuni olmayan yollarla başkaları tarafından elde edilmesi hâlinde, veri sorumlusu bu durumu en kısa sürede ilgilisine ve Kurula bildirir. Kurul, gerekmesi hâlinde bu durumu, kendi internet sitesinde ya da uygun göreceği başka bir yöntemle ilan edebilir.” hükmünü amirdir.
+
+Veri sorumlusu sıfatını haiz olan GDS Eğitim Danışmanlık ve Teknoloji AŞ tarafından Kurula iletilen veri ihlal bildiriminde özetle;
+
+• Veri sorumlusuna ait “Goddess" uygulamasının bulut veritabanındaki erişim kuralı hatası nedeniyle, dışa açık arayüzün kimlik doğrulaması olmadan sorgulanabilir kaldığı,
+
+• Yetkisiz üçüncü bir kişinin 10.11.2026 tarihinde bu arayüzden kayıtları okuduğu,
+
+• İhlalden, parola, ödeme bilgisi, sunucu veya hesapların ele geçirilmediği; verilerin silinmediği veya değiştirilmediği, saldırganın yalnızca görüntüleme yapabildiği ve verileri doğrudan indiremeyip sadece ekran görüntüsü alma riskinin bulunduğu,
+
+• İhlalden etkilenen ilgili kişi gruplarının; kullanıcılar ve aboneler/üyeler olduğu,
+
+• İhlalden etkilenen kişisel veri kategorilerinin; kimlik, iletişim, müşteri işlem ve günlük kayıtları ve yapay zeka asistanı konuşmaları olduğu,
+
+• İhlalden etkilenen ilgili kişi sayısının 2.950 olduğu
+
+bilgilerine yer verilmiştir.
+
+Konuya ilişkin inceleme devam etmekle birlikte, Kişisel Verileri Koruma Kurulunun 25.11.2026 tarih ve 2026/2532 sayılı Kararı ile söz konusu veri ihlali bildiriminin Kurumun internet sitesinde ilan edilmesine karar verilmiştir.
+
+Kamuoyuna saygıyla duyurulur.

@@ -1,0 +1,28 @@
+Kamuoyu Duyurusu (Veri İhlali Bildirimi) – İnteraktif Kredi Danışmanlık AŞ
+Yayınlanma Tarihi: 25.11.2026
+Kaynak: https://www.kvkk.gov.tr/Icerik/9144/kamuoyu-duyurusu-veri-ihlali-bildirimi-interaktif-kredi-danismanlik-as
+Arşivlenme: 26.11.2026 23:50 UTC
+
+Bilindiği üzere, 6698 sayılı Kişisel Verilerin Korunması Kanununun “Veri güvenliğine ilişkin yükümlülükler” başlıklı 12 nci maddesinin (5) numaralı fıkrası “İşlenen kişisel verilerin kanuni olmayan yollarla başkaları tarafından elde edilmesi hâlinde, veri sorumlusu bu durumu en kısa sürede ilgilisine ve Kurula bildirir. Kurul, gerekmesi hâlinde bu durumu, kendi internet sitesinde ya da uygun göreceği başka bir yöntemle ilan edebilir.” hükmünü amirdir.
+
+Veri sorumlusu sıfatını haiz İnteraktif Kredi Danışmanlık AŞ tarafından Kurula iletilen veri ihlal bildiriminde özetle;
+
+• İhlalin 25.10.2026 tarihinde başladığı ve 27.10.2026 tarihinde tespit edildiği,
+
+• Veri sorumlusunun müşteri işlemlerini yürüttüğü kendi geliştirdiği müşteri ilişkileri yönetimi (ICRM) sisteminin özel erişim adresinin ve bir şirket yöneticisine ait kullanıcı giriş bilgilerinin önceden bilen yetkisiz kişi veya kişilerce ele geçirilerek, VPN ve yurt dışı sunucular üzerinden sistemin yalnızca sınırlı müşteri bilgilerini içeren "satış paneline" yetkisiz erişim sağlandığı ve müşteri kayıtlarının görüntülendiği,
+
+• İhlalden etkilenen ilgili kişi grubunun; müşteriler ve müşterilerin eşleri olduğu,
+
+• İhlalden etkilenen kişisel veri kategorilerinin; kimlik (ad, soyad, T.C. kimlik numarası, doğum tarihi, medeni hal), iletişim (cep telefonu numarası, e-posta adresi, il ve ilçe bilgisi), mesleki deneyim (çalışma durumu, sektör, meslek, çalışma süresi) ve finans (maaş ve gelir bilgisi, maaşın ödendiği banka, beyan edilmişse eşin gelir bilgisi, konut ve araç sahipliği durumu, kredi raporu temin etmiş müşteriler için kredi notu, limit ve risk tutarları, kredi hesapları, gecikme ve takip bilgileri, ödeme geçmişi ile otomatik değerlendirme sonucu bilgileri) olduğu,
+
+• Her müşteri kaydında bulunan kişisel verilerin farklılık gösterdiği,
+
+• İhlalden etkilenen ilgili kişi sayısının 769.779 olduğu,
+
+• İlgili kişilerin, veri sorumlusuna ait 0850 888 17 58 nolu WhatsApp destek hattından veri ihlali hakkında bilgi alabileceği
+
+bilgilerine yer verilmiştir.
+
+Konuya ilişkin inceleme devam etmekle birlikte, Kişisel Verileri Koruma Kurulunun 25.11.2026 tarih ve 2026/2535 sayılı Kararı ile söz konusu veri ihlal bildiriminin Kurumun internet sitesinde ilan edilmesine karar verilmiştir.
+
+Kamuoyuna saygıyla duyurulur.

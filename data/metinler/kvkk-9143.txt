@@ -1,0 +1,26 @@
+Kamuoyu Duyurusu (Veri İhlali Bildirimi) – Temeltaş Proje Geliştirme İnşaat Sanayi ve Ticaret AŞ
+Yayınlanma Tarihi: 25.11.2026
+Kaynak: https://www.kvkk.gov.tr/Icerik/9143/kamuoyu-duyurusu-veri-ihlali-bildirimi-temeltas-proje-gelistirme-insaat-sanayi-ve-ticaret-as
+Arşivlenme: 26.11.2026 23:50 UTC
+
+Bilindiği üzere, 6698 sayılı Kişisel Verilerin Korunması Kanununun “Veri güvenliğine ilişkin yükümlülükler” başlıklı 12 nci maddesinin (5) numaralı fıkrası “İşlenen kişisel verilerin kanuni olmayan yollarla başkaları tarafından elde edilmesi hâlinde, veri sorumlusu bu durumu en kısa sürede ilgilisine ve Kurula bildirir. Kurul, gerekmesi hâlinde bu durumu, kendi internet sitesinde ya da uygun göreceği başka bir yöntemle ilan edebilir.” hükmünü amirdir.
+
+Veri sorumlusu sıfatını haiz Temeltaş Proje Geliştirme İnşaat Sanayi ve Ticaret AŞ tarafından Kurula iletilen veri ihlal bildiriminde özetle;
+
+• İhlalin 11.11.2026 tarihinde başladığı ve 12.11.2026 tarihinde tespit edildiği,
+
+• Veri sorumlusunun muhasebe biriminde görevli bir personelin kurumsal e-posta adresine iletilen oltalama (phishing) e-postası üzerinden indirilen zararlı yazılım vasıtasıyla, ilgili personelin cihazına ve tarayıcıda kayıtlı erişim bilgilerine yönelik bir siber saldırı gerçekleştiği,
+
+• İhlalden etkilenen ilgili kişi grubunun; çalışanlar, müşteriler, tedarikçi ve iş ortağı yetkililerinin etkilendiği olduğu,
+
+• İhlalden etkilenen kişisel verilerin; kimlik ve iletişim (çalışan, müşteri ve tedarikçi yetkililerine ait bilgiler), özlük (bordro kayıtları), finans (banka hesap ve IBAN bilgileri), müşteri/tedarikçi işlem (cari kayıtlar) ve işlem güvenliği (kullanıcı adı, parola, VPN erişimi bilgileri) verileri olduğu,
+
+• İhlalden etkilenen ilgili kişi sayısının henüz tespit edilemediği, incelemelerin devam edildiği,
+
+• İlgili kişilerin, veri sorumlusuna ait “it@temeltasproje.com.tr” e-posta adresinden veri ihlali hakkında bilgi alabileceği
+
+bilgilerine yer verilmiştir.
+
+Konuya ilişkin inceleme devam etmekle birlikte, Kişisel Verileri Koruma Kurulunun 25.11.2026 tarih ve 2026/2534 sayılı Kararı ile söz konusu veri ihlal bildiriminin Kurumun internet sitesinde ilan edilmesine karar verilmiştir.
+
+Kamuoyuna saygıyla duyurulur.

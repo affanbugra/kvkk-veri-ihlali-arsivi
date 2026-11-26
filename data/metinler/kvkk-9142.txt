@@ -1,0 +1,24 @@
+Kamuoyu Duyurusu (Veri İhlali Bildirimi) – Yeditepe Üniversitesi
+Yayınlanma Tarihi: 25.11.2026
+Kaynak: https://www.kvkk.gov.tr/Icerik/9142/kamuoyu-duyurusu-veri-ihlali-bildirimi-yeditepe-universitesi
+Arşivlenme: 26.11.2026 23:50 UTC
+
+Bilindiği üzere, 6698 sayılı Kişisel Verilerin Korunması Kanununun “Veri güvenliğine ilişkin yükümlülükler” başlıklı 12 nci maddesinin (5) numaralı fıkrası “İşlenen kişisel verilerin kanuni olmayan yollarla başkaları tarafından elde edilmesi hâlinde, veri sorumlusu bu durumu en kısa sürede ilgilisine ve Kurula bildirir. Kurul, gerekmesi hâlinde bu durumu, kendi internet sitesinde ya da uygun göreceği başka bir yöntemle ilan edebilir.” hükmünü amirdir.
+
+Veri sorumlusu sıfatını haiz Yeditepe Üniversitesi tarafından Kurula iletilen veri ihlali bildiriminde özetle;
+
+• İhlalin 15.11.2026 tarihinde başladığı ve 16.11.2026 tarihinde tespit edildiği,
+
+• İhlalin; veri sorumlusunun internete açık POS uygulamasının arka planında çalışan bileşende bulunan açıklık sebebiyle gerçekleştiği,
+
+• İhlalden etkilenen ilgili kişi gruplarının; çalışanlar ve öğrencilerin olduğu,
+
+• İhlalden etkilenen kişisel veri kategorilerinin; kimlik, iletişim, özlük, işlem güvenliği, finans, mesleki deneyim, görsel ve işitsel kayıtlar, felsefi inanç, din, mezhep ve diğer inançlar ile sağlık bilgileri olduğu,
+
+• İhlalden etkilenen ilgili kişi sayısının henüz belli olmadığı
+
+bilgilerine yer verilmiştir.
+
+Konuya ilişkin inceleme devam etmekle birlikte, Kişisel Verileri Koruma Kurulunun 25.11.2026 tarih ve 2026/2584 sayılı Kararı ile söz konusu veri ihlal bildiriminin Kurumun internet sitesinde ilan edilmesine karar verilmiştir.
+
+Kamuoyuna saygıyla duyurulur.

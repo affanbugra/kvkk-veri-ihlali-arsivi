@@ -1,0 +1,24 @@
+Kamuoyu Duyurusu (Veri İhlali Bildirimi) – Kıraç Turizm Taşımacılık ve Ticaret Limited Şirketi
+Yayınlanma Tarihi: 25.11.2026
+Kaynak: https://www.kvkk.gov.tr/Icerik/9136/kamuoyu-duyurusu-veri-ihlali-bildirimi-kirac-turizm-tasimacilik-ve-ticaret-limited-sirketi
+Arşivlenme: 26.11.2026 23:50 UTC
+
+Bilindiği üzere, 6698 sayılı Kişisel Verilerin Korunması Kanununun “Veri güvenliğine ilişkin yükümlülükler” başlıklı 12 nci maddesinin (5) numaralı fıkrası “İşlenen kişisel verilerin kanuni olmayan yollarla başkaları tarafından elde edilmesi hâlinde, veri sorumlusu bu durumu en kısa sürede ilgilisine ve Kurula bildirir. Kurul, gerekmesi hâlinde bu durumu, kendi internet sitesinde ya da uygun göreceği başka bir yöntemle ilan edebilir.” hükmünü amirdir.
+
+Veri sorumlusu sıfatını haiz Kıraç Turizm Taşımacılık ve Ticaret Limited Şirketi tarafından Kurula iletilen veri ihlal bildiriminde özetle;
+
+• Veri sorumlusunun fidye yazılımı (Ransomware) saldırısına uğradığı ve tüm dosyaların şifrelendiğin,
+
+• Kullanılmakta olan uygulamanın çalışmaması ve sistemdeki hiçbir dosyanın açılmaması üzerine 15.11.2026 tarihinde ihlalin tespit edildiği,
+
+• İhlalden etkilenen ilgili kişilerin çalışanlar, müşteriler ve potansiyel müşteriler olduğu,
+
+• İhlalden etkilenen kişisel veri kategorilerinin; kimlik, iletişim, lokasyon, özlük, hukuki işlem, görsel ve işitsel kayıtlar, ırk ve etnik köken, siyasi düşünce olduğu,
+
+• İhlalden etkilenen ilgili kişi sayısının henüz bilinmediği
+
+bilgilerine yer verilmiştir.
+
+Konuya ilişkin inceleme devam etmekle birlikte, Kişisel Verileri Koruma Kurulunun 25.11.2026 tarih ve 2026/2583 sayılı Kararı ile söz konusu veri ihlali bildiriminin Kurumun internet sitesinde ilan edilmesine karar verilmiştir.
+
+Kamuoyuna saygıyla duyurulur.

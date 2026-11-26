@@ -1,0 +1,26 @@
+Kamuoyu Duyurusu (Veri İhlali Bildirimi) – World Triathlon (Union Internationale de Triathlon)
+Yayınlanma Tarihi: 25.11.2026
+Kaynak: https://www.kvkk.gov.tr/Icerik/9146/kamuoyu-duyurusu-veri-ihlali-bildirimi-world-triathlon-union-internationale-de-triathlon
+Arşivlenme: 26.11.2026 23:50 UTC
+
+Bilindiği üzere, 6698 sayılı Kişisel Verilerin Korunması Kanununun “Veri güvenliğine ilişkin yükümlülükler” başlıklı 12 nci maddesinin (5) numaralı fıkrası “İşlenen kişisel verilerin kanuni olmayan yollarla başkaları tarafından elde edilmesi hâlinde, veri sorumlusu bu durumu en kısa sürede ilgilisine ve Kurula bildirir. Kurul, gerekmesi hâlinde bu durumu, kendi internet sitesinde ya da uygun göreceği başka bir yöntemle ilan edebilir.” hükmünü amirdir.
+
+Veri sorumlusu sıfatını haiz World Triathlon (Union Internationale de Triathlon) tarafından Kurula iletilen veri ihlali bildiriminde özetle;
+
+• İhlalin 12.08.2026 tarihinde başladığı ve 08.11.2026 tarihinde tespit edildiği,
+
+• İhlalin, veri sorumlusunun kendi işlettiği Metabase raporlama platformuna yetkisiz üçüncü bir kişi tarafından erişilmesiyle gerçekleştiği,
+
+• Saldırganın gizli yönetici hesapları oluşturduğu, e-posta ve posta adreslerini hedefleyen tekrarlı dışa aktarımlar yaptığı, veritabanında bulunan 1.499 tablonun tamamını (yaklaşık 12,9 milyon veritabanı satırı) indirdiği,
+
+• İhlalden etkilenen ilgili kişi grubunun; çalışanlar, kullanıcılar, aboneler/üyeler, çocuklar ve diğer (sporcular, yarış katılımcıları, teknik görevliler, antrenörler, ulusal federasyon yetkilileri) olduğu,
+
+• İhlalden etkilenen kişisel veri kategorilerinin; Kimlik (ad, soyad, doğum tarihi), İletişim (e-posta ve posta adresi), Lokasyon (ülke, IP adresleri), İşlem güvenliği (parola özetleri (hash), oturum, OAuth, parola sıfırlama ve API anahtarları), Mesleki deneyim (teknik görevli ve antrenörlerin görevleri, değerlendirmeleri ve sertifikaları), Görsel kayıtlar (üye fotoğrafları), Diğer (ulusal federasyon üyeliği, yarış kayıtları ve sonuç geçmişi), Sağlık bilgileri (etkinliklerdeki sağlık görevlileri için toplanan alerji, hastalık ve ilaç bilgileri) olduğu,
+
+• İhlalden ilgili kişi sayısının Türkiye’den 1.673 kişi olduğu
+
+bilgilerine yer verilmiştir.
+
+Konuya ilişkin inceleme devam etmekle birlikte, Kişisel Verileri Koruma Kurulunun 25.11.2026 tarih ve 2026/2529 sayılı Kararı ile söz konusu veri ihlal bildiriminin Kurumun internet sitesinde ilan edilmesine karar verilmiştir.
+
+Kamuoyuna saygıyla duyurulur.

@@ -1,0 +1,26 @@
+Kamuoyu Duyurusu (Veri İhlali Bildirimi) – Cleverbridge GmbH
+Yayınlanma Tarihi: 25.11.2026
+Kaynak: https://www.kvkk.gov.tr/Icerik/9145/kamuoyu-duyurusu-veri-ihlali-bildirimi-cleverbridge-gmbh
+Arşivlenme: 26.11.2026 23:50 UTC
+
+Bilindiği üzere, 6698 sayılı Kişisel Verilerin Korunması Kanununun “Veri güvenliğine ilişkin yükümlülükler” başlıklı 12 nci maddesinin (5) numaralı fıkrası “İşlenen kişisel verilerin kanuni olmayan yollarla başkaları tarafından elde edilmesi hâlinde, veri sorumlusu bu durumu en kısa sürede ilgilisine ve Kurula bildirir. Kurul, gerekmesi hâlinde bu durumu, kendi internet sitesinde ya da uygun göreceği başka bir yöntemle ilan edebilir.” hükmünü amirdir.
+
+Veri sorumlusu sıfatını haiz olan Cleverbridge GmbH tarafından Kuruma gönderilen kişisel veri ihlali bildiriminde özetle;
+
+• İhlalin; 01.11.2026 tarihinde başladığı ve 11.11.2026 tarihinde veri tabanı ekibi tarafından tespit edildiği,
+
+• İhlalin; Tehdit Aktörünün veri sorumlusunun üç internet sunucusuna erişim sağlaması neticesinde gerçekleştiği ve saklanan ödeme kartı verilerini okuduğu,
+
+• İhlalden etkilenen ilgili kişi grubunun; müşteriler ve potansiyel müşteriler olduğu,
+
+• İhlalden etkilenen kişisel verilerin; kart hamili/müşteri adları, ödeme kartı numaraları, son kullanma tarihlerini ve kayda bağlı olarak CVV’leri, e-posta adresleri, fatura/fiziksel adresleri ve posta kodlarını içerdiği,
+
+• İhlalden etkilenen ilgili kişi sayısının 136.347 olduğu,
+
+• İlgili kişilerin veri ihlali ile ilgili olarak cleverbridge@transunion.com adresinden bilgi alabileceği
+
+bilgilerine yer verilmiştir.
+
+Konuya ilişkin inceleme devam etmekle birlikte, Kişisel Verileri Koruma Kurulunun 25.11.2026 tarih ve 2026/2590 sayılı Kararı ile söz konusu veri ihlali bildiriminin Kurumun internet sitesinde ilan edilmesine karar verilmiştir.
+
+Kamuoyuna saygıyla duyurulur.
