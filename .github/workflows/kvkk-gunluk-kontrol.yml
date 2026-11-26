@@ -2,8 +2,10 @@ name: KVKK günlük kontrol
 
 on:
   schedule:
-    # Günde iki kez (Türkiye saatiyle 09:17 ve 18:17). Dakika tam saat değil: GitHub tam saatlerde yoğun.
-    - cron: "17 6,15 * * *"
+    # 3 saatte bir (Türkiye saatiyle 00:17, 03:17, 06:17 ... 21:17). Yeni duyurular aynı çalışmada LLM ile işlenir,
+    # böylece bir duyuru yayınlandıktan en geç ~3 saat sonra arşivde tam olur. Ayda ~240 çalışma, gizli repoda
+    # ücretsiz 2.000 dakikanın içinde kalır. Dakika tam saat değil: GitHub tam saatlerde yoğun.
+    - cron: "17 */3 * * *"
   workflow_dispatch:        # Actions sekmesinden elle çalıştırmak için
 
 permissions:
@@ -31,6 +33,8 @@ jobs:
 
       - name: KVKK sitesini kontrol et
         id: cek
+        # LLM adımı kendi süre sınırıyla durur (LLM_SURE_DK); bu, takılma ihtimaline karşı ikinci sigorta.
+        timeout-minutes: 33
         env:
           # LLM isteğe bağlı: ayarlar boşsa kayıtlar sadece kurallarla işlenir.
           LLM_API_KEY: ${{ secrets.LLM_API_KEY }}
@@ -46,6 +50,8 @@ jobs:
           if [ $kod -ne 0 ] && [ $kod -ne 2 ]; then exit $kod; fi
 
       - name: Değişiklikleri kaydet
+        # Önceki adım yarıda kesilse de o ana kadar eklenen/işlenen kayıtlar kaydedilir (her kayıttan sonra diske yazılıyor).
+        if: ${{ !cancelled() }}
         run: |
           git config user.name "kvkk-arsiv-bot"
           git config user.email "41898282+github-actions[bot]@users.noreply.github.com"

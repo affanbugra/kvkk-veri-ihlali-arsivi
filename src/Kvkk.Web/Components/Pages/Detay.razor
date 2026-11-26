@@ -40,6 +40,15 @@ else
         </div>
     </section>
 
+    @if (kayit.AnalizDurumu == Ihlal.AnalizBekliyor)
+    {
+        <p class="analiz-notu" role="status"><Ikon Ad="saat" Boyut="15" /> Bu duyurunun tam metin analizi bir sonraki otomatik çalışmada (en geç ~3 saat) tamamlanacak. Şu an görünen alanlar yalnız kurallarla çıkarıldı; ihlal türü, veri kategorileri ve kişi bilgileri değişebilir.</p>
+    }
+    else if (kayit.AnalizDurumu == Ihlal.AnalizMetinYok)
+    {
+        <p class="analiz-notu" role="status"><Ikon Ad="belge" Boyut="15" /> Bu duyurunun tam metni bulunamadı; kayıt yalnız arşivlenmiş liste sayfasındaki bilgilerle (firma, tarih) eklendi.</p>
+    }
+
     <div class="detay-izgara">
         <section class="kart">
             <div class="kutucuklar">

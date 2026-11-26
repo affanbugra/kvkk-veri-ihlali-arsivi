@@ -137,7 +137,7 @@ public partial class WaybackAktarici(string veriKlasoru, string onbellekKlasoru)
             Sektor = Siniflandirici.Sektor(firma + " " + web),
             Kaynak = KaynakAdi,
             KaynakUrl = o.ListeAdresi,
-            AyristirmaYontemi = "kural",
+            AyristirmaYontemi = "liste",   // tam metin yok: analiz edilemez (bkz. Ihlal.AnalizDurumu)
         }, null, null);
     }
 

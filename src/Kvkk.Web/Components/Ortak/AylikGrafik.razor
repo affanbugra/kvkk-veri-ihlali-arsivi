@@ -36,12 +36,14 @@ else
         for (var a = bas; a <= son; a = a.AddMonths(1)) Aylar.Add((a, sayac.GetValueOrDefault(a)));
     }
 
-    // Ocak aylarında ve ilk sütunda yıl da yazılır ("Oca 26").
-    // 12 aydan uzun dönemlerde sadece çeyrek başları etiketlenir; değerler üzerine gelince görünür.
+    // Ocak aylarında ve ilk etiketli sütunda yıl da yazılır ("Oca 26").
+    // 12 aydan uzun dönemlerde yalnız çeyrek başları (Oca, Nis, Tem, Eki) etiketlenir; ilk sütun çeyrek başı değilse
+    // etiketsiz kalır, yoksa bir-iki ay sonraki çeyrek etiketiyle üst üste biner. Değerler üzerine gelince görünür.
     string Etiket(DateOnly ay)
     {
-        var ilk = ay == Aylar[0].ay;
-        if (Aylar.Count > 12 && !ilk && ay.Month % 3 != 1) return "";
-        return ay.Month == 1 || ilk ? ay.ToString("MMM yy", VeriServisi.Tr) : ay.ToString("MMM", VeriServisi.Tr);
+        var yogun = Aylar.Count > 12;
+        if (yogun && ay.Month % 3 != 1) return "";
+        var ilkEtiketli = yogun ? Aylar.First(x => x.ay.Month % 3 == 1).ay : Aylar[0].ay;
+        return ay.Month == 1 || ay == ilkEtiketli ? ay.ToString("MMM yy", VeriServisi.Tr) : ay.ToString("MMM", VeriServisi.Tr);
     }
 }

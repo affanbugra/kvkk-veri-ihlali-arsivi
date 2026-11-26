@@ -97,7 +97,7 @@
     <div class="kutu">
       <div class="kart-baslik">1. aşama · tamamlandı</div>
       <div class="kart-deger">Güncel kayıtlar + otomatik takip + site</div>
-      <p class="soluk" style="margin:4px 0 0">KVKK sitesindeki duyurular günde 2 kez otomatik arşivleniyor ve uygulamada gösteriliyor.</p>
+      <p class="soluk" style="margin:4px 0 0">KVKK sitesindeki duyurular 3 saatte bir otomatik arşivlenip analiz ediliyor ve uygulamada gösteriliyor.</p>
     </div>
     <div class="vurgu-kutu">
       <div class="kart-baslik" style="color:var(--kirmizi-koyu)">2. aşama · archive.org tamamlandı</div>
@@ -112,7 +112,7 @@
   <div class="akis">
     <div class="adim"><b>KVKK sitesi</b><span>kvkk.gov.tr/veri-ihlali-bildirimi · son ~60 günün duyuruları</span></div>
     <div class="ok">→</div>
-    <div class="adim koyu"><b>Çekici (C#) + LLM</b><span>Günde 2 kez (09:17, 18:17) GitHub Actions'ta çalışır, eksik duyuruları indirir; kurallar + LLM ile ayrıştırır</span></div>
+    <div class="adim koyu"><b>Çekici (C#) + LLM</b><span>3 saatte bir GitHub Actions'ta çalışır, eksik duyuruları indirir; kurallar + LLM ile aynı çalışmada ayrıştırır</span></div>
     <div class="ok">→</div>
     <div class="adim"><b>Veri (data/)</b><span><code>ihlaller.json</code> = veritabanı<br><code>metinler/</code> = tam metinler</span></div>
     <div class="ok">→</div>
@@ -123,7 +123,7 @@
     <li><b>Alarm:</b> ~2 gün üst üste veri alınamazsa GitHub e-posta gönderir.</li>
     <li><b>Kapsam çubuğu:</b> Uygulamanın sol altında gri kısım = eski arşiv kayıtları (archive.org vb.), yeşil kısım = KVKK'dan canlı çekilenler. Yeni kaynaktan kayıt eklendikçe gri kısım kendiliğinden dolar.</li>
     <li><b>Ayrıştırma (iki katman):</b> Kesin alanlar (tarih, karar no, firma) kurallarla (regex) çıkarılır. Yorum gerektirenler (ihlal türü, "140.000 öğrenci + 4.500 personel" gibi kişi dökümü ve toplamı, kişi grubu, veri kategorileri, sektör) bir LLM'e (EVREN · deepseek-v4.1-flash) sorulur. LLM'in her cevabı metne karşı doğrulanır; tutmayan alan kural sonucuyla kalır. Bulunamayan alan sitede "—", Excel'de "Belirtilmemiş" görünür.</li>
-    <li><b>LLM azar azar ve bir kez çalışır:</b> Her çalışmada LLM'den geçmemiş en fazla 10 kayıt işlenir (önce yeni KVKK kayıtları, sonra varsa eski arşiv kayıtları; archive.org'dan gelen 418 kayıt zaten işlenmiş olarak eklendi), toplam süre 10 dakikayla sınırlıdır. Sonuç <code>data/llm-sonuclari.json</code>'a yazılır; aynı kayıt bir daha gönderilmez. LLM yanıt vermezse sistem kurallarla devam eder, kayıt sonraki çalışmada tekrar denenir.</li>
+    <li><b>LLM her kayıt için bir kez çalışır:</b> Yeni duyurular aynı çalışmada, aynı anda 2 istekle analiz edilir (önce yeni KVKK kayıtları, sonra varsa eski arşiv kayıtları; archive.org'dan gelen 418 kayıt zaten işlenmiş olarak eklendi). Analizi henüz bitmemiş kayıt sitede "analiz bekliyor", Excel'de "Analiz Durumu" sütunuyla görünür. Sonuç <code>data/llm-sonuclari.json</code>'a yazılır; aynı kayıt bir daha gönderilmez. LLM yanıt vermezse sistem kurallarla devam eder, kayıt sonraki çalışmada tekrar denenir.</li>
   </ul>
 </section>
 

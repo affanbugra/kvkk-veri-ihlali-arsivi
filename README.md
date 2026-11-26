@@ -7,7 +7,7 @@ Kurum içi kullanım için tasarlanmıştır; herkese açık yayınlanmaz.
 ## Nasıl çalışır
 
 ```
-Veri toplama (GitHub Actions, günde 2 kez: 09:17 ve 18:17 TR)
+Veri toplama (GitHub Actions, 3 saatte bir: 00:17, 03:17 … 21:17 TR)
   └─ Kvkk.Scraper: KVKK listesini tarar, arşivde olmayan her duyuruyu indirir, kurallar + LLM ile ayrıştırır
        ├─ data/ihlaller.json      ← veritabanı (tek kaynak)
        ├─ data/metinler/*.txt     ← her duyurunun tam metni
@@ -22,7 +22,8 @@ Uygulama (Kvkk.Web, Blazor Web App, sunucu taraflı)
 ```
 
 - **Hiçbir duyuru kaçmaz:** Her çalışma sitedeki tüm listeyi arşivle karşılaştırır. Bir çalışma aksarsa (site yanıt vermez, bot kontrolü döner) bir sonraki çalışma eksikleri tamamlar. Duyurular sitede 60 gün kaldığı için bu süre bol bol yeterli.
-- **Alarm:** Üst üste 4 çalışma (yaklaşık 2 gün) başarısız olursa iş kırmızıya düşer ve GitHub e-posta gönderir.
+- **Alarm:** 36 saattir veri alınamıyorsa (`KVKK_ALARM_SAAT`) iş kırmızıya düşer ve GitHub e-posta gönderir. Süreye bağlı olduğu için çalışma sıklığı değişse de aynı kalır.
+- **Analiz durumu:** Yeni duyurular aynı çalışmada LLM ile analiz edilir. Analizi henüz bitmemiş kayıt sitede "analiz bekliyor" etiketiyle, Excel'de "Analiz Durumu" sütunu ve üstte bir notla görünür; böylece eksik alanın "bilgi yok" mu "henüz işlenmedi" mi olduğu ayırt edilir.
 - **Bot kontrolü aşılmaz:** KVKK sitesi tarayıcı kontrolü döndürürse çekici o çalışmayı atlar, kontrolü aşmaya çalışmaz.
 
 ## LLM ile zenginleştirme (isteğe bağlı)
@@ -34,7 +35,8 @@ LLM bağlantısı standart **Microsoft.Extensions.AI** (`IChatClient`) kütüpha
 - Ayarlar: `LLM_API_KEY`, `LLM_BASE_URL`, `LLM_MODEL`, `LLM_EKSTRA` (isteğe bağlı, servis-özel parametreler). Veri toplama için GitHub'da (**Secrets** → `LLM_API_KEY`, **Variables** → diğerleri), uygulama için ortam değişkeni olarak ya da geliştirme bilgisayarında repo dışındaki `~/.config/kvkk-arsiv/llm.env` dosyasında. Anahtar değişirse sadece bunlar güncellenir; kod değişmez.
 - LLM'in verdiği her değer doğrulanır (sayı ve tarihler metinde geçmeli, kategoriler sabit listeden olmalı); tutmayan alan kural sonucuyla kalır.
 - Sonuçlar `data/llm-sonuclari.json` dosyasında saklanır; her kayıt LLM'e bir kez gönderilir.
-- LLM ayarı yoksa, servis yanıt vermezse ya da kota biterse sistem kurallarla devam eder; LLM'den geçemeyen kayıtlar sonraki çalışmalarda tekrar denenir. LLM adımı en fazla 10 dakika sürer ve veri çekimini geciktirmez.
+- LLM ayarı yoksa, servis yanıt vermezse ya da kota biterse sistem kurallarla devam eder; LLM'den geçemeyen kayıtlar sonraki çalışmalarda tekrar denenir. LLM adımı veri çekiminden sonra çalışır ve çekimi geciktirmez.
+- LLM adımının sınırları ortam değişkenleriyle ayarlanır (kod değişmez): `LLM_EN_FAZLA_KAYIT` (bir çalışmada en fazla kayıt, varsayılan 60; yeni KVKK kayıtları önce), `LLM_SURE_DK` (üst süre, varsayılan 25 dk), `LLM_PARALEL` (aynı anda istek, varsayılan 2: EVREN hesap başına 2'ye izin veriyor). Kurumda limitsiz bir modelle bu değerler büyütülür.
 - Yerelde denemek için: `LLM_API_KEY`, `LLM_BASE_URL`, `LLM_MODEL` ortam değişkenlerini tanımlayıp `dotnet run --project src/Kvkk.Scraper -- llm-karsilastir onbellek.json rapor.html` (arşive yazmaz, kural ↔ LLM karşılaştırma raporu üretir).
 
 ## Asistan
@@ -87,7 +89,8 @@ Boş alanlar arayüzde "—", Excel raporunda **"Belirtilmemiş"** olarak göste
 | Etkilenen kişi grubu, veri kategorileri, veri detayı, ihlal özeti | Kural + LLM |
 | İhlal türü, veri işleyen/tedarikçi kaynaklı mı | Anahtar kelimeler (`Siniflandirici.cs`) + LLM |
 | Sektör | Firma adından tahmin (`Siniflandirici.cs`); kural "Diğer" derse LLM |
-| Ayrıştırma yöntemi | `kural`, `kural+llm (model)` ya da eski arşiv kayıtlarında `llm (model)` |
+| Ayrıştırma yöntemi | `kural` (analiz bekliyor), `kural+llm (model)` / `llm (model)` (analiz edildi) ya da `liste` (tam metin yok, yalnız liste bilgisi) |
+| Analiz durumu | Ayrıştırma yönteminden: Tamamlandı / Analiz bekliyor / Metin yok (sitede etiket, Excel'de sütun) |
 | Kaynak, kaynak URL, iç erişim linki | Kayıt bilgisi; iç erişim linki = uygulamadaki `/ihlal/{id}` sayfası |
 
 Veri kategorileri KVKK'nın kategorileridir; özel nitelikli olanlar (sağlık, ceza mahkûmiyeti, biyometrik, ırk ve etnik köken, siyasi düşünce, din ve inanç, kılık ve kıyafet, dernek/vakıf/sendika üyeliği, cinsel hayat, genetik) "(Özel Nitelikli)" ekiyle yazılır. KVKK bunları duyurularda sabit kalıpla belirttiği için kuralın bulduğu özel nitelikli kategoriler LLM sonucu uygulandığında da korunur.
@@ -100,7 +103,7 @@ Yeni bir yazım kalıbı ya da yanlış sınıflandırma görülürse `src/Kvkk.
 - **Giriş:** Kurumda Windows / Active Directory kimlik doğrulaması eklenir (`AddAuthentication(NegotiateDefaults...)` + yetkili grup kontrolü); uygulama kodunda başka değişiklik gerekmez.
 - **LLM:** Kurum içi model sunucusu OpenAI uyumluysa veri çekici için `LLM_*` ayarları, asistan için `appsettings.json` → `Asistan` bölümü değiştirilir (bkz. Asistan bölümü); kod değişmez.
 - **Ayarlar:** `LLM_*` değerleri ve gerekirse `VeriKlasoru` (varsayılan: depo kökündeki `data/`) sunucunun ortam değişkenlerine yazılır.
-- **Veri toplama:** GitHub Actions'taki günlük kontrol, kurumda zamanlanmış bir görev (`dotnet Kvkk.Scraper.dll guncelle`) ile değiştirilir.
+- **Veri toplama:** GitHub Actions'taki kontrol, kurumda zamanlanmış bir görev (`dotnet Kvkk.Scraper.dll guncelle`, ör. saatte bir) ile değiştirilir. Kurum modeli limitsizse `LLM_PARALEL` ve `LLM_EN_FAZLA_KAYIT` büyütülür; her duyuru aynı çalışmada analiz edilir.
 - **Veritabanı:** Veri şu an JSON dosyasında. İstenirse `ArsivDeposu` sınıfı SQL Server okuyacak şekilde değiştirilir; arayüz değişmez.
 
 ## 2. aşama: eski kayıtları ekleme

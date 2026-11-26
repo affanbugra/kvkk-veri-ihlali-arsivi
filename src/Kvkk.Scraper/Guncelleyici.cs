@@ -12,16 +12,27 @@ namespace Kvkk.Scraper;
 public class Guncelleyici(string veriKlasoru)
 {
     const string ListeUrl = "https://www.kvkk.gov.tr/veri-ihlali-bildirimi";
-    const int AlarmEsigi = 4;   // günde 2 çalışma → yaklaşık 2 gün üst üste veri alınamazsa alarm
     static readonly TimeSpan Bekleme = TimeSpan.FromSeconds(1.5);
+
+    // Çalışma sıklığından bağımsız ayarlar (ortam değişkeniyle değiştirilebilir; kurumda limitsiz modelle büyütülür):
+    /// <summary>Son başarılı çekimden bu kadar saat geçmişse ve bu çalışma da başarısızsa alarm (iş kırmızıya düşer).</summary>
+    static readonly double AlarmSaati = Ayar("KVKK_ALARM_SAAT", 36);
+    /// <summary>Bir çalışmada LLM'e gönderilecek en fazla kayıt. Yeni KVKK kayıtları her zaman önce gelir.</summary>
+    static readonly int LlmEnFazlaKayit = (int)Ayar("LLM_EN_FAZLA_KAYIT", 60);
+    /// <summary>LLM adımının üst süre sınırı (dakika); kalanlar sonraki çalışmada işlenir.</summary>
+    static readonly TimeSpan LlmSureSiniri = TimeSpan.FromMinutes(Ayar("LLM_SURE_DK", 25));
+    /// <summary>LLM'e aynı anda gönderilen istek sayısı (EVREN hesap başına en fazla 2'ye izin veriyor).</summary>
+    static readonly int LlmParalel = Math.Max(1, (int)Ayar("LLM_PARALEL", 2));
+
+    static double Ayar(string ad, double varsayilan) =>
+        double.TryParse(Environment.GetEnvironmentVariable(ad), System.Globalization.NumberStyles.Float,
+            System.Globalization.CultureInfo.InvariantCulture, out var d) && d > 0 ? d : varsayilan;
 
     readonly HttpClient http = YeniIstemci();
 
     string JsonYolu => Path.Combine(veriKlasoru, "ihlaller.json");
     string DurumYolu => Path.Combine(veriKlasoru, "durum.json");
     string LlmYolu => Path.Combine(veriKlasoru, "llm-sonuclari.json");
-    const int LlmCalismaBasinaEnFazla = 10;   // bir çalışmada LLM'e gönderilecek en fazla kayıt (yeni + geride kalanlar)
-    static readonly TimeSpan LlmSureSiniri = TimeSpan.FromMinutes(10);   // LLM ne kadar yavaş olursa olsun çekim/yayın gecikmesin
 
     public async Task<int> CalistirAsync()
     {
@@ -34,9 +45,11 @@ public class Guncelleyici(string veriKlasoru)
             SonBasariliKontrol = oncekiDurum?.SonBasariliKontrol,
         };
 
+        var saat = System.Diagnostics.Stopwatch.StartNew();
         try
         {
             var liste = await ListeyiAlAsync();
+            Console.WriteLine($"Liste alındı ({saat.Elapsed.TotalSeconds:0} sn).");
             durum.SitedekiDuyuruSayisi = liste.Count;
             var tarihler = liste.Select(x => KvkkAyristirici.TurkceTarih(x.TarihMetni)).Where(x => x is not null).ToList();
             durum.SitedekiEnYeniDuyuru = tarihler.Max();
@@ -84,14 +97,21 @@ public class Guncelleyici(string veriKlasoru)
             Console.Error.WriteLine($"Çekim başarısız ({durum.ArdisikHataSayisi}. kez üst üste): {ex.Message}");
         }
 
+        Console.WriteLine($"Çekim adımı bitti ({saat.Elapsed.TotalSeconds:0} sn).");
         // LLM adımı çekimden bağımsız: başarısız olsa da arşiv ve durum etkilenmez.
+        var llmSaati = System.Diagnostics.Stopwatch.StartNew();
         await LlmIleZenginlestirAsync(arsiv);
+        Console.WriteLine($"LLM adımı bitti ({llmSaati.Elapsed.TotalMinutes:0.0} dk).");
 
         arsiv.Kaydet(JsonYolu);
         File.WriteAllText(DurumYolu, JsonSerializer.Serialize(durum, Arsiv.Json) + "\n", new UTF8Encoding(false));
 
-        // Tek seferlik aksama normal; üst üste aksama olursa iş kırmızıya düşer ve GitHub e-posta gönderir.
-        return durum.ArdisikHataSayisi >= AlarmEsigi ? 2 : 0;
+        // Tek seferlik aksama normal; uzun süre (varsayılan 36 saat) veri alınamazsa iş kırmızıya düşer ve GitHub e-posta gönderir.
+        // Süreye bağlı olduğu için çalışma sıklığı değişse de (3 saatte bir, kurumda saatte bir) alarm aynı kalır.
+        var alarm = !durum.Basarili && (durum.SonBasariliKontrol is { } son
+            ? DateTime.UtcNow - son > TimeSpan.FromHours(AlarmSaati)
+            : durum.ArdisikHataSayisi >= 12);
+        return alarm ? 2 : 0;
     }
 
     /// <summary>
@@ -111,27 +131,35 @@ public class Guncelleyici(string veriKlasoru)
             .Where(x => !sonuclar.ContainsKey(x.Id) && !string.IsNullOrWhiteSpace(LlmKarsilastirma.Metin(veriKlasoru, x.Id)))
             .OrderByDescending(x => x.Kaynak == "KVKK Sitesi")
             .ThenByDescending(x => x.DuyuruTarihi)
-            .Take(LlmCalismaBasinaEnFazla)
+            .Take(LlmEnFazlaKayit)
             .ToList();
         var eskiSayisi = adaylar.Count(x => x.Kaynak != "KVKK Sitesi");
         if (adaylar.Count == 0) return;
-        Console.WriteLine($"LLM ({llm.Model}): {adaylar.Count} kayıt işlenecek ({adaylar.Count - eskiSayisi} KVKK, {eskiSayisi} eski arşiv).");
+        Console.WriteLine($"LLM ({llm.Model}): {adaylar.Count} kayıt işlenecek ({adaylar.Count - eskiSayisi} KVKK, {eskiSayisi} eski arşiv), " +
+                          $"aynı anda {LlmParalel} istek, en fazla {LlmSureSiniri.TotalMinutes:0} dk.");
 
         using var sure = new CancellationTokenSource(LlmSureSiniri);
+        var kilit = new object();
         try
         {
-            foreach (var kayit in adaylar)
-            {
-                var metin = LlmKarsilastirma.Metin(veriKlasoru, kayit.Id)!;
-                var sonuc = await llm.AyristirAsync(kayit.Baslik, metin, sure.Token);
-                if (sonuc is null) { Console.WriteLine($"  LLM yanıt vermedi, sonra denenecek: {kayit.VeriSorumlusu} ({llm.SonHata})"); continue; }
-                sonuc.Model = llm.Model;
-                sonuc.Uygula(kayit, llm.Model);
-                sonuclar[kayit.Id] = sonuc;
-                LlmSonuclari.Kaydet(LlmYolu, sonuclar);
-                arsiv.Kaydet(JsonYolu);
-                Console.WriteLine($"  LLM ✓ {kayit.VeriSorumlusu}");
-            }
+            // Sıra korunur (yeni KVKK kayıtları önce); istekler LlmParalel kadar aynı anda gider.
+            await Parallel.ForEachAsync(adaylar, new ParallelOptions { MaxDegreeOfParallelism = LlmParalel, CancellationToken = sure.Token },
+                async (kayit, iptal) =>
+                {
+                    var metin = LlmKarsilastirma.Metin(veriKlasoru, kayit.Id)!;
+                    var sonuc = await llm.AyristirAsync(kayit.Baslik, metin, iptal);
+                    lock (kilit)
+                    {
+                        if (sonuc is null) { Console.WriteLine($"  LLM yanıt vermedi, sonra denenecek: {kayit.VeriSorumlusu} ({llm.SonHata})"); return; }
+                        sonuc.Model = llm.Model;
+                        sonuc.Uygula(kayit, llm.Model);
+                        sonuclar[kayit.Id] = sonuc;
+                        // Her kayıttan sonra yazılır: süre dolsa ya da iş kesilse de işlenenler kaybolmaz.
+                        LlmSonuclari.Kaydet(LlmYolu, sonuclar);
+                        arsiv.Kaydet(JsonYolu);
+                        Console.WriteLine($"  LLM ✓ {DateTime.Now:HH:mm:ss} {kayit.VeriSorumlusu}");
+                    }
+                });
         }
         catch (OperationCanceledException)
         {

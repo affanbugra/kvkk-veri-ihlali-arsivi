@@ -154,7 +154,7 @@ else
                                     <input type="checkbox" aria-label="@($"{i.VeriSorumlusu} seç")" checked="@secili" @onchange="() => Degistir(i.Id)" />
                                 </td>
                                 <td class="tarih">@i.DuyuruTarihi?.ToString("dd.MM.yyyy")</td>
-                                <td class="firma"><a href="ihlal/@i.Id" @onclick:stopPropagation="true">@i.VeriSorumlusu</a></td>
+                                <td class="firma"><a href="ihlal/@i.Id" @onclick:stopPropagation="true">@i.VeriSorumlusu</a>@if (i.AnalizDurumu == Ihlal.AnalizBekliyor) { <span class="hap bekliyor" title="Tam metin analizi bir sonraki otomatik çalışmada tamamlanır; tür, kategori ve kişi bilgileri o zaman dolar.">analiz bekliyor</span> }</td>
                                 <td><span class="hap">@(i.IhlalTuru ?? "—")</span></td>
                                 <td class="soluk">@(i.Sektor ?? "—")</td>
                                 <td class="sag sayi">@(i.EtkilenenKisiSayisi?.ToString("N0", Tr) ?? "—")</td>

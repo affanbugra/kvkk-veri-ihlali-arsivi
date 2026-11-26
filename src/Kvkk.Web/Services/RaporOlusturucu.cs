@@ -29,6 +29,7 @@ public static class RaporOlusturucu
         new("Etkilenen Veri Kategorileri", 34, (i, _) => i.VeriKategorileri.Count > 0 ? string.Join(", ", i.VeriKategorileri) : null, "Standart kategoriler: Kimlik, İletişim, Finans, Sağlık..."),
         new("Etkilenen Veri Detayı", 50, (i, _) => i.VeriDetayi, "Duyuruda yazdığı haliyle etkilenen veriler."),
         new("Veri İşleyen / Tedarikçi Kaynaklı", 14, (i, _) => i.VeriIsleyenKaynakli switch { true => "Evet", false => "Hayır", _ => null }, "İhlal bir hizmet sağlayıcı veya veri işleyen üzerinden mi gerçekleşti?"),
+        new("Analiz Durumu", 14, (i, _) => i.AnalizDurumu, "Tamamlandı: tam metin analiz edildi. Analiz bekliyor: yalnız kurallarla çıkarıldı, tür/kategori/kişi alanları bir sonraki otomatik çalışmada (en geç ~3 saat) dolar. Metin yok: yalnız liste bilgisi."),
         new("Kurul Karar No", 13, (i, _) => i.KurulKararNo, "İlan kararının tarih ve sayısı."),
         new("Kaynak", 14, (i, _) => i.Kaynak, "Kaydın alındığı yer."),
         new("Kaynak URL", 40, (i, _) => i.KaynakUrl, "Orijinal duyuru adresi (KVKK duyuruları 60 gün sonra kaldırılabilir)."),
@@ -52,6 +53,13 @@ public static class RaporOlusturucu
         ws.Cell(4, 2).Style.NumberFormat.Format = "#,##0";
         ws.Cell(4, 2).Style.Alignment.Horizontal = XLAlignmentHorizontalValues.Left;
         ws.Range(2, 1, 4, 1).Style.Font.SetFontColor(XLColor.FromHtml("#6B7280"));
+        var bekleyen = kayitlar.Count(x => x.AnalizDurumu == Ihlal.AnalizBekliyor);
+        if (bekleyen > 0)
+        {
+            ws.Cell(5, 1).Value = "Not";
+            ws.Cell(5, 2).Value = $"{bekleyen} kaydın tam metin analizi henüz tamamlanmadı (\"Analiz Durumu\" sütunu); bu kayıtlarda tür, kategori ve kişi alanları eksik olabilir. En geç ~3 saat sonra yeniden indirilebilir.";
+            ws.Range(5, 1, 5, 2).Style.Font.SetFontColor(XLColor.FromHtml("#B42318")).Font.SetBold();
+        }
 
         const int baslikSatiri = 6;
         ws.Cell(baslikSatiri, 1).Value = "Sıra";

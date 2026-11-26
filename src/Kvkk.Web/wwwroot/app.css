@@ -154,6 +154,11 @@ button { font-family: inherit; }
   background: #f3f1f1; color: var(--metin-2); font-size: 12px; font-weight: 500; white-space: nowrap;
 }
 .hap.gecmis { background: #fff4e5; color: #9a4d0a; }
+.hap.bekliyor { margin-left: 8px; background: #eef2ff; color: #3730a3; font-size: 11px; padding: 2px 8px; }
+.analiz-notu {
+  display: flex; gap: 8px; align-items: flex-start; margin: 0 0 16px; padding: 10px 14px; border-radius: 12px;
+  background: #eef2ff; color: #3730a3; font-size: 14px; line-height: 1.45;
+}
 .haplar { display: flex; flex-wrap: wrap; gap: 6px; }
 .haplar .hap { background: var(--birincil-acik); color: #b42318; }
 

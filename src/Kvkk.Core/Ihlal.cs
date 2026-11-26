@@ -44,8 +44,22 @@ public class Ihlal
 
     public DateTime EklenmeZamani { get; set; }
 
-    /// <summary>"kural", "kural+llm (model adı)" ya da "llm (model adı)" (kural adımından geçmemiş eski arşiv kayıtları): yorum gerektiren alanların nasıl çıkarıldığı.</summary>
+    /// <summary>
+    /// Yorum gerektiren alanların nasıl çıkarıldığı: "kural" (yalnız kurallar; tam metin analizi bekliyor),
+    /// "kural+llm (model adı)" / "llm (model adı)" (tam metin analiz edildi) ya da "liste" (tam metni yok, yalnız liste bilgisi).
+    /// </summary>
     public string? AyristirmaYontemi { get; set; }
+
+    public const string AnalizTamam = "Tamamlandı", AnalizBekliyor = "Analiz bekliyor", AnalizMetinYok = "Metin yok";
+
+    /// <summary>Tam metin analizinin durumu. Analiz bekleyen kayıtta yorum gerektiren alanlar sonraki çalışmada dolar.</summary>
+    [System.Text.Json.Serialization.JsonIgnore]
+    public string AnalizDurumu => AyristirmaYontemi switch
+    {
+        "liste" => AnalizMetinYok,
+        "kural" or null => AnalizBekliyor,
+        _ => AnalizTamam,
+    };
 }
 
 /// <summary>Son çekim çalışmasının durumu (dashboard'daki "güncel" satırı bunu gösterir).</summary>
