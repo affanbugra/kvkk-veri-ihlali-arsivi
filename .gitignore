@@ -6,7 +6,5 @@ obj/
 *.user
 .DS_Store
 
-# Site verisi her yayında data/ klasöründen yeniden kopyalanır
-src/Kvkk.Dashboard/wwwroot/data/
 *.db
 publish/

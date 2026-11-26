@@ -1,0 +1,67 @@
+name: KVKK günlük kontrol
+
+on:
+  schedule:
+    # Günde iki kez (Türkiye saatiyle 09:17 ve 18:17). Dakika tam saat değil: GitHub tam saatlerde yoğun.
+    - cron: "17 6,15 * * *"
+  workflow_dispatch:        # Actions sekmesinden elle çalıştırmak için
+
+permissions:
+  contents: write           # data/ klasöründeki değişiklikleri kaydetmek için
+
+concurrency:
+  group: kvkk-gunluk-kontrol
+  cancel-in-progress: false
+
+env:
+  DOTNET_NOLOGO: true
+  DOTNET_CLI_TELEMETRY_OPTOUT: true
+
+jobs:
+  guncelle:
+    runs-on: ubuntu-latest
+    timeout-minutes: 40
+    outputs:
+      alarm: ${{ steps.cek.outputs.alarm }}
+    steps:
+      - uses: actions/checkout@v7
+      - uses: actions/setup-dotnet@v6
+        with:
+          dotnet-version: "10.0.x"
+
+      - name: KVKK sitesini kontrol et
+        id: cek
+        env:
+          # LLM isteğe bağlı: ayarlar boşsa kayıtlar sadece kurallarla işlenir.
+          LLM_API_KEY: ${{ secrets.LLM_API_KEY }}
+          LLM_BASE_URL: ${{ vars.LLM_BASE_URL }}
+          LLM_MODEL: ${{ vars.LLM_MODEL }}
+          LLM_EKSTRA: ${{ vars.LLM_EKSTRA }}
+        run: |
+          set +e
+          dotnet run --project src/Kvkk.Scraper -c Release -- guncelle
+          kod=$?
+          set -e
+          echo "alarm=$([ $kod -eq 2 ] && echo evet || echo hayir)" >> "$GITHUB_OUTPUT"
+          if [ $kod -ne 0 ] && [ $kod -ne 2 ]; then exit $kod; fi
+
+      - name: Değişiklikleri kaydet
+        run: |
+          git config user.name "kvkk-arsiv-bot"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add data/
+          if git diff --cached --quiet; then echo "Değişiklik yok"; exit 0; fi
+          yeni=$(git diff --cached --name-only -- data/metinler | wc -l | tr -d ' ')
+          git commit -m "Veri güncellemesi: $yeni yeni duyuru"
+          git push
+
+  alarm:
+    needs: guncelle
+    if: ${{ !cancelled() && needs.guncelle.outputs.alarm == 'evet' }}
+    runs-on: ubuntu-latest
+    steps:
+      - name: Üst üste başarısız çekim
+        run: |
+          echo "::error::KVKK sitesinden yaklaşık 2 gündür veri alınamıyor. data/durum.json dosyasındaki hata mesajına bakın."
+          echo "Duyurular sitede 60 gün kaldığı için şimdilik kayıp yok, ama sorun sürerse incelenmeli."
+          exit 1

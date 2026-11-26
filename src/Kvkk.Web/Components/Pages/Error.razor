@@ -1,0 +1,25 @@
+﻿@page "/Error"
+@using System.Diagnostics
+
+<PageTitle>Hata · KVKK İhlal Arşivi</PageTitle>
+
+<div class="kart bos">
+    <div>
+        <p><strong>Beklenmeyen bir hata oluştu.</strong> Sayfayı yenileyip tekrar deneyin.</p>
+        @if (ShowRequestId)
+        {
+            <p class="soluk">İstek kimliği: <code>@RequestId</code></p>
+        }
+    </div>
+</div>
+
+@code{
+    [CascadingParameter]
+    private HttpContext? HttpContext { get; set; }
+
+    private string? RequestId { get; set; }
+    private bool ShowRequestId => !string.IsNullOrEmpty(RequestId);
+
+    protected override void OnInitialized() =>
+        RequestId = Activity.Current?.Id ?? HttpContext?.TraceIdentifier;
+}

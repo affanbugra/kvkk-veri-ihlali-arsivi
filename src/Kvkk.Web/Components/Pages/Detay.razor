@@ -1,0 +1,127 @@
+@page "/ihlal/{Id}"
+@inject VeriServisi Veri
+@inject NavigationManager Nav
+@inject IJSRuntime JS
+
+<PageTitle>@(kayit?.VeriSorumlusu ?? "Kayıt") · KVKK İhlal Arşivi</PageTitle>
+
+<nav class="kirinti" aria-label="Konum">
+    <a class="geri-dugme" href="" aria-label="Bildirimlere dön"><Ikon Ad="geri" Boyut="18" /></a>
+    <a href="">Bildirimler</a>
+    <span aria-hidden="true">/</span>
+    <span class="aktif">@(kayit?.VeriSorumlusu ?? "Kayıt")</span>
+</nav>
+
+@if (!Veri.Yuklendi)
+{
+    <p class="yukleniyor">Yükleniyor…</p>
+}
+else if (kayit is null)
+{
+    <div class="kart bos"><p>Kayıt bulunamadı.</p><a class="dugme ikincil" href="">Bildirimlere dön</a></div>
+}
+else
+{
+    <section class="bant">
+        <div class="bant-ic">
+            <span class="bant-hap"><Ikon Ad="takvim" Boyut="14" /> @(kayit.DuyuruTarihi?.ToString("d MMMM yyyy", VeriServisi.Tr) ?? "—")</span>
+            <h1>@kayit.VeriSorumlusu</h1>
+            <p>@(kayit.IhlalTuru ?? "—") · @(kayit.Sektor ?? "—")@(kayit.WebSitesi is null ? "" : $" · {kayit.WebSitesi}")</p>
+        </div>
+        <div class="bant-eylem">
+            <button class="dugme beyaz" @onclick="Indir"><Ikon Ad="indir" Boyut="16" /> Excel</button>
+            @if (kayit.KaynakUrl is not null)
+            {
+                <a class="dugme saydam" href="@kayit.KaynakUrl" target="_blank" rel="noopener"
+                   title="@(KvkkMi ? "KVKK duyuruları 60 gün sonra kaldırılabilir" : kayit.Kaynak)">
+                    <Ikon Ad="dis-baglanti" Boyut="16" /> @(KvkkMi ? "Orijinal" : "Kaynak")
+                </a>
+            }
+        </div>
+    </section>
+
+    <div class="detay-izgara">
+        <section class="kart">
+            <div class="kutucuklar">
+                <Kutucuk Ikon="saat" Ad="Başlangıç" Deger="@T(kayit.IhlalBaslangicTarihi)" />
+                <Kutucuk Ikon="saat" Ad="Bitiş" Deger="@T(kayit.IhlalBitisTarihi)" />
+                <Kutucuk Ikon="ara" Ad="Tespit" Deger="@T(kayit.TespitTarihi)" />
+                <Kutucuk Ikon="kisiler" Ad="Etkilenen kişi" Deger="@kayit.EtkilenenKisiSayisi?.ToString("N0", VeriServisi.Tr)" Vurgulu="@(kayit.EtkilenenKisiSayisi is not null)" />
+                <Kutucuk Ikon="kamyon" Ad="Tedarikçi kaynaklı" Deger="@(kayit.VeriIsleyenKaynakli switch { true => "Evet", false => "Hayır", _ => null })" />
+                <Kutucuk Ikon="tokmak" Ad="Kurul kararı" Deger="@kayit.KurulKararNo" />
+            </div>
+
+            <dl class="satirlar">
+                <div><dt>Özet</dt><dd>@(kayit.IhlalOzeti ?? "—")</dd></div>
+                <div><dt>Kişi grubu</dt><dd>@(kayit.EtkilenenKisiGrubu ?? "—")</dd></div>
+                @if (kayit.EtkilenenKisiSayisi is null && kayit.EtkilenenKisiAciklama is not null)
+                {
+                    <div><dt>Kişi sayısı</dt><dd>@kayit.EtkilenenKisiAciklama</dd></div>
+                }
+                <div>
+                    <dt>Veri kategorileri</dt>
+                    <dd>
+                        @if (kayit.VeriKategorileri.Count == 0) { <span class="soluk">—</span> }
+                        else { <span class="haplar">@foreach (var k in kayit.VeriKategorileri) { <span class="hap">@k</span> }</span> }
+                    </dd>
+                </div>
+                <div><dt>Veri detayı</dt><dd>@(kayit.VeriDetayi ?? "—")</dd></div>
+                <div><dt>Kaynak</dt><dd>@kayit.Kaynak</dd></div>
+            </dl>
+        </section>
+
+        <article class="kart metin-kart">
+            <h2><Ikon Ad="belge" Boyut="16" /> Duyuru metni</h2>
+            @if (metin is null)
+            {
+                <p class="soluk">
+                    Bu kayıt için arşivlenmiş duyuru metni yok@(kayit.KaynakUrl is null ? "." : "; ")
+                    @if (kayit.KaynakUrl is not null) { <a href="@kayit.KaynakUrl" target="_blank" rel="noopener">@kayit.Kaynak ↗</a> }
+                </p>
+            }
+            else
+            {
+                @foreach (var p in Paragraflar(metin))
+                {
+                    if (p.StartsWith("• ")) { <p class="madde">@p[2..]</p> }
+                    else { <p>@p</p> }
+                }
+            }
+        </article>
+    </div>
+}
+
+@code {
+    [Parameter] public string Id { get; set; } = "";
+    const string Yok = Siniflandirici.Belirtilmemis;
+
+    Ihlal? kayit;
+    string? metin;
+
+    protected override async Task OnParametersSetAsync()
+    {
+        await Veri.YukleAsync();
+        kayit = Veri.Bul(Id);
+        metin = kayit is null ? null : await Veri.MetinAsync(kayit.Id);
+    }
+
+    bool KvkkMi => kayit?.Kaynak == "KVKK Sitesi";
+
+    static string? T(DateOnly? d) => d?.ToString("dd.MM.yyyy");
+
+    // Dosyanın üst bilgi satırları (başlık, kaynak...) sayfada zaten var; ilk boş satırdan sonrası gösterilir.
+    static IEnumerable<string> Paragraflar(string m)
+    {
+        var govde = m.Replace("\r", "");
+        var bos = govde.IndexOf("\n\n", StringComparison.Ordinal);
+        if (bos >= 0) govde = govde[(bos + 2)..];
+        return govde.Split("\n\n", StringSplitOptions.RemoveEmptyEntries | StringSplitOptions.TrimEntries);
+    }
+
+    async Task Indir()
+    {
+        if (kayit is null) return;
+        var bytes = RaporOlusturucu.Olustur([kayit], $"Tek kayıt: {kayit.VeriSorumlusu}", Nav.BaseUri);
+        await Indirici.IndirAsync(JS, $"kvkk-ihlal-{kayit.Id}.xlsx", bytes);
+    }
+}

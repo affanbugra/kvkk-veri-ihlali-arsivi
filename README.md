@@ -1,16 +1,24 @@
 # KVKK Veri İhlali Arşivi
 
-KVKK, veri ihlali bildirimlerini 60 gün sonra sitesinden kaldırıyor. Bu proje o duyuruları kalıcı olarak saklar, aranabilir bir arayüzde sunar ve standart bir Excel rapor şablonuyla dışa aktarır.
+KVKK, veri ihlali bildirimlerini 60 gün sonra sitesinden kaldırıyor. Bu proje o duyuruları kalıcı olarak saklar, aranabilir bir arayüzde sunar, standart bir Excel rapor şablonuyla dışa aktarır ve arşiv üzerinde soru cevaplayan bir asistan içerir.
+
+Kurum içi kullanım için tasarlanmıştır; herkese açık yayınlanmaz.
 
 ## Nasıl çalışır
 
 ```
-GitHub Actions (günde 2 kez: 09:17 ve 18:17 TR)
-  └─ Kvkk.Scraper: KVKK listesini tarar, arşivde olmayan her duyuruyu indirir ve ayrıştırır
+Veri toplama (GitHub Actions, günde 2 kez: 09:17 ve 18:17 TR)
+  └─ Kvkk.Scraper: KVKK listesini tarar, arşivde olmayan her duyuruyu indirir, kurallar + LLM ile ayrıştırır
        ├─ data/ihlaller.json      ← veritabanı (tek kaynak)
        ├─ data/metinler/*.txt     ← her duyurunun tam metni
-       └─ data/durum.json         ← son kontrolün sonucu (sitedeki "Arşiv güncel" satırı)
-  └─ Kvkk.Dashboard (Blazor WebAssembly) derlenir, ihlaller.db (SQLite) üretilir, GitHub Pages'e yayınlanır
+       ├─ data/llm-sonuclari.json ← LLM sonuçları (kayıt başına bir kez)
+       └─ data/durum.json         ← son kontrolün sonucu (arayüzdeki "Güncel" satırı)
+
+Uygulama (Kvkk.Web, Blazor Web App, sunucu taraflı)
+  └─ data/ klasörünü diskten okur (dosya değişince kendiliğinden yeniden yükler)
+       ├─ Bildirimler: arama, filtreler, grafikler, Excel raporu, kayıt detay sayfası
+       ├─ Asistan: arşiv üzerinde soru-cevap (LLM sunucudan çağrılır, anahtar tarayıcıya gitmez)
+       └─ /indir/ihlaller.json, /indir/ihlaller.db (SQLite, istek anında üretilir)
 ```
 
 - **Hiçbir duyuru kaçmaz:** Her çalışma sitedeki tüm listeyi arşivle karşılaştırır. Bir çalışma aksarsa (site yanıt vermez, bot kontrolü döner) bir sonraki çalışma eksikleri tamamlar. Duyurular sitede 60 gün kaldığı için bu süre bol bol yeterli.
@@ -21,10 +29,10 @@ GitHub Actions (günde 2 kez: 09:17 ve 18:17 TR)
 
 Kurallar kesin alanları (tarih, karar no, firma) çıkarır. Yorum gerektiren alanlar (ihlal türü, etkilenen kişi dökümü ve toplamı, kişi grubu, veri kategorileri, sektör) ayrıca OpenAI uyumlu bir LLM'e sorulur. Şu an EVREN (`deepseek-v4.1-flash`) kullanılıyor.
 
-- Ayarlar GitHub'da: **Secrets** → `LLM_API_KEY`; **Variables** → `LLM_BASE_URL`, `LLM_MODEL`, `LLM_EKSTRA` (isteğe bağlı, servis-özel parametreler). Anahtar değişirse sadece bunlar güncellenir; kod değişmez.
+- Ayarlar: `LLM_API_KEY`, `LLM_BASE_URL`, `LLM_MODEL`, `LLM_EKSTRA` (isteğe bağlı, servis-özel parametreler). Veri toplama için GitHub'da (**Secrets** → `LLM_API_KEY`, **Variables** → diğerleri), uygulama için ortam değişkeni olarak ya da geliştirme bilgisayarında repo dışındaki `~/.config/kvkk-arsiv/llm.env` dosyasında. Anahtar değişirse sadece bunlar güncellenir; kod değişmez.
 - LLM'in verdiği her değer doğrulanır (sayı ve tarihler metinde geçmeli, kategoriler sabit listeden olmalı); tutmayan alan kural sonucuyla kalır.
 - Sonuçlar `data/llm-sonuclari.json` dosyasında saklanır; her kayıt LLM'e bir kez gönderilir.
-- LLM ayarı yoksa, servis yanıt vermezse ya da kota biterse sistem kurallarla devam eder; LLM'den geçemeyen kayıtlar sonraki çalışmalarda tekrar denenir. LLM adımı en fazla 10 dakika sürer ve çekim/yayını geciktirmez.
+- LLM ayarı yoksa, servis yanıt vermezse ya da kota biterse sistem kurallarla devam eder; LLM'den geçemeyen kayıtlar sonraki çalışmalarda tekrar denenir. LLM adımı en fazla 10 dakika sürer ve veri çekimini geciktirmez.
 - Yerelde denemek için: `LLM_API_KEY`, `LLM_BASE_URL`, `LLM_MODEL` ortam değişkenlerini tanımlayıp `dotnet run --project src/Kvkk.Scraper -- llm-karsilastir onbellek.json rapor.html` (arşive yazmaz, kural ↔ LLM karşılaştırma raporu üretir).
 
 ## Proje yapısı
@@ -33,16 +41,17 @@ Kurallar kesin alanları (tarih, karar no, firma) çıkarır. Yorum gerektiren a
 |---|---|
 | `src/Kvkk.Core` | Veri modeli (`Ihlal`), KVKK metin ayrıştırıcı, sınıflandırıcı, `Arsiv` (kayıt ekleme / tekrar kontrolü) |
 | `src/Kvkk.Scraper` | Komut satırı aracı: `guncelle`, `sqlite`, `yeniden-ayristir`, `llm-karsilastir`, `test` |
-| `src/Kvkk.Dashboard` | Blazor WebAssembly arayüz: arama, filtreler, grafikler, Excel raporu, kayıt detay sayfası |
+| `src/Kvkk.Web` | Blazor Web App (sunucu taraflı): bildirimler, grafikler, Excel raporu, kayıt detayı, asistan |
 | `data/` | Arşiv verisi (botun güncellediği tek klasör) |
-| `scripts/` | Yerel çalıştırma betikleri |
+| `scripts/` | Yerel çalıştırma betiği |
+| `docs/` | Ekip rehberi |
 
 ## Yerelde çalıştırma
 
 .NET 10 SDK gerekir.
 
 ```bash
-scripts/yerel-calistir.sh                              # siteyi http://localhost:5080 adresinde açar
+scripts/yerel-calistir.sh                              # uygulamayı http://localhost:5080 adresinde açar
 dotnet run --project src/Kvkk.Scraper -- guncelle      # KVKK sitesini şimdi kontrol et
 dotnet run --project src/Kvkk.Scraper -- yeniden-ayristir   # kurallar değişince arşivi yeniden işle (kayıtlı LLM sonuçları korunur)
 ```
@@ -60,9 +69,17 @@ Boş alanlar arayüzde "—", Excel raporunda **"Belirtilmemiş"** olarak göste
 | İhlal türü, veri işleyen/tedarikçi kaynaklı mı | Anahtar kelimeler (`Siniflandirici.cs`) + LLM |
 | Sektör | Firma adından tahmin (`Siniflandirici.cs`); kural "Diğer" derse LLM |
 | Ayrıştırma yöntemi | `kural` ya da `kural+llm (model)` |
-| Kaynak, kaynak URL, iç erişim linki | Kayıt bilgisi; iç erişim linki = sitedeki `/ihlal/{id}` sayfası |
+| Kaynak, kaynak URL, iç erişim linki | Kayıt bilgisi; iç erişim linki = uygulamadaki `/ihlal/{id}` sayfası |
 
 Yeni bir yazım kalıbı ya da yanlış sınıflandırma görülürse `src/Kvkk.Core/Siniflandirici.cs` dosyasına bir satır eklemek ve `yeniden-ayristir` çalıştırmak yeterli.
+
+## Kuruma geçiş notları
+
+- Uygulama standart bir ASP.NET Core uygulamasıdır: `dotnet publish src/Kvkk.Web -c Release` çıktısı IIS'e ya da bir iç sunucuya kurulur.
+- **Giriş:** Kurumda Windows / Active Directory kimlik doğrulaması eklenir (`AddAuthentication(NegotiateDefaults...)` + yetkili grup kontrolü); uygulama kodunda başka değişiklik gerekmez.
+- **Ayarlar:** `LLM_*` değerleri ve gerekirse `VeriKlasoru` (varsayılan: depo kökündeki `data/`) sunucunun ortam değişkenlerine yazılır.
+- **Veri toplama:** GitHub Actions'taki günlük kontrol, kurumda zamanlanmış bir görev (`dotnet Kvkk.Scraper.dll guncelle`) ile değiştirilir.
+- **Veritabanı:** Veri şu an JSON dosyasında. İstenirse `ArsivDeposu` sınıfı SQL Server okuyacak şekilde değiştirilir; arayüz değişmez.
 
 ## 2. aşama: eski kayıtları ekleme
 

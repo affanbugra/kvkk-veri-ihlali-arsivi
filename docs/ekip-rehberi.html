@@ -97,7 +97,7 @@
     <div class="kutu">
       <div class="kart-baslik">1. aşama · tamamlandı</div>
       <div class="kart-deger">Güncel kayıtlar + otomatik takip + site</div>
-      <p class="soluk" style="margin:4px 0 0">KVKK sitesindeki duyurular günde 2 kez otomatik arşivleniyor ve sitede gösteriliyor.</p>
+      <p class="soluk" style="margin:4px 0 0">KVKK sitesindeki duyurular günde 2 kez otomatik arşivleniyor ve uygulamada gösteriliyor.</p>
     </div>
     <div class="vurgu-kutu">
       <div class="kart-baslik" style="color:var(--kirmizi-koyu)">2. aşama · senin görevin</div>
@@ -116,12 +116,12 @@
     <div class="ok">→</div>
     <div class="adim"><b>Veri (data/)</b><span><code>ihlaller.json</code> = veritabanı<br><code>metinler/</code> = tam metinler</span></div>
     <div class="ok">→</div>
-    <div class="adim"><b>Site</b><span>Blazor dashboard GitHub Pages'te yayınlanır; arama, grafik, Excel</span></div>
+    <div class="adim"><b>Uygulama</b><span>Blazor Web App (sunucu taraflı); arama, grafik, Excel, asistan</span></div>
   </div>
   <ul class="duz">
     <li><b>Hiçbir şey kaçmaz:</b> Her çalışma sitedeki tüm listeyi arşivle karşılaştırır; bir gün aksarsa sonraki çalışma eksiği tamamlar.</li>
     <li><b>Alarm:</b> ~2 gün üst üste veri alınamazsa GitHub e-posta gönderir.</li>
-    <li><b>Kapsam çubuğu:</b> Sitenin sol altında gri kısım = senin ekleyeceğin arşiv kayıtları, yeşil kısım = KVKK'dan canlı çekilenler. Sen veri ekledikçe gri kısım kendiliğinden dolar.</li>
+    <li><b>Kapsam çubuğu:</b> Uygulamanın sol altında gri kısım = senin ekleyeceğin arşiv kayıtları, yeşil kısım = KVKK'dan canlı çekilenler. Sen veri ekledikçe gri kısım kendiliğinden dolar.</li>
     <li><b>Ayrıştırma (iki katman):</b> Kesin alanlar (tarih, karar no, firma) kurallarla (regex) çıkarılır. Yorum gerektirenler (ihlal türü, "140.000 öğrenci + 4.500 personel" gibi kişi dökümü ve toplamı, kişi grubu, veri kategorileri, sektör) bir LLM'e (EVREN · deepseek-v4.1-flash) sorulur. LLM'in her cevabı metne karşı doğrulanır; tutmayan alan kural sonucuyla kalır. Bulunamayan alan sitede "—", Excel'de "Belirtilmemiş" görünür.</li>
     <li><b>LLM azar azar ve bir kez çalışır:</b> Her çalışmada LLM'den geçmemiş en fazla 10 kayıt işlenir (önce en yeniler, sonra eski arşiv kayıtları), toplam süre 10 dakikayla sınırlıdır. Sonuç <code>data/llm-sonuclari.json</code>'a yazılır; aynı kayıt bir daha gönderilmez. LLM yanıt vermezse sistem kurallarla devam eder, kayıt sonraki çalışmada tekrar denenir.</li>
   </ul>
@@ -133,13 +133,12 @@
     <tr><th>Teknoloji</th><th>Ne için</th></tr>
     <tr><td>C# / .NET 10</td><td>Tüm proje tek dilde: çekici, ayrıştırıcı ve site</td></tr>
     <tr><td>AngleSharp</td><td>KVKK sayfalarının HTML'ini okumak</td></tr>
-    <tr><td>Blazor WebAssembly</td><td>Dashboard (şirkette yaygın olduğu için seçildi); sunucu gerektirmez</td></tr>
+    <tr><td>Blazor Web App (ASP.NET Core)</td><td>Arayüz, sunucu taraflı (şirkette yaygın olduğu için seçildi); kurumda IIS'e kurulur, veri tarayıcıya inmez</td></tr>
     <tr><td>JSON dosyası</td><td>Ana veritabanı (<code>data/ihlaller.json</code>); git'te değişiklik geçmişi tutulur</td></tr>
-    <tr><td>SQLite</td><td>JSON'dan her yayında otomatik üretilir, sitede "SQLite indir" olarak sunulur</td></tr>
+    <tr><td>SQLite</td><td>JSON'dan istek anında üretilir, uygulamada "SQLite indir" olarak sunulur</td></tr>
     <tr><td>ClosedXML</td><td>Standart şablonlu Excel raporu (tarayıcıda üretilir)</td></tr>
     <tr><td>EVREN (DeepSeek)</td><td>LLM: yorum gerektiren alanları çıkarır. OpenAI uyumlu; anahtar ve adres GitHub ayarlarında, değiştirmek için kod gerekmez</td></tr>
-    <tr><td>GitHub Actions</td><td>Zamanlanmış çekim + LLM + derleme + yayın</td></tr>
-    <tr><td>GitHub Pages</td><td>Sitenin ücretsiz yayınlandığı yer</td></tr>
+    <tr><td>GitHub Actions</td><td>Günlük veri çekimi + LLM (kuruma geçince zamanlanmış göreve devredilir)</td></tr>
   </table>
 </section>
 
@@ -149,7 +148,7 @@
     <tr><th>Klasör</th><th>İçerik</th></tr>
     <tr><td>src/Kvkk.Core</td><td><b>Ortak kurallar.</b> Veri modeli (<code>Ihlal</code>), ayrıştırıcı, sınıflandırıcı ve <code>Arsiv</code> (kayıt ekleme). <b>Senin de kullanacağın kısım.</b></td></tr>
     <tr><td>src/Kvkk.Scraper</td><td>Komut satırı aracı: <code>guncelle</code>, <code>sqlite</code>, <code>yeniden-ayristir</code>, <code>llm-karsilastir</code>, <code>test</code></td></tr>
-    <tr><td>src/Kvkk.Dashboard</td><td>Blazor site (sayfalar, grafikler, Excel)</td></tr>
+    <tr><td>src/Kvkk.Web</td><td>Blazor Web App (sayfalar, grafikler, Excel, asistan)</td></tr>
     <tr><td>data/</td><td>Arşiv verisi: <code>ihlaller.json</code>, <code>metinler/</code>, <code>llm-sonuclari.json</code>. Botun ve senin aktarımının yazdığı tek klasör.</td></tr>
     <tr><td>scripts/</td><td><code>yerel-calistir.sh</code>: siteyi kendi bilgisayarında açar (localhost:5080)</td></tr>
   </table>
@@ -177,7 +176,7 @@
 
   <ol class="adimlar">
     <li><b>Projeyi kur ve çalıştır</b>
-      .NET 10 SDK'yı kur, repoyu klonla, <code>scripts/yerel-calistir.sh</code> ile siteyi localhost:5080'de aç. Bir kaydın JSON'una ve sitedeki görünümüne bak.</li>
+      .NET 10 SDK'yı kur, repoyu klonla, <code>scripts/yerel-calistir.sh</code> ile uygulamayı localhost:5080'de aç. Bir kaydın JSON'una ve uygulamadaki görünümüne bak.</li>
     <li><b>Kaynakları incele</b>
       <b>webrecord.media/kvkk-veri-ihlalleri</b>: Ekim 2024 – Eylül 2026 arası; firma, tarih, tür, kişi sayısı, veri türleri var.<br>
       <b>archive.org</b>: KVKK duyuru sayfalarının eski kopyaları olabilir; bulunursa en değerli kaynak bu (tam metin).<br>
@@ -189,7 +188,7 @@
     <li><b>Kontrol et</b>
       Yerelde siteyi aç: tabloda "Kaynak" sütunu ve filtresi kendiliğinden çıkar. Rastgele 5–10 kaydı orijinal kaynağıyla karşılaştır.</li>
     <li><b>Gönder</b>
-      Yeni bir branch aç, değişiklikleri commit'le, Pull Request oluştur. Birlikte bakıp birleştiririz; birleşince site kendiliğinden güncellenir.</li>
+      Yeni bir branch aç, değişiklikleri commit'le, Pull Request oluştur. Birlikte bakıp birleştiririz; birleşince kayıtlar uygulamada görünür.</li>
   </ol>
 
   <pre class="kod"><span class="y">// Örnek: bir webrecord kaydını arşive eklemek</span>
@@ -223,8 +222,8 @@ arsiv.Kaydet(<span class="s">"data/ihlaller.json"</span>);</pre>
 <section>
   <h2><span class="no">7</span> Linkler</h2>
   <table>
-    <tr><td>Site</td><td>affanbugra.github.io/kvkk-veri-ihlali-arsivi</td></tr>
-    <tr><td>Kod (GitHub)</td><td>github.com/affanbugra/kvkk-veri-ihlali-arsivi</td></tr>
+    <tr><td>Uygulama</td><td>Yerelde: <code>scripts/yerel-calistir.sh</code> → localhost:5080 (herkese açık yayın yok)</td></tr>
+    <tr><td>Kod (GitHub, gizli repo)</td><td>github.com/affanbugra/kvkk-veri-ihlali-arsivi</td></tr>
     <tr><td>Ayrıntılı teknik bilgi</td><td>Repodaki <code>README.md</code> dosyası</td></tr>
   </table>
 </section>

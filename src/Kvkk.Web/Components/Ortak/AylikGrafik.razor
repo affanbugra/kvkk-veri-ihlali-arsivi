@@ -1,0 +1,47 @@
+@* Aylık bildirim sayısı: kayıtların kapsadığı aylar, boş aylar dahil (en fazla son 36 ay). *@
+
+@if (Aylar.Count == 0)
+{
+    <p class="grafik-bos">Veri yok</p>
+}
+else
+{
+    var enBuyuk = Math.Max(1, Aylar.Max(x => x.sayi));
+    <div class="sutunlar @(Aylar.Count > 12 ? "yogun" : null)" style="--ay-sayisi:@Aylar.Count">
+        @foreach (var (ay, sayi) in Aylar)
+        {
+            <div class="sutun" title="@ay.ToString("MMMM yyyy", VeriServisi.Tr): @sayi bildirim">
+                <span class="deger">@(sayi > 0 ? sayi : "")</span>
+                <span class="cubuk" style="height:@((100.0 * sayi / enBuyuk).ToString("0.#", System.Globalization.CultureInfo.InvariantCulture))%"></span>
+                <span class="ay">@Etiket(ay)</span>
+            </div>
+        }
+    </div>
+}
+
+@code {
+    [Parameter] public List<Ihlal> Kayitlar { get; set; } = [];
+
+    List<(DateOnly ay, int sayi)> Aylar = [];
+
+    protected override void OnParametersSet()
+    {
+        var tarihli = Kayitlar.Where(x => x.DuyuruTarihi is not null).Select(x => x.DuyuruTarihi!.Value).ToList();
+        Aylar = [];
+        if (tarihli.Count == 0) return;
+        var bas = new DateOnly(tarihli.Min().Year, tarihli.Min().Month, 1);
+        var son = new DateOnly(tarihli.Max().Year, tarihli.Max().Month, 1);
+        if (bas < son.AddMonths(-35)) bas = son.AddMonths(-35);
+        var sayac = tarihli.GroupBy(d => new DateOnly(d.Year, d.Month, 1)).ToDictionary(g => g.Key, g => g.Count());
+        for (var a = bas; a <= son; a = a.AddMonths(1)) Aylar.Add((a, sayac.GetValueOrDefault(a)));
+    }
+
+    // Ocak aylarında ve ilk sütunda yıl da yazılır ("Oca 26").
+    // 12 aydan uzun dönemlerde sadece çeyrek başları etiketlenir; değerler üzerine gelince görünür.
+    string Etiket(DateOnly ay)
+    {
+        var ilk = ay == Aylar[0].ay;
+        if (Aylar.Count > 12 && !ilk && ay.Month % 3 != 1) return "";
+        return ay.Month == 1 || ilk ? ay.ToString("MMM yy", VeriServisi.Tr) : ay.ToString("MMM", VeriServisi.Tr);
+    }
+}

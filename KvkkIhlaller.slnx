@@ -1,7 +1,7 @@
 <Solution>
   <Folder Name="/src/">
     <Project Path="src/Kvkk.Core/Kvkk.Core.csproj" />
-    <Project Path="src/Kvkk.Dashboard/Kvkk.Dashboard.csproj" />
     <Project Path="src/Kvkk.Scraper/Kvkk.Scraper.csproj" />
+    <Project Path="src/Kvkk.Web/Kvkk.Web.csproj" />
   </Folder>
 </Solution>
