@@ -6561,6 +6561,25 @@
     "reddedilenler": [],
     "model": "claude-opus-5-5"
   },
+  "kvkk-8910": {
+    "ihlalTuru": "Fidye Yazılımı",
+    "ihlalOzeti": "Saldırganlar çalışanlara ait geçerli kimlik doğrulama bilgileriyle veri sorumlusunun ağına erişmiş, kullanılan platformdan kişisel verileri dışarı aktarmış ve ardından bazı sistemlere fidye yazılımı yüklemiştir.",
+    "ihlalBaslangicTarihi": "2025-06-12",
+    "ihlalBitisTarihi": "2025-06-14",
+    "tespitTarihi": "2025-06-13",
+    "etkilenenKisiSayisi": 2774,
+    "etkilenenKisiDokum": "2.774 kişi",
+    "etkilenenKisiGrubu": "Müşteriler/potansiyel müşteriler (reşit olmayan yolcular dahil)",
+    "veriKategorileri": [
+      "Kimlik",
+      "İletişim",
+      "Müşteri İşlem"
+    ],
+    "veriDetayi": "İsim, iletişim bilgileri (adres, e-posta, telefon), doğum tarihi ve yeri, uyruk, daimî ikametgâh, cinsiyet, sadakat programı üyelik bilgileri, pasaport/kimlik kartı bilgileri, rezervasyon bilgileri ve PNR numarası, uçuş gecikme/iptal şikâyetleri, özel seyahat ihtiyaçları",
+    "sektor": "Ulaşım ve Lojistik",
+    "reddedilenler": [],
+    "model": "claude-opus-5-5"
+  },
   "kvkk-8911": {
     "ihlalTuru": "Zafiyet İstismarı",
     "ihlalOzeti": "ViewTrip uygulamasındaki API yapılandırma hatası nedeniyle kayıtlar yalnızca rezervasyon referansıyla görüntülenebildi; kimliği belirsiz bir üçüncü kişi rezervasyon bilgilerine erişti.",

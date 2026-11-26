@@ -3648,6 +3648,34 @@
     "ayristirmaYontemi": "kural\u002Bllm (claude-opus-5-5)"
   },
   {
+    "id": "kvkk-8910",
+    "duyuruTarihi": "2026-08-26",
+    "veriSorumlusu": "WestJet, an Alberta Partnership",
+    "sektor": "Ulaşım ve Lojistik",
+    "ihlalTuru": "Fidye Yazılımı",
+    "ihlalOzeti": "Saldırganlar çalışanlara ait geçerli kimlik doğrulama bilgileriyle veri sorumlusunun ağına erişmiş, kullanılan platformdan kişisel verileri dışarı aktarmış ve ardından bazı sistemlere fidye yazılımı yüklemiştir.",
+    "veriIsleyenKaynakli": false,
+    "ihlalBaslangicTarihi": "2025-06-12",
+    "ihlalBitisTarihi": "2025-06-14",
+    "tespitTarihi": "2025-06-13",
+    "etkilenenKisiSayisi": 2774,
+    "etkilenenKisiAciklama": "2.774 kişi",
+    "etkilenenKisiGrubu": "Müşteriler/potansiyel müşteriler (reşit olmayan yolcular dahil)",
+    "veriKategorileri": [
+      "Kimlik",
+      "İletişim",
+      "Müşteri İşlem"
+    ],
+    "veriDetayi": "İsim, iletişim bilgileri (adres, e-posta, telefon), doğum tarihi ve yeri, uyruk, daimî ikametgâh, cinsiyet, sadakat programı üyelik bilgileri, pasaport/kimlik kartı bilgileri, rezervasyon bilgileri ve PNR numarası, uçuş gecikme/iptal şikâyetleri, özel seyahat ihtiyaçları",
+    "kurulKararNo": "2026/1792",
+    "kurulKararTarihi": "2026-08-26",
+    "baslik": "Kamuoyu Duyurusu (Veri İhlali Bildirimi) – WestJet, an Alberta Partnership",
+    "kaynak": "archive.org",
+    "kaynakUrl": "https://web.archive.org/web/20260831000931/https://www.kvkk.gov.tr/Icerik/8910/kamuoyu-duyurusu-veri-ihlali-bildirimi-westjet-an-alberta-partnership",
+    "eklenmeZamani": "2026-11-26T12:40:31.292895Z",
+    "ayristirmaYontemi": "kural\u002Bllm (claude-opus-5-5)"
+  },
+  {
     "id": "kvkk-8901",
     "duyuruTarihi": "2026-08-12",
     "veriSorumlusu": "Çorum Belediye Başkanlığı",
