@@ -16,6 +16,10 @@
                 @if (Veri.Yuklendi) { <span class="sayi-rozet">@Veri.Tumu.Count</span> }
             </NavLink>
 
+            <NavLink class="yan-oge" href="asistan">
+                <Ikon Ad="sohbet" /> <span>Asistan</span>
+            </NavLink>
+
             <p class="yan-baslik">Veri</p>
             <a class="yan-oge" href="data/ihlaller.json" download><Ikon Ad="parantez" /> <span>JSON indir</span></a>
             <a class="yan-oge" href="data/ihlaller.db" download><Ikon Ad="veritabani" /> <span>SQLite indir</span></a>
@@ -24,6 +28,7 @@
             <a class="yan-oge" href="https://www.kvkk.gov.tr/veri-ihlali-bildirimi" target="_blank" rel="noopener">
                 <Ikon Ad="dis-baglanti" /> <span>kvkk.gov.tr</span>
             </a>
+            <a class="yan-oge soluk-oge" href="cikis" target="_top"><Ikon Ad="cikis" /> <span>Çıkış</span></a>
         </nav>
 
         @if (Veri.Yuklendi && Veri.Tumu.Count > 0)

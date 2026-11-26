@@ -11,9 +11,6 @@ on:
 
 permissions:
   contents: write           # data/ klasöründeki değişiklikleri kaydetmek için
-  pages: write
-  id-token: write
-  actions: read
 
 concurrency:
   group: guncelle-ve-yayinla
@@ -63,7 +60,7 @@ jobs:
           git commit -m "Veri güncellemesi: $yeni yeni duyuru"
           git push
 
-  derle:
+  yayinla:
     needs: guncelle
     # Güncelleme başarısız olsa bile site (mevcut veriyle) yayınlanır.
     if: ${{ !cancelled() }}
@@ -80,28 +77,34 @@ jobs:
         run: |
           scripts/site-verisini-hazirla.sh
           dotnet publish src/Kvkk.Dashboard -c Release -o publish
-          site=publish/wwwroot
-          # GitHub Pages adresi /<repo-adı>/ altında çalışır
-          sed -i 's|<base href="/" />|<base href="/${{ github.event.repository.name }}/" />|' $site/index.html
-          # /ihlal/... gibi doğrudan bağlantılar için: bilinmeyen adreste de uygulama açılsın
-          cp $site/index.html $site/404.html
-          touch $site/.nojekyll
 
-      - uses: actions/configure-pages@v6
-      - uses: actions/upload-pages-artifact@v5
-        with:
-          path: publish/wwwroot
-
-  yayinla:
-    needs: derle
-    if: ${{ !cancelled() && needs.derle.result == 'success' }}
-    runs-on: ubuntu-latest
-    environment:
-      name: github-pages
-      url: ${{ steps.dagit.outputs.page_url }}
-    steps:
-      - id: dagit
-        uses: actions/deploy-pages@v5
+      - name: Cloudflare Pages'e yayınla
+        env:
+          CLOUDFLARE_API_TOKEN: ${{ secrets.CLOUDFLARE_API_TOKEN }}
+          CLOUDFLARE_ACCOUNT_ID: ${{ secrets.CLOUDFLARE_ACCOUNT_ID }}
+          PROJE: ${{ vars.CLOUDFLARE_PROJE || 'kvkk-ihlal-arsivi' }}
+          # Sitenin gizli ayarları: her yayında GitHub Secrets/Variables'tan Cloudflare'e aktarılır.
+          SITE_SIFRESI: ${{ secrets.SITE_SIFRESI }}
+          LLM_API_KEY: ${{ secrets.LLM_API_KEY }}
+          LLM_BASE_URL: ${{ vars.LLM_BASE_URL }}
+          LLM_MODEL: ${{ vars.LLM_MODEL }}
+          LLM_EKSTRA: ${{ vars.LLM_EKSTRA }}
+        run: |
+          if [ -z "$CLOUDFLARE_API_TOKEN" ] || [ -z "$CLOUDFLARE_ACCOUNT_ID" ]; then
+            echo "::warning::Cloudflare bilgileri tanımlı değil; yayın atlandı (veri güncellemesi yine kaydedildi)."
+            exit 0
+          fi
+          if [ -z "$SITE_SIFRESI" ]; then
+            echo "::error::SITE_SIFRESI tanımlı değil; şifresiz yayın yapılmaz."
+            exit 1
+          fi
+          cd cloudflare   # functions/ (giriş kapısı ve asistan aracısı) bu klasörde
+          npx --yes wrangler@4 pages project create "$PROJE" --production-branch main >/dev/null 2>&1 || true
+          for ad in SITE_SIFRESI LLM_API_KEY LLM_BASE_URL LLM_MODEL LLM_EKSTRA; do
+            deger="${!ad}"
+            [ -n "$deger" ] && printf '%s' "$deger" | npx --yes wrangler@4 pages secret put "$ad" --project-name "$PROJE" >/dev/null
+          done
+          npx --yes wrangler@4 pages deploy ../publish/wwwroot --project-name "$PROJE" --branch main --commit-dirty=true
 
   alarm:
     needs: [guncelle, yayinla]

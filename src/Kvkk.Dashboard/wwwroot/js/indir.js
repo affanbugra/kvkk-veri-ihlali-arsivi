@@ -7,3 +7,5 @@ window.dosyaIndir = async (dosyaAdi, akisRef) => {
   a.click();
   setTimeout(() => URL.revokeObjectURL(url), 1000);
 };
+
+window.enAltaKaydir = (el) => { if (el) el.scrollTop = el.scrollHeight; };
