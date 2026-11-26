@@ -1,18 +1,19 @@
+using System.ClientModel;
 using System.Collections.Concurrent;
 using System.Diagnostics;
-using System.Text.Json.Nodes;
-using Kvkk.Core;
+using Microsoft.Extensions.AI;
 
 namespace Kvkk.Web.Services.Asistan;
 
 /// <summary>
 /// Cevapları arka planda üretir: ekrandan bağımsızdır, kullanıcı sayfa değiştirse ya da bağlantısı kopsa da devam eder.
-/// Cevap LLM'den akış (streaming) olarak gelir ve parça parça sohbete yazılır; ekranlar <see cref="SohbetDeposu.Degisti"/> ile güncellenir.
-/// Bir sohbette aynı anda tek cevap üretilir; "Durdur" ile kesilebilir.
+/// LLM ile konuşma ve araç döngüsü Microsoft.Extensions.AI'ye aittir (<see cref="LlmIstemcisi.Istemci"/>):
+/// model aracı çağırır, kütüphane aracı çalıştırıp sonucu modele verir, model cevabı yazar.
+/// Bu sınıf yalnızca ekrana yansıyan durumu (araç adımları, bulunan kayıtlar, cevap) ve durdurmayı yönetir.
+/// Bir sohbette aynı anda tek cevap üretilir.
 /// </summary>
 public class AsistanMotoru(SohbetDeposu depo, LlmIstemcisi llm, AsistanAraclari araclar, ILogger<AsistanMotoru> log)
 {
-    const int EnFazlaTur = 6;
     static readonly TimeSpan EkranYenilemeAraligi = TimeSpan.FromMilliseconds(70);
 
     readonly ConcurrentDictionary<string, CancellationTokenSource> calisanlar = new();
@@ -20,7 +21,7 @@ public class AsistanMotoru(SohbetDeposu depo, LlmIstemcisi llm, AsistanAraclari 
 
     public bool Calisiyor(string sohbetId) => calisanlar.ContainsKey(sohbetId);
 
-    /// <summary>Ekranda gösterilen ara durum: "Kayıtlar aranıyor…", "Yanıt yazılıyor…"</summary>
+    /// <summary>Ekranda gösterilen ara durum: "Kayıtlar aranıyor…", "Yanıt hazırlanıyor…"</summary>
     public string? Durum(string sohbetId) => durumlar.GetValueOrDefault(sohbetId);
 
     /// <summary>Kullanıcının mesajını hemen ekler ve cevabı arka planda üretmeye başlar. Zaten çalışıyorsa false.</summary>
@@ -31,7 +32,7 @@ public class AsistanMotoru(SohbetDeposu depo, LlmIstemcisi llm, AsistanAraclari 
 
         if (sohbet.Mesajlar.Count == 0) sohbet.Baslik = soru.Length > 60 ? soru[..60].TrimEnd() + "…" : soru;
         sohbet.Mesajlar.Add(new SohbetMesaji { Kullanici = true, Metin = soru });
-        sohbet.Gecmis.Add(new JsonObject { ["role"] = "user", ["content"] = soru });
+        sohbet.Gecmis.Add(new ChatMessage(ChatRole.User, soru));
         Baslat(kullanici, sohbet);
         return true;
     }
@@ -43,11 +44,9 @@ public class AsistanMotoru(SohbetDeposu depo, LlmIstemcisi llm, AsistanAraclari 
         var sonSoru = sohbet.Mesajlar.FindLastIndex(m => m.Kullanici);
         if (sonSoru < 0) return false;
         sohbet.Mesajlar.RemoveRange(sonSoru + 1, sohbet.Mesajlar.Count - sonSoru - 1);
-        // LLM geçmişini de son kullanıcı mesajına kadar geri al
-        var gecmisSon = -1;
-        for (var i = sohbet.Gecmis.Count - 1; i >= 0; i--)
-            if (sohbet.Gecmis[i]?["role"]?.GetValue<string>() == "user") { gecmisSon = i; break; }
-        while (sohbet.Gecmis.Count > gecmisSon + 1) sohbet.Gecmis.RemoveAt(sohbet.Gecmis.Count - 1);
+        // LLM geçmişini de son kullanıcı mesajına kadar geri al (araç çağrıları ve yarım cevaplar dahil)
+        var gecmisSon = sohbet.Gecmis.FindLastIndex(m => m.Role == ChatRole.User);
+        if (gecmisSon >= 0) sohbet.Gecmis.RemoveRange(gecmisSon + 1, sohbet.Gecmis.Count - gecmisSon - 1);
         Baslat(kullanici, sohbet);
         return true;
     }
@@ -80,86 +79,80 @@ public class AsistanMotoru(SohbetDeposu depo, LlmIstemcisi llm, AsistanAraclari 
             depo.Bildir(kullanici, sohbet.Id);
         }
 
+        var guncellemeler = new List<ChatResponseUpdate>();
         try
         {
             var profil = llm.Bul(sohbet.ModelKimligi);
             if (!llm.Hazir(profil)) throw new AsistanHatasi("Asistan yapılandırılmamış: model ya da API anahtarı tanımlı değil.");
 
-            for (var tur = 0; tur < EnFazlaTur; tur++)
+            var bulunanlar = new List<string>();
+            var secenekler = new ChatOptions
             {
-                var mesajlar = new JsonArray { new JsonObject { ["role"] = "system", ["content"] = araclar.SistemMetni() } };
-                foreach (var m in sohbet.Gecmis) mesajlar.Add(m!.DeepClone());
-
-                var turMetni = "";
-                var cagrilar = new List<AkisParcasi.AracCagrisi>();
-                await foreach (var parca in llm.AkisAsync(profil!, mesajlar, AsistanAraclari.Tanimlar(), iptal.Token))
-                {
-                    switch (parca)
+                Temperature = 0,
+                MaxOutputTokens = 3000,
+                Tools = araclar.Fonksiyonlar(
+                    cagrildi: adim =>
                     {
-                        case AkisParcasi.Metin m:
-                            if (turMetni.Length == 0) durumlar[sohbet.Id] = "Yanıt yazılıyor…";
-                            turMetni += m.Parca;
-                            cevap.Metin += m.Parca;
-                            Bildir();
+                        durumlar[sohbet.Id] = adim;
+                        cevap.Adimlar = [.. cevap.Adimlar, adim];   // ekran okurken liste değişmesin diye yeni liste
+                        Bildir(true);
+                    },
+                    bulunanlar: bulunanlar),
+            };
+
+            List<ChatMessage> mesajlar = [new(ChatRole.System, araclar.SistemMetni()), .. sohbet.Gecmis];
+            var metin = "";
+            await foreach (var g in llm.Istemci(profil!).GetStreamingResponseAsync(mesajlar, secenekler, iptal.Token))
+            {
+                guncellemeler.Add(g);
+                foreach (var icerik in g.Contents)
+                {
+                    switch (icerik)
+                    {
+                        case TextContent t when !string.IsNullOrEmpty(t.Text):
+                            metin += t.Text;
+                            durumlar[sohbet.Id] = "Yanıt hazırlanıyor…";
                             break;
-                        case AkisParcasi.AracCagrisi c:
-                            cagrilar.Add(c);
-                            break;
-                        case AkisParcasi.Bilgi b:
-                            durumlar[sohbet.Id] = b.Mesaj;
+                        case FunctionResultContent:
+                            lock (bulunanlar) cevap.Bulunanlar = [.. bulunanlar];
+                            durumlar[sohbet.Id] = "Yanıt hazırlanıyor…";
                             Bildir(true);
                             break;
                     }
                 }
-
-                if (cagrilar.Count == 0)
-                {
-                    if (cevap.Metin.Trim().Length == 0) cevap.Metin = "Bu soruya bir yanıt üretemedim. Soruyu farklı şekilde sorabilir misiniz?";
-                    sohbet.Gecmis.Add(new JsonObject { ["role"] = "assistant", ["content"] = turMetni });
-                    return;
-                }
-
-                // Araç çağrıları: geçmişe ekle, çalıştır, sonuçları geçmişe yaz, sonra modele tekrar sor.
-                sohbet.Gecmis.Add(new JsonObject
-                {
-                    ["role"] = "assistant",
-                    ["content"] = turMetni,
-                    ["tool_calls"] = new JsonArray(cagrilar.Select(c => (JsonNode)new JsonObject
-                    {
-                        ["id"] = c.Id,
-                        ["type"] = "function",
-                        ["function"] = new JsonObject { ["name"] = c.Ad, ["arguments"] = c.Argumanlar },
-                    }).ToArray()),
-                });
-                if (turMetni.Length > 0) cevap.Metin += "\n\n";
-
-                foreach (var c in cagrilar)
-                {
-                    var arg = AsistanAraclari.ArgumanOku(c.Argumanlar);
-                    var adim = AsistanAraclari.AdimMetni(c.Ad, arg);
-                    durumlar[sohbet.Id] = adim;
-                    cevap.Adimlar = [.. cevap.Adimlar, adim];   // ekran okurken liste değişmesin diye yeni liste
-                    var bulunanlar = new List<string>(cevap.Bulunanlar);
-                    var sonuc = araclar.Calistir(c.Ad, arg, bulunanlar);
-                    cevap.Bulunanlar = bulunanlar;
-                    sohbet.Gecmis.Add(new JsonObject { ["role"] = "tool", ["tool_call_id"] = c.Id, ["content"] = sonuc.ToJsonString(Arsiv.Json) });
-                    Bildir(true);
-                }
-                durumlar[sohbet.Id] = "Yanıt hazırlanıyor…";
-                Bildir(true);
+                Bildir();
             }
-            throw new AsistanHatasi("Yanıt çok uzun sürdü. Soruyu daha dar sorabilir misiniz?");
+
+            // Cevap metni ekranda üretim bitince tek seferde gösterilir.
+            cevap.Metin = metin.Trim().Length > 0 ? metin.Trim() : "Bu soruya bir yanıt üretemedim. Soruyu farklı şekilde sorabilir misiniz?";
+            sohbet.Gecmis.AddRange(guncellemeler.ToChatResponse().Messages);
         }
         catch (OperationCanceledException)
         {
-            // Kullanıcı durdurdu ya da 6 dakikalık üst sınır doldu: yazılan kısım korunur.
+            // Kullanıcı durdurdu ya da 6 dakikalık üst sınır doldu: o ana kadar yazılan kısım korunur.
             cevap.Durduruldu = true;
-            if (cevap.Metin.Trim().Length > 0) sohbet.Gecmis.Add(new JsonObject { ["role"] = "assistant", ["content"] = cevap.Metin });
+            var yarim = guncellemeler.ToChatResponse().Text.Trim();
+            if (yarim.Length > 0)
+            {
+                cevap.Metin = yarim;
+                sohbet.Gecmis.Add(new ChatMessage(ChatRole.Assistant, yarim));
+            }
         }
         catch (AsistanHatasi ex)
         {
             cevap.Hata = true;
             cevap.Metin = ex.Message;
+        }
+        catch (ClientResultException ex)
+        {
+            log.LogWarning("LLM {Durum}: {Mesaj}", ex.Status, ex.Message);
+            cevap.Hata = true;
+            cevap.Metin = ex.Status switch
+            {
+                401 or 402 or 403 => "Yapay zekâ servisi anahtarı kabul etmedi. LLM ayarlarını kontrol edin.",
+                429 => "Yapay zekâ servisi şu an yoğun. Birkaç saniye sonra tekrar deneyin.",
+                _ => "Yapay zekâ servisine ulaşılamadı. Biraz sonra tekrar deneyin.",
+            };
         }
         catch (Exception ex)
         {

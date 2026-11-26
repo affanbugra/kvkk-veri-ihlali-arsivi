@@ -1,8 +1,7 @@
-using System.Net.Http.Headers;
-using System.Runtime.CompilerServices;
-using System.Text;
-using System.Text.Json;
+using System.Collections.Concurrent;
 using System.Text.Json.Nodes;
+using Kvkk.Core;
+using Microsoft.Extensions.AI;
 
 namespace Kvkk.Web.Services.Asistan;
 
@@ -10,13 +9,18 @@ namespace Kvkk.Web.Services.Asistan;
 public record ModelProfili(string Kimlik, string Ad, string? Aciklama, string Adres, string Model, string? AnahtarAyari, JsonObject? Ekstra);
 
 /// <summary>
-/// LLM istemcisi (OpenAI uyumlu). Modeller "Asistan:Modeller" ayarından okunur; her profilin kendi ek ayarları vardır
-/// (ör. EVREN DeepSeek'te düşünmeyi kapatan parametre). Hiç profil tanımlı değilse LLM_BASE_URL / LLM_MODEL / LLM_EKSTRA
-/// ortam değişkenlerinden tek bir profil oluşturulur. Anahtar sunucuda kalır, tarayıcıya hiç gitmez.
+/// Asistanın kullanabileceği modeller ve her biri için standart <see cref="IChatClient"/>.
+/// Modeller "Asistan:Modeller" ayarından okunur; her profilin kendi ek ayarları vardır (ör. EVREN DeepSeek'te düşünmeyi kapatma).
+/// Hiç profil tanımlı değilse LLM_BASE_URL / LLM_MODEL / LLM_EKSTRA ortam değişkenlerinden tek profil oluşturulur.
+/// Bağlantı <see cref="LlmBaglantisi"/> (Kvkk.Core) ile kurulur; araç döngüsü Microsoft.Extensions.AI'nin
+/// <c>UseFunctionInvocation</c> ara katmanıyla otomatik yürür. Anahtar sunucuda kalır.
 /// </summary>
-public class LlmIstemcisi(IHttpClientFactory fabrika, IConfiguration ayarlar, ILogger<LlmIstemcisi> log)
+public class LlmIstemcisi(IConfiguration ayarlar)
 {
-    const int EnFazlaYanitToken = 3000;
+    /// <summary>Bir yanıtta en fazla kaç araç turu yapılabilir (sonsuz döngüye karşı).</summary>
+    const int EnFazlaAracTuru = 6;
+
+    readonly ConcurrentDictionary<string, IChatClient> istemciler = new();
 
     public IReadOnlyList<ModelProfili> Modeller { get; } = ProfilleriOku(ayarlar);
 
@@ -27,6 +31,13 @@ public class LlmIstemcisi(IHttpClientFactory fabrika, IConfiguration ayarlar, IL
     string? Anahtar(ModelProfili p) => ayarlar[p.AnahtarAyari ?? "LLM_API_KEY"];
 
     public bool Hazir(ModelProfili? p) => p is not null && !string.IsNullOrWhiteSpace(Anahtar(p));
+
+    /// <summary>Profilin (araç döngüsü etkin) istemcisi; profil başına bir kez oluşturulur.</summary>
+    public IChatClient Istemci(ModelProfili p) => istemciler.GetOrAdd(p.Kimlik, _ =>
+        LlmBaglantisi.Olustur(p.Adres, Anahtar(p)!, p.Model, p.Ekstra, TimeSpan.FromMinutes(3))
+            .AsBuilder()
+            .UseFunctionInvocation(configure: f => f.MaximumIterationsPerRequest = EnFazlaAracTuru)
+            .Build());
 
     static List<ModelProfili> ProfilleriOku(IConfiguration a)
     {
@@ -40,11 +51,8 @@ public class LlmIstemcisi(IHttpClientFactory fabrika, IConfiguration ayarlar, IL
                 saglayici["AnahtarAyari"], BolumuJsonYap(m.GetSection("Ekstra"))));
         }
         if (liste.Count == 0 && !string.IsNullOrWhiteSpace(a["LLM_BASE_URL"]) && !string.IsNullOrWhiteSpace(a["LLM_MODEL"]))
-        {
-            JsonObject? ekstra = null;
-            try { ekstra = string.IsNullOrWhiteSpace(a["LLM_EKSTRA"]) ? null : JsonNode.Parse(a["LLM_EKSTRA"]!)?.AsObject(); } catch (JsonException) { }
-            liste.Add(new("varsayilan", a["LLM_MODEL"]!, null, a["LLM_BASE_URL"]!, a["LLM_MODEL"]!, "LLM_API_KEY", ekstra));
-        }
+            liste.Add(new("varsayilan", a["LLM_MODEL"]!, null, a["LLM_BASE_URL"]!, a["LLM_MODEL"]!, "LLM_API_KEY",
+                LlmBaglantisi.EkAlanlariOku(a["LLM_EKSTRA"])));
         return liste;
     }
 
@@ -62,90 +70,4 @@ public class LlmIstemcisi(IHttpClientFactory fabrika, IConfiguration ayarlar, IL
         }
         return o;
     }
-
-    /// <summary>
-    /// Akışlı (streaming) istek gönderir ve gelen parçaları sırayla döndürür: metin parçaları ve tamamlanan araç çağrıları.
-    /// Servis yoğunsa (429) ya da geçici bir hata varsa bir kez daha dener.
-    /// </summary>
-    public async IAsyncEnumerable<AkisParcasi> AkisAsync(ModelProfili profil, JsonArray mesajlar, JsonArray araclar,
-        [EnumeratorCancellation] CancellationToken iptal)
-    {
-        var istek = new JsonObject();
-        if (profil.Ekstra is not null) foreach (var (ad, deger) in profil.Ekstra) istek[ad] = deger?.DeepClone();
-        istek["model"] = profil.Model;
-        istek["messages"] = mesajlar.DeepClone();
-        istek["tools"] = araclar.DeepClone();
-        istek["temperature"] = 0;
-        istek["max_tokens"] = EnFazlaYanitToken;
-        istek["stream"] = true;
-        var govde = istek.ToJsonString();
-
-        HttpResponseMessage? yanit = null;
-        for (var deneme = 1; deneme <= 2; deneme++)
-        {
-            var http = fabrika.CreateClient("llm");
-            var mesaj = new HttpRequestMessage(HttpMethod.Post, profil.Adres.TrimEnd('/') + "/chat/completions")
-            {
-                Content = new StringContent(govde, Encoding.UTF8, "application/json"),
-            };
-            mesaj.Headers.Authorization = new AuthenticationHeaderValue("Bearer", Anahtar(profil));
-            yanit = await http.SendAsync(mesaj, HttpCompletionOption.ResponseHeadersRead, iptal);
-            if ((int)yanit.StatusCode is not (429 or 502 or 503 or 504) || deneme == 2) break;
-            yanit.Dispose();
-            yield return new AkisParcasi.Bilgi("Servis yoğun, tekrar deneniyor…");
-            await Task.Delay(TimeSpan.FromSeconds(4), iptal);
-        }
-
-        using var _ = yanit!;
-        if (!yanit!.IsSuccessStatusCode)
-        {
-            var hata = await yanit.Content.ReadAsStringAsync(iptal);
-            log.LogWarning("LLM {Durum}: {Hata}", (int)yanit.StatusCode, hata.Length > 300 ? hata[..300] : hata);
-            throw new AsistanHatasi((int)yanit.StatusCode switch
-            {
-                401 or 403 => "Yapay zekâ servisi anahtarı kabul etmedi. LLM ayarlarını kontrol edin.",
-                429 => "Yapay zekâ servisi şu an yoğun. Birkaç saniye sonra tekrar deneyin.",
-                _ => "Yapay zekâ servisine ulaşılamadı. Biraz sonra tekrar deneyin.",
-            });
-        }
-
-        // Araç çağrıları parça parça gelir (ad, ardından argümanların parçaları); index'e göre birleştirilir.
-        var cagrilar = new SortedDictionary<int, (string? id, string? ad, StringBuilder arg)>();
-        using var okuyucu = new StreamReader(await yanit.Content.ReadAsStreamAsync(iptal));
-        while (await okuyucu.ReadLineAsync(iptal) is { } satir)
-        {
-            if (!satir.StartsWith("data:")) continue;
-            var veri = satir[5..].Trim();
-            if (veri == "[DONE]") break;
-            JsonNode? dugum;
-            try { dugum = JsonNode.Parse(veri); } catch (JsonException) { continue; }
-            // Son paket genelde yalnızca kullanım istatistiği taşır ("choices": []).
-            if (dugum?["choices"] is not JsonArray { Count: > 0 } secimler) continue;
-            var delta = secimler[0]?["delta"];
-            if (delta is null) continue;
-
-            if (delta["content"]?.GetValue<string>() is { Length: > 0 } metin) yield return new AkisParcasi.Metin(metin);
-
-            if (delta["tool_calls"] is JsonArray parcalar)
-                foreach (var p in parcalar)
-                {
-                    var i = p?["index"]?.GetValue<int>() ?? 0;
-                    if (!cagrilar.TryGetValue(i, out var c)) c = (null, null, new StringBuilder());
-                    c.id ??= p?["id"]?.GetValue<string>();
-                    c.ad ??= p?["function"]?["name"]?.GetValue<string>();
-                    c.arg.Append(p?["function"]?["arguments"]?.GetValue<string>());
-                    cagrilar[i] = c;
-                }
-        }
-
-        foreach (var (_, c) in cagrilar)
-            if (c.ad is not null) yield return new AkisParcasi.AracCagrisi(c.id ?? Guid.NewGuid().ToString("N"), c.ad, c.arg.ToString());
-    }
-}
-
-public abstract record AkisParcasi
-{
-    public record Metin(string Parca) : AkisParcasi;
-    public record AracCagrisi(string Id, string Ad, string Argumanlar) : AkisParcasi;
-    public record Bilgi(string Mesaj) : AkisParcasi;
 }

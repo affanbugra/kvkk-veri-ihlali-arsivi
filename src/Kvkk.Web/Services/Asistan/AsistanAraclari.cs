@@ -2,6 +2,7 @@ using System.Globalization;
 using System.Text.Json;
 using System.Text.Json.Nodes;
 using Kvkk.Core;
+using Microsoft.Extensions.AI;
 
 namespace Kvkk.Web.Services.Asistan;
 
@@ -59,6 +60,37 @@ public class AsistanAraclari(ArsivDeposu depo)
         ["en_az_kisi"] = Tip("integer", "Etkilenen kişi sayısı en az"),
         ["tedarikci_kaynakli"] = Tip("boolean", "Sadece veri işleyen / tedarikçi kaynaklı ihlaller (true) ya da olmayanlar (false)"),
     };
+
+    /// <summary>
+    /// Araçları Microsoft.Extensions.AI fonksiyonları olarak verir (her yanıt için yeni örnek).
+    /// <paramref name="cagrildi"/> araç çalışmadan hemen önce ekrandaki adımı göstermek için,
+    /// <paramref name="bulunanlar"/> aramada bulunan kayıtları cevap yazılmadan önce göstermek içindir.
+    /// </summary>
+    public IList<AITool> Fonksiyonlar(Action<string> cagrildi, List<string> bulunanlar) =>
+        Tanimlar().Select(t => (AITool)new AracFonksiyonu(
+            t!["function"]!["name"]!.GetValue<string>(),
+            t["function"]!["description"]!.GetValue<string>(),
+            JsonSerializer.SerializeToElement(t["function"]!["parameters"]),
+            arg =>
+            {
+                var ad = t["function"]!["name"]!.GetValue<string>();
+                cagrildi(AdimMetni(ad, arg));
+                lock (bulunanlar) return Calistir(ad, arg, bulunanlar);
+            })).ToList();
+
+    /// <summary>Mevcut JSON şemalı aracı standart <see cref="AIFunction"/> olarak sarar (şema ve davranış aynen korunur).</summary>
+    sealed class AracFonksiyonu(string ad, string aciklama, JsonElement sema, Func<JsonObject, JsonNode> calistir) : AIFunction
+    {
+        public override string Name => ad;
+        public override string Description => aciklama;
+        public override JsonElement JsonSchema => sema;
+
+        protected override ValueTask<object?> InvokeCoreAsync(AIFunctionArguments argumanlar, CancellationToken iptal)
+        {
+            var json = JsonSerializer.SerializeToNode(argumanlar.ToDictionary(k => k.Key, k => k.Value))?.AsObject() ?? [];
+            return ValueTask.FromResult<object?>(calistir(json).ToJsonString(Arsiv.Json));
+        }
+    }
 
     public static JsonArray Tanimlar()
     {

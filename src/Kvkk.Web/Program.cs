@@ -17,7 +17,7 @@ if (File.Exists(llmDosyasi))
     var degerler = File.ReadAllLines(llmDosyasi)
         .Select(s => s.Trim())
         .Where(s => s.Length > 0 && !s.StartsWith('#') && s.Contains('='))
-        .Select(s => (ad: s[..s.IndexOf('=')].Trim(), deger: s[(s.IndexOf('=') + 1)..].Trim()))
+        .Select(s => (ad: s[..s.IndexOf('=')].Trim(), deger: s[(s.IndexOf('=') + 1)..].Trim().Trim('\'')))
         .Where(x => string.IsNullOrEmpty(Environment.GetEnvironmentVariable(x.ad)))   // ortam değişkeni önceliklidir
         .ToDictionary(x => x.ad, x => (string?)x.deger);
     builder.Configuration.AddInMemoryCollection(degerler);
@@ -30,8 +30,6 @@ builder.Services.AddSingleton<LlmIstemcisi>();
 builder.Services.AddSingleton<AsistanAraclari>();
 builder.Services.AddSingleton<SohbetDeposu>();
 builder.Services.AddSingleton<AsistanMotoru>();
-// Yapay zekâ servisi yoğunken yanıt 100 sn'yi aşabiliyor.
-builder.Services.AddHttpClient("llm", c => c.Timeout = TimeSpan.FromMinutes(3));
 
 var app = builder.Build();
 

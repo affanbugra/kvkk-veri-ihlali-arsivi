@@ -29,11 +29,30 @@ Uygulama (Kvkk.Web, Blazor Web App, sunucu taraflı)
 
 Kurallar kesin alanları (tarih, karar no, firma) çıkarır. Yorum gerektiren alanlar (ihlal türü, etkilenen kişi dökümü ve toplamı, kişi grubu, veri kategorileri, sektör) ayrıca OpenAI uyumlu bir LLM'e sorulur. Şu an EVREN (`deepseek-v4.1-flash`) kullanılıyor.
 
+LLM bağlantısı standart **Microsoft.Extensions.AI** (`IChatClient`) kütüphanesiyle kurulur ve tek bir yerde tanımlıdır: `src/Kvkk.Core/LlmBaglantisi.cs`. Veri çekici ve asistan aynı bağlantıyı kullanır; yoğunlukta (429) ve geçici hatalarda kütüphanenin kendi yeniden deneme mekanizması çalışır. OpenAI uyumlu her servisle (EVREN, kurum içi model sunucuları, Azure OpenAI uyumlu uç noktalar, yerel modeller) çalışır; sağlayıcı değişirse yalnızca ayar değişir.
+
 - Ayarlar: `LLM_API_KEY`, `LLM_BASE_URL`, `LLM_MODEL`, `LLM_EKSTRA` (isteğe bağlı, servis-özel parametreler). Veri toplama için GitHub'da (**Secrets** → `LLM_API_KEY`, **Variables** → diğerleri), uygulama için ortam değişkeni olarak ya da geliştirme bilgisayarında repo dışındaki `~/.config/kvkk-arsiv/llm.env` dosyasında. Anahtar değişirse sadece bunlar güncellenir; kod değişmez.
 - LLM'in verdiği her değer doğrulanır (sayı ve tarihler metinde geçmeli, kategoriler sabit listeden olmalı); tutmayan alan kural sonucuyla kalır.
 - Sonuçlar `data/llm-sonuclari.json` dosyasında saklanır; her kayıt LLM'e bir kez gönderilir.
 - LLM ayarı yoksa, servis yanıt vermezse ya da kota biterse sistem kurallarla devam eder; LLM'den geçemeyen kayıtlar sonraki çalışmalarda tekrar denenir. LLM adımı en fazla 10 dakika sürer ve veri çekimini geciktirmez.
 - Yerelde denemek için: `LLM_API_KEY`, `LLM_BASE_URL`, `LLM_MODEL` ortam değişkenlerini tanımlayıp `dotnet run --project src/Kvkk.Scraper -- llm-karsilastir onbellek.json rapor.html` (arşive yazmaz, kural ↔ LLM karşılaştırma raporu üretir).
+
+## Asistan
+
+Asistan sayfası (`/asistan`) arşiv üzerinde soru cevaplar. Sayılar ve kayıtlar modelin tahmini değildir: model sunucudaki araçları (`kayit_ara`, `istatistik`, `kayit_detay`) çağırır, araçlar gerçek veride çalışır, model cevabı bu sonuçlardan yazar ve kaynak kayıtlara bağlantı verir.
+
+- Araç döngüsü Microsoft.Extensions.AI'nin `UseFunctionInvocation` ara katmanıyla yürür (yanıt başına en fazla 6 tur). Araçlar `AsistanAraclari.cs`, cevap üretimi `AsistanMotoru.cs` içindedir.
+- Her kullanıcının tek, kalıcı bir sohbeti vardır (`App_Data/sohbetler/{kullanıcı}.json`, git'e girmez). Sayfa değişse, yenilense ya da uygulama yeniden başlasa da kaybolmaz; "Yeni sohbet" onayla temizler. Kullanıcı yerelde tarayıcı çerezinden, kurumda Windows/AD kullanıcı adından tanınır.
+- Cevap arka planda üretilir; ekrandan çıkılsa da devam eder. Araç adımları ve bulunan kayıtlar canlı gösterilir, metin bitince tek seferde görünür.
+- **Model seçimi:** Ekrandaki modeller `src/Kvkk.Web/appsettings.json` → `Asistan` bölümünden okunur. Yeni bir model (ör. kurum içi model) eklemek için kod gerekmez:
+
+```json
+"Saglayicilar": { "KURUM": { "Adres": "https://llm.kurum.local/v1", "AnahtarAyari": "KURUM_LLM_KEY" } },
+"Modeller": [ { "Kimlik": "kurum-model", "Ad": "Kurum modeli", "Saglayici": "KURUM", "Model": "model-adi" } ]
+```
+
+  Anahtar `AnahtarAyari`'nda yazan adla ortam değişkenine konur. `Ekstra` alanı modele özel istek parametreleri içindir (ör. EVREN DeepSeek'te düşünmeyi kapatmak için `chat_template_kwargs.thinking: false`). Hiç model tanımlı değilse `LLM_*` ayarlarından tek model kullanılır.
+- EVREN hesap başına aynı anda en fazla 2 isteğe izin verir; yoğunlukta asistan kısa bir uyarı gösterir. Kurum içi bir sunucuda bu sınır genellikle olmaz.
 
 ## Proje yapısı
 
@@ -77,6 +96,7 @@ Yeni bir yazım kalıbı ya da yanlış sınıflandırma görülürse `src/Kvkk.
 
 - Uygulama standart bir ASP.NET Core uygulamasıdır: `dotnet publish src/Kvkk.Web -c Release` çıktısı IIS'e ya da bir iç sunucuya kurulur.
 - **Giriş:** Kurumda Windows / Active Directory kimlik doğrulaması eklenir (`AddAuthentication(NegotiateDefaults...)` + yetkili grup kontrolü); uygulama kodunda başka değişiklik gerekmez.
+- **LLM:** Kurum içi model sunucusu OpenAI uyumluysa veri çekici için `LLM_*` ayarları, asistan için `appsettings.json` → `Asistan` bölümü değiştirilir (bkz. Asistan bölümü); kod değişmez.
 - **Ayarlar:** `LLM_*` değerleri ve gerekirse `VeriKlasoru` (varsayılan: depo kökündeki `data/`) sunucunun ortam değişkenlerine yazılır.
 - **Veri toplama:** GitHub Actions'taki günlük kontrol, kurumda zamanlanmış bir görev (`dotnet Kvkk.Scraper.dll guncelle`) ile değiştirilir.
 - **Veritabanı:** Veri şu an JSON dosyasında. İstenirse `ArsivDeposu` sınıfı SQL Server okuyacak şekilde değiştirilir; arayüz değişmez.

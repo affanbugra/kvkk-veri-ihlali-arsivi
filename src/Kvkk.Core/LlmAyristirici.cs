@@ -1,53 +1,42 @@
+using System.ClientModel;
 using System.Globalization;
-using System.Net.Http.Headers;
 using System.Text;
 using System.Text.Json;
 using System.Text.Json.Nodes;
 using System.Text.RegularExpressions;
+using Microsoft.Extensions.AI;
 
 namespace Kvkk.Core;
 
 /// <summary>
 /// Yorum gerektiren alanları (ihlal türü, kişi sayısı dökümü, veri kategorileri...) bir LLM'e çıkarttırır.
-/// OpenAI uyumlu herhangi bir servisle çalışır; ayarlar ortam değişkenlerinden okunur:
-///   LLM_API_KEY, LLM_BASE_URL, LLM_MODEL
-///   LLM_EKSTRA (isteğe bağlı): isteğe eklenecek servis-özel JSON alanları,
-///              ör. EVREN/DeepSeek'te düşünmeyi kapatmak için {"chat_template_kwargs":{"thinking":false}}
+/// Bağlantı <see cref="LlmBaglantisi"/> üzerinden kurulur (Microsoft.Extensions.AI, OpenAI uyumlu servisler).
+/// Ayarlar ortam değişkenlerinden okunur: LLM_API_KEY, LLM_BASE_URL, LLM_MODEL, LLM_EKSTRA (isteğe bağlı).
 /// Ayar yoksa, servis yanıt vermezse ya da kota biterse null döner ve sistem kurallarla devam eder.
 /// LLM'in verdiği her değer doğrulanır: tarih ve sayılar metinde geçmeli, kategoriler sabit listeden olmalı.
 /// </summary>
 public sealed partial class LlmAyristirici : IDisposable
 {
     public string Model { get; }
-    readonly HttpClient http;
-    readonly JsonObject? ekstra;
+    readonly IChatClient istemci;
     public int ToplamGirdiToken { get; private set; }
     public string? SonHata { get; private set; }
     public int ToplamCiktiToken { get; private set; }
 
-    LlmAyristirici(string anahtar, string adres, string model, JsonObject? ekstra)
+    LlmAyristirici(IChatClient istemci, string model)
     {
+        this.istemci = istemci;
         Model = model;
-        this.ekstra = ekstra;
-        http = new HttpClient { BaseAddress = new Uri(adres.TrimEnd('/') + "/"), Timeout = TimeSpan.FromSeconds(120) };
-        http.DefaultRequestHeaders.Authorization = new AuthenticationHeaderValue("Bearer", anahtar);
     }
 
     /// <summary>Ortam değişkenleri tanımlı değilse null (LLM kapalı).</summary>
     public static LlmAyristirici? OrtamdanOlustur()
     {
-        var anahtar = Environment.GetEnvironmentVariable("LLM_API_KEY");
-        var adres = Environment.GetEnvironmentVariable("LLM_BASE_URL");
-        var model = Environment.GetEnvironmentVariable("LLM_MODEL");
-        if (string.IsNullOrWhiteSpace(anahtar) || string.IsNullOrWhiteSpace(adres) || string.IsNullOrWhiteSpace(model)) return null;
-        JsonObject? ekstra = null;
-        var ekstraMetin = Environment.GetEnvironmentVariable("LLM_EKSTRA");
-        if (!string.IsNullOrWhiteSpace(ekstraMetin))
-            try { ekstra = JsonNode.Parse(ekstraMetin)?.AsObject(); } catch (JsonException) { /* hatalı ayar yok sayılır */ }
-        return new LlmAyristirici(anahtar.Trim(), adres.Trim(), model.Trim(), ekstra);
+        var istemci = LlmBaglantisi.OrtamdanOlustur(TimeSpan.FromSeconds(120), out var model);
+        return istemci is null ? null : new LlmAyristirici(istemci, model!);
     }
 
-    public void Dispose() => http.Dispose();
+    public void Dispose() => istemci.Dispose();
 
     // ---- Sabit listeler (sınıflandırıcıyla aynı) ---------------------------
 
@@ -98,46 +87,32 @@ public sealed partial class LlmAyristirici : IDisposable
 
     public async Task<LlmSonuc?> AyristirAsync(string baslik, string metin, CancellationToken iptal = default)
     {
-        var istek = new JsonObject
-        {
-            ["model"] = Model,
-            ["temperature"] = 0,
-            ["response_format"] = new JsonObject { ["type"] = "json_object" },
-            ["messages"] = new JsonArray
-            {
-                new JsonObject { ["role"] = "system", ["content"] = Talimat },
-                new JsonObject { ["role"] = "user", ["content"] = $"Başlık: {baslik}\n\nMetin:\n{metin}" },
-            },
-        };
-        if (ekstra is not null)
-            foreach (var (ad, deger) in ekstra) istek[ad] = deger?.DeepClone();
+        List<ChatMessage> mesajlar =
+        [
+            new(ChatRole.System, Talimat),
+            new(ChatRole.User, $"Başlık: {baslik}\n\nMetin:\n{metin}"),
+        ];
+        var secenekler = new ChatOptions { Temperature = 0, ResponseFormat = ChatResponseFormat.Json };
 
         for (var deneme = 1; deneme <= 3; deneme++)
         {
             try
             {
-                using var icerik = new StringContent(istek.ToJsonString(), Encoding.UTF8, "application/json");
-                using var yanit = await http.PostAsync("chat/completions", icerik, iptal);
-                var govde = await yanit.Content.ReadAsStringAsync(iptal);
-                if (!yanit.IsSuccessStatusCode)
-                {
-                    // Kota / yetki hataları tekrar denemeyle düzelmez.
-                    if ((int)yanit.StatusCode is 401 or 402 or 403) throw new LlmKullanilamazException($"LLM servisi {(int)yanit.StatusCode} döndürdü: {Kisalt(govde)}");
-                    throw new HttpRequestException($"HTTP {(int)yanit.StatusCode}: {Kisalt(govde)}");
-                }
-
-                var kok = JsonNode.Parse(govde)!;
-                ToplamGirdiToken += kok["usage"]?["prompt_tokens"]?.GetValue<int>() ?? 0;
-                ToplamCiktiToken += kok["usage"]?["completion_tokens"]?.GetValue<int>() ?? 0;
-                var cevap = kok["choices"]?[0]?["message"]?["content"]?.GetValue<string>() ?? "";
-                return Dogrula(JsonNode.Parse(JsonBlogu(cevap))!.AsObject(), metin);
+                var yanit = await istemci.GetResponseAsync(mesajlar, secenekler, iptal);
+                ToplamGirdiToken += (int)(yanit.Usage?.InputTokenCount ?? 0);
+                ToplamCiktiToken += (int)(yanit.Usage?.OutputTokenCount ?? 0);
+                return Dogrula(JsonNode.Parse(JsonBlogu(yanit.Text))!.AsObject(), metin);
             }
-            catch (LlmKullanilamazException) { throw; }
+            catch (Exception ex) when (LlmBaglantisi.KaliciHataMi(ex))
+            {
+                // Anahtar geçersiz / şartlar onaylanmamış / kota bitti: tekrar denemenin anlamı yok.
+                throw new LlmKullanilamazException($"LLM servisi {((ClientResultException)ex).Status} döndürdü: {Kisalt(ex.Message)}");
+            }
             catch (Exception ex) when (!iptal.IsCancellationRequested)
             {
                 SonHata = ex.Message;
                 // 429 (servis yoğun / eşzamanlı istek sınırı) için daha uzun bekle.
-                if (deneme < 3) await Task.Delay(TimeSpan.FromSeconds((ex.Message.Contains("HTTP 429") ? 15 : 3) * deneme), iptal);
+                if (deneme < 3) await Task.Delay(TimeSpan.FromSeconds((ex is ClientResultException { Status: 429 } ? 15 : 3) * deneme), iptal);
             }
         }
         return null;   // üç denemede de olmadı: bu kayıt kural sonucuyla kalır

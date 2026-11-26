@@ -4,6 +4,8 @@ using System.Text.Json;
 using System.Text.Json.Nodes;
 using System.Text.RegularExpressions;
 using Kvkk.Core;
+using Microsoft.Extensions.AI;
+using System.Text.Json.Serialization;
 
 namespace Kvkk.Web.Services.Asistan;
 
@@ -15,8 +17,15 @@ public class Sohbet
     public DateTime Olusturma { get; set; } = DateTime.UtcNow;
     public DateTime Guncelleme { get; set; } = DateTime.UtcNow;
     public List<SohbetMesaji> Mesajlar { get; set; } = [];
-    /// <summary>LLM'e giden tam geçmiş (araç çağrıları ve sonuçları dahil).</summary>
-    public JsonArray Gecmis { get; set; } = [];
+    /// <summary>LLM'e giden tam geçmiş (araç çağrıları ve sonuçları dahil), standart Microsoft.Extensions.AI mesajları.</summary>
+    [JsonIgnore] public List<ChatMessage> Gecmis { get; set; } = [];
+
+    /// <summary>Diskte saklanan biçim: <see cref="Gecmis"/>'in kütüphanenin kendi JSON biçimiyle serileştirilmiş hâli.</summary>
+    public string? GecmisJson
+    {
+        get => Gecmis.Count == 0 ? null : JsonSerializer.Serialize(Gecmis, AIJsonUtilities.DefaultOptions);
+        set => Gecmis = string.IsNullOrEmpty(value) ? [] : JsonSerializer.Deserialize<List<ChatMessage>>(value, AIJsonUtilities.DefaultOptions) ?? [];
+    }
 }
 
 public class SohbetMesaji
