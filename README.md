@@ -40,7 +40,7 @@ Kurallar kesin alanları (tarih, karar no, firma) çıkarır. Yorum gerektiren a
 | Klasör | İçerik |
 |---|---|
 | `src/Kvkk.Core` | Veri modeli (`Ihlal`), KVKK metin ayrıştırıcı, sınıflandırıcı, `Arsiv` (kayıt ekleme / tekrar kontrolü) |
-| `src/Kvkk.Scraper` | Komut satırı aracı: `guncelle`, `sqlite`, `yeniden-ayristir`, `llm-karsilastir`, `test` |
+| `src/Kvkk.Scraper` | Komut satırı aracı: `guncelle`, `wayback`, `sqlite`, `yeniden-ayristir`, `llm-karsilastir`, `test` |
 | `src/Kvkk.Web` | Blazor Web App (sunucu taraflı): bildirimler, grafikler, Excel raporu, kayıt detayı, asistan |
 | `data/` | Arşiv verisi (botun güncellediği tek klasör) |
 | `scripts/` | Yerel çalıştırma betiği |
@@ -83,7 +83,23 @@ Yeni bir yazım kalıbı ya da yanlış sınıflandırma görülürse `src/Kvkk.
 
 ## 2. aşama: eski kayıtları ekleme
 
-Siteden silinmiş eski duyurular (webrecord.media, archive.org vb.) aynı `data/ihlaller.json` dosyasına eklenir. **`Kvkk.Core` içindeki `Arsiv` sınıfını kullanın**: aynı kayıt (aynı Id veya aynı firma + aynı duyuru tarihi) ikinci kez eklenmez.
+Siteden silinmiş eski duyurular (archive.org, webrecord.media vb.) aynı `data/ihlaller.json` dosyasına eklenir.
+
+### archive.org aktarımı (`wayback` komutu)
+
+```bash
+dotnet run --project src/Kvkk.Scraper -- wayback        # arşivde olmayan tüm eski duyuruları ekler
+dotnet run --project src/Kvkk.Scraper -- wayback 20     # en fazla 20 kayıt (deneme için)
+```
+
+- archive.org'daki KVKK duyuru kopyalarını (`kvkk.gov.tr/Icerik/...`) ve arşivlenmiş liste sayfalarını (`veri-ihlali-bildirimi?page=N`) tarar; arşivde olmayan duyuruları KVKK'nın özgün metniyle, güncel kayıtlarla aynı kurallarla ekler. Kimlik `kvkk-{İçerik No}`, `Kaynak` = `archive.org`, `KaynakUrl` = Wayback kopyası.
+- KVKK sitesinin üç tasarımı da okunur (2018–2019, 2020–2025, 2026–). 2020–2025 detay sayfalarında yayın tarihi olmadığı için tarih arşivlenmiş liste sayfalarından alınır; bulunamazsa boş kalır.
+- Detay sayfası hiç arşivlenmemiş ama liste sayfasında görünen duyurular yalnız başlık, firma ve tarihle eklenir (metin yok).
+- Bugün KVKK sitesinde duran duyurulara dokunmaz (onları günlük bot ekler). Tekrar çalıştırmak güvenlidir: arşivde olanlar atlanır.
+- archive.org'u yormamak için istekler arasında 4,5 sn beklenir; ilk çalıştırma yaklaşık bir saat sürer. Yanıtlar `~/.cache/kvkk-arsiv/wayback` klasörüne önbelleklenir (`KVKK_ONBELLEK` ile değiştirilebilir); tekrar çalıştırmada aynı sayfa ikinci kez indirilmez.
+- KVKK'nın bot kontrolü sayfasını kaydetmiş kopyalar boyutundan tanınır ve atlanır.
+
+### Başka kaynaklardan ekleme **`Kvkk.Core` içindeki `Arsiv` sınıfını kullanın**: aynı kayıt (aynı Id veya aynı firma + aynı duyuru tarihi) ikinci kez eklenmez.
 
 **İş bölümü:** Aktarımın görevi sadece veriyi toplayıp eklemektir; kaynakta olan alanları doldurun, gerisini boş bırakın. İhlal türü, veri kategorileri, sektör, kişi dökümü gibi alanlar sonradan bu repodaki botun LLM adımıyla, her gün azar azar (önce yeni KVKK kayıtları, sonra eski arşiv kayıtları) doldurulur. Projenin LLM anahtarı paylaşılmaz; aktarım için LLM gerekmez.
 
@@ -109,5 +125,6 @@ arsiv.Kaydet("data/ihlaller.json");
 
 - Kaynakta duyuruya ait ne kadar metin varsa `data/metinler/{Id}.txt` olarak kaydedin; detay sayfasında gösterilir ve LLM bu metinden çalışır. Metni olmayan kayıt LLM'e gönderilmez.
 - Metin dosyası KVKK kayıtlarıyla aynı biçimde olmalı: önce boş satırsız bir başlık bloğu (başlık, yayınlanma tarihi, kaynak, arşivlenme), **bir boş satır**, sonra duyuru metni. LLM ilk boş satıra kadarki kısmı başlık sayıp atlar; başlıksız yazılan dosyada ilk paragraf kaybolur.
-- archive.org'da KVKK'nın orijinal sayfası bulunursa HTML'i `KvkkSayfa.Detay(...)` + `KvkkAyristirici.Ayristir(...)` ile, güncel kayıtlarla birebir aynı şekilde işlenebilir.
+- Metin dosyasını `Kvkk.Scraper` içindeki `MetinDosyasi.Yaz(...)` ile yazmak bu biçimi garanti eder.
+- KVKK'nın orijinal sayfası başka bir yerde bulunursa HTML'i `KvkkSayfa.Detay(...)` + `KvkkAyristirici.Ayristir(...)` ile, güncel kayıtlarla birebir aynı şekilde işlenebilir.
 - Bilinmeyen alanları boş (null) bırakın; uydurma değer girmeyin.

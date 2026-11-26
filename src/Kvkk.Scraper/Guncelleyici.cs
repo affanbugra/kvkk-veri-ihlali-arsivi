@@ -19,7 +19,6 @@ public class Guncelleyici(string veriKlasoru)
 
     string JsonYolu => Path.Combine(veriKlasoru, "ihlaller.json");
     string DurumYolu => Path.Combine(veriKlasoru, "durum.json");
-    string MetinKlasoru => Path.Combine(veriKlasoru, "metinler");
     string LlmYolu => Path.Combine(veriKlasoru, "llm-sonuclari.json");
     const int LlmCalismaBasinaEnFazla = 10;   // bir çalışmada LLM'e gönderilecek en fazla kayıt (yeni + geride kalanlar)
     static readonly TimeSpan LlmSureSiniri = TimeSpan.FromMinutes(10);   // LLM ne kadar yavaş olursa olsun çekim/yayın gecikmesin
@@ -55,7 +54,7 @@ public class Guncelleyici(string veriKlasoru)
                     var html = await GetAsync(oge.Url);
                     var d = KvkkSayfa.Detay(html) ?? throw new Exception("duyuru içeriği okunamadı");
                     var ihlal = KvkkAyristirici.Ayristir(oge.IcerikNo, oge.Url, d.Baslik, d.YayinTarihi ?? oge.TarihMetni, d.Maddeler, d.TamMetin);
-                    MetniKaydet(ihlal, d.TamMetin);
+                    MetinDosyasi.Yaz(veriKlasoru, ihlal, d.TamMetin);
                     if (arsiv.Ekle(ihlal).eklendi)
                     {
                         durum.BuCalismadaEklenen++;
@@ -179,22 +178,6 @@ public class Guncelleyici(string veriKlasoru)
                 await Task.Delay(TimeSpan.FromSeconds(5 * deneme));
             }
         }
-    }
-
-    void MetniKaydet(Ihlal i, string tamMetin)
-    {
-        Directory.CreateDirectory(MetinKlasoru);
-        var no = i.Id.Replace("kvkk-", "");
-        var icerik = $"""
-            {i.Baslik}
-            Yayınlanma Tarihi: {i.DuyuruTarihi:dd.MM.yyyy}
-            Kaynak: {i.KaynakUrl}
-            Arşivlenme: {DateTime.UtcNow:dd.MM.yyyy HH:mm} UTC
-
-            {tamMetin}
-
-            """;
-        File.WriteAllText(Path.Combine(MetinKlasoru, $"{i.Id}.txt"), icerik, new UTF8Encoding(false));
     }
 
     static HttpClient YeniIstemci()
