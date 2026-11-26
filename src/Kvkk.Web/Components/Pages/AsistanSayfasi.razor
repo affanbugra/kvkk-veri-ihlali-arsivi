@@ -47,7 +47,7 @@
             @if (sohbet is null || sohbet.Mesajlar.Count == 0)
             {
                 <div class="sohbet-bos">
-                    <span class="ikon-kutu buyuk"><Ikon Ad="kalkan" Boyut="22" /></span>
+                    <span class="bos-logo"><Logo Boyut="56" /></span>
                     <h2>Arşive soru sorun</h2>
                     <p>Yanıtlar arşivdeki kayıtlardan üretilir ve kaynak kayıtlara bağlantı verir.</p>
                     <div class="oneriler">
@@ -73,7 +73,7 @@
                     else
                     {
                         <div class="mesaj asistan @(m.Hata ? "hata" : null)">
-                            <span class="asistan-avatar" aria-hidden="true"><Ikon Ad="kalkan" Boyut="15" /></span>
+                            <span class="asistan-avatar" aria-hidden="true"><Logo Boyut="26" /></span>
                             <div class="mesaj-govde">
                                 @if (m.Adimlar.Count > 0)
                                 {
@@ -97,21 +97,17 @@
                                     </details>
                                 }
 
-                                @if (m.Metin.Length > 0)
+                                @* Metin üretim bitince tek seferde gösterilir; beklerken araç adımları ve durum görünür. *@
+                                @if (m.Metin.Length > 0 && !uretiliyor)
                                 {
-                                    <div class="mesaj-metin @(uretiliyor ? "akiyor" : null)">@MiniMarkdown.Donustur(m.Metin)</div>
+                                    <div class="mesaj-metin">@MiniMarkdown.Donustur(m.Metin)</div>
                                 }
                                 @if (uretiliyor)
                                 {
-                                    var durum = Motor.Durum(sohbet.Id) ?? "Düşünüyor…";
-                                    // Metin akarken imleç yeterli; araç çalışırken ya da henüz metin yokken durum gösterilir.
-                                    if (!(m.Metin.Length > 0 && durum == "Yanıt yazılıyor…"))
-                                    {
-                                        <div class="durum-satiri" role="status">
-                                            <span class="nokta-animasyon" aria-hidden="true"><i></i><i></i><i></i></span>
-                                            <span>@durum</span>
-                                        </div>
-                                    }
+                                    <div class="durum-satiri" role="status">
+                                        <span class="nokta-animasyon" aria-hidden="true"><i></i><i></i><i></i></span>
+                                        <span>@(Motor.Durum(sohbet.Id) ?? "Düşünüyor…")</span>
+                                    </div>
                                 }
                                 else
                                 {
