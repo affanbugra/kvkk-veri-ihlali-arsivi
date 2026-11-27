@@ -115,5 +115,7 @@ public static partial class KvkkSayfa
 
     [GeneratedRegex(@"/Icerik/(\d+)/")] private static partial Regex IcerikNoRegex();
     // Büyük/küçük harf elle verilir: Türkçe "İ" ile değişmez kültürün harf eşlemesi her ortamda aynı sonucu vermez.
-    [GeneratedRegex(@"[İIiı]hlal\w*\s+[Bb]ildirim")] private static partial Regex IhlalBaslikRegex();
+    // Yalnız parantezli duyuru biçimi: "Kamuoyu Duyurusu (Veri İhlali Bildirimi) – Firma" ya da en eski "(İhlal Bildirimi)".
+    // "Kişisel Veri İhlali Bildirim Usul ve Esasları..." gibi genel KVKK duyuruları ihlal kaydı sayılmaz.
+    [GeneratedRegex(@"\(\s*(Veri\s+)?[İIiı]hlal\w*\s+[Bb]ildirimi\s*\)")] private static partial Regex IhlalBaslikRegex();
 }
