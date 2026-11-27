@@ -68,14 +68,14 @@ public static class Siniflandirici
         ("Kamu", R(@"belediye|bakanlığı|valiliği|müdürlüğü|başkanlığı|ticaret ve sanayi odası|\bodası\b|kaymakamlı|kamu")),
         ("Sağlık", R(@"sağlık|tıbbi|hastane|tıp merkez|medikal|klinik|ilaç|eczane|renal|therapeutics|pharma|laboratuvar")),
         ("Eğitim", R(@"üniversite|okul|kolej|eğitim|akademi|kurs|dershane")),
-        ("Finans ve Sigorta", R(@"sigorta|bank|menkul değer|portföy|finans|ödeme hizmet|elektronik para|faktoring|leasing|kredi|papara")),
+        ("Finans ve Sigorta", R(@"sigorta|bank|menkul değer|portföy|finans|ödeme hizmet|elektronik para|faktoring|leasing|kredi|papara|mali müşavir|muhasebe|bağımsız denetim|yardım sandığı|biriktirme")),
         ("Turizm ve Konaklama", R(@"otel|hotel|turizm|resort|tatil|cruise|\bncl\b")),
         ("Ulaşım ve Lojistik", R(@"hava taşımacılı|havayol|airlines|\bair\b|taşımacılık|lojistik|kargo|\bdhl\b|filo|liman|denizcilik")),
         ("Gıda ve Restoran", R(@"pizza|gıda|restoran|yemek|kahve|cafe")),
         ("Bahis ve Şans Oyunları", R(@"şans oyun|bahis|yarış")),
         ("Telekom ve Teknoloji", R(@"telekom|yazılım|teknoloji|bilişim|bilgisayar")),
         ("Perakende ve E-Ticaret", R(@"mağaza|giyim|tekstil|ayakkabı|butik|e-ticaret|kozmetik|optik|mücevher|kuyum|tüketim mal|spor ürün|oyuncak|çanta|market")),
-        ("Sanayi ve İnşaat", R(@"inşaat|yapı|sanayi|otomotiv|enerji|elektrik|holding|imalat|fabrika")),
+        ("Sanayi ve İnşaat", R(@"inşaat|yapı|sanayi|otomotiv|automotive|motorlu araç|toyota|suzuki|araç muayene|ekspertiz|enerji|elektrik|holding|imalat|fabrika|pencere|arıtma|makina|makine|mühendislik")),
         ("Vakıf ve Dernek", R(@"vakf|derne|federasyon")),
         ("Perakende ve E-Ticaret", R(@"\.com")),   // web sitesi olan ama başka ipucu olmayanlar
     ];
