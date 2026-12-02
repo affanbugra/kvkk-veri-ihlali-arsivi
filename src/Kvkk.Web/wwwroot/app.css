@@ -490,3 +490,21 @@ td.soluk:not(.veriler) { white-space: nowrap; }
 }
 
 @media (prefers-reduced-motion: reduce) { * { transition: none !important; } }
+
+/* Dairesel grafik (sektör, kaynak) */
+.pasta { display: flex; align-items: center; gap: 28px; }
+.pasta svg { width: 124px; height: 124px; flex: none; }
+.pasta path { stroke: var(--yuzey); stroke-width: 1; transition: filter var(--gecis); }
+.pasta path:hover { filter: brightness(1.12); }
+.pasta path.tiklanir { cursor: pointer; }
+.pasta ul { list-style: none; margin: 0; padding: 0; flex: 1; min-width: 0; display: grid; max-width: 340px; }
+.pasta button { display: grid; grid-template-columns: 12px minmax(0, 1fr) auto; align-items: center; gap: 9px; width: 100%; padding: 0 8px; border: 0; border-radius: 6px; background: none; font: inherit; font-size: 12.5px; line-height: 20px; text-align: left; color: var(--metin); cursor: pointer; }
+.pasta button:disabled { cursor: default; color: var(--metin-2); }
+.pasta button:hover:not(:disabled) { background: var(--yuzey-2); }
+.pasta button.secili { background: var(--birincil-acik); font-weight: 600; }
+.pasta i { width: 12px; height: 12px; border-radius: 3px; }
+.pasta .ad { white-space: nowrap; overflow: hidden; text-overflow: ellipsis; }
+.pasta .sayi { font-weight: 600; color: var(--metin-2); font-variant-numeric: tabular-nums; }
+.ipucu-balonu { position: fixed; transform: translate(-50%, calc(-100% - 12px)); padding: 5px 10px; border-radius: 8px; z-index: 60; background: #1c1414; color: #fff; font-size: 12.5px; font-weight: 600; pointer-events: none; }
+.ipucu-balonu[hidden] { display: none; }
+@media (max-width: 720px) { .pasta { flex-direction: column; align-items: stretch; gap: 12px; } .pasta svg { align-self: center; } }

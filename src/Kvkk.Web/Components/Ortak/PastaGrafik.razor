@@ -1,0 +1,61 @@
+@* Yüzdeli dairesel grafik. Üzerine gelince kayıt sayısı görünür; filtre değeri olan satıra tıklamak o değere göre filtreler. *@
+@using System.Globalization
+@{ var toplam = Dilimler.Sum(d => d.Sayi); }
+@if (toplam == 0)
+{
+    <p class="grafik-bos">Veri yok</p>
+}
+else
+{
+    <div class="pasta">
+        <svg viewBox="-100 -100 200 200" role="img" aria-label="@Etiket">
+            @foreach (var (d, yol) in Yollar(toplam))
+            {
+                <path d="@yol" fill="@d.Renk" data-ipucu="@Ipucu(d)" class="@(d.Filtre is null ? null : "tiklanir")" @onclick="() => Sec(d)" />
+            }
+        </svg>
+        <ul>
+            @foreach (var d in Dilimler.Where(d => d.Sayi > 0))
+            {
+                <li>
+                    <button class="@(d.Filtre is not null && d.Filtre == Secili ? "secili" : null)" disabled="@(d.Filtre is null)" data-ipucu="@Ipucu(d)"
+                            aria-label="@($"{d.Ad}: {d.Sayi} kayıt, {Yuzde(d.Sayi, toplam)}")" @onclick="() => Sec(d)">
+                        <i style="background:@d.Renk"></i><span class="ad">@d.Ad</span><span class="sayi">@Yuzde(d.Sayi, toplam)</span>
+                    </button>
+                </li>
+            }
+        </ul>
+    </div>
+}
+
+@code {
+    public record Dilim(string Ad, int Sayi, string Renk, string? Filtre);
+    [Parameter] public List<Dilim> Dilimler { get; set; } = [];
+    [Parameter] public string Etiket { get; set; } = "";
+    [Parameter] public string? Secili { get; set; }
+    [Parameter] public EventCallback<string> Secildi { get; set; }
+
+    Task Sec(Dilim d) => d.Filtre is null ? Task.CompletedTask : Secildi.InvokeAsync(d.Filtre);
+    static string Ipucu(Dilim d) => $"{d.Sayi.ToString("N0", VeriServisi.Tr)} kayıt";
+
+    static string Yuzde(int sayi, int toplam)
+    {
+        var y = 100.0 * sayi / toplam;
+        return "%" + y.ToString(y < 10 ? "0.#" : "0", VeriServisi.Tr);
+    }
+
+    IEnumerable<(Dilim, string)> Yollar(int toplam)
+    {
+        var bas = 0.0;
+        foreach (var d in Dilimler.Where(d => d.Sayi > 0))
+        {
+            var son = bas + 2 * Math.PI * d.Sayi / toplam;
+            yield return (d, d.Sayi == toplam
+                ? "M0,-96 A96,96 0 1 1 -0.01,-96 Z"
+                : $"M0,0 L{Nokta(bas)} A96,96 0 {(son - bas > Math.PI ? 1 : 0)} 1 {Nokta(son)} Z");
+            bas = son;
+        }
+    }
+
+    static string Nokta(double a) => string.Create(CultureInfo.InvariantCulture, $"{96 * Math.Sin(a):0.###},{-96 * Math.Cos(a):0.###}");
+}
