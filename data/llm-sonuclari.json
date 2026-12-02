@@ -18,6 +18,7 @@
     "veriIsleyenKaynakli": false,
     "sektor": "Ulaşım ve Lojistik",
     "reddedilenler": [],
+    "alanModeli": "claude-opus-5-5",
     "model": "claude-opus-5-5"
   },
   "kvkk-5244": {
@@ -122,6 +123,7 @@
     "veriIsleyenKaynakli": true,
     "sektor": "Ulaşım ve Lojistik",
     "reddedilenler": [],
+    "alanModeli": "claude-opus-5-5",
     "model": "claude-opus-5-5",
     "kisiSayisiYok": true
   },
@@ -132,8 +134,9 @@
     "etkilenenKisiGrubu": "Müşteriler ve çalışanlar",
     "veriKategorileri": [],
     "veriIsleyenKaynakli": false,
-    "sektor": "Diğer",
+    "sektor": "Sanayi ve İnşaat",
     "reddedilenler": [],
+    "alanModeli": "claude-opus-5-5",
     "model": "claude-opus-5-5",
     "kisiSayisiYok": true
   },
@@ -196,8 +199,9 @@
     "etkilenenKisiDokum": "Hangi verilerin kopyalandığı belirgin değil",
     "veriKategorileri": [],
     "veriIsleyenKaynakli": true,
-    "sektor": "Diğer",
+    "sektor": "Sanayi ve İnşaat",
     "reddedilenler": [],
+    "alanModeli": "claude-opus-5-5",
     "model": "claude-opus-5-5",
     "kisiSayisiYok": true
   },
@@ -210,6 +214,7 @@
     "veriIsleyenKaynakli": true,
     "sektor": "Ulaşım ve Lojistik",
     "reddedilenler": [],
+    "alanModeli": "claude-opus-5-5",
     "model": "claude-opus-5-5",
     "kisiSayisiYok": true
   },
@@ -222,6 +227,7 @@
     "veriIsleyenKaynakli": true,
     "sektor": "Ulaşım ve Lojistik",
     "reddedilenler": [],
+    "alanModeli": "claude-opus-5-5",
     "model": "claude-opus-5-5"
   },
   "kvkk-5372": {
@@ -272,8 +278,9 @@
     ],
     "veriDetayi": "Kimlik, iletişim, araç ruhsatı, trafik poliçesi, kaza tespit tutanağı, alkol raporu ve beyan dilekçesi",
     "veriIsleyenKaynakli": true,
-    "sektor": "Sanayi ve İnşaat",
+    "sektor": "Ulaşım ve Lojistik",
     "reddedilenler": [],
+    "alanModeli": "claude-opus-5-5",
     "model": "claude-opus-5-5"
   },
   "kvkk-5385": {
@@ -288,8 +295,10 @@
       "Sağlık (Özel Nitelikli)"
     ],
     "veriDetayi": "Kimlik, iletişim, araç ruhsatı, trafik poliçesi, kaza tespit tutanağı, alkol raporu, beyan dilekçesi ve sağlık verileri",
+    "veriIsleyenKaynakli": true,
     "sektor": "Ulaşım ve Lojistik",
     "reddedilenler": [],
+    "alanModeli": "claude-opus-5-5",
     "model": "claude-opus-5-5"
   },
   "kvkk-5391": {
@@ -331,8 +340,9 @@
     ],
     "veriDetayi": "Kimlik, iletişim, resim dosyaları, araç ruhsatı, trafik poliçesi, kaza tespit tutanağı, alkol raporu, beyan dilekçesi ve sağlık bilgileri",
     "veriIsleyenKaynakli": true,
-    "sektor": "Diğer",
+    "sektor": "Sanayi ve İnşaat",
     "reddedilenler": [],
+    "alanModeli": "claude-opus-5-5",
     "model": "claude-opus-5-5"
   },
   "kvkk-5393": {
@@ -351,8 +361,9 @@
     ],
     "veriDetayi": "Kimlik, iletişim, görsel ve işitsel kayıtlar, araç ruhsatı, trafik poliçesi, kaza tespit tutanağı, alkol raporu, beyan dilekçesi ve sağlık verileri",
     "veriIsleyenKaynakli": true,
-    "sektor": "Diğer",
+    "sektor": "Sanayi ve İnşaat",
     "reddedilenler": [],
+    "alanModeli": "claude-opus-5-5",
     "model": "claude-opus-5-5"
   },
   "kvkk-5451": {
@@ -620,8 +631,10 @@
     "etkilenenKisiDokum": "Kişi sayısı, kayıt sayısı ve kategorileri belirlemek için inceleme devam ediyor",
     "veriKategorileri": [],
     "veriDetayi": "Kategoriler belirlenmeye çalışılıyor",
+    "veriIsleyenKaynakli": false,
     "sektor": "Finans ve Sigorta",
     "reddedilenler": [],
+    "alanModeli": "claude-opus-5-5",
     "model": "claude-opus-5-5",
     "kisiSayisiYok": true
   },
@@ -679,6 +692,7 @@
     "veriIsleyenKaynakli": false,
     "sektor": "Perakende ve E-Ticaret",
     "reddedilenler": [],
+    "alanModeli": "claude-opus-5-5",
     "model": "claude-opus-5-5"
   },
   "kvkk-6632": {
@@ -820,6 +834,7 @@
     "veriIsleyenKaynakli": false,
     "sektor": "Ulaşım ve Lojistik",
     "reddedilenler": [],
+    "alanModeli": "claude-opus-5-5",
     "model": "claude-opus-5-5",
     "kisiSayisiYok": true
   },
@@ -895,6 +910,10 @@
     "veriDetayi": "Erişim engeli kararına göre müşterilerin yaşadıkları şehir, yaş ve cep telefonu numarası",
     "sektor": "Finans ve Sigorta",
     "reddedilenler": [],
+    "belliDegil": [
+      "veriIsleyenKaynakli"
+    ],
+    "alanModeli": "claude-opus-5-5",
     "model": "claude-opus-5-5",
     "kisiSayisiYok": true
   },
@@ -908,6 +927,10 @@
     "veriDetayi": "Kategori belirleme çalışmaları devam ediyor",
     "sektor": "Perakende ve E-Ticaret",
     "reddedilenler": [],
+    "belliDegil": [
+      "veriIsleyenKaynakli"
+    ],
+    "alanModeli": "claude-opus-5-5",
     "model": "claude-opus-5-5",
     "kisiSayisiYok": true
   },
@@ -945,6 +968,10 @@
     "veriDetayi": "Kimlik, iletişim ve finans (kredi kartı) verileri",
     "sektor": "Finans ve Sigorta",
     "reddedilenler": [],
+    "belliDegil": [
+      "veriIsleyenKaynakli"
+    ],
+    "alanModeli": "claude-opus-5-5",
     "model": "claude-opus-5-5"
   },
   "kvkk-6775": {
@@ -1013,6 +1040,10 @@
     "veriDetayi": "E-posta, kullanıcı şifresi, isim-soyad, doğum tarihi, telefon, profil fotoğrafı URL\u0027si, yaşadığı il ve ilçe",
     "sektor": "Telekom ve Teknoloji",
     "reddedilenler": [],
+    "belliDegil": [
+      "veriIsleyenKaynakli"
+    ],
+    "alanModeli": "claude-opus-5-5",
     "model": "claude-opus-5-5"
   },
   "kvkk-6787": {
@@ -1034,6 +1065,7 @@
     "veriIsleyenKaynakli": false,
     "sektor": "Diğer",
     "reddedilenler": [],
+    "alanModeli": "claude-opus-5-5",
     "model": "claude-opus-5-5"
   },
   "kvkk-6788": {
@@ -1116,6 +1148,7 @@
     "veriIsleyenKaynakli": false,
     "sektor": "Perakende ve E-Ticaret",
     "reddedilenler": [],
+    "alanModeli": "claude-opus-5-5",
     "model": "claude-opus-5-5"
   },
   "kvkk-6829": {
@@ -1124,8 +1157,10 @@
     "ihlalBaslangicTarihi": "2020-10-04",
     "etkilenenKisiDokum": "Etkilenen kişi ve kayıt sayısı henüz bilinmiyor",
     "veriKategorileri": [],
+    "veriIsleyenKaynakli": false,
     "sektor": "Sanayi ve İnşaat",
     "reddedilenler": [],
+    "alanModeli": "claude-opus-5-5",
     "model": "claude-opus-5-5",
     "kisiSayisiYok": true
   },
@@ -1153,6 +1188,7 @@
     "veriIsleyenKaynakli": false,
     "sektor": "Diğer",
     "reddedilenler": [],
+    "alanModeli": "claude-opus-5-5",
     "model": "claude-opus-5-5"
   },
   "kvkk-6835": {
@@ -1202,8 +1238,9 @@
     ],
     "veriDetayi": "Kimlik, iletişim, müşteri işlem verileri ve müşteri kartındaki notlar",
     "veriIsleyenKaynakli": false,
-    "sektor": "Diğer",
+    "sektor": "Sanayi ve İnşaat",
     "reddedilenler": [],
+    "alanModeli": "claude-opus-5-5",
     "model": "claude-opus-5-5"
   },
   "kvkk-6847": {
@@ -1295,6 +1332,10 @@
     "veriDetayi": "İsim-soyisim, e-posta, kısmen adres ve T.C. kimlik no, kullanıcı kayıt ve son giriş tarihi, sipariş sayısı ve tutarları, kullanıcı onaylarına dair veriler",
     "sektor": "Perakende ve E-Ticaret",
     "reddedilenler": [],
+    "belliDegil": [
+      "veriIsleyenKaynakli"
+    ],
+    "alanModeli": "claude-opus-5-5",
     "model": "claude-opus-5-5"
   },
   "kvkk-6899": {
@@ -1308,8 +1349,12 @@
       "Müşteri İşlem"
     ],
     "veriDetayi": "Kimlik, iletişim ve müşteri işlem bilgileri",
-    "sektor": "Diğer",
+    "sektor": "Sanayi ve İnşaat",
     "reddedilenler": [],
+    "belliDegil": [
+      "veriIsleyenKaynakli"
+    ],
+    "alanModeli": "claude-opus-5-5",
     "model": "claude-opus-5-5",
     "kisiSayisiYok": true
   },
@@ -1407,6 +1452,7 @@
     "veriIsleyenKaynakli": false,
     "sektor": "Diğer",
     "reddedilenler": [],
+    "alanModeli": "claude-opus-5-5",
     "model": "claude-opus-5-5"
   },
   "kvkk-6935": {
@@ -1442,6 +1488,7 @@
     "veriIsleyenKaynakli": false,
     "sektor": "Perakende ve E-Ticaret",
     "reddedilenler": [],
+    "alanModeli": "claude-opus-5-5",
     "model": "claude-opus-5-5"
   },
   "kvkk-6942": {
@@ -1485,6 +1532,10 @@
     "veriDetayi": "Kimlik, iletişim, lokasyon, özlük, hukuki işlem, müşteri işlem, işlem güvenliği, risk yönetimi, finans, mesleki deneyim, pazarlama ve dernek üyeliği",
     "sektor": "Sağlık",
     "reddedilenler": [],
+    "belliDegil": [
+      "veriIsleyenKaynakli"
+    ],
+    "alanModeli": "claude-opus-5-5",
     "model": "claude-opus-5-5",
     "kisiSayisiYok": true
   },
@@ -1509,6 +1560,10 @@
     "veriDetayi": "Kimlik, iletişim, lokasyon, özlük, hukuki işlem, müşteri işlem, işlem güvenliği, risk yönetimi, finans, mesleki deneyim, pazarlama ve dernek üyeliği",
     "sektor": "Sağlık",
     "reddedilenler": [],
+    "belliDegil": [
+      "veriIsleyenKaynakli"
+    ],
+    "alanModeli": "claude-opus-5-5",
     "model": "claude-opus-5-5",
     "kisiSayisiYok": true
   },
@@ -1528,8 +1583,9 @@
     ],
     "veriDetayi": "Kimlik, iletişim, özlük, müşteri işlem, işlem güvenliği ve finans verileri",
     "veriIsleyenKaynakli": false,
-    "sektor": "Diğer",
+    "sektor": "Perakende ve E-Ticaret",
     "reddedilenler": [],
+    "alanModeli": "claude-opus-5-5",
     "model": "claude-opus-5-5",
     "kisiSayisiYok": true
   },
@@ -1586,6 +1642,7 @@
     "veriIsleyenKaynakli": false,
     "sektor": "Perakende ve E-Ticaret",
     "reddedilenler": [],
+    "alanModeli": "claude-opus-5-5",
     "model": "claude-opus-5-5"
   },
   "kvkk-6961": {
@@ -1641,6 +1698,7 @@
     "veriIsleyenKaynakli": false,
     "sektor": "Perakende ve E-Ticaret",
     "reddedilenler": [],
+    "alanModeli": "claude-opus-5-5",
     "model": "claude-opus-5-5",
     "kisiSayisiYok": true
   },
@@ -1658,8 +1716,10 @@
       "Sağlık (Özel Nitelikli)"
     ],
     "veriDetayi": "Kimlik, iletişim, doğum tarihi, 2015 yılına ait şifreler, ırk ve etnik köken, siyasi düşünce, sendika üyeliği, sağlık bilgileri",
+    "veriIsleyenKaynakli": false,
     "sektor": "Diğer",
     "reddedilenler": [],
+    "alanModeli": "claude-opus-5-5",
     "model": "claude-opus-5-5"
   },
   "kvkk-6969": {
@@ -1675,8 +1735,9 @@
     ],
     "veriDetayi": "Ad, soyad, e-posta, kullanıcı adı ve şifre",
     "veriIsleyenKaynakli": false,
-    "sektor": "Perakende ve E-Ticaret",
+    "sektor": "Telekom ve Teknoloji",
     "reddedilenler": [],
+    "alanModeli": "claude-opus-5-5",
     "model": "claude-opus-5-5"
   },
   "kvkk-6970": {
@@ -1693,6 +1754,10 @@
     "veriDetayi": "Ad-soyad, doğum tarihi, TC kimlik no, kullanıcı numarası; e-posta, cep telefonu, adres; IP adresi, son giriş tarihi, PBKDF2 ile maskelenmiş giriş şifreleri",
     "sektor": "Finans ve Sigorta",
     "reddedilenler": [],
+    "belliDegil": [
+      "veriIsleyenKaynakli"
+    ],
+    "alanModeli": "claude-opus-5-5",
     "model": "claude-opus-5-5"
   },
   "kvkk-6973": {
@@ -1733,8 +1798,9 @@
     ],
     "veriDetayi": "Kimlik, iletişim, özlük, hukuki işlem, müşteri işlem, işlem güvenliği, finans, mesleki deneyim, görsel ve işitsel kayıtlar",
     "veriIsleyenKaynakli": false,
-    "sektor": "Diğer",
+    "sektor": "Finans ve Sigorta",
     "reddedilenler": [],
+    "alanModeli": "claude-opus-5-5",
     "model": "claude-opus-5-5"
   },
   "kvkk-6978": {
@@ -1751,6 +1817,10 @@
     "veriDetayi": "Hastanın ismi; sağlık hizmetine ait öncesi-sonrası fotoğraflar",
     "sektor": "Sağlık",
     "reddedilenler": [],
+    "belliDegil": [
+      "veriIsleyenKaynakli"
+    ],
+    "alanModeli": "claude-opus-5-5",
     "model": "claude-opus-5-5"
   },
   "kvkk-6991": {
@@ -1790,8 +1860,9 @@
     ],
     "veriDetayi": "Ad-soyad, e-posta ve adres",
     "veriIsleyenKaynakli": false,
-    "sektor": "Diğer",
+    "sektor": "Perakende ve E-Ticaret",
     "reddedilenler": [],
+    "alanModeli": "claude-opus-5-5",
     "model": "claude-opus-5-5"
   },
   "kvkk-7004": {
@@ -1884,6 +1955,10 @@
     "veriDetayi": "Ad soyad, kimlik numarası, telefon, doğum tarihi, adres ve meslek bilgileri (doğum tarihi, adres, meslek alanlarının doluluğu yüzde on civarında)",
     "sektor": "Finans ve Sigorta",
     "reddedilenler": [],
+    "belliDegil": [
+      "veriIsleyenKaynakli"
+    ],
+    "alanModeli": "claude-opus-5-5",
     "model": "claude-opus-5-5",
     "kisiSayisiYok": true
   },
@@ -1905,6 +1980,7 @@
     "veriIsleyenKaynakli": false,
     "sektor": "Diğer",
     "reddedilenler": [],
+    "alanModeli": "claude-opus-5-5",
     "model": "claude-opus-5-5"
   },
   "kvkk-7034": {
@@ -1966,6 +2042,7 @@
     "veriIsleyenKaynakli": false,
     "sektor": "Diğer",
     "reddedilenler": [],
+    "alanModeli": "claude-opus-5-5",
     "model": "claude-opus-5-5"
   },
   "kvkk-7041": {
@@ -1981,8 +2058,9 @@
     ],
     "veriDetayi": "Ad, soyad, e-posta ve mobil telefon",
     "veriIsleyenKaynakli": false,
-    "sektor": "Diğer",
+    "sektor": "Perakende ve E-Ticaret",
     "reddedilenler": [],
+    "alanModeli": "claude-opus-5-5",
     "model": "claude-opus-5-5"
   },
   "kvkk-7042": {
@@ -2092,8 +2170,9 @@
     ],
     "veriDetayi": "Ad, soyad, iş iletişim ve iletişim bilgileri (adres, telefon, e-posta), fotoğraf (çok az kişi için), video (4 kişi)",
     "veriIsleyenKaynakli": false,
-    "sektor": "Diğer",
+    "sektor": "Sanayi ve İnşaat",
     "reddedilenler": [],
+    "alanModeli": "claude-opus-5-5",
     "model": "claude-opus-5-5",
     "kisiSayisiYok": true
   },
@@ -2130,8 +2209,9 @@
     ],
     "veriDetayi": "Müşterilerin kimlik, müşteri işlem ve finans verileri",
     "veriIsleyenKaynakli": false,
-    "sektor": "Diğer",
+    "sektor": "Finans ve Sigorta",
     "reddedilenler": [],
+    "alanModeli": "claude-opus-5-5",
     "model": "claude-opus-5-5"
   },
   "kvkk-7079": {
@@ -2142,8 +2222,10 @@
     "tespitTarihi": "2021-11-08",
     "etkilenenKisiDokum": "Kişi grupları ve sayısı henüz tespit edilemedi",
     "veriKategorileri": [],
+    "veriIsleyenKaynakli": false,
     "sektor": "Perakende ve E-Ticaret",
     "reddedilenler": [],
+    "alanModeli": "claude-opus-5-5",
     "model": "claude-opus-5-5",
     "kisiSayisiYok": true
   },
@@ -2207,6 +2289,7 @@
     "veriIsleyenKaynakli": false,
     "sektor": "Telekom ve Teknoloji",
     "reddedilenler": [],
+    "alanModeli": "claude-opus-5-5",
     "model": "claude-opus-5-5"
   },
   "kvkk-7128": {
@@ -2336,6 +2419,7 @@
     "veriIsleyenKaynakli": false,
     "sektor": "Diğer",
     "reddedilenler": [],
+    "alanModeli": "claude-opus-5-5",
     "model": "claude-opus-5-5"
   },
   "kvkk-7183": {
@@ -2394,6 +2478,7 @@
     "veriIsleyenKaynakli": false,
     "sektor": "Ulaşım ve Lojistik",
     "reddedilenler": [],
+    "alanModeli": "claude-opus-5-5",
     "model": "claude-opus-5-5",
     "kisiSayisiYok": true
   },
@@ -2526,8 +2611,9 @@
     ],
     "veriDetayi": "Argeportal, EBYS, eBA, PDKS, Logo yazılım ve ortak alandaki kimlik, iletişim, lokasyon, özlük, müşteri işlem, finans, mesleki deneyim bilgileri",
     "veriIsleyenKaynakli": false,
-    "sektor": "Diğer",
+    "sektor": "Telekom ve Teknoloji",
     "reddedilenler": [],
+    "alanModeli": "claude-opus-5-5",
     "model": "claude-opus-5-5",
     "kisiSayisiYok": true
   },
@@ -2591,8 +2677,9 @@
     ],
     "veriDetayi": "Kimlik, iletişim, lokasyon, özlük, müşteri işlem, finans, mesleki deneyim, görsel ve işitsel kayıtlar",
     "veriIsleyenKaynakli": false,
-    "sektor": "Diğer",
+    "sektor": "Sanayi ve İnşaat",
     "reddedilenler": [],
+    "alanModeli": "claude-opus-5-5",
     "model": "claude-opus-5-5"
   },
   "kvkk-7342": {
@@ -2629,6 +2716,10 @@
     "veriDetayi": "İsim, soyisim, cinsiyet, telefon, e-mail, müşteri id\u0027si, siteye üyelik tarihi",
     "sektor": "Perakende ve E-Ticaret",
     "reddedilenler": [],
+    "belliDegil": [
+      "veriIsleyenKaynakli"
+    ],
+    "alanModeli": "claude-opus-5-5",
     "model": "claude-opus-5-5"
   },
   "kvkk-7387": {
@@ -2663,6 +2754,7 @@
     "veriIsleyenKaynakli": false,
     "sektor": "Sanayi ve İnşaat",
     "reddedilenler": [],
+    "alanModeli": "claude-opus-5-5",
     "model": "claude-opus-5-5",
     "kisiSayisiYok": true
   },
@@ -2733,6 +2825,7 @@
     "veriIsleyenKaynakli": false,
     "sektor": "Kamu",
     "reddedilenler": [],
+    "alanModeli": "claude-opus-5-5",
     "model": "claude-opus-5-5"
   },
   "kvkk-7403": {
@@ -2750,8 +2843,9 @@
     ],
     "veriDetayi": "İsim-soy isim, telefon numarası, profil fotoğrafı",
     "veriIsleyenKaynakli": false,
-    "sektor": "Diğer",
+    "sektor": "Sanayi ve İnşaat",
     "reddedilenler": [],
+    "alanModeli": "claude-opus-5-5",
     "model": "claude-opus-5-5"
   },
   "kvkk-7416": {
@@ -2808,8 +2902,9 @@
     ],
     "veriDetayi": "Tüzel kişi müşterilerin ticari verileri içindeki ad, soyad, e-posta, telefon, fatura ve ticari kayıtlar",
     "veriIsleyenKaynakli": false,
-    "sektor": "Diğer",
+    "sektor": "Finans ve Sigorta",
     "reddedilenler": [],
+    "alanModeli": "claude-opus-5-5",
     "model": "claude-opus-5-5",
     "kisiSayisiYok": true
   },
@@ -2827,8 +2922,9 @@
     ],
     "veriDetayi": "Anne kızlık soyadı, cilt seri no gibi kimlik ve üyelik işlemlerine ait bilgiler",
     "veriIsleyenKaynakli": false,
-    "sektor": "Diğer",
+    "sektor": "Finans ve Sigorta",
     "reddedilenler": [],
+    "alanModeli": "claude-opus-5-5",
     "model": "claude-opus-5-5",
     "kisiSayisiYok": true
   },
@@ -2869,6 +2965,10 @@
     "veriDetayi": "Sistemin test kısmındaki ad, soyad, e-posta adresi, cep telefonu numarası ve adres ID\u0027si",
     "sektor": "Perakende ve E-Ticaret",
     "reddedilenler": [],
+    "belliDegil": [
+      "veriIsleyenKaynakli"
+    ],
+    "alanModeli": "claude-opus-5-5",
     "model": "claude-opus-5-5"
   },
   "kvkk-7451": {
@@ -2926,6 +3026,10 @@
     "veriDetayi": "Ad, soyad, kullanıcı adı, kullanıcı şifresi; 380 kişinin kredi kartı ilk 4 ve son 4 hanesi ile kartın ait olduğu banka",
     "sektor": "Perakende ve E-Ticaret",
     "reddedilenler": [],
+    "belliDegil": [
+      "veriIsleyenKaynakli"
+    ],
+    "alanModeli": "claude-opus-5-5",
     "model": "claude-opus-5-5"
   },
   "kvkk-7474": {
@@ -2986,8 +3090,10 @@
       "İletişim"
     ],
     "veriDetayi": "Ücretsiz üyeler: ad, soyad, e-posta; ücretli aboneler: ad, soyad, e-posta, TC kimlik no, adres, telefon",
+    "veriIsleyenKaynakli": false,
     "sektor": "Diğer",
     "reddedilenler": [],
+    "alanModeli": "claude-opus-5-5",
     "model": "claude-opus-5-5",
     "kisiSayisiYok": true
   },
@@ -3013,8 +3119,9 @@
     ],
     "veriDetayi": "Kimlik, iletişim, özlük, hukuki işlem, müşteri işlem, işlem güvenliği, finans, mesleki deneyim, pazarlama, görsel işitsel kayıtlar, sağlık, ceza mahkûmiyeti ve güvenlik tedbirleri",
     "veriIsleyenKaynakli": false,
-    "sektor": "Diğer",
+    "sektor": "Sanayi ve İnşaat",
     "reddedilenler": [],
+    "alanModeli": "claude-opus-5-5",
     "model": "claude-opus-5-5",
     "kisiSayisiYok": true
   },
@@ -3040,8 +3147,9 @@
     ],
     "veriDetayi": "Kimlik, iletişim, özlük, hukuki işlem, müşteri işlem, işlem güvenliği, finans, mesleki deneyim, pazarlama, sağlık ile ceza mahkûmiyeti ve güvenlik tedbirleri verileri",
     "veriIsleyenKaynakli": false,
-    "sektor": "Diğer",
+    "sektor": "Turizm ve Konaklama",
     "reddedilenler": [],
+    "alanModeli": "claude-opus-5-5",
     "model": "claude-opus-5-5",
     "kisiSayisiYok": true
   },
@@ -3133,6 +3241,10 @@
     "veriDetayi": "Kimlik, e-posta, işlem güvenliği; kullanıcı kimliği, kullanıcı adı, cinsiyet, puanlar, kayıt tarihi, son ziyaret zamanı, kayıt ve son ziyaret IP adresleri",
     "sektor": "Telekom ve Teknoloji",
     "reddedilenler": [],
+    "belliDegil": [
+      "veriIsleyenKaynakli"
+    ],
+    "alanModeli": "claude-opus-5-5",
     "model": "claude-opus-5-5"
   },
   "kvkk-7511": {
@@ -3149,8 +3261,9 @@
     ],
     "veriDetayi": "Kimlik, iletişim, özlük, müşteri işlem bilgileri",
     "veriIsleyenKaynakli": false,
-    "sektor": "Sanayi ve İnşaat",
+    "sektor": "Perakende ve E-Ticaret",
     "reddedilenler": [],
+    "alanModeli": "claude-opus-5-5",
     "model": "claude-opus-5-5",
     "kisiSayisiYok": true
   },
@@ -3227,6 +3340,10 @@
     "veriDetayi": "İletişim bilgisi",
     "sektor": "Perakende ve E-Ticaret",
     "reddedilenler": [],
+    "belliDegil": [
+      "veriIsleyenKaynakli"
+    ],
+    "alanModeli": "claude-opus-5-5",
     "model": "claude-opus-5-5",
     "kisiSayisiYok": true
   },
@@ -3285,6 +3402,10 @@
     "veriDetayi": "Kullanıcılar: ad, soyad, TC kimlik no, cinsiyet, GSM, e-posta, teslimat adresi, müşteri numarası, sipariş bilgileri, son giriş tarihi ve konumu; kuryeler: ad, soyad, GSM, profil fotoğrafı, anlık konum, çalışan numarası",
     "sektor": "Perakende ve E-Ticaret",
     "reddedilenler": [],
+    "belliDegil": [
+      "veriIsleyenKaynakli"
+    ],
+    "alanModeli": "claude-opus-5-5",
     "model": "claude-opus-5-5"
   },
   "kvkk-7549": {
@@ -3304,6 +3425,7 @@
     "veriIsleyenKaynakli": false,
     "sektor": "Perakende ve E-Ticaret",
     "reddedilenler": [],
+    "alanModeli": "claude-opus-5-5",
     "model": "claude-opus-5-5"
   },
   "kvkk-7556": {
@@ -3372,6 +3494,7 @@
     "veriIsleyenKaynakli": false,
     "sektor": "Diğer",
     "reddedilenler": [],
+    "alanModeli": "claude-opus-5-5",
     "model": "claude-opus-5-5",
     "kisiSayisiYok": true
   },
@@ -3394,8 +3517,9 @@
     ],
     "veriDetayi": "İletişim, lokasyon, hukuki işlem, müşteri işlem, işlem güvenliği, risk yönetimi, pazarlama, ceza mahkumiyeti ve güvenlik tedbirleri",
     "veriIsleyenKaynakli": true,
-    "sektor": "Diğer",
+    "sektor": "Sanayi ve İnşaat",
     "reddedilenler": [],
+    "alanModeli": "claude-opus-5-5",
     "model": "claude-opus-5-5",
     "kisiSayisiYok": true
   },
@@ -3410,8 +3534,9 @@
     ],
     "veriDetayi": "Ad, soyad, TC kimlik numarası ve işyeri sicil numarası",
     "veriIsleyenKaynakli": false,
-    "sektor": "Eğitim",
+    "sektor": "Telekom ve Teknoloji",
     "reddedilenler": [],
+    "alanModeli": "claude-opus-5-5",
     "model": "claude-opus-5-5",
     "kisiSayisiYok": true
   },
@@ -3467,6 +3592,10 @@
     "veriDetayi": "Ad soyad, rezervasyon tarihi, telefon numarası, e-posta adresi",
     "sektor": "Turizm ve Konaklama",
     "reddedilenler": [],
+    "belliDegil": [
+      "veriIsleyenKaynakli"
+    ],
+    "alanModeli": "claude-opus-5-5",
     "model": "claude-opus-5-5"
   },
   "kvkk-7638": {
@@ -3501,8 +3630,9 @@
     ],
     "veriDetayi": "TCKN, ad, soyad ve e-posta",
     "veriIsleyenKaynakli": true,
-    "sektor": "Diğer",
+    "sektor": "Sanayi ve İnşaat",
     "reddedilenler": [],
+    "alanModeli": "claude-opus-5-5",
     "model": "claude-opus-5-5"
   },
   "kvkk-7640": {
@@ -3537,8 +3667,9 @@
     ],
     "veriDetayi": "TCKN, ad, soyad, e-posta ve telefon",
     "veriIsleyenKaynakli": true,
-    "sektor": "Diğer",
+    "sektor": "Sanayi ve İnşaat",
     "reddedilenler": [],
+    "alanModeli": "claude-opus-5-5",
     "model": "claude-opus-5-5"
   },
   "kvkk-7642": {
@@ -3573,8 +3704,9 @@
     ],
     "veriDetayi": "Ad, soyad ve telefon",
     "veriIsleyenKaynakli": true,
-    "sektor": "Diğer",
+    "sektor": "Sanayi ve İnşaat",
     "reddedilenler": [],
+    "alanModeli": "claude-opus-5-5",
     "model": "claude-opus-5-5"
   },
   "kvkk-7644": {
@@ -3719,6 +3851,7 @@
     "veriIsleyenKaynakli": true,
     "sektor": "Perakende ve E-Ticaret",
     "reddedilenler": [],
+    "alanModeli": "claude-opus-5-5",
     "model": "claude-opus-5-5",
     "kisiSayisiYok": true
   },
@@ -3760,6 +3893,7 @@
     "veriIsleyenKaynakli": true,
     "sektor": "Ulaşım ve Lojistik",
     "reddedilenler": [],
+    "alanModeli": "claude-opus-5-5",
     "model": "claude-opus-5-5"
   },
   "kvkk-7689": {
@@ -3846,8 +3980,9 @@
     ],
     "veriDetayi": "Kimlik, iletişim, müşteri işlem, görsel ve işitsel kayıtlar",
     "veriIsleyenKaynakli": true,
-    "sektor": "Diğer",
+    "sektor": "Perakende ve E-Ticaret",
     "reddedilenler": [],
+    "alanModeli": "claude-opus-5-5",
     "model": "claude-opus-5-5"
   },
   "kvkk-7704": {
@@ -3875,8 +4010,9 @@
     "etkilenenKisiDokum": "Etkilenen kişi ve kayıt sayısı henüz tespit edilemedi",
     "veriKategorileri": [],
     "veriIsleyenKaynakli": true,
-    "sektor": "Diğer",
+    "sektor": "Sanayi ve İnşaat",
     "reddedilenler": [],
+    "alanModeli": "claude-opus-5-5",
     "model": "claude-opus-5-5",
     "kisiSayisiYok": true
   },
@@ -3888,8 +4024,9 @@
     "etkilenenKisiDokum": "Etkilenen kişi ve kayıt sayısı henüz tespit edilemedi",
     "veriKategorileri": [],
     "veriIsleyenKaynakli": true,
-    "sektor": "Diğer",
+    "sektor": "Sanayi ve İnşaat",
     "reddedilenler": [],
+    "alanModeli": "claude-opus-5-5",
     "model": "claude-opus-5-5",
     "kisiSayisiYok": true
   },
@@ -3926,6 +4063,10 @@
     "veriDetayi": "İsim, soyisim, e-mail adresi, cep telefonu veya sabit hat numarası, doğum tarihi",
     "sektor": "Perakende ve E-Ticaret",
     "reddedilenler": [],
+    "belliDegil": [
+      "veriIsleyenKaynakli"
+    ],
+    "alanModeli": "claude-opus-5-5",
     "model": "claude-opus-5-5"
   },
   "kvkk-7717": {
@@ -4015,8 +4156,9 @@
     ],
     "veriDetayi": "İsim, adres, telefon, e-posta, IBAN, banka bilgileri, VIN, plaka, araç bilgileri, randevu bilgileri, bayi ve depo verileri, ihale detayları",
     "veriIsleyenKaynakli": false,
-    "sektor": "Perakende ve E-Ticaret",
+    "sektor": "Sanayi ve İnşaat",
     "reddedilenler": [],
+    "alanModeli": "claude-opus-5-5",
     "model": "claude-opus-5-5"
   },
   "kvkk-7738": {
@@ -4063,6 +4205,7 @@
     "veriIsleyenKaynakli": false,
     "sektor": "Diğer",
     "reddedilenler": [],
+    "alanModeli": "claude-opus-5-5",
     "model": "claude-opus-5-5",
     "kisiSayisiYok": true
   },
@@ -4165,6 +4308,7 @@
     "veriIsleyenKaynakli": false,
     "sektor": "Diğer",
     "reddedilenler": [],
+    "alanModeli": "claude-opus-5-5",
     "model": "claude-opus-5-5"
   },
   "kvkk-7836": {
@@ -4368,6 +4512,7 @@
     "veriIsleyenKaynakli": false,
     "sektor": "Diğer",
     "reddedilenler": [],
+    "alanModeli": "claude-opus-5-5",
     "model": "claude-opus-5-5",
     "kisiSayisiYok": true
   },
@@ -4464,6 +4609,7 @@
     "veriIsleyenKaynakli": false,
     "sektor": "Diğer",
     "reddedilenler": [],
+    "alanModeli": "claude-opus-5-5",
     "model": "claude-opus-5-5",
     "kisiSayisiYok": true
   },
@@ -4528,6 +4674,7 @@
     "veriIsleyenKaynakli": false,
     "sektor": "Sanayi ve İnşaat",
     "reddedilenler": [],
+    "alanModeli": "claude-opus-5-5",
     "model": "claude-opus-5-5",
     "kisiSayisiYok": true
   },
@@ -4572,6 +4719,7 @@
     "veriIsleyenKaynakli": true,
     "sektor": "Perakende ve E-Ticaret",
     "reddedilenler": [],
+    "alanModeli": "claude-opus-5-5",
     "model": "claude-opus-5-5",
     "kisiSayisiYok": true
   },
@@ -4716,8 +4864,9 @@
     ],
     "veriDetayi": "Ad, soyad, TCKN; adres, telefon, e-posta; rezervasyon tarihi, kiralama süresi ve bedeli",
     "veriIsleyenKaynakli": false,
-    "sektor": "Diğer",
+    "sektor": "Ulaşım ve Lojistik",
     "reddedilenler": [],
+    "alanModeli": "claude-opus-5-5",
     "model": "claude-opus-5-5"
   },
   "kvkk-7924": {
@@ -4772,6 +4921,10 @@
     "veriDetayi": "İletişim (e-posta) bilgisi",
     "sektor": "Ulaşım ve Lojistik",
     "reddedilenler": [],
+    "belliDegil": [
+      "veriIsleyenKaynakli"
+    ],
+    "alanModeli": "claude-opus-5-5",
     "model": "claude-opus-5-5",
     "kisiSayisiYok": true
   },
@@ -4912,6 +5065,10 @@
     "veriDetayi": "Yatay geçiş, sağlık kültür spor kayıt, halı saha rezervasyon ve formasyon tablolarındaki T.C. kimlik no, ad, soyad, adres, telefon, e-posta",
     "sektor": "Eğitim",
     "reddedilenler": [],
+    "belliDegil": [
+      "veriIsleyenKaynakli"
+    ],
+    "alanModeli": "claude-opus-5-5",
     "model": "claude-opus-5-5"
   },
   "kvkk-8041": {
@@ -4974,8 +5131,12 @@
     "tespitTarihi": "2024-12-10",
     "etkilenenKisiDokum": "Etkilenen kişi sayısı henüz tespit edilemedi.",
     "veriKategorileri": [],
-    "sektor": "Diğer",
+    "sektor": "Sanayi ve İnşaat",
     "reddedilenler": [],
+    "belliDegil": [
+      "veriIsleyenKaynakli"
+    ],
+    "alanModeli": "claude-opus-5-5",
     "model": "claude-opus-5-5",
     "kisiSayisiYok": true
   },
@@ -4996,6 +5157,10 @@
     "veriDetayi": "Ad soyad, T.C. no, doğum tarihi, anne-baba adı, doğum yeri, e-posta, telefon, kurumsal sicil no, unvan, ders programı dosyaları ve lokasyon verileri",
     "sektor": "Eğitim",
     "reddedilenler": [],
+    "belliDegil": [
+      "veriIsleyenKaynakli"
+    ],
+    "alanModeli": "claude-opus-5-5",
     "model": "claude-opus-5-5"
   },
   "kvkk-8167": {
@@ -5015,6 +5180,10 @@
     "veriDetayi": "Kullanıcı adı, ad, soyad ve iletişim bilgisi",
     "sektor": "Telekom ve Teknoloji",
     "reddedilenler": [],
+    "belliDegil": [
+      "veriIsleyenKaynakli"
+    ],
+    "alanModeli": "claude-opus-5-5",
     "model": "claude-opus-5-5"
   },
   "kvkk-8168": {
@@ -5150,6 +5319,7 @@
     "veriIsleyenKaynakli": false,
     "sektor": "Diğer",
     "reddedilenler": [],
+    "alanModeli": "claude-opus-5-5",
     "model": "claude-opus-5-5"
   },
   "kvkk-8292": {
@@ -5166,6 +5336,10 @@
     "veriDetayi": "Ad, soyad, telefon, adres ve sipariş bilgileri",
     "sektor": "Perakende ve E-Ticaret",
     "reddedilenler": [],
+    "belliDegil": [
+      "veriIsleyenKaynakli"
+    ],
+    "alanModeli": "claude-opus-5-5",
     "model": "claude-opus-5-5",
     "kisiSayisiYok": true
   },
@@ -5225,6 +5399,7 @@
     "veriIsleyenKaynakli": false,
     "sektor": "Sanayi ve İnşaat",
     "reddedilenler": [],
+    "alanModeli": "claude-opus-5-5",
     "model": "claude-opus-5-5"
   },
   "kvkk-8313": {
@@ -5263,6 +5438,10 @@
     "veriDetayi": "İsim, e-posta, cinsiyet, doğum tarihi, telefon numarası (her müşteri için tüm veri tipleri etkilenmedi)",
     "sektor": "Perakende ve E-Ticaret",
     "reddedilenler": [],
+    "belliDegil": [
+      "veriIsleyenKaynakli"
+    ],
+    "alanModeli": "claude-opus-5-5",
     "model": "claude-opus-5-5"
   },
   "kvkk-8323": {
@@ -5283,6 +5462,7 @@
     "veriIsleyenKaynakli": false,
     "sektor": "Ulaşım ve Lojistik",
     "reddedilenler": [],
+    "alanModeli": "claude-opus-5-5",
     "model": "claude-opus-5-5",
     "kisiSayisiYok": true
   },
@@ -5302,6 +5482,10 @@
     "veriDetayi": "İsim, e-posta, ülke bilgisi, müşteri kimliği, doğum tarihi",
     "sektor": "Perakende ve E-Ticaret",
     "reddedilenler": [],
+    "belliDegil": [
+      "veriIsleyenKaynakli"
+    ],
+    "alanModeli": "claude-opus-5-5",
     "model": "claude-opus-5-5"
   },
   "kvkk-8325": {
@@ -5343,6 +5527,10 @@
     "veriDetayi": "Çalışan/danışman dizini: ad, iletişim, unvan, yönetici bilgileri, kullanıcı adları, karma şifreler; ihtimalen müşteri adları, iletişim, yaş, satış verileri, cinsiyet",
     "sektor": "Perakende ve E-Ticaret",
     "reddedilenler": [],
+    "belliDegil": [
+      "veriIsleyenKaynakli"
+    ],
+    "alanModeli": "claude-opus-5-5",
     "model": "claude-opus-5-5",
     "kisiSayisiYok": true
   },
@@ -5361,6 +5549,10 @@
     "veriDetayi": "Kimlik, iletişim ve sağlık bilgileri",
     "sektor": "Sağlık",
     "reddedilenler": [],
+    "belliDegil": [
+      "veriIsleyenKaynakli"
+    ],
+    "alanModeli": "claude-opus-5-5",
     "model": "claude-opus-5-5"
   },
   "kvkk-8342": {
@@ -5376,8 +5568,10 @@
       "İletişim"
     ],
     "veriDetayi": "Kimlik ve iletişim verileri",
+    "veriIsleyenKaynakli": true,
     "sektor": "Perakende ve E-Ticaret",
     "reddedilenler": [],
+    "alanModeli": "claude-opus-5-5",
     "model": "claude-opus-5-5"
   },
   "kvkk-8344": {
@@ -5428,6 +5622,10 @@
     "veriDetayi": "Kimlik, iletişim ve müşteri işlem verileri",
     "sektor": "Turizm ve Konaklama",
     "reddedilenler": [],
+    "belliDegil": [
+      "veriIsleyenKaynakli"
+    ],
+    "alanModeli": "claude-opus-5-5",
     "model": "claude-opus-5-5"
   },
   "kvkk-8369": {
@@ -5446,8 +5644,9 @@
     ],
     "veriDetayi": "Kimlik, iletişim, lokasyon, hukuki işlem ve işlem güvenliği verileri",
     "veriIsleyenKaynakli": false,
-    "sektor": "Diğer",
+    "sektor": "Kamu",
     "reddedilenler": [],
+    "alanModeli": "claude-opus-5-5",
     "model": "claude-opus-5-5"
   },
   "kvkk-8385": {
@@ -5464,7 +5663,12 @@
       "Finans"
     ],
     "veriDetayi": "İsim, e-posta, adres, kredi kartının son 4 hanesi, kart türü ve son kullanma tarihi",
+    "sektor": "Telekom ve Teknoloji",
     "reddedilenler": [],
+    "belliDegil": [
+      "veriIsleyenKaynakli"
+    ],
+    "alanModeli": "claude-opus-5-5",
     "model": "claude-opus-5-5"
   },
   "kvkk-8460": {
@@ -5521,8 +5725,9 @@
     ],
     "veriDetayi": "T.C. no, e-posta, telefon, adres, medeni durum, adli sicil kaydı, mesleki deneyim",
     "veriIsleyenKaynakli": false,
-    "sektor": "Diğer",
+    "sektor": "Vakıf ve Dernek",
     "reddedilenler": [],
+    "alanModeli": "claude-opus-5-5",
     "model": "claude-opus-5-5",
     "kisiSayisiYok": true
   },
@@ -5542,6 +5747,10 @@
     "veriDetayi": "Ad (soyad hariç), ülke, posta kodu, telefon numarası, e-posta adresi",
     "sektor": "Perakende ve E-Ticaret",
     "reddedilenler": [],
+    "belliDegil": [
+      "veriIsleyenKaynakli"
+    ],
+    "alanModeli": "claude-opus-5-5",
     "model": "claude-opus-5-5"
   },
   "kvkk-8557": {
@@ -5581,8 +5790,12 @@
       "Ceza Mahkûmiyeti (Özel Nitelikli)"
     ],
     "veriDetayi": "Tehdit aktörü tüm sistemlere eriştiğini belirttiği için geniş kapsamda: kimlik, iletişim, lokasyon, özlük, hukuki işlem, müşteri işlem, fiziksel mekan güvenliği, işlem güvenliği, risk yönetimi, finans, mesleki deneyim, pazarlama, görsel ve işitsel kayıtlar, sağlık bilgileri, ceza mahkumiyeti ve güvenlik tedbirleri olabileceği",
-    "sektor": "Diğer",
+    "sektor": "Ulaşım ve Lojistik",
     "reddedilenler": [],
+    "belliDegil": [
+      "veriIsleyenKaynakli"
+    ],
+    "alanModeli": "claude-opus-5-5",
     "model": "claude-opus-5-5",
     "kisiSayisiYok": true
   },
@@ -5612,6 +5825,10 @@
     "veriDetayi": "Tehdit aktörü tüm sistemlere eriştiğini belirttiği için geniş kapsamda: kimlik, iletişim, lokasyon, özlük, hukuki işlem, müşteri işlem, fiziksel mekan güvenliği, işlem güvenliği, risk yönetimi, finans, mesleki deneyim, pazarlama, görsel ve işitsel kayıtlar, sağlık bilgileri, ceza mahkumiyeti ve güvenlik tedbirleri olabileceği",
     "sektor": "Sağlık",
     "reddedilenler": [],
+    "belliDegil": [
+      "veriIsleyenKaynakli"
+    ],
+    "alanModeli": "claude-opus-5-5",
     "model": "claude-opus-5-5",
     "kisiSayisiYok": true
   },
@@ -5631,6 +5848,7 @@
     "veriIsleyenKaynakli": false,
     "sektor": "Ulaşım ve Lojistik",
     "reddedilenler": [],
+    "alanModeli": "claude-opus-5-5",
     "model": "claude-opus-5-5",
     "kisiSayisiYok": true
   },
@@ -5648,8 +5866,9 @@
     ],
     "veriDetayi": "Abone numarası, ad-soyad, kısmi adres, tüketim ve sayaç bilgileri gibi 57 veri kategorisi",
     "veriIsleyenKaynakli": false,
-    "sektor": "Diğer",
+    "sektor": "Sanayi ve İnşaat",
     "reddedilenler": [],
+    "alanModeli": "claude-opus-5-5",
     "model": "claude-opus-5-5",
     "kisiSayisiYok": true
   },
@@ -5662,6 +5881,10 @@
     "veriKategorileri": [],
     "sektor": "Eğitim",
     "reddedilenler": [],
+    "belliDegil": [
+      "veriIsleyenKaynakli"
+    ],
+    "alanModeli": "claude-opus-5-5",
     "model": "claude-opus-5-5",
     "kisiSayisiYok": true
   },
@@ -5716,8 +5939,10 @@
       "İletişim"
     ],
     "veriDetayi": "E-posta adresi, kayıtta seçilen takma isim, uygulamayla paylaşılan gönderi içerikleri",
+    "veriIsleyenKaynakli": false,
     "sektor": "Telekom ve Teknoloji",
     "reddedilenler": [],
+    "alanModeli": "claude-opus-5-5",
     "model": "claude-opus-5-5"
   },
   "kvkk-8604": {
@@ -5826,6 +6051,7 @@
     "veriIsleyenKaynakli": false,
     "sektor": "Telekom ve Teknoloji",
     "reddedilenler": [],
+    "alanModeli": "claude-opus-5-5",
     "model": "claude-opus-5-5"
   },
   "kvkk-8676": {
@@ -6013,8 +6239,9 @@
     ],
     "veriDetayi": "Kimlik, iletişim, lokasyon, özlük, hukuki işlem, finans, mesleki deneyim, pazarlama, sendika üyeliği, sağlık bilgileri, biyometrik veriler",
     "veriIsleyenKaynakli": false,
-    "sektor": "Diğer",
+    "sektor": "Kamu",
     "reddedilenler": [],
+    "alanModeli": "claude-opus-5-5",
     "model": "claude-opus-5-5",
     "kisiSayisiYok": true
   },
@@ -6031,6 +6258,10 @@
     "veriDetayi": "Sağlık bilgileri",
     "sektor": "Sağlık",
     "reddedilenler": [],
+    "belliDegil": [
+      "veriIsleyenKaynakli"
+    ],
+    "alanModeli": "claude-opus-5-5",
     "model": "claude-opus-5-5",
     "kisiSayisiYok": true
   },
@@ -6053,6 +6284,10 @@
     "veriDetayi": "Çalışanlar için ad, soyad, kimlik no, iletişim, adres, işe giriş tarihi, departman, unvan, bordro, izin, ücret, terfi bilgileri; müşteriler için ad-soyad/unvan, adres, telefon, e-posta, vergi no, hesap ve işlem, fatura, sipariş, ödeme bilgileri (2021-2024)",
     "sektor": "Sağlık",
     "reddedilenler": [],
+    "belliDegil": [
+      "veriIsleyenKaynakli"
+    ],
+    "alanModeli": "claude-opus-5-5",
     "model": "claude-opus-5-5"
   },
   "kvkk-8733": {
@@ -6108,6 +6343,10 @@
     "veriDetayi": "Ad, e-posta adresi, kullanıcı adı",
     "sektor": "Telekom ve Teknoloji",
     "reddedilenler": [],
+    "belliDegil": [
+      "veriIsleyenKaynakli"
+    ],
+    "alanModeli": "claude-opus-5-5",
     "model": "claude-opus-5-5",
     "kisiSayisiYok": true
   },
@@ -6187,6 +6426,10 @@
     "veriDetayi": "İsim, e-posta adresi, telefon numarası, adres; rezervasyon bilgileri (konaklama yerinin konumu, rezervasyon tarihleri, özel istekler vb.)",
     "sektor": "Turizm ve Konaklama",
     "reddedilenler": [],
+    "belliDegil": [
+      "veriIsleyenKaynakli"
+    ],
+    "alanModeli": "claude-opus-5-5",
     "model": "claude-opus-5-5"
   },
   "kvkk-8756": {
@@ -6208,6 +6451,7 @@
     "veriIsleyenKaynakli": false,
     "sektor": "Perakende ve E-Ticaret",
     "reddedilenler": [],
+    "alanModeli": "claude-opus-5-5",
     "model": "claude-opus-5-5",
     "kisiSayisiYok": true
   },
@@ -6231,6 +6475,7 @@
     "veriIsleyenKaynakli": true,
     "sektor": "Gıda ve Restoran",
     "reddedilenler": [],
+    "alanModeli": "claude-opus-5-5",
     "model": "claude-opus-5-5",
     "kisiSayisiYok": true
   },
@@ -6272,8 +6517,9 @@
     "etkilenenKisiGrubu": "Çalışanlar, eski çalışanlar, çalışan adayları, müşteriler, tedarikçiler, iş ortakları, yetkili kişi/temsilciler (olası)",
     "veriKategorileri": [],
     "veriIsleyenKaynakli": false,
-    "sektor": "Diğer",
+    "sektor": "Sanayi ve İnşaat",
     "reddedilenler": [],
+    "alanModeli": "claude-opus-5-5",
     "model": "claude-opus-5-5",
     "kisiSayisiYok": true
   },
@@ -6284,8 +6530,8 @@
     "tespitTarihi": "2026-06-16",
     "etkilenenKisiDokum": "Etkilenen kişi sayısı ve grupları kesin olarak belirlenemedi",
     "etkilenenKisiGrubu": "Olası: çalışanlar, eski çalışanlar, çalışan adayları, müşteriler, tedarikçiler, iş ortakları, yetkili kişi/temsilciler",
-    "veriIsleyenKaynakli": false,
     "veriKategorileri": [],
+    "veriIsleyenKaynakli": false,
     "sektor": "Sanayi ve İnşaat",
     "reddedilenler": [],
     "model": "claude-opus-5-5",
@@ -6310,6 +6556,7 @@
     "reddedilenler": [
       "başlangıç tarihi 03.06.2026 metinde yok"
     ],
+    "alanModeli": "claude-opus-5-5",
     "model": "claude-opus-5-5",
     "kisiSayisiYok": true
   },
@@ -6346,7 +6593,9 @@
     ],
     "veriDetayi": "İsim, e-posta, telefon ve kurumsal adres gibi kurumsal iletişim bilgileri; teklif ve sözleşme bilgileri dahil satış kayıtları; CRM kayıtlarındaki sınırlı kurumsal iletişimler",
     "veriIsleyenKaynakli": true,
+    "sektor": "Telekom ve Teknoloji",
     "reddedilenler": [],
+    "alanModeli": "claude-opus-5-5",
     "model": "claude-opus-5-5"
   },
   "kvkk-8789": {
@@ -6501,8 +6750,9 @@
     ],
     "veriDetayi": "Kimlik, iletişim, lokasyon, özlük, hukuki işlem, müşteri işlem, fiziksel mekan güvenliği, işlem güvenliği, risk yönetimi, finans, mesleki deneyim, görsel ve işitsel kayıtlar",
     "veriIsleyenKaynakli": false,
-    "sektor": "Diğer",
+    "sektor": "Sanayi ve İnşaat",
     "reddedilenler": [],
+    "alanModeli": "claude-opus-5-5",
     "model": "claude-opus-5-5",
     "kisiSayisiYok": true
   },
@@ -6594,8 +6844,12 @@
       "İşlem Güvenliği"
     ],
     "veriDetayi": "Ad-soyad, e-posta, Hogan/BEYT değerlendirme sonuçları (kişilik envanteri), kullanıcı adı, şifre, ünvan",
-    "sektor": "Diğer",
+    "sektor": "Sanayi ve İnşaat",
     "reddedilenler": [],
+    "belliDegil": [
+      "veriIsleyenKaynakli"
+    ],
+    "alanModeli": "claude-opus-5-5",
     "model": "claude-opus-5-5",
     "kisiSayisiYok": true
   },
@@ -6614,8 +6868,9 @@
     ],
     "veriDetayi": "Ad-soyad, adres, proje başvuru numarası, başvuru durumu, başvuru/kayıt tarihi, talep numarası; telefon ve e-posta (bütünlük)",
     "veriIsleyenKaynakli": false,
-    "sektor": "Diğer",
+    "sektor": "Sanayi ve İnşaat",
     "reddedilenler": [],
+    "alanModeli": "claude-opus-5-5",
     "model": "claude-opus-5-5"
   },
   "kvkk-8901": {
@@ -6650,8 +6905,10 @@
       "Müşteri İşlem"
     ],
     "veriDetayi": "İsim, iletişim bilgileri (adres, e-posta, telefon), doğum tarihi ve yeri, uyruk, daimî ikametgâh, cinsiyet, sadakat programı üyelik bilgileri, pasaport/kimlik kartı bilgileri, rezervasyon bilgileri ve PNR numarası, uçuş gecikme/iptal şikâyetleri, özel seyahat ihtiyaçları",
+    "veriIsleyenKaynakli": false,
     "sektor": "Ulaşım ve Lojistik",
     "reddedilenler": [],
+    "alanModeli": "claude-opus-5-5",
     "model": "claude-opus-5-5"
   },
   "kvkk-8911": {
@@ -6690,8 +6947,9 @@
     ],
     "veriDetayi": "Kimlik, iletişim, özlük, işlem güvenliği ve mesleki deneyim verileri; sızdırma olup olmadığı tespit edilemedi",
     "veriIsleyenKaynakli": false,
-    "sektor": "Diğer",
+    "sektor": "Telekom ve Teknoloji",
     "reddedilenler": [],
+    "alanModeli": "claude-opus-5-5",
     "model": "claude-opus-5-5"
   },
   "kvkk-8914": {
@@ -6729,6 +6987,7 @@
     "veriIsleyenKaynakli": true,
     "sektor": "Perakende ve E-Ticaret",
     "reddedilenler": [],
+    "alanModeli": "claude-opus-5-5",
     "model": "claude-opus-5-5",
     "kisiSayisiYok": true
   },
@@ -6892,6 +7151,7 @@
     "veriIsleyenKaynakli": false,
     "sektor": "Telekom ve Teknoloji",
     "reddedilenler": [],
+    "alanModeli": "claude-opus-5-5",
     "model": "claude-opus-5-5"
   },
   "kvkk-8927": {
@@ -6983,6 +7243,7 @@
     "veriIsleyenKaynakli": true,
     "sektor": "Perakende ve E-Ticaret",
     "reddedilenler": [],
+    "alanModeli": "claude-opus-5-5",
     "model": "claude-opus-5-5",
     "kisiSayisiYok": true
   },
@@ -7054,6 +7315,7 @@
     "veriIsleyenKaynakli": true,
     "sektor": "Perakende ve E-Ticaret",
     "reddedilenler": [],
+    "alanModeli": "claude-opus-5-5",
     "model": "claude-opus-5-5",
     "kisiSayisiYok": true
   },
@@ -7089,6 +7351,7 @@
     "veriIsleyenKaynakli": true,
     "sektor": "Perakende ve E-Ticaret",
     "reddedilenler": [],
+    "alanModeli": "claude-opus-5-5",
     "model": "claude-opus-5-5",
     "kisiSayisiYok": true
   },
@@ -7284,8 +7547,9 @@
     ],
     "veriDetayi": "E-posta hesapları, parola ve kullanıcıların ad-soyad bilgileri",
     "veriIsleyenKaynakli": false,
-    "sektor": "Vakıf ve Dernek",
+    "sektor": "Kamu",
     "reddedilenler": [],
+    "alanModeli": "claude-opus-5-5",
     "model": "claude-opus-5-5"
   },
   "kvkk-8950": {
@@ -7409,6 +7673,7 @@
     "veriIsleyenKaynakli": true,
     "sektor": "Perakende ve E-Ticaret",
     "reddedilenler": [],
+    "alanModeli": "claude-opus-5-5",
     "model": "claude-opus-5-5",
     "kisiSayisiYok": true
   },
@@ -7441,6 +7706,7 @@
     "veriIsleyenKaynakli": true,
     "sektor": "Turizm ve Konaklama",
     "reddedilenler": [],
+    "alanModeli": "claude-opus-5-5",
     "model": "claude-opus-5-5",
     "kisiSayisiYok": true
   },
@@ -7620,6 +7886,7 @@
     "veriIsleyenKaynakli": true,
     "sektor": "Perakende ve E-Ticaret",
     "reddedilenler": [],
+    "alanModeli": "claude-opus-5-5",
     "model": "claude-opus-5-5"
   },
   "kvkk-8971": {
@@ -7654,6 +7921,7 @@
     "veriIsleyenKaynakli": true,
     "sektor": "Perakende ve E-Ticaret",
     "reddedilenler": [],
+    "alanModeli": "claude-opus-5-5",
     "model": "claude-opus-5-5"
   },
   "kvkk-8973": {
@@ -7671,6 +7939,7 @@
     "veriIsleyenKaynakli": true,
     "sektor": "Perakende ve E-Ticaret",
     "reddedilenler": [],
+    "alanModeli": "claude-opus-5-5",
     "model": "claude-opus-5-5",
     "kisiSayisiYok": true
   },
@@ -7690,6 +7959,7 @@
     "veriIsleyenKaynakli": true,
     "sektor": "Sanayi ve İnşaat",
     "reddedilenler": [],
+    "alanModeli": "claude-opus-5-5",
     "model": "claude-opus-5-5"
   },
   "kvkk-8975": {
@@ -7774,8 +8044,9 @@
     ],
     "veriDetayi": "Ad-soyad, e-posta adresi, telefon numarası ve hash\u0027lenmiş parola; adres bilgisinin etkilenip etkilenmediği araştırılıyor",
     "veriIsleyenKaynakli": true,
-    "sektor": "Diğer",
+    "sektor": "Gıda ve Restoran",
     "reddedilenler": [],
+    "alanModeli": "claude-opus-5-5",
     "model": "claude-opus-5-5"
   },
   "kvkk-8980": {
@@ -8021,6 +8292,7 @@
     "veriIsleyenKaynakli": true,
     "sektor": "Perakende ve E-Ticaret",
     "reddedilenler": [],
+    "alanModeli": "claude-opus-5-5",
     "model": "claude-opus-5-5",
     "kisiSayisiYok": true
   },
@@ -8371,8 +8643,10 @@
       "Görsel ve İşitsel Kayıtlar"
     ],
     "veriDetayi": "2025 yılında çalışan personel ve şirket verileri ile güncelliğini yitirmiş eski dokümantasyonlar",
+    "veriIsleyenKaynakli": false,
     "sektor": "Sanayi ve İnşaat",
     "reddedilenler": [],
+    "alanModeli": "claude-opus-5-5",
     "model": "deepseek-v4.1-flash"
   },
   "kvkk-9027": {
@@ -8431,8 +8705,10 @@
       "Görsel ve İşitsel Kayıtlar"
     ],
     "veriDetayi": "Çalışanlara ait performans değerlendirme verileri ve insan kaynakları özlük bilgileri (özlük dosyalarındaki eski tip nüfus cüzdanı suretleri üzerindeki veriler dahil), iş başvurusunda bulunmuş kişilere ait özgeçmişler (CV), çağrı merkezi hizmetleri kapsamında çağrı detay kayıtları (CDR - başka bir kişisel veriyle ilişkilendirilmemiş arayan/aranan telefon numarası) ve çağrı ses kayıtları",
+    "veriIsleyenKaynakli": false,
     "sektor": "Telekom ve Teknoloji",
     "reddedilenler": [],
+    "alanModeli": "claude-opus-5-5",
     "model": "deepseek-v4.1-flash"
   },
   "kvkk-9030": {
@@ -8450,8 +8726,10 @@
       "Görsel ve İşitsel Kayıtlar"
     ],
     "veriDetayi": "Çalışanlara ait performans değerlendirme verileri ve insan kaynakları özlük bilgileri (özlük dosyalarındaki eski tip nüfus cüzdanı suretleri üzerindeki veriler dahil), iş başvurusunda bulunmuş kişilere ait özgeçmişler (CV), çağrı merkezi kapsamında çağrı detay kayıtları (CDR - başka bir kişisel veriyle ilişkilendirilmemiş arayan/aranan telefon numarası) ve çağrı ses kayıtları",
+    "veriIsleyenKaynakli": false,
     "sektor": "Telekom ve Teknoloji",
     "reddedilenler": [],
+    "alanModeli": "claude-opus-5-5",
     "model": "deepseek-v4.1-flash"
   },
   "kvkk-9031": {
@@ -8495,8 +8773,10 @@
     "etkilenenKisiGrubu": "Öğrenciler, Personel, Ziyaretçiler",
     "veriKategorileri": [],
     "veriDetayi": "İhlalden etkilenen kişisel veri kategorileri belirlenememiştir.",
+    "veriIsleyenKaynakli": false,
     "sektor": "Eğitim",
     "reddedilenler": [],
+    "alanModeli": "claude-opus-5-5",
     "model": "deepseek-v4.1-flash"
   },
   "kvkk-9034": {
@@ -8535,6 +8815,7 @@
     "veriIsleyenKaynakli": true,
     "sektor": "Bahis ve Şans Oyunları",
     "reddedilenler": [],
+    "alanModeli": "claude-opus-5-5",
     "model": "deepseek-v4.1-flash"
   },
   "kvkk-9036": {
@@ -8573,8 +8854,9 @@
     ],
     "veriDetayi": "Lokasyon, özlük, hukuki işlem, risk yönetimi, finans, mesleki deneyim, pazarlama, görsel ve işitsel kayıtlar",
     "veriIsleyenKaynakli": false,
-    "sektor": "Diğer",
+    "sektor": "Sanayi ve İnşaat",
     "reddedilenler": [],
+    "alanModeli": "claude-opus-5-5",
     "model": "deepseek-v4.1-flash"
   },
   "kvkk-9038": {
@@ -8595,8 +8877,10 @@
       "Görsel ve İşitsel Kayıtlar"
     ],
     "veriDetayi": "Lokasyon, özlük, hukuki işlem, risk yönetimi, finans, mesleki deneyim, pazarlama, görsel ve işitsel kayıtlar.",
+    "veriIsleyenKaynakli": false,
     "sektor": "Sağlık",
     "reddedilenler": [],
+    "alanModeli": "claude-opus-5-5",
     "model": "deepseek-v4.1-flash"
   },
   "kvkk-9039": {
@@ -8632,8 +8916,9 @@
     ],
     "veriDetayi": "Kimlik, iletişim, lokasyon, müşteri işlem ve finans bilgileri",
     "veriIsleyenKaynakli": true,
-    "sektor": "Perakende ve E-Ticaret",
+    "sektor": "Gıda ve Restoran",
     "reddedilenler": [],
+    "alanModeli": "claude-opus-5-5",
     "model": "deepseek-v4.1-flash"
   },
   "kvkk-9041": {
@@ -8690,6 +8975,10 @@
     "veriDetayi": "Kimlik, iletişim, lokasyon, müşteri işlem ve finans bilgileri",
     "sektor": "Gıda ve Restoran",
     "reddedilenler": [],
+    "belliDegil": [
+      "veriIsleyenKaynakli"
+    ],
+    "alanModeli": "claude-opus-5-5",
     "model": "deepseek-v4.1-flash"
   },
   "kvkk-9064": {
@@ -8706,6 +8995,10 @@
     "veriDetayi": "Kimlik, iletişim ve lokasyon verileri",
     "sektor": "Eğitim",
     "reddedilenler": [],
+    "belliDegil": [
+      "veriIsleyenKaynakli"
+    ],
+    "alanModeli": "claude-opus-5-5",
     "model": "deepseek-v4.1-flash"
   },
   "kvkk-9065": {
@@ -8741,8 +9034,10 @@
       "Müşteri İşlem"
     ],
     "veriDetayi": "Ad-soyad ve iletişim bilgileri; etkilenen kişilerin bir kısmı için geçmiş otel konaklamalarına ilişkin detaylar",
+    "veriIsleyenKaynakli": false,
     "sektor": "Turizm ve Konaklama",
     "reddedilenler": [],
+    "alanModeli": "claude-opus-5-5",
     "model": "deepseek-v4.1-flash"
   },
   "kvkk-9067": {
@@ -8773,6 +9068,7 @@
     "veriIsleyenKaynakli": false,
     "sektor": "Vakıf ve Dernek",
     "reddedilenler": [],
+    "alanModeli": "claude-opus-5-5",
     "model": "deepseek-v4.1-flash"
   },
   "kvkk-9069": {
@@ -8788,8 +9084,10 @@
       "Sağlık (Özel Nitelikli)"
     ],
     "veriDetayi": "Kimlik verileri (ad, soyadı, T.C. kimlik numarası); iletişim verileri (telefon numarası, adres, e-posta adresi); özel nitelikli sağlık verileri (muayene, tahlil, tetkik, tanı, teşhis, reçete ve tıbbi tedavi geçmişi); finansal veriler (randevu kayıtları, faturalandırma ve SGK/özel sigorta provizyon kayıtları)",
+    "veriIsleyenKaynakli": false,
     "sektor": "Sağlık",
     "reddedilenler": [],
+    "alanModeli": "claude-opus-5-5",
     "model": "deepseek-v4.1-flash"
   },
   "kvkk-9070": {
@@ -8996,8 +9294,9 @@
     ],
     "veriDetayi": "Sınırlı örnekler üzerinde yapılan incelemelere göre ad, soyadı, telefon numarası, araç plakası ve randevu bilgileri; ayrıca chat kayıtlarında mesaj içerikleri, kayıt alanları, varsa ekler ve meta veriler",
     "veriIsleyenKaynakli": true,
-    "sektor": "Diğer",
+    "sektor": "Sanayi ve İnşaat",
     "reddedilenler": [],
+    "alanModeli": "claude-opus-5-5",
     "model": "deepseek-v4.1-flash"
   },
   "kvkk-9085": {
@@ -9064,8 +9363,9 @@
     ],
     "veriDetayi": "Kimlik, iletişim ve müşteri işlem bilgileri",
     "veriIsleyenKaynakli": true,
-    "sektor": "Diğer",
+    "sektor": "Gıda ve Restoran",
     "reddedilenler": [],
+    "alanModeli": "claude-opus-5-5",
     "model": "deepseek-v4.1-flash"
   },
   "kvkk-9089": {
@@ -9151,8 +9451,9 @@
     ],
     "veriDetayi": "Üye firma ve şahıslara ait kimlik, iletişim, üyelik ve tahsilat kayıtları dışarı aktarıldı; genel muhasebe kayıtlarının etkilenmediği belirtildi.",
     "veriIsleyenKaynakli": false,
-    "sektor": "Diğer",
+    "sektor": "Kamu",
     "reddedilenler": [],
+    "alanModeli": "claude-opus-5-5",
     "model": "deepseek-v4.1-flash"
   },
   "kvkk-9095": {
@@ -9262,8 +9563,10 @@
       "Görsel ve İşitsel Kayıtlar"
     ],
     "veriDetayi": "Kimlik, iletişim, özlük, müşteri işlem, fiziksel mekân güvenliği, işlem güvenliği, finans, görsel ve işitsel kayıtlar.",
+    "veriIsleyenKaynakli": false,
     "sektor": "Turizm ve Konaklama",
     "reddedilenler": [],
+    "alanModeli": "claude-opus-5-5",
     "model": "deepseek-v4.1-flash"
   },
   "kvkk-9136": {
@@ -9283,8 +9586,10 @@
       "Siyasi Düşünce (Özel Nitelikli)"
     ],
     "veriDetayi": "Kimlik, iletişim, lokasyon, özlük, hukuki işlem, görsel ve işitsel kayıtlar, ırk ve etnik köken, siyasi düşünce verileri etkilenmiştir.",
+    "veriIsleyenKaynakli": false,
     "sektor": "Turizm ve Konaklama",
     "reddedilenler": [],
+    "alanModeli": "claude-opus-5-5",
     "model": "deepseek-v4.1-flash"
   },
   "kvkk-9137": {
@@ -9319,8 +9624,10 @@
       "İşlem Güvenliği"
     ],
     "veriDetayi": "Kimlik, iletişim, müşteri işlem ve günlük kayıtları ile yapay zeka asistanı konuşmaları",
+    "veriIsleyenKaynakli": false,
     "sektor": "Eğitim",
     "reddedilenler": [],
+    "alanModeli": "claude-opus-5-5",
     "model": "deepseek-v4.1-flash"
   },
   "kvkk-9139": {
@@ -9335,8 +9642,10 @@
       "İletişim"
     ],
     "veriDetayi": "İletişim verileri",
-    "sektor": "Diğer",
+    "veriIsleyenKaynakli": false,
+    "sektor": "Sanayi ve İnşaat",
     "reddedilenler": [],
+    "alanModeli": "claude-opus-5-5",
     "model": "deepseek-v4.1-flash"
   },
   "kvkk-9140": {
@@ -9347,8 +9656,10 @@
     "etkilenenKisiDokum": "Etkilenen ilgili kişi sayısı henüz bilinmiyor, tespit çalışmaları devam ediyor.",
     "veriKategorileri": [],
     "veriDetayi": "Etkilenen kişisel veri kategorileri henüz bilinmiyor, tespit çalışmaları devam ediyor.",
+    "veriIsleyenKaynakli": false,
     "sektor": "Turizm ve Konaklama",
     "reddedilenler": [],
+    "alanModeli": "claude-opus-5-5",
     "model": "deepseek-v4.1-flash"
   },
   "kvkk-9141": {
@@ -9358,8 +9669,10 @@
     "tespitTarihi": "2026-11-19",
     "etkilenenKisiDokum": "Etkilenen ilgili kişi sayısı henüz bilinmiyor; tespit çalışmaları devam ediyor.",
     "veriKategorileri": [],
+    "veriIsleyenKaynakli": false,
     "sektor": "Turizm ve Konaklama",
     "reddedilenler": [],
+    "alanModeli": "claude-opus-5-5",
     "model": "deepseek-v4.1-flash"
   },
   "kvkk-9142": {
@@ -9381,8 +9694,10 @@
       "Din ve İnanç (Özel Nitelikli)"
     ],
     "veriDetayi": "Kimlik, iletişim, özlük, işlem güvenliği, finans, mesleki deneyim, görsel ve işitsel kayıtlar, felsefi inanç, din, mezhep ve diğer inançlar ile sağlık bilgileri",
+    "veriIsleyenKaynakli": false,
     "sektor": "Eğitim",
     "reddedilenler": [],
+    "alanModeli": "claude-opus-5-5",
     "model": "deepseek-v4.1-flash"
   },
   "kvkk-9143": {
@@ -9441,8 +9756,10 @@
       "Finans"
     ],
     "veriDetayi": "Kart hamili/müşteri adları, ödeme kartı numaraları, son kullanma tarihleri ve kayda bağlı olarak CVV\u0027ler, e-posta adresleri, fatura/fiziksel adresler ve posta kodları",
+    "veriIsleyenKaynakli": false,
     "sektor": "Perakende ve E-Ticaret",
     "reddedilenler": [],
+    "alanModeli": "claude-opus-5-5",
     "model": "deepseek-v4.1-flash"
   },
   "kvkk-9146": {
@@ -9464,8 +9781,9 @@
     ],
     "veriDetayi": "Kimlik (ad, soyad, doğum tarihi), İletişim (e-posta ve posta adresi), Lokasyon (ülke, IP adresleri), İşlem güvenliği (parola özetleri (hash), oturum, OAuth, parola sıfırlama ve API anahtarları), Mesleki deneyim (teknik görevli ve antrenörlerin görevleri, değerlendirmeleri ve sertifikaları), Görsel kayıtlar (üye fotoğrafları), Diğer (ulusal federasyon üyeliği, yarış kayıtları ve sonuç geçmişi), Sağlık bilgileri (etkinliklerdeki sağlık görevlileri için toplanan alerji, hastalık ve ilaç bilgileri)",
     "veriIsleyenKaynakli": false,
-    "sektor": "Diğer",
+    "sektor": "Vakıf ve Dernek",
     "reddedilenler": [],
+    "alanModeli": "claude-opus-5-5",
     "model": "deepseek-v4.1-flash"
   }
 }
