@@ -21,7 +21,7 @@ switch (komut)
 
     case "yeniden-ayristir":
     {
-        // Ayrıştırma kuralları iyileşince KVKK metni olan kayıtları (KVKK sitesi ve archive.org kopyaları)
+        // Ayrıştırma kuralları iyileşince KVKK metni olan bütün kayıtları (kaynağı ne olursa olsun)
         // kayıtlı tam metinlerden yeniden üretir.
         var arsiv = Arsiv.Yukle(Path.Combine(veri, "ihlaller.json"));
         var llmSonuclari = LlmSonuclari.Yukle(Path.Combine(veri, "llm-sonuclari.json"));
@@ -30,7 +30,8 @@ switch (komut)
         {
             var eski = arsiv.Kayitlar[k];
             var yol = Path.Combine(veri, "metinler", $"{eski.Id}.txt");
-            if (eski.Kaynak is not ("KVKK Sitesi" or WaybackAktarici.KaynakAdi) || !File.Exists(yol)) continue;
+            // Kaynağı ne olursa olsun (KVKK, archive.org, GitHub, webrecord) KVKK numarası ve metni olan her kayıt aynı işlenir.
+            if (!eski.Id.StartsWith("kvkk-") || !File.Exists(yol)) continue;
             var satirlar = File.ReadAllLines(yol);
             var govde = string.Join("\n", satirlar.SkipWhile(s => s.Length > 0).Skip(1)).Trim();
             var maddeler = satirlar.Where(s => s.StartsWith("• ")).Select(s => s[2..]).ToList();
