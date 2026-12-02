@@ -120,6 +120,7 @@ dotnet run --project src/Kvkk.Scraper -- wayback 20     # en fazla 20 kayıt (de
 - archive.org'daki KVKK duyuru kopyalarını (`kvkk.gov.tr/Icerik/...`) ve arşivlenmiş liste sayfalarını (`veri-ihlali-bildirimi?page=N`) tarar; arşivde olmayan duyuruları KVKK'nın özgün metniyle, güncel kayıtlarla aynı kurallarla ekler. Kimlik `kvkk-{İçerik No}`, `Kaynak` = `archive.org`, `KaynakUrl` = Wayback kopyası.
 - KVKK sitesinin üç tasarımı da okunur (2018–2019, 2020–2025, 2026–). 2020–2025 detay sayfalarında yayın tarihi olmadığı için tarih arşivlenmiş liste sayfalarından alınır; bulunamazsa boş kalır.
 - Detay sayfası hiç arşivlenmemiş ama liste sayfasında görünen duyurular yalnız başlık, firma ve tarihle eklenir (metin yok).
+- Adresi yalnız firma adından oluşan duyuru sayfaları (ör. `/Icerik/6829/Hanon-Automotive-...`) ilk sorguya takılmaz; liste sayfasında görülüp kopyası bulunamayan duyurular numarasıyla ayrıca sorulur. Arşivde metinsiz duran kayıtlar için okunabilir kopya bulunursa metni eklenir ve kayıt kurallarla yeniden ayrıştırılır.
 - Bugün KVKK sitesinde duran duyurulara dokunmaz (onları günlük bot ekler). Tekrar çalıştırmak güvenlidir: arşivde olanlar atlanır.
 - archive.org'u yormamak için istekler arasında 4,5 sn beklenir; ilk çalıştırma yaklaşık bir saat sürer. Yanıtlar `~/.cache/kvkk-arsiv/wayback` klasörüne önbelleklenir (`KVKK_ONBELLEK` ile değiştirilebilir); tekrar çalıştırmada aynı sayfa ikinci kez indirilmez.
 - KVKK'nın bot kontrolü sayfasını kaydetmiş kopyalar boyutundan tanınır ve atlanır.

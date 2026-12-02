@@ -63,6 +63,29 @@ public partial class WaybackAktarici(string veriKlasoru, string onbellekKlasoru)
         var dizin = await DizinAsync();
         Console.WriteLine($"    Dizinde {dizin.Count} duyuru ({dizin.Values.Count(x => x.Tarih is not null)} tanesi tarihli).");
 
+        // Adresi yalnız firma adından oluşan duyuru sayfaları (ör. /Icerik/6829/Hanon-Automotive-...) 1. adımdaki
+        // "ihlal" filtresine takılmaz. Liste sayfasında görülüp kopyası bulunamayanlar numarayla ayrıca sorulur;
+        // sayfanın gerçekten ihlal duyurusu olduğunu yine başlık kontrolü belirler.
+        var metinsiz = arsiv.Kayitlar.Where(x => x.AyristirmaYontemi == "liste").Select(x => No(x.Id)).OfType<int>().ToHashSet();
+        var sorulacak = dizin.Keys
+            .Where(no => no < canliBaslangic && !detaylar.ContainsKey(no) && (!arsiv.VarMi($"kvkk-{no}") || metinsiz.Contains(no)))
+            .Order().ToList();
+        if (sorulacak.Count > 0)
+        {
+            Console.WriteLine($"    Adresinde \"ihlal\" geçmeyen kopyalar için {sorulacak.Count} duyuru numarasıyla soruluyor…");
+            foreach (var no in sorulacak)
+            {
+                try
+                {
+                    var kopyalar = (await CdxAsync($"cdx-icerik-{no}.txt",
+                            $"{Cdx}?url=kvkk.gov.tr/Icerik/{no}/&matchType=prefix&filter=statuscode:200&fl=timestamp,original,length"))
+                        .Where(k => k.Boyut >= EnKucukBoyut).ToList();
+                    if (kopyalar.Count > 0) detaylar[no] = kopyalar;
+                }
+                catch (Exception ex) { Console.Error.WriteLine($"    ! {no}: {ex.Message}"); }
+            }
+        }
+
         var tumu = detaylar.Keys.Union(dizin.Keys).ToList();
         var adaylar = tumu.Where(no => no < canliBaslangic && !arsiv.VarMi($"kvkk-{no}")).Order().ToList();
         Console.WriteLine($"3/3 {tumu.Count} duyurudan {adaylar.Count} tanesi arşivde yok " +
@@ -94,9 +117,34 @@ public partial class WaybackAktarici(string veriKlasoru, string onbellekKlasoru)
             }
         }
 
+        // Arşivde metinsiz ("liste") duran kayıtlar: okunabilir kopya bulunduysa metin eklenir ve kayıt kurallarla yeniden ayrıştırılır.
+        int tamamlanan = 0;
+        foreach (var no in metinsiz.Where(detaylar.ContainsKey).Order())
+        {
+            try
+            {
+                var sira = arsiv.Kayitlar.FindIndex(x => x.Id == $"kvkk-{no}");
+                var aday = await DetaydanAsync(no, detaylar[no], dizin.GetValueOrDefault(no));
+                if (aday?.Metin is null) continue;
+                var eski = arsiv.Kayitlar[sira];
+                aday.Kayit.DuyuruTarihi ??= eski.DuyuruTarihi;
+                aday.Kayit.EklenmeZamani = eski.EklenmeZamani;
+                arsiv.Kayitlar[sira] = aday.Kayit;
+                MetinDosyasi.Yaz(veriKlasoru, aday.Kayit, aday.Metin, aday.OzgunAdres);
+                arsiv.Kaydet(JsonYolu);
+                tamamlanan++;
+                Console.WriteLine($"  ~ {aday.Kayit.DuyuruTarihi:dd.MM.yyyy}  {aday.Kayit.VeriSorumlusu}  (metni eklendi)");
+            }
+            catch (Exception ex)
+            {
+                basarisiz.Add($"{no}: {ex.Message}");
+                Console.Error.WriteLine($"  ! {no}: {ex.Message}");
+            }
+        }
+
         Console.WriteLine();
         Console.WriteLine($"Eklendi: {detayli + sadeceDizin} ({detayli} tam metinli, {sadeceDizin} yalnız dizin bilgisiyle). " +
-                          $"Aynı kayıt olduğu için atlanan: {mukerrer}. Başarısız: {basarisiz.Count}.");
+                          $"Metni tamamlanan: {tamamlanan}. Aynı kayıt olduğu için atlanan: {mukerrer}. Başarısız: {basarisiz.Count}.");
         foreach (var b in basarisiz) Console.WriteLine($"  ! {b}");
         if (basarisiz.Count > 0) Console.WriteLine("Başarısız olanlar sonraki çalıştırmada tekrar denenir.");
         return 0;
