@@ -127,6 +127,7 @@ public class Guncelleyici(string veriKlasoru)
         if (llm is null) { Console.WriteLine("LLM ayarı yok; kayıtlar sadece kurallarla işlendi."); return; }
 
         var sonuclar = LlmSonuclari.Yukle(LlmYolu);
+        var elle = ElleDuzeltmeler.Yukle(veriKlasoru);
         var adaylar = arsiv.Kayitlar
             .Where(x => !sonuclar.ContainsKey(x.Id) && !string.IsNullOrWhiteSpace(LlmKarsilastirma.Metin(veriKlasoru, x.Id)))
             .OrderByDescending(x => x.Kaynak == "KVKK Sitesi")
@@ -153,6 +154,7 @@ public class Guncelleyici(string veriKlasoru)
                         if (sonuc is null) { Console.WriteLine($"  LLM yanıt vermedi, sonra denenecek: {kayit.VeriSorumlusu} ({llm.SonHata})"); return; }
                         sonuc.Model = llm.Model;
                         sonuc.Uygula(kayit, llm.Model);
+                        elle.Uygula(kayit);
                         sonuclar[kayit.Id] = sonuc;
                         // Her kayıttan sonra yazılır: süre dolsa ya da iş kesilse de işlenenler kaybolmaz.
                         LlmSonuclari.Kaydet(LlmYolu, sonuclar);

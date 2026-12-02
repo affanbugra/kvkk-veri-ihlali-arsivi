@@ -25,6 +25,7 @@ switch (komut)
         // kayıtlı tam metinlerden yeniden üretir.
         var arsiv = Arsiv.Yukle(Path.Combine(veri, "ihlaller.json"));
         var llmSonuclari = LlmSonuclari.Yukle(Path.Combine(veri, "llm-sonuclari.json"));
+        var elle = ElleDuzeltmeler.Yukle(veri);
         var n = 0;
         for (var k = 0; k < arsiv.Kayitlar.Count; k++)
         {
@@ -42,6 +43,7 @@ switch (komut)
             yeni.EklenmeZamani = eski.EklenmeZamani;
             // Daha önce alınmış LLM sonucu varsa tekrar uygulanır (yeniden istek atılmaz).
             if (llmSonuclari.TryGetValue(yeni.Id, out var llmSonuc)) llmSonuc.Uygula(yeni, llmSonuc.Model ?? "llm");
+            elle.Uygula(yeni);
             arsiv.Kayitlar[k] = yeni;
             n++;
         }
@@ -70,6 +72,7 @@ switch (komut)
         var arsiv = Arsiv.Yukle(Path.Combine(veri, "ihlaller.json"));
         var llmYolu = Path.Combine(veri, "llm-sonuclari.json");
         var sonuclar = LlmSonuclari.Yukle(llmYolu);
+        var elle = ElleDuzeltmeler.Yukle(veri);
         int uygulanan = 0, atlanan = 0, reddedilenAlan = 0;
         foreach (var dosya in Directory.GetFiles(klasor, "*.json").Order())
         {
@@ -98,6 +101,7 @@ switch (komut)
                         Console.WriteLine($"  ~ {id}: kural kişi sayısı {kayit.EtkilenenKisiSayisi:N0} kaldırıldı ({sonuc.EtkilenenKisiDokum})");
                 }
                 sonuc.Uygula(kayit, modelAdi);
+                elle.Uygula(kayit);
                 sonuclar[id] = sonuc;
                 uygulanan++;
                 reddedilenAlan += sonuc.Reddedilenler.Count;

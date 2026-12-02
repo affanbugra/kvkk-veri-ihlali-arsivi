@@ -53,9 +53,8 @@ public sealed partial class LlmAyristirici : IDisposable
          "Kılık ve Kıyafet (Özel Nitelikli)", "Dernek, Vakıf, Sendika Üyeliği (Özel Nitelikli)", "Cinsel Hayat (Özel Nitelikli)",
          "Genetik (Özel Nitelikli)"];
 
-    public static readonly string[] Sektorler =
-        ["Kamu", "Sağlık", "Eğitim", "Finans ve Sigorta", "Turizm ve Konaklama", "Ulaşım ve Lojistik", "Gıda ve Restoran",
-         "Bahis ve Şans Oyunları", "Telekom ve Teknoloji", "Perakende ve E-Ticaret", "Sanayi ve İnşaat", "Vakıf ve Dernek", "Diğer"];
+    /// <summary>Tek kaynak: <see cref="AlanKurallari"/>.</summary>
+    public static string[] Sektorler => AlanKurallari.Sektorler;
 
     static readonly string Talimat = $$"""
         Sen KVKK (Kişisel Verileri Koruma Kurumu) veri ihlali duyurularını yapılandırılmış veriye çeviren bir asistansın.
@@ -74,8 +73,8 @@ public sealed partial class LlmAyristirici : IDisposable
           "etkilenen_kisi_grubu": etkilenen kişi grupları, kısa liste, ör. "Müşteriler, çalışanlar" ya da null,
           "veri_kategorileri": etkilenen veri kategorileri, sadece şu listeden: {{string.Join(" | ", Kategoriler)}},
           "veri_detayi": etkilenen verilerin duyurudaki ifadeye yakın kısa özeti ya da null,
-          "veri_isleyen_kaynakli": ihlal bir veri işleyen / tedarikçi / hizmet sağlayıcı sistemlerinde mi oldu (true/false) ya da null,
-          "sektor": veri sorumlusunun sektörü, şu listeden: {{string.Join(" | ", Sektorler)}}
+          "veri_isleyen_kaynakli": ihlal, veri sorumlusunun hizmet aldığı bir veri işleyen / tedarikçi / hizmet sağlayıcının sistemi ya da hesabı üzerinden mi oldu: true; veri sorumlusunun kendi sisteminde mi: false; metinden anlaşılmıyorsa null,
+          "sektor": veri sorumlusunun ana faaliyet sektörü, şu listeden: {{string.Join(" | ", Sektorler)}}; belirlenemiyorsa null
         }
 
         Kurallar:
@@ -85,6 +84,12 @@ public sealed partial class LlmAyristirici : IDisposable
         - Kategoriler: ad, soyad, T.C. kimlik no → Kimlik; e-posta, telefon, adres → İletişim; parola, giriş bilgileri, log → İşlem Güvenliği;
           sipariş, rezervasyon, işlem bilgisi → Müşteri İşlem; banka, kart, fatura → Finans; sağlık, tahlil, reçete → Sağlık (Özel Nitelikli);
           ırk, etnik köken, din, mezhep, sendika/dernek üyeliği, kılık-kıyafet, cinsel hayat, genetik → ilgili "(Özel Nitelikli)" kategori.
+        - Sektör, "sadece metin" kuralının TEK istisnasıdır: firmayı tanıyorsan genel bilgini kullan (ör. Martı → Ulaşım ve Lojistik).
+          Unvandaki tek bir kelimeye değil gerçek ana faaliyete bak ("Tekstil Turizm" adlı giyim markası → Perakende ve E-Ticaret).
+          Tanımlar: {{AlanKurallari.SektorTalimati}}. Faaliyeti ne firmadan ne metinden anlaşılıyorsa null; emin değilken "Diğer" deme.
+        - veri_isleyen_kaynakli: "tedarikçi" kelimesinin geçmesi yetmez (etkilenen kişi grubu ya da haber veren olabilir).
+          Grup şirketi / ana merkez tedarikçi sayılmaz; yalnız oradaki bir olaydan söz ediliyorsa null.
+        - sektor ve veri_isleyen_kaynakli anahtarlarını her zaman yaz; bilinmiyorsa açıkça null ver.
         - Tarihler ve sayılar metindekiyle birebir aynı olmalı.
         """;
 
@@ -143,6 +148,12 @@ public sealed partial class LlmAyristirici : IDisposable
             Sektor = ListedenSec(Metin(j, "sektor"), Sektorler),
         };
 
+        // "Belli değil" (anahtar var, değeri null) ile "cevap alınamadı" (anahtar yok / liste dışı değer) ayrılır.
+        var belliDegil = new List<string>();
+        if (AcikNull(j, "sektor")) belliDegil.Add(AlanKurallari.SektorAlani);
+        if (AcikNull(j, "veri_isleyen_kaynakli")) belliDegil.Add(AlanKurallari.TedarikciAlani);
+        if (belliDegil.Count > 0) s.BelliDegil = belliDegil;
+
         if (j["veri_kategorileri"] is JsonArray kat)
             s.VeriKategorileri = kat.Select(x => ListedenSec(x?.ToString(), Kategoriler)).OfType<string>().Distinct()
                 .OrderBy(x => Array.IndexOf(Kategoriler, x)).ToList();
@@ -157,6 +168,9 @@ public sealed partial class LlmAyristirici : IDisposable
         }
         return s;
     }
+
+    static bool AcikNull(JsonObject j, string ad) =>
+        j.TryGetPropertyValue(ad, out var d) && (d is null || d.ToString().Trim().Equals("null", StringComparison.OrdinalIgnoreCase));
 
     static string? Metin(JsonObject j, string ad)
     {
@@ -241,6 +255,12 @@ public class LlmSonuc
     public string? Sektor { get; set; }
     public List<string> Reddedilenler { get; set; } = [];
 
+    /// <summary>Yapay zekânın okuyup "belli değil" dediği alanlar (bkz. <see cref="AlanKurallari"/>). Eski sonuçlarda yoktur: cevap alınamadı sayılır.</summary>
+    public List<string>? BelliDegil { get; set; }
+
+    /// <summary>Sektör ve tedarikçi alanları sonradan başka bir modelle değerlendirildiyse o model.</summary>
+    public string? AlanModeli { get; set; }
+
     /// <summary>Hangi modelle üretildiği (arşivde saklanan sonuçlar için).</summary>
     public string? Model { get; set; }
 
@@ -252,8 +272,8 @@ public class LlmSonuc
 
     /// <summary>
     /// Kural sonucunun üzerine, doğrulanmış LLM alanlarını yazar. Firma, karar no gibi kesin alanlara dokunmaz.
-    /// İstisnalar (karşılaştırma raporundan): LLM "Diğer" derken kural somut bir tür bulduysa kural kalır;
-    /// sektörde kural bir sektör bulduysa o kalır, LLM sadece "Diğer"in yerini doldurur.
+    /// İstisna (karşılaştırma raporundan): türde LLM "Diğer" derken kural somut bir tür bulduysa kural kalır.
+    /// Sektör ve tedarikçi önceliği <see cref="AlanKurallari"/> içindedir.
     /// </summary>
     public void Uygula(Ihlal i, string model)
     {
@@ -272,8 +292,7 @@ public class LlmSonuc
             i.VeriKategorileri = VeriKategorileri.Union(i.VeriKategorileri.Where(k => k.EndsWith("(Özel Nitelikli)")))
                 .OrderBy(k => Array.IndexOf(LlmAyristirici.Kategoriler, k)).ToList();
         if (VeriDetayi is not null) i.VeriDetayi = VeriDetayi;
-        if (VeriIsleyenKaynakli is not null) i.VeriIsleyenKaynakli = VeriIsleyenKaynakli;
-        if (Sektor is not null && (i.Sektor is null || i.Sektor == "Diğer")) i.Sektor = Sektor;
+        AlanKurallari.YapayZekaUygula(this, i);
         // Kural adımından geçmemiş kayıtlar (eski arşiv aktarımları) sadece LLM ile doldurulmuş olur.
         var kuralVar = i.AyristirmaYontemi?.StartsWith("kural") == true;
         i.AyristirmaYontemi = $"{(kuralVar ? "kural+llm" : "llm")} ({Model ?? model})";

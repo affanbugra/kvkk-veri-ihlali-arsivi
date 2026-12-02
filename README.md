@@ -87,8 +87,8 @@ Boş alanlar arayüzde "—", Excel raporunda **"Belirtilmemiş"** olarak göste
 | İhlal başlangıç / bitiş / tespit tarihi | Duyurudaki kalıp cümlelerden + LLM (metinde geçmeli) |
 | Etkilenen kişi sayısı ve dökümü | Kural + LLM (ör. "140.000 öğrenci, 4.500 personel" → 144.500; sayılar metinde geçmeli) |
 | Etkilenen kişi grubu, veri kategorileri, veri detayı, ihlal özeti | Kural + LLM |
-| İhlal türü, veri işleyen/tedarikçi kaynaklı mı | Anahtar kelimeler (`Siniflandirici.cs`) + LLM |
-| Sektör | Firma adından tahmin (`Siniflandirici.cs`); kural "Diğer" derse LLM |
+| İhlal türü | Anahtar kelimeler (`Siniflandirici.cs`) + LLM |
+| Sektör, tedarikçi kaynaklı mı | Öncelik: elle düzeltme (`data/elle-duzeltmeler.json`) → yapay zekâ (firma bilgisi + metin) → kural. "Belli değil" cevabı alanı boş bırakır; cevap alınamazsa kural kalır. Liste ve öncelik `AlanKurallari.cs` içinde. |
 | Ayrıştırma yöntemi | `kural` (analiz bekliyor), `kural+llm (model)` / `llm (model)` (analiz edildi) ya da `liste` (tam metin yok, yalnız liste bilgisi) |
 | Analiz durumu | Ayrıştırma yönteminden: Tamamlandı / Analiz bekliyor / Metin yok (sitede etiket, Excel'de sütun) |
 | Kaynak, kaynak URL, iç erişim linki | Kayıt bilgisi; iç erişim linki = uygulamadaki `/ihlal/{id}` sayfası |
