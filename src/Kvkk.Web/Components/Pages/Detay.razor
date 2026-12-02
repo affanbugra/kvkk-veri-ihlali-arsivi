@@ -61,7 +61,7 @@ else
             </div>
 
             <dl class="satirlar">
-                <div><dt>Özet</dt><dd>@(kayit.IhlalOzeti ?? "—")</dd></div>
+                <div><dt>Özet</dt><dd>@(kayit.IhlalOzeti ?? "—")@if (kayit.IhlalOzeti is not null && kayit.AnalizDurumu == Ihlal.AnalizMetinYok) { <br /><small class="soluk">Özet @kayit.Kaynak sitesinden alınmıştır; KVKK duyurusunun tam metni bulunamadığı için doğrulanmamıştır.</small> }</dd></div>
                 <div><dt>Kişi grubu</dt><dd>@(kayit.EtkilenenKisiGrubu ?? "—")</dd></div>
                 @if (kayit.EtkilenenKisiSayisi is null && kayit.EtkilenenKisiAciklama is not null)
                 {

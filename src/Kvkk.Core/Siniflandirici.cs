@@ -69,6 +69,7 @@ public static class Siniflandirici
         ("Sağlık", R(@"sağlık|tıbbi|hastane|tıp merkez|medikal|klinik|ilaç|eczane|renal|therapeutics|pharma|laboratuvar")),
         ("Eğitim", R(@"üniversite|okul|kolej|eğitim|akademi|kurs|dershane")),
         ("Finans ve Sigorta", R(@"sigorta|bank|menkul değer|portföy|finans|ödeme hizmet|elektronik para|faktoring|leasing|kredi|papara|mali müşavir|muhasebe|bağımsız denetim|yardım sandığı|biriktirme")),
+        ("Perakende ve E-Ticaret", R(@"tekstil\s+turizm")),   // "… Tekstil Turizm …" adlı giyim firmaları turizm sayılmasın
         ("Turizm ve Konaklama", R(@"otel|hotel|turizm|resort|tatil|cruise|\bncl\b")),
         ("Ulaşım ve Lojistik", R(@"hava taşımacılı|havayol|airlines|\bair\b|taşımacılık|lojistik|kargo|\bdhl\b|filo|liman|denizcilik")),
         ("Gıda ve Restoran", R(@"pizza|gıda|restoran|yemek|kahve|cafe")),

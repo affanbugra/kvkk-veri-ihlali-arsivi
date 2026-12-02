@@ -6284,6 +6284,7 @@
     "tespitTarihi": "2026-06-16",
     "etkilenenKisiDokum": "Etkilenen kişi sayısı ve grupları kesin olarak belirlenemedi",
     "etkilenenKisiGrubu": "Olası: çalışanlar, eski çalışanlar, çalışan adayları, müşteriler, tedarikçiler, iş ortakları, yetkili kişi/temsilciler",
+    "veriIsleyenKaynakli": false,
     "veriKategorileri": [],
     "sektor": "Sanayi ve İnşaat",
     "reddedilenler": [],

@@ -78,12 +78,19 @@ else
                 </select>
                 @if (Veri.Secili.Count > 0)
                 {
-                    <button class="dugme ikincil" disabled="@indiriliyor" @onclick="SecilenleriIndir">Seçilenler (@Veri.Secili.Count)</button>
+                    @* Seçim varken ana düğme yalnız seçilenleri indirir; liste ayrı ve adı açık bir düğmededir. *@
                     <button class="ikon-dugme" title="Seçimi kaldır" aria-label="Seçimi kaldır" @onclick="() => Veri.Secili.Clear()"><Ikon Ad="carpi" Boyut="16" /></button>
+                    <button class="dugme ikincil" disabled="@(indiriliyor || Sonuc.Count == 0)" @onclick="ListeyiIndir">Listenin tamamı (@Sonuc.Count.ToString("N0", Tr))</button>
+                    <button class="dugme birincil" disabled="@indiriliyor" @onclick="SecilenleriIndir">
+                        <Ikon Ad="indir" Boyut="16" /> @(indiriliyor ? "Hazırlanıyor…" : $"Seçilenleri indir ({Veri.Secili.Count})")
+                    </button>
                 }
-                <button class="dugme birincil" disabled="@(indiriliyor || Sonuc.Count == 0)" @onclick="ListeyiIndir">
-                    <Ikon Ad="indir" Boyut="16" /> @(indiriliyor ? "Hazırlanıyor…" : "Excel")
-                </button>
+                else
+                {
+                    <button class="dugme birincil" disabled="@(indiriliyor || Sonuc.Count == 0)" @onclick="ListeyiIndir">
+                        <Ikon Ad="indir" Boyut="16" /> @(indiriliyor ? "Hazırlanıyor…" : "Excel")
+                    </button>
+                }
             </div>
         </div>
 
@@ -261,7 +268,15 @@ else
 
     Task SecilenleriIndir()
     {
-        var secilen = Veri.Uygula(Veri.Tumu.Where(x => Veri.Secili.Contains(x.Id))).ToList();
+        // Filtre uygulanmaz: seçildikten sonra filtre değişse de işaretli kayıtların hepsi indirilir.
+        var isaretli = Veri.Tumu.Where(x => Veri.Secili.Contains(x.Id));
+        var secilen = (F.Siralama switch
+        {
+            Siralama.EskiOnce => isaretli.OrderBy(x => x.DuyuruTarihi),
+            Siralama.EnCokEtkilenen => isaretli.OrderByDescending(x => x.EtkilenenKisiSayisi ?? -1),
+            Siralama.FirmaAdi => isaretli.OrderBy(x => x.VeriSorumlusu, StringComparer.Create(Tr, true)),
+            _ => isaretli.OrderByDescending(x => x.DuyuruTarihi),
+        }).ToList();
         return Indir(secilen, $"Elle seçilen {secilen.Count} kayıt", "kvkk-ihlal-secilenler");
     }
 
