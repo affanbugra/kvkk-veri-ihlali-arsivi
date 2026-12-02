@@ -53,6 +53,11 @@ switch (komut)
         return await new WaybackAktarici(veri, WaybackAktarici.VarsayilanOnbellek())
             .CalistirAsync(int.TryParse(args.ElementAtOrDefault(1), out var enFazla) ? enFazla : null);
 
+    case "ek-kaynak":
+        // archive.org'da bulunamayan duyuruları GitHub'daki KVKK tarayıcısından ve webrecord.media'dan ekler,
+        // metinsiz kayıtları tamamlar. "--kuru": yazmadan ne yapılacağını gösterir.
+        return await new EkKaynakAktarici(veri).CalistirAsync(args.Contains("--kuru"));
+
     case "elle-uygula":
     {
         // Dışarıda (ör. Claude ile) hazırlanmış ayrıştırma sonuçlarını arşive uygular. Girdi: klasördeki *.json dosyaları,

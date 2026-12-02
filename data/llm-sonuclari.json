@@ -1118,6 +1118,17 @@
     "reddedilenler": [],
     "model": "claude-opus-5-5"
   },
+  "kvkk-6829": {
+    "ihlalTuru": "Fidye Yazılımı",
+    "ihlalOzeti": "Şirketin küresel sunucularının çoğundaki dosyalar bir fidye yazılımı saldırısıyla şifrelendi; etkilenen veriler ve kişiler bildirim tarihinde henüz bilinmiyordu.",
+    "ihlalBaslangicTarihi": "2020-10-04",
+    "etkilenenKisiDokum": "Etkilenen kişi ve kayıt sayısı henüz bilinmiyor",
+    "veriKategorileri": [],
+    "sektor": "Sanayi ve İnşaat",
+    "reddedilenler": [],
+    "model": "claude-opus-5-5",
+    "kisiSayisiYok": true
+  },
   "kvkk-6833": {
     "ihlalTuru": "Fidye Yazılımı",
     "ihlalOzeti": "Şirket sunucuları siber saldırı (fidye yazılımı) sonucu şifrelendi ve verilere ulaşılamadı.",
@@ -2900,6 +2911,22 @@
     "reddedilenler": [],
     "model": "claude-opus-5-5",
     "kisiSayisiYok": true
+  },
+  "kvkk-7453": {
+    "ihlalTuru": "Diğer",
+    "ihlalOzeti": "instreet.com.tr kullanıcılarının kişisel verilerinin herkesin erişebildiği bir internet sayfasında yayımlandığı ihbar üzerine tespit edildi; Kurul resen inceleme başlattı.",
+    "etkilenenKisiSayisi": 3500,
+    "etkilenenKisiDokum": "Yaklaşık 3500 kişi; bunlardan 380 kişinin kredi kartı bilgisi (ilk 4 ve son 4 hane, banka)",
+    "etkilenenKisiGrubu": "instreet.com.tr kullanıcıları",
+    "veriKategorileri": [
+      "Kimlik",
+      "Finans",
+      "İşlem Güvenliği"
+    ],
+    "veriDetayi": "Ad, soyad, kullanıcı adı, kullanıcı şifresi; 380 kişinin kredi kartı ilk 4 ve son 4 hanesi ile kartın ait olduğu banka",
+    "sektor": "Perakende ve E-Ticaret",
+    "reddedilenler": [],
+    "model": "claude-opus-5-5"
   },
   "kvkk-7474": {
     "ihlalTuru": "Yetkisiz Erişim",
@@ -5423,6 +5450,23 @@
     "reddedilenler": [],
     "model": "claude-opus-5-5"
   },
+  "kvkk-8385": {
+    "ihlalTuru": "Siber Saldırı",
+    "ihlalOzeti": "Bilgisayar korsanlığı (hacking) yoluyla kullanıcı verilerine erişildi.",
+    "ihlalBaslangicTarihi": "2025-08-28",
+    "ihlalBitisTarihi": "2025-08-30",
+    "etkilenenKisiSayisi": 716,
+    "etkilenenKisiDokum": "716 kişi",
+    "etkilenenKisiGrubu": "Kullanıcılar",
+    "veriKategorileri": [
+      "Kimlik",
+      "İletişim",
+      "Finans"
+    ],
+    "veriDetayi": "İsim, e-posta, adres, kredi kartının son 4 hanesi, kart türü ve son kullanma tarihi",
+    "reddedilenler": [],
+    "model": "claude-opus-5-5"
+  },
   "kvkk-8460": {
     "ihlalTuru": "Yetkisiz Erişim",
     "ihlalOzeti": "Müşteri veri tabanına yetkisiz erişim gerçekleşti; bilinmeyen bir IP adresinin API\u0027yi alışılmadık şekilde kullandığı fark edilince API engellendi.",
@@ -6233,6 +6277,19 @@
     "model": "claude-opus-5-5",
     "kisiSayisiYok": true
   },
+  "kvkk-8780": {
+    "ihlalTuru": "Siber Saldırı",
+    "ihlalOzeti": "Veri sorumlusuna yapılan saldırı sonucunda bazı dijital sistemlere erişim kısıtlandı ve sistemlerin bir kısmı kullanılamaz hale geldi; hangi verilerin etkilendiği bildirim tarihinde kesin olarak tespit edilemedi.",
+    "ihlalBaslangicTarihi": "2026-06-16",
+    "tespitTarihi": "2026-06-16",
+    "etkilenenKisiDokum": "Etkilenen kişi sayısı ve grupları kesin olarak belirlenemedi",
+    "etkilenenKisiGrubu": "Olası: çalışanlar, eski çalışanlar, çalışan adayları, müşteriler, tedarikçiler, iş ortakları, yetkili kişi/temsilciler",
+    "veriKategorileri": [],
+    "sektor": "Sanayi ve İnşaat",
+    "reddedilenler": [],
+    "model": "claude-opus-5-5",
+    "kisiSayisiYok": true
+  },
   "kvkk-8781": {
     "ihlalTuru": "Zafiyet İstismarı",
     "ihlalOzeti": "Veri sorumlusu SQL Injection saldırısına maruz kaldı; web uygulaması kullanıcılarının verileri ve SharePoint\u0027teki kurumsal dosyalar etkilenmiş olabilir.",
@@ -6274,6 +6331,22 @@
     "reddedilenler": [],
     "model": "claude-opus-5-5",
     "kisiSayisiYok": true
+  },
+  "kvkk-8788": {
+    "ihlalTuru": "Yetkisiz Erişim",
+    "ihlalOzeti": "Veri işleyenin entegrasyon hizmetinin güvenliği ihlal edildi; bir tehdit aktörü geçerli entegrasyon erişimini kullanarak bağlı Salesforce ortamlarından veri sorguladı ve elde etti.",
+    "etkilenenKisiSayisi": 1419,
+    "etkilenenKisiDokum": "1419 kişi",
+    "etkilenenKisiGrubu": "Müşteriler ve potansiyel müşteriler",
+    "veriKategorileri": [
+      "Kimlik",
+      "İletişim",
+      "Müşteri İşlem"
+    ],
+    "veriDetayi": "İsim, e-posta, telefon ve kurumsal adres gibi kurumsal iletişim bilgileri; teklif ve sözleşme bilgileri dahil satış kayıtları; CRM kayıtlarındaki sınırlı kurumsal iletişimler",
+    "veriIsleyenKaynakli": true,
+    "reddedilenler": [],
+    "model": "claude-opus-5-5"
   },
   "kvkk-8789": {
     "ihlalTuru": "Zafiyet İstismarı",
@@ -7440,6 +7513,23 @@
     "reddedilenler": [],
     "model": "claude-opus-5-5"
   },
+  "kvkk-8965": {
+    "ihlalTuru": "Zafiyet İstismarı",
+    "ihlalOzeti": "Veri işleyen sistemlerindeki bir sunucuya, kullanılan üçüncü taraf yazılım kütüphanesindeki güvenlik zafiyeti istismar edilerek yetkisiz erişim sağlandı.",
+    "etkilenenKisiDokum": "Tam kişi sayısı veri işleyen tarafından paylaşılmadı; mağazanın 1.800 üyesi bulunuyor",
+    "etkilenenKisiGrubu": "Mağaza müşterileri ve admin paneli kullanıcıları",
+    "veriKategorileri": [
+      "Kimlik",
+      "İletişim",
+      "İşlem Güvenliği"
+    ],
+    "veriDetayi": "Müşterilerin adı, soyadı, posta adresi, e-posta adresi, telefon numarası ve saklanan şifre değerleri; admin paneli kullanıcı hesapları ve şifre değerleri; ödeme API anahtarları",
+    "veriIsleyenKaynakli": true,
+    "sektor": "Perakende ve E-Ticaret",
+    "reddedilenler": [],
+    "model": "claude-opus-5-5",
+    "kisiSayisiYok": true
+  },
   "kvkk-8966": {
     "ihlalTuru": "Zafiyet İstismarı",
     "ihlalOzeti": "Veri işleyen sistemlerindeki bir sunucuya, üçüncü taraf yazılım kütüphanesindeki güvenlik zafiyeti istismar edilerek yetkisiz erişim sağlandı; ihlal veri işleyenin bildirimiyle tespit edildi.",
@@ -7636,6 +7726,24 @@
     "reddedilenler": [],
     "model": "claude-opus-5-5"
   },
+  "kvkk-8977": {
+    "ihlalTuru": "Zafiyet İstismarı",
+    "ihlalOzeti": "Veri işleyen sistemlerindeki bir sunucuya, üçüncü taraf yazılım kütüphanesindeki güvenlik zafiyeti istismar edilerek yetkisiz erişim sağlandı; ihlal veri işleyenin bildirmesiyle tespit edildi.",
+    "tespitTarihi": "2026-09-09",
+    "etkilenenKisiDokum": "Etkilenen kişi sayısı henüz belirlenemedi",
+    "etkilenenKisiGrubu": "Müşteriler ve üyeler",
+    "veriKategorileri": [
+      "Kimlik",
+      "İletişim",
+      "İşlem Güvenliği"
+    ],
+    "veriDetayi": "Ad, soyad, telefon numarası, e-posta adresi, adres bilgileri ve hash\u0027li saklanan kullanıcı giriş bilgileri (etkilenmiş olabileceği belirtildi)",
+    "veriIsleyenKaynakli": true,
+    "sektor": "Perakende ve E-Ticaret",
+    "reddedilenler": [],
+    "model": "claude-opus-5-5",
+    "kisiSayisiYok": true
+  },
   "kvkk-8978": {
     "ihlalTuru": "Yetkisiz Erişim",
     "ihlalOzeti": "Veri işleyen, veri sorumlusuna yetkisiz erişim gerçekleştiğini bildirmiştir.",
@@ -7771,6 +7879,41 @@
     "veriDetayi": "Üye adı, telefon numarası, e-posta adresi",
     "veriIsleyenKaynakli": true,
     "sektor": "Perakende ve E-Ticaret",
+    "reddedilenler": [],
+    "model": "claude-opus-5-5"
+  },
+  "kvkk-8986": {
+    "ihlalTuru": "Zafiyet İstismarı",
+    "ihlalOzeti": "Veri işleyen sistemlerindeki bir sunucuya, üçüncü parti yazılım kütüphanesindeki güvenlik zafiyeti istismar edilerek yetkisiz erişim sağlandı; ihlal veri işleyenin bildirmesiyle tespit edildi.",
+    "tespitTarihi": "2026-09-10",
+    "etkilenenKisiSayisi": 95857,
+    "etkilenenKisiDokum": "95.857 kişi",
+    "etkilenenKisiGrubu": "Müşteriler",
+    "veriKategorileri": [
+      "Kimlik",
+      "İletişim",
+      "İşlem Güvenliği"
+    ],
+    "veriDetayi": "Ad, soyad, e-posta adresi, adres, telefon numarası ve hash\u0027li kullanıcı giriş bilgileri",
+    "veriIsleyenKaynakli": true,
+    "sektor": "Perakende ve E-Ticaret",
+    "reddedilenler": [],
+    "model": "claude-opus-5-5"
+  },
+  "kvkk-8987": {
+    "ihlalTuru": "Yetkisiz Erişim",
+    "ihlalOzeti": "Veri sorumlusunun verilerinin bulunduğu veri işleyen sistemlerine yetkisiz erişim sağlandı; ihlal veri işleyenin bildirmesiyle tespit edildi.",
+    "tespitTarihi": "2026-09-10",
+    "etkilenenKisiSayisi": 133991,
+    "etkilenenKisiDokum": "133.991 kişi",
+    "etkilenenKisiGrubu": "Çalışanlar ve müşteriler",
+    "veriKategorileri": [
+      "Kimlik",
+      "İletişim"
+    ],
+    "veriDetayi": "Ad, soyad, e-posta adresi ve adres bilgileri",
+    "veriIsleyenKaynakli": true,
+    "sektor": "Gıda ve Restoran",
     "reddedilenler": [],
     "model": "claude-opus-5-5"
   },

@@ -61,7 +61,7 @@ Asistan sayfası (`/asistan`) arşiv üzerinde soru cevaplar. Sayılar ve kayıt
 | Klasör | İçerik |
 |---|---|
 | `src/Kvkk.Core` | Veri modeli (`Ihlal`), KVKK metin ayrıştırıcı, sınıflandırıcı, `Arsiv` (kayıt ekleme / tekrar kontrolü) |
-| `src/Kvkk.Scraper` | Komut satırı aracı: `guncelle`, `wayback`, `elle-uygula`, `sqlite`, `yeniden-ayristir`, `llm-karsilastir`, `test` |
+| `src/Kvkk.Scraper` | Komut satırı aracı: `guncelle`, `wayback`, `ek-kaynak`, `elle-uygula`, `sqlite`, `yeniden-ayristir`, `llm-karsilastir`, `test` |
 | `src/Kvkk.Web` | Blazor Web App (sunucu taraflı): bildirimler, grafikler, Excel raporu, kayıt detayı, asistan |
 | `data/` | Arşiv verisi (botun güncellediği tek klasör) |
 | `scripts/` | Yerel çalıştırma betiği |
@@ -125,6 +125,21 @@ dotnet run --project src/Kvkk.Scraper -- wayback 20     # en fazla 20 kayıt (de
 - KVKK'nın bot kontrolü sayfasını kaydetmiş kopyalar boyutundan tanınır ve atlanır.
 
 **İlk aktarım (Kasım 2026):** archive.org'dan 423 eski duyuru eklendi (2018–2026; 418'i tam metinli, 5'i yalnız liste bilgisiyle). Kopyası otomatik açılamayan bir duyurunun (kvkk-8910) metni kopyadan elle alındı. Tam metinli 418 kaydın yorum gerektiren alanları EVREN'e gönderilmeden, metinler tek tek okunarak (Claude) dolduruldu ve `elle-uygula` ile eklendi; bu kayıtlarda ayrıştırma yöntemi `kural+llm (claude-opus-5-5)` yazar.
+
+### Ek kaynaklar (`ek-kaynak` komutu)
+
+```bash
+dotnet run --project src/Kvkk.Scraper -- ek-kaynak --kuru   # yazmadan ne yapılacağını gösterir
+dotnet run --project src/Kvkk.Scraper -- ek-kaynak
+```
+
+archive.org'da bulunamayan duyuruları iki ikincil kaynaktan ekler ve metinsiz (`liste`) kayıtların metnini tamamlar. Günlük botun alanındaki duyurulara dokunmaz; tekrar çalıştırmak güvenlidir.
+
+- **GitHub:** [ramazansancar/Kvkk-Veri-Ihlal-Bildirimleri-Crawler-go](https://github.com/ramazansancar/Kvkk-Veri-Ihlal-Bildirimleri-Crawler-go) (MIT), KVKK ihlal listesini 2018'den beri tam metinle saklayan bağımsız bir tarayıcı. Metin güncel kayıtlarla aynı kurallarla ayrıştırılır; `Kaynak` = `github.com`, `KaynakUrl` = okunan commit'e sabitlenmiş `data.json` adresi, metin dosyasında KVKK'daki özgün adres.
+- **webrecord.media:** Detay yazısı varsa içindeki KVKK metni alınır ("…bildiriminde özetle;" → "bilgilerine yer verilmiştir."; webrecord'un kendi cümleleri alınmaz, Kurul kararı paragrafı bu kopyalarda yoktur). Yazı yoksa yalnız izleyici satırındaki bilgilerle (firma, tarih, kişi sayısı, veri türleri) metinsiz kayıt eklenir.
+- Başlığı "(Veri İhlali Bildirimi)" olmasa da Kanun'un 12/5 maddesine dayanan ihlal duyuruları da alınır (ör. "Kamuoyu Duyurusu (İlgili Kişi Şikayeti Üzerine) – Flo…").
+
+**Aralık 2026 tamlık kontrolü:** Bu komutla 8 duyuru eklendi (GitHub'dan 6: kvkk-7453 Flo, 8788, 8965, 8977, 8986, 8987; webrecord'dan 2: kvkk-8780 Makel, kvkk-8766 Udemy metinsiz) ve 2 kaydın metni tamamlandı (kvkk-6829, 8385). 2018–2025 için arşivlenmiş liste sayfaları, KVKK faaliyet raporları ve akademik sayımlar arşivle örtüşüyor. Metni bulunamayan: kvkk-8558, 8766, 8898.
 
 ### Dışarıda hazırlanmış ayrıştırma sonuçları (`elle-uygula` komutu)
 

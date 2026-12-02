@@ -46,7 +46,7 @@ else
     }
     else if (kayit.AnalizDurumu == Ihlal.AnalizMetinYok)
     {
-        <p class="analiz-notu" role="status"><Ikon Ad="belge" Boyut="15" /> Bu duyurunun tam metni bulunamadı; kayıt yalnız arşivlenmiş liste sayfasındaki bilgilerle (firma, tarih) eklendi.</p>
+        <p class="analiz-notu" role="status"><Ikon Ad="belge" Boyut="15" /> Bu duyurunun tam metni bulunamadı; kayıt @(kayit.Kaynak == "webrecord.media" ? "webrecord.media izleyicisindeki bilgilerle (firma, tarih, kişi sayısı, veri türleri, özet)" : "yalnız arşivlenmiş liste sayfasındaki bilgilerle (firma, tarih)") eklendi.</p>
     }
 
     <div class="detay-izgara">
