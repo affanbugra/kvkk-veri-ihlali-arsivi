@@ -33,7 +33,7 @@ public partial class EkKaynakAktarici(string veriKlasoru)
     DateTime sonIstek = DateTime.MinValue;
     Arsiv arsiv = null!;
     bool kuru;
-    int eklenen, tamamlanan;
+    int eklenen, tamamlanan, guncellenen;
 
     string JsonYolu => Path.Combine(veriKlasoru, "ihlaller.json");
 
@@ -51,9 +51,9 @@ public partial class EkKaynakAktarici(string veriKlasoru)
         Console.WriteLine($"2/2 webrecord.media KVKK ihlal izleyicisi");
         await WebrecordAsync(canliBaslangic);
 
-        if (!kuru && eklenen + tamamlanan > 0) arsiv.Kaydet(JsonYolu);
+        if (!kuru && eklenen + tamamlanan + guncellenen > 0) arsiv.Kaydet(JsonYolu);
         Console.WriteLine();
-        Console.WriteLine($"Eklenen: {eklenen}. Metni tamamlanan: {tamamlanan}.{(kuru ? " (kuru çalışma, yazılmadı)" : "")}");
+        Console.WriteLine($"Eklenen: {eklenen}. Metni tamamlanan: {tamamlanan}. Webrecord satırından yenilenen: {guncellenen}.{(kuru ? " (kuru çalışma, yazılmadı)" : "")}");
         var metinsiz = arsiv.Kayitlar.Where(x => x.AyristirmaYontemi == "liste").Select(x => x.Id).Order().ToList();
         if (metinsiz.Count > 0) Console.WriteLine($"Hâlâ metni olmayan kayıtlar: {string.Join(", ", metinsiz)}");
         return 0;
@@ -149,7 +149,15 @@ public partial class EkKaynakAktarici(string veriKlasoru)
                     continue;
                 }
             }
-            if (mevcut is null) Kaydet(SatirdanOlustur(no, firma, parca, tarih), null, null, null);
+            var satirKaydi = SatirdanOlustur(no, firma, parca, tarih);
+            if (mevcut is null) Kaydet(satirKaydi, null, null, null);
+            else if (mevcut.Kaynak == WebrecordKaynak)
+            {
+                // Önceki çalıştırmada webrecord satırından eklenmiş metinsiz kayıt: satırdaki güncel bilgilerle yenilenir.
+                satirKaydi.EklenmeZamani = mevcut.EklenmeZamani;
+                arsiv.Kayitlar[arsiv.Kayitlar.IndexOf(mevcut)] = satirKaydi;
+                guncellenen++;
+            }
         }
     }
 
@@ -212,7 +220,10 @@ public partial class EkKaynakAktarici(string veriKlasoru)
             EtkilenenKisiAciklama = Deger(p, "Etkilenen"),
             VeriKategorileri = kategoriler,
             IhlalOzeti = ozet,
-            Sektor = Siniflandirici.Sektor(firma + " " + web),
+            // Webrecord'un sektörü ("Eğitim Teknolojileri", "Finans/Sigorta"…) listemizle ilk kelimesinden eşleşirse o kullanılır.
+            Sektor = Deger(p, "Sektör") is { } ws && LlmAyristirici.Sektorler.FirstOrDefault(x => x != "Diğer"
+                         && Tr.IsPrefix(x, Regex.Split(ws, @"[\s/]")[0], System.Globalization.CompareOptions.IgnoreCase)) is { } eslesen
+                ? eslesen : Siniflandirici.Sektor(firma + " " + web),
             Kaynak = WebrecordKaynak,
             KaynakUrl = WebrecordListe,
             AyristirmaYontemi = "liste",   // tam metin yok: analiz edilemez (bkz. Ihlal.AnalizDurumu)
