@@ -1,0 +1,21 @@
+Kamuoyu Duyurusu (Veri İhlali Bildirimi) – Mehmet Salih Araç (https://www.piposavinelli.com)
+Yayınlanma Tarihi: 16.09.2026
+Kaynak: https://github.com/ramazansancar/Kvkk-Veri-Ihlal-Bildirimleri-Crawler-go/blob/6d9b45a384513e157929f0b71c4cea23840915c3/data.json
+Özgün adres: https://www.kvkk.gov.tr/Icerik/8965/kamuoyu-duyurusu-veri-ihlali-bildirimi-mehmet-salih-arac
+Arşivlenme: 02.12.2026 08:54 UTC
+
+Bilindiği üzere, 6698 sayılı Kişisel Verilerin Korunması Kanunu’nun “Veri güvenliğine ilişkin yükümlülükler” başlıklı 12’nci maddesinin (5) numaralı fıkrası “İşlenen kişisel verilerin kanuni olmayan yollarla başkaları tarafından elde edilmesi hâlinde, veri sorumlusu bu durumu en kısa sürede ilgilisine ve Kurula bildirir. Kurul, gerekmesi hâlinde bu durumu, kendi internet sitesinde ya da uygun göreceği başka bir yöntemle ilan edebilir.” hükmünü amirdir.
+
+Veri sorumlusu sıfatını haiz Mehmet Salih Araç tarafından Kurula iletilen veri ihlal bildiriminde özetle;
+
+• Veri sorumlusuna ait verilerin bulunduğu veri işleyen sistemlerindeki bir sunucuya, kullanılan üçüncü taraf yazılım kütüphanesindeki güvenlik zafiyetinin istismar edilmesi suretiyle yetkisiz erişim sağlanması sonucunda ihlalin gerçekleştiği,
+
+• İhlalden etkilenen kişisel verilerin mağaza müşterilerinin adı, soyadı, posta adresi, e-posta adresi, telefon numarası, saklanan şifre değerleri, admin paneli kullanıcı hesapları ve saklanan şifre değerleri, ödeme API anahtarları olduğu,
+
+• İhlalden etkilenen tam kişi sayısının veri işleyen tarafından veri sorumlusuyla paylaşılmadığı; öte yandan, veri sorumlusunun mağazasının 1.800 üyesi bulunduğu,
+
+bilgilerine yer verilmiştir.
+
+Konuya ilişkin inceleme devam etmekle birlikte, Kişisel Verileri Koruma Kurulunun 16.09.2026 tarih ve 2026/2039 sayılı Kararı ile söz konusu veri ihlali bildiriminin Kurumun internet sitesinde ilan edilmesine karar verilmiştir.
+
+Kamuoyuna saygıyla duyurulur.

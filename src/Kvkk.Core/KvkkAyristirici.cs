@@ -208,7 +208,8 @@ public static partial class KvkkAyristirici
     }
 
     [GeneratedRegex(@"\s+")] private static partial Regex BoslukRegex();
-    [GeneratedRegex(@"^Kamuoyu Duyurusu\s*\(Veri İhlali Bildirimi\)\s*[–\-—:]*\s*", RegexOptions.IgnoreCase)] private static partial Regex BaslikOnekRegex();
+    // Parantez içi her biçim: "(Veri İhlali Bildirimi)", eski "(İhlal Bildirimi)", "(İlgili Kişi Şikayeti Üzerine)"
+    [GeneratedRegex(@"^Kamuoyu Duyurusu\s*\([^)]*\)\s*[–\-—:]*\s*", RegexOptions.IgnoreCase)] private static partial Regex BaslikOnekRegex();
     [GeneratedRegex(@"\s*\(\s*((?:https?://)?(?:www\.)?[a-z0-9\-\.]+\.[a-z]{2,}[^\s\)]*)\s*\)\s*$", RegexOptions.IgnoreCase)] private static partial Regex WebRegex();
     [GeneratedRegex(@"(\d{2}\.\d{2}\.\d{4})\s+tarihinde\s+(?:(?!\d{2}\.\d{2}\.\d{4})[^;])*?\b(başladığı|gerçekleştiği|meydana geldiği|sona erdiği|tespit)", RegexOptions.IgnoreCase)] private static partial Regex TarihOlayRegex();
     [GeneratedRegex(@"(kişi sayısı|kişi ve kayıt sayısı|müşteri.{0,30}sayısı|\d+\s+kişinin)", RegexOptions.IgnoreCase)] private static partial Regex KisiSatirRegex();

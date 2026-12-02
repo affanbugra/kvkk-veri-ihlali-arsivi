@@ -1,0 +1,25 @@
+Kamuoyu Duyurusu (Veri İhlali Bildirimi) – İnternet Tekstil San.Ve.Tic.A.Ş
+Yayınlanma Tarihi: 16.09.2026
+Kaynak: https://github.com/ramazansancar/Kvkk-Veri-Ihlal-Bildirimleri-Crawler-go/blob/6d9b45a384513e157929f0b71c4cea23840915c3/data.json
+Özgün adres: https://www.kvkk.gov.tr/Icerik/8977/kamuoyu-duyurusu-veri-ihlali-bildirimi-internet-tekstil-san-ve-tic-a-s
+Arşivlenme: 02.12.2026 08:54 UTC
+
+Bilindiği üzere, 6698 sayılı Kişisel Verilerin Korunması Kanunu’nun “Veri güvenliğine ilişkin yükümlülükler” başlıklı 12’nci maddesinin (5) numaralı fıkrası “İşlenen kişisel verilerin kanuni olmayan yollarla başkaları tarafından elde edilmesi hâlinde, veri sorumlusu bu durumu en kısa sürede ilgilisine ve Kurula bildirir. Kurul, gerekmesi hâlinde bu durumu, kendi internet sitesinde ya da uygun göreceği başka bir yöntemle ilan edebilir.” hükmünü amirdir.
+
+Veri sorumlusu sıfatını haiz İnternet Tekstil San.Ve.Tic.A.Ş tarafından Kurula iletilen veri ihlal bildiriminde özetle;
+
+• Veri sorumlusuna ait verilerin bulunduğu veri işleyen sistemlerindeki bir sunucuya, kullanılan üçüncü taraf yazılım kütüphanesindeki güvenlik zafiyetinin istismar edilmesi suretiyle yetkisiz erişim sağlanması sonucunda ihlalin gerçekleştiği,
+
+• İhlalin, veri işleyenin veri sorumlusuna 09.09.2026 tarihinde bildirmesiyle tespit edildiği,
+
+• İhlalden ad, soyad, telefon numarası, e-posta adresi, adres bilgileri, hash’lı biçimde saklanan kullanıcı giriş bilgilerinin etkilenmiş olabileceğinin belirtildiği,
+
+• İhlalden etkilenen ilgili kişi sayısının henüz belirlenemediği,
+
+• İhlalden etkilenen ilgili kişi gruplarının müşteriler ve üyeler olduğu
+
+bilgilerine yer verilmiştir.
+
+Konuya ilişkin inceleme devam etmekle birlikte, Kişisel Verileri Koruma Kurulunun 16.09.2026 tarih ve 2026/2039 sayılı Kararı ile söz konusu veri ihlali bildiriminin Kurumun internet sitesinde ilan edilmesine karar verilmiştir.
+
+Kamuoyuna saygıyla duyurulur.

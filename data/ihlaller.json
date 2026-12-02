@@ -2279,6 +2279,57 @@
     "ayristirmaYontemi": "kural\u002Bllm (claude-opus-5-5)"
   },
   {
+    "id": "kvkk-8987",
+    "duyuruTarihi": "2026-09-16",
+    "veriSorumlusu": "Shaya Kahve Sanayi ve Ticaret A.Ş.",
+    "sektor": "Gıda ve Restoran",
+    "ihlalTuru": "Yetkisiz Erişim",
+    "ihlalOzeti": "Veri sorumlusuna ait verilerin bulunduğu veri işleyen sistemlerine yetkisiz erişim sağlanması sonucunda ihlalin gerçekleştiği",
+    "veriIsleyenKaynakli": true,
+    "tespitTarihi": "2026-09-10",
+    "etkilenenKisiSayisi": 133991,
+    "etkilenenKisiAciklama": "İhlalden etkilenen ilgili kişi sayısının 133.991 olduğu",
+    "etkilenenKisiGrubu": "Çalışanlar ve müşteriler",
+    "veriKategorileri": [
+      "Kimlik",
+      "İletişim"
+    ],
+    "veriDetayi": "Ad, soyad, e-posta adresi, adres bilgilerinin",
+    "kurulKararNo": "2026/2039",
+    "kurulKararTarihi": "2026-09-16",
+    "baslik": "Kamuoyu Duyurusu (Veri İhlali Bildirimi) – Shaya Kahve Sanayi ve Ticaret A.Ş.",
+    "kaynak": "github.com",
+    "kaynakUrl": "https://github.com/ramazansancar/Kvkk-Veri-Ihlal-Bildirimleri-Crawler-go/blob/6d9b45a384513e157929f0b71c4cea23840915c3/data.json",
+    "eklenmeZamani": "2026-12-02T08:54:46.993364Z",
+    "ayristirmaYontemi": "kural"
+  },
+  {
+    "id": "kvkk-8986",
+    "duyuruTarihi": "2026-09-16",
+    "veriSorumlusu": "Haşema Tekstil Turizm Malz. ve Amb. San. Ticaret Ltd. Şti",
+    "sektor": "Turizm ve Konaklama",
+    "ihlalTuru": "Zafiyet İstismarı",
+    "ihlalOzeti": "Veri sorumlusuna ait verilerin bulunduğu veri işleyen sistemlerindeki bir sunucuya kullanılan üçüncü parti bir yazılım kütüphanesindeki güvenlik zafiyetini istismar etmek suretiyle yetkisiz erişim sağlanması sonucunda ihlalin gerçekleştiği",
+    "veriIsleyenKaynakli": true,
+    "tespitTarihi": "2026-09-10",
+    "etkilenenKisiSayisi": 95857,
+    "etkilenenKisiAciklama": "İhlalden etkilenen ilgili kişi sayısının 95.857 olduğu",
+    "etkilenenKisiGrubu": "Müşteriler",
+    "veriKategorileri": [
+      "Kimlik",
+      "İletişim",
+      "İşlem Güvenliği"
+    ],
+    "veriDetayi": "Ad, soyad, e-posta adresi, adres, telefon numarası, kullanıcı giriş bilgilerinin (hash’li)",
+    "kurulKararNo": "2026/2039",
+    "kurulKararTarihi": "2026-09-16",
+    "baslik": "Kamuoyu Duyurusu (Veri İhlali Bildirimi) – Haşema Tekstil Turizm Malz. ve Amb. San. Ticaret Ltd. Şti",
+    "kaynak": "github.com",
+    "kaynakUrl": "https://github.com/ramazansancar/Kvkk-Veri-Ihlal-Bildirimleri-Crawler-go/blob/6d9b45a384513e157929f0b71c4cea23840915c3/data.json",
+    "eklenmeZamani": "2026-12-02T08:54:46.995172Z",
+    "ayristirmaYontemi": "kural"
+  },
+  {
     "id": "kvkk-8985",
     "duyuruTarihi": "2026-09-16",
     "veriSorumlusu": "Deniz Deniz Butik Tekstil Sanayi ve Ticaret Anonim Şirketi",
@@ -2479,6 +2530,26 @@
     "kaynakUrl": "https://web.archive.org/web/20261006192539/https://www.kvkk.gov.tr/Icerik/8978/kamuoyu-duyurusu-veri-ihlali-bildirimi-iyilestiren-mamuller-gida-san-ve-tic-a-s",
     "eklenmeZamani": "2026-11-26T11:53:36.475896Z",
     "ayristirmaYontemi": "kural\u002Bllm (claude-opus-5-5)"
+  },
+  {
+    "id": "kvkk-8977",
+    "duyuruTarihi": "2026-09-16",
+    "veriSorumlusu": "İnternet Tekstil San.Ve.Tic.A.Ş",
+    "sektor": "Perakende ve E-Ticaret",
+    "ihlalTuru": "Zafiyet İstismarı",
+    "ihlalOzeti": "Veri sorumlusuna ait verilerin bulunduğu veri işleyen sistemlerindeki bir sunucuya, kullanılan üçüncü taraf yazılım kütüphanesindeki güvenlik zafiyetinin istismar edilmesi suretiyle yetkisiz erişim sağlanması sonucunda ihlalin gerçekleştiği",
+    "veriIsleyenKaynakli": true,
+    "tespitTarihi": "2026-09-09",
+    "etkilenenKisiAciklama": "İhlalden etkilenen ilgili kişi sayısının henüz belirlenemediği",
+    "etkilenenKisiGrubu": "Müşteriler ve üyeler",
+    "veriKategorileri": [],
+    "kurulKararNo": "2026/2039",
+    "kurulKararTarihi": "2026-09-16",
+    "baslik": "Kamuoyu Duyurusu (Veri İhlali Bildirimi) – İnternet Tekstil San.Ve.Tic.A.Ş",
+    "kaynak": "github.com",
+    "kaynakUrl": "https://github.com/ramazansancar/Kvkk-Veri-Ihlal-Bildirimleri-Crawler-go/blob/6d9b45a384513e157929f0b71c4cea23840915c3/data.json",
+    "eklenmeZamani": "2026-12-02T08:54:46.998507Z",
+    "ayristirmaYontemi": "kural"
   },
   {
     "id": "kvkk-8976",
@@ -2761,6 +2832,31 @@
     "kaynakUrl": "https://web.archive.org/web/20261006192246/https://www.kvkk.gov.tr/Icerik/8966/kamuoyu-duyurusu-veri-ihlali-bildirimi-seyfettin-caylak",
     "eklenmeZamani": "2026-11-26T11:52:47.93719Z",
     "ayristirmaYontemi": "kural\u002Bllm (claude-opus-5-5)"
+  },
+  {
+    "id": "kvkk-8965",
+    "duyuruTarihi": "2026-09-16",
+    "veriSorumlusu": "Mehmet Salih Araç",
+    "webSitesi": "piposavinelli.com",
+    "sektor": "Perakende ve E-Ticaret",
+    "ihlalTuru": "Zafiyet İstismarı",
+    "ihlalOzeti": "Veri sorumlusuna ait verilerin bulunduğu veri işleyen sistemlerindeki bir sunucuya, kullanılan üçüncü taraf yazılım kütüphanesindeki güvenlik zafiyetinin istismar edilmesi suretiyle yetkisiz erişim sağlanması sonucunda ihlalin gerçekleştiği",
+    "veriIsleyenKaynakli": true,
+    "etkilenenKisiAciklama": "İhlalden etkilenen tam kişi sayısının veri işleyen tarafından veri sorumlusuyla paylaşılmadığı; öte yandan, veri sorumlusunun mağazasının 1.800 üyesi bulunduğu",
+    "veriKategorileri": [
+      "Kimlik",
+      "İletişim",
+      "Finans",
+      "İşlem Güvenliği"
+    ],
+    "veriDetayi": "İhlalden etkilenen kişisel verilerin mağaza müşterilerinin adı, soyadı, posta adresi, e-posta adresi, telefon numarası, saklanan şifre değerleri, admin paneli kullanıcı hesapları ve saklanan şifre değerleri, ödeme API anahtarları",
+    "kurulKararNo": "2026/2039",
+    "kurulKararTarihi": "2026-09-16",
+    "baslik": "Kamuoyu Duyurusu (Veri İhlali Bildirimi) – Mehmet Salih Araç (https://www.piposavinelli.com)",
+    "kaynak": "github.com",
+    "kaynakUrl": "https://github.com/ramazansancar/Kvkk-Veri-Ihlal-Bildirimleri-Crawler-go/blob/6d9b45a384513e157929f0b71c4cea23840915c3/data.json",
+    "eklenmeZamani": "2026-12-02T08:54:47.003528Z",
+    "ayristirmaYontemi": "kural"
   },
   {
     "id": "kvkk-8964",
@@ -4377,6 +4473,30 @@
     "ayristirmaYontemi": "kural\u002Bllm (claude-opus-5-5)"
   },
   {
+    "id": "kvkk-8788",
+    "duyuruTarihi": "2026-07-01",
+    "veriSorumlusu": "OT Technology Spain SL",
+    "sektor": "Diğer",
+    "ihlalTuru": "Diğer",
+    "ihlalOzeti": "İhlalin veri işleyen entegrasyon hizmetinin güvenliğinin ihlal edilmesinden kaynaklı gerçekleştiği",
+    "veriIsleyenKaynakli": true,
+    "etkilenenKisiSayisi": 1419,
+    "etkilenenKisiAciklama": "İhlalden etkilenen kişi sayısının 1419 olduğu",
+    "etkilenenKisiGrubu": "Müşteri ve potansiyeli müşteriler",
+    "veriKategorileri": [
+      "Kimlik",
+      "İletişim"
+    ],
+    "veriDetayi": "İsimler, e-posta adresleri, telefon numaraları ve kurumsal adresler dahil olmak üzere kurumsal iletişim bilgileri, teklifler ve sözleşme bilgileri dahil olmak üzere satışla ilgili kayıtlar ve müşteri etkileşim faaliyetleriyle ilişkili, CRM kayıtlarında",
+    "kurulKararNo": "2026/1350",
+    "kurulKararTarihi": "2026-07-01",
+    "baslik": "Kamuoyu Duyurusu (Veri İhlali Bildirimi) – OT Technology Spain SL",
+    "kaynak": "github.com",
+    "kaynakUrl": "https://github.com/ramazansancar/Kvkk-Veri-Ihlal-Bildirimleri-Crawler-go/blob/6d9b45a384513e157929f0b71c4cea23840915c3/data.json",
+    "eklenmeZamani": "2026-12-02T08:54:47.004765Z",
+    "ayristirmaYontemi": "kural"
+  },
+  {
     "id": "kvkk-8782",
     "duyuruTarihi": "2026-06-24",
     "veriSorumlusu": "Doro Dizayn Teksil Sanayi ve Dış Ticaret Limited Şirketi",
@@ -4429,6 +4549,23 @@
     "kaynakUrl": "https://web.archive.org/web/20260727105914/https://www.kvkk.gov.tr/Icerik/8781/kamuoyu-duyurusu-veri-ihlali-bildirimi-baltas-eksen-secme-degerlendirme-egitim-ve-org-tic-as",
     "eklenmeZamani": "2026-11-26T11:48:12.458045Z",
     "ayristirmaYontemi": "kural\u002Bllm (claude-opus-5-5)"
+  },
+  {
+    "id": "kvkk-8780",
+    "duyuruTarihi": "2026-06-24",
+    "veriSorumlusu": "Makel Elektrik Malzemeleri San. ve Tic. A.Ş.",
+    "sektor": "Sanayi ve İnşaat",
+    "ihlalTuru": "Diğer",
+    "ihlalOzeti": "İhlalin; veri sorumlusuna yapılan saldırı neticesinde bazı dijital sistemlerine erişim kısıtlanması, sistemlerin bir kısmının kullanılamaz hale gelmesi şeklinde gerçekleştiği",
+    "veriIsleyenKaynakli": true,
+    "ihlalBaslangicTarihi": "2026-06-16",
+    "tespitTarihi": "2026-06-16",
+    "veriKategorileri": [],
+    "baslik": "Makel Elektrik Malzemeleri San. ve Tic. A.Ş.",
+    "kaynak": "webrecord.media",
+    "kaynakUrl": "https://webrecord.media/kvkk-veri-ihlali-duyurusu-makel-elektrik-malzemeleri/",
+    "eklenmeZamani": "2026-12-02T08:54:52.743632Z",
+    "ayristirmaYontemi": "kural"
   },
   {
     "id": "kvkk-8779",
@@ -4516,6 +4653,26 @@
     "kaynakUrl": "https://web.archive.org/web/20260727102110/https://www.kvkk.gov.tr/Icerik/8772/kamuoyu-duyurusu-veri-ihlali-bildirimi-beyoglu-cikolata-sanayi-ticaret-anonim-sirketi",
     "eklenmeZamani": "2026-11-26T11:47:58.950459Z",
     "ayristirmaYontemi": "kural\u002Bllm (claude-opus-5-5)"
+  },
+  {
+    "id": "kvkk-8766",
+    "duyuruTarihi": "2026-06-03",
+    "veriSorumlusu": "Udemy Inc.",
+    "webSitesi": "udemy.com",
+    "sektor": "Perakende ve E-Ticaret",
+    "ihlalOzeti": "Sesli oltalama (vishing) ile ele geçirilen bir çalışan hesabı üzerinden kişisel veriler sistem dışına aktarıldı.",
+    "ihlalBaslangicTarihi": "2026-04-17",
+    "etkilenenKisiSayisi": 12000,
+    "etkilenenKisiAciklama": "12.000 kişi",
+    "veriKategorileri": [
+      "Kimlik",
+      "İletişim"
+    ],
+    "baslik": "Udemy Inc.",
+    "kaynak": "webrecord.media",
+    "kaynakUrl": "https://webrecord.media/kvkk-veri-ihlalleri/",
+    "eklenmeZamani": "2026-12-02T08:54:52.749025Z",
+    "ayristirmaYontemi": "liste"
   },
   {
     "id": "kvkk-8756",
@@ -5557,12 +5714,16 @@
     "duyuruTarihi": "2025-09-23",
     "veriSorumlusu": "Sinch AB",
     "sektor": "Diğer",
+    "ihlalTuru": "Diğer",
+    "veriIsleyenKaynakli": false,
     "veriKategorileri": [],
+    "kurulKararNo": "2025/1755",
+    "kurulKararTarihi": "2025-09-23",
     "baslik": "Kamuoyu Duyurusu (Veri İhlali Bildirimi) – Sinch AB",
-    "kaynak": "archive.org",
-    "kaynakUrl": "https://web.archive.org/web/20251011114509/https://kvkk.gov.tr/veri-ihlali-bildirimi/",
+    "kaynak": "github.com",
+    "kaynakUrl": "https://github.com/ramazansancar/Kvkk-Veri-Ihlal-Bildirimleri-Crawler-go/blob/6d9b45a384513e157929f0b71c4cea23840915c3/data.json",
     "eklenmeZamani": "2026-11-26T11:45:02.663647Z",
-    "ayristirmaYontemi": "liste"
+    "ayristirmaYontemi": "kural"
   },
   {
     "id": "kvkk-8369",
@@ -9034,6 +9195,22 @@
     "ayristirmaYontemi": "kural\u002Bllm (claude-opus-5-5)"
   },
   {
+    "id": "kvkk-7453",
+    "duyuruTarihi": "2022-09-27",
+    "veriSorumlusu": "Flo Mağazacılık ve Pazarlama A.Ş.",
+    "sektor": "Perakende ve E-Ticaret",
+    "ihlalTuru": "Diğer",
+    "veriIsleyenKaynakli": false,
+    "veriKategorileri": [],
+    "kurulKararNo": "2022/1032",
+    "kurulKararTarihi": "2022-09-27",
+    "baslik": "Kamuoyu Duyurusu (İlgili Kişi Şikayeti Üzerine) – Flo Mağazacılık ve Pazarlama A.Ş.",
+    "kaynak": "github.com",
+    "kaynakUrl": "https://github.com/ramazansancar/Kvkk-Veri-Ihlal-Bildirimleri-Crawler-go/blob/6d9b45a384513e157929f0b71c4cea23840915c3/data.json",
+    "eklenmeZamani": "2026-12-02T08:54:47.008321Z",
+    "ayristirmaYontemi": "kural"
+  },
+  {
     "id": "kvkk-7452",
     "duyuruTarihi": "2022-09-23",
     "veriSorumlusu": "Özel Keystone Eğitim ve Eğitim Dan. A.Ş.",
@@ -11544,14 +11721,18 @@
   {
     "id": "kvkk-6829",
     "duyuruTarihi": "2020-10-27",
-    "veriSorumlusu": "Hanon Automotive Climate ...",
-    "sektor": "Diğer",
+    "veriSorumlusu": "Hanon Automotive Climate Sys. Manufacturing Industrial and Commercial Co.",
+    "sektor": "Sanayi ve İnşaat",
+    "ihlalTuru": "Diğer",
+    "veriIsleyenKaynakli": false,
     "veriKategorileri": [],
-    "baslik": "Kamuoyu Duyurusu (Veri İhlali Bildirimi) – Hanon Automotive Climate ...",
-    "kaynak": "archive.org",
-    "kaynakUrl": "https://web.archive.org/web/20210110102705/https://www.kvkk.gov.tr/veri-ihlali-bildirimi/",
+    "kurulKararNo": "2020/830",
+    "kurulKararTarihi": "2020-10-27",
+    "baslik": "Kamuoyu Duyurusu (Veri İhlali Bildirimi) – Hanon Automotive Climate Sys. Manufacturing Industrial and Commercial Co.",
+    "kaynak": "github.com",
+    "kaynakUrl": "https://github.com/ramazansancar/Kvkk-Veri-Ihlal-Bildirimleri-Crawler-go/blob/6d9b45a384513e157929f0b71c4cea23840915c3/data.json",
     "eklenmeZamani": "2026-11-26T11:28:18.321571Z",
-    "ayristirmaYontemi": "liste"
+    "ayristirmaYontemi": "kural"
   },
   {
     "id": "kvkk-6821",

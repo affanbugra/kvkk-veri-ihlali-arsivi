@@ -1,0 +1,21 @@
+Kamuoyu Duyurusu (İlgili Kişi Şikayeti Üzerine) – Flo Mağazacılık ve Pazarlama A.Ş.
+Yayınlanma Tarihi: 27.09.2022
+Kaynak: https://github.com/ramazansancar/Kvkk-Veri-Ihlal-Bildirimleri-Crawler-go/blob/6d9b45a384513e157929f0b71c4cea23840915c3/data.json
+Özgün adres: https://kvkk.gov.tr/Icerik/7453/Kamuoyu-Duyurusu-Ilgili-Kisi-Sikayeti-Uzerine-Flo-Magazacilik-ve-Pazarlama-A-S-
+Arşivlenme: 02.12.2026 08:54 UTC
+
+Bilindiği üzere, 6698 sayılı Kişisel Verilerin Korunması Kanununun “Veri güvenliğine ilişkin yükümlülükler” başlıklı 12 nci maddesinin (5) numaralı fıkrası “İşlenen kişisel verilerin kanuni olmayan yollarla başkaları tarafından elde edilmesi hâlinde, veri sorumlusu bu durumu en kısa sürede ilgilisine ve Kurula bildirir. Kurul, gerekmesi hâlinde bu durumu, kendi internet sitesinde ya da uygun göreceği başka bir yöntemle ilan edebilir.” hükmünü amirdir.
+
+Veri sorumlusu sıfatını haiz olan Flo Mağazacılık ve Pazarlama A.Ş. hakkında Kurumumuza iletilen ihbar sonucu yapılan değerlendirmede;
+
+Veri sorumlusuna ait instreet.com.tr internet sayfasının kullanıcılarına ait kişisel verilerin herkes tarafından ulaşılabilir bir internet sayfasında yayınlandığı,
+
+İhlalden etkilenen kişisel verilerin ad, soyad, kullanıcı adı, kullanıcı şifresi ve bu kullanıcılardan 380 kişiye ait olmak üzere kredi kartı ilk 4 ve son 4 hanesiyle bu kredi kartlarının hangi bankaya ait olduğunu gösteren bilgiler olduğu,
+
+İhlalden etkilenen ilgili kişi sayısının yaklaşık 3500 kişi olabileceği
+
+tespit edilmiştir.
+
+Söz konusu ihbar ile ilgili olarak Kişisel Verileri Koruma Kurulunun 27.09.2022 tarih ve 2022/1032 sayılı Kararı ile Kanunun 15 inci maddesinin (1) numaralı fıkrası kapsamında resen inceleme başlatılmış olup ayrıca veri sorumlusu kullanıcı bilgilerinin yayınlandığı internet sitesinde yer alan kişisel veri işleme faaliyetlerinin durdurulabilmesini teminen Sulh Ceza Hakimliğine müracaat edilmesine ve söz konusu veri ihlalinin Kurumumuzun internet sayfasında ilan edilmesine karar verilmiştir.
+
+Kamuoyuna saygıyla duyurulur.

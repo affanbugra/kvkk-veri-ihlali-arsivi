@@ -1,0 +1,27 @@
+Kamuoyu Duyurusu (Veri İhlali Bildirimi) – OT Technology Spain SL
+Yayınlanma Tarihi: 01.07.2026
+Kaynak: https://github.com/ramazansancar/Kvkk-Veri-Ihlal-Bildirimleri-Crawler-go/blob/6d9b45a384513e157929f0b71c4cea23840915c3/data.json
+Özgün adres: https://www.kvkk.gov.tr/Icerik/8788/kamuoyu-duyurusu-veri-ihlali-bildirimi-ot-technology-spain-sl
+Arşivlenme: 02.12.2026 08:54 UTC
+
+Bilindiği üzere, 6698 sayılı Kişisel Verilerin Korunması Kanununun “Veri güvenliğine ilişkin yükümlülükler” başlıklı 12 nci maddesinin (5) numaralı fıkrası “İşlenen kişisel verilerin kanuni olmayan yollarla başkaları tarafından elde edilmesi hâlinde, veri sorumlusu bu durumu en kısa sürede ilgilisine ve Kurula bildirir. Kurul, gerekmesi hâlinde bu durumu, kendi internet sitesinde ya da uygun göreceği başka bir yöntemle ilan edebilir.” hükmünü amirdir.
+
+Veri sorumlusu sıfatını haiz OT Technology Spain SL tarafından Kurula iletilen veri ihlal bildiriminde özetle;
+
+• İhlalin veri işleyen entegrasyon hizmetinin güvenliğinin ihlal edilmesinden kaynaklı gerçekleştiği,
+
+• Bir tehdit aktörünün geçerli entegrasyon erişimini kullanarak bağlı Salesforce ortamlarından veri sorgulamasına ve bu verileri elde etmesine olanak sağladığı,
+
+• İhlalin başlama, sona erme tarihi ve saati ile tespit tarihi ve saatinin henüz tespit edilemediği,
+
+• İhlalden etkilenen kişisel veri kategorilerinin; isimler, e-posta adresleri, telefon numaraları ve kurumsal adresler dahil olmak üzere kurumsal iletişim bilgileri, teklifler ve sözleşme bilgileri dahil olmak üzere satışla ilgili kayıtlar ve müşteri etkileşim faaliyetleriyle ilişkili, CRM kayıtlarında yer aldığı ölçüde potansiyel olarak sınırlı kurumsal iletişimler olduğu,
+
+• İhlalden etkilenen ilgili kişi grubunun müşteri ve potansiyeli müşteriler olduğu,
+
+• İhlalden etkilenen kişi sayısının 1419 olduğu,
+
+bilgilerine yer verilmiştir.
+
+Konuya ilişkin inceleme devam etmekle birlikte, Kişisel Verileri Koruma Kurulunun 01.07.2026 tarih ve 2026/1350 sayılı Kararı ile söz konusu veri ihlal bildiriminin Kurumun internet sitesinde ilan edilmesine karar verilmiştir.
+
+Kamuoyuna saygıyla duyurulur.
