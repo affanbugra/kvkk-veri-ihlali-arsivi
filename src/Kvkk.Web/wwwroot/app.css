@@ -509,7 +509,7 @@ td.soluk:not(.veriler) { white-space: nowrap; }
 @media (max-width: 720px) { .pasta { flex-direction: column; align-items: stretch; gap: 12px; } .pasta svg { align-self: center; } }
 
 /* Tabloda yapay zekâ analizi göstergesi */
-.tablo th.ai, .tablo td.ai, th.ai, td.ai { width: 26px; padding-left: 0; padding-right: 0; text-align: center; }
+.tablo th.ai, .tablo td.ai, th.ai, td.ai { width: 44px; padding-left: 0; padding-right: 18px; text-align: center; }
 .ai-nokta { display: inline-block; width: 9px; height: 9px; border-radius: 50%; vertical-align: middle; background: var(--kenar-2); }
 .ai-nokta.evet { background: var(--tamam); }
 .ai-nokta.hayir { background: var(--birincil); }

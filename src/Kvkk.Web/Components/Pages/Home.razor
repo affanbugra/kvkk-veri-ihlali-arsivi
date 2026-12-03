@@ -148,11 +148,11 @@ else
                             <th>Tarih</th>
                             <th>Veri sorumlusu</th>
                             <th>Tür</th>
-                            <th class="ai" title="Yapay zekâ analizi yapıldı mı?">AI</th>
                             <th>Sektör</th>
                             <th class="sag">Etkilenen</th>
                             <th>Veriler</th>
                             @if (KaynakSayisi > 1) { <th>Kaynak</th> }
+                            <th class="ai" title="Yapay zekâ analizi yapıldı mı?">AI</th>
                         </tr>
                     </thead>
                     <tbody>
@@ -166,7 +166,6 @@ else
                                 <td class="tarih">@i.DuyuruTarihi?.ToString("dd.MM.yyyy")</td>
                                 <td class="firma"><a href="ihlal/@i.Id" @onclick:stopPropagation="true">@i.VeriSorumlusu</a></td>
                                 <td><span class="hap">@(i.IhlalTuru ?? "—")</span></td>
-                                <td class="ai"><span class="ai-nokta @AiSinif(i)" role="img" title="@AiAciklama(i)" aria-label="@AiAciklama(i)"></span></td>
                                 <td class="soluk">@(i.Sektor ?? "—")</td>
                                 <td class="sag sayi">@(i.EtkilenenKisiSayisi?.ToString("N0", Tr) ?? "—")</td>
                                 <td class="soluk veriler">@(i.VeriKategorileri.Count == 0 ? "—" : string.Join(", ", i.VeriKategorileri))</td>
@@ -174,6 +173,7 @@ else
                                 {
                                     <td><span class="hap @(i.Kaynak == "KVKK Sitesi" ? null : "gecmis")">@KaynakKisa(i.Kaynak)</span></td>
                                 }
+                                <td class="ai"><span class="ai-nokta @AiSinif(i)" role="img" title="@AiAciklama(i)" aria-label="@AiAciklama(i)"></span></td>
                             </tr>
                         }
                     </tbody>
