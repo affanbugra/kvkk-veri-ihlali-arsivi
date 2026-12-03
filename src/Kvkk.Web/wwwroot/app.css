@@ -513,3 +513,25 @@ td.soluk:not(.veriler) { white-space: nowrap; }
 .ai-nokta { display: inline-block; width: 9px; height: 9px; border-radius: 50%; vertical-align: middle; background: var(--kenar-2); }
 .ai-nokta.evet { background: var(--tamam); }
 .ai-nokta.hayir { background: var(--birincil); }
+
+/* Yardım: başlıktaki "?" düğmesi ve kısa bilgi penceresi */
+.bas-sag { display: flex; align-items: center; gap: 10px; }
+.yardim-dugme {
+  width: 34px; height: 34px; border-radius: 50%; border: 1px solid var(--kenar-2); background: var(--yuzey);
+  font: inherit; font-size: 15px; font-weight: 700; color: var(--metin-2); cursor: pointer; box-shadow: var(--golge-hafif);
+  transition: color var(--gecis), border-color var(--gecis);
+}
+.yardim-dugme:hover, .yardim-dugme:focus-visible { color: var(--birincil); border-color: var(--birincil-kenar); }
+.yardim-perde { position: fixed; inset: 0; z-index: 70; display: grid; place-items: center; padding: 20px; background: rgb(28 20 20 / 0.35); }
+.yardim-pencere {
+  width: min(560px, 100%); max-height: calc(100vh - 40px); overflow-y: auto; padding: 22px 24px;
+  border-radius: var(--r-kart); background: var(--yuzey); box-shadow: 0 24px 60px -20px rgb(28 20 20 / 0.45); outline: none;
+}
+.yardim-bas { display: flex; align-items: center; justify-content: space-between; gap: 12px; margin-bottom: 6px; }
+.yardim-bas h2 { margin: 0; font-size: 17px; font-weight: 700; }
+.yardim-pencere > p { margin: 0 0 14px; font-size: 13.5px; line-height: 1.5; color: var(--metin-2); }
+.yardim-pencere dl { margin: 0; }
+.yardim-pencere dt { margin-top: 12px; font-size: 13.5px; font-weight: 600; }
+.yardim-pencere dd { margin: 2px 0 0; font-size: 13px; line-height: 1.5; color: var(--metin-2); }
+.yardim-renk { display: flex; align-items: baseline; gap: 8px; }
+.yardim-renk .ai-nokta { flex: none; }

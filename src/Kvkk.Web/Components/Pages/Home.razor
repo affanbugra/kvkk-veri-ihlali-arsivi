@@ -7,13 +7,52 @@
 
 <header class="sayfa-bas">
     <h1>Bildirimler</h1>
+    <div class="bas-sag">
+    <button class="yardim-dugme" title="Bu ekran nasıl kullanılır?" aria-label="Yardım" aria-haspopup="dialog" @onclick="() => yardimAcik = true">?</button>
     <div class="segment" role="group" aria-label="Dönem">
         @foreach (var (ad, gun) in Donemler)
         {
             <button class="@(AktifDonem == ad ? "aktif" : null)" aria-pressed="@(AktifDonem == ad ? "true" : "false")" @onclick="() => DonemSec(ad, gun)">@ad</button>
         }
     </div>
+    </div>
 </header>
+
+@if (yardimAcik)
+{
+    <div class="yardim-perde" @onclick="() => yardimAcik = false">
+        <div class="yardim-pencere" role="dialog" aria-modal="true" aria-labelledby="yardim-baslik" tabindex="-1"
+             @onclick:stopPropagation="true" @onkeydown='e => { if (e.Key == "Escape") yardimAcik = false; }'>
+            <div class="yardim-bas">
+                <h2 id="yardim-baslik">Bu ekran nasıl kullanılır?</h2>
+                <button class="ikon-dugme" aria-label="Kapat" @onclick="() => yardimAcik = false"><Ikon Ad="carpi" Boyut="16" /></button>
+            </div>
+            <p>KVKK veri ihlali duyuruları sitede yaklaşık 60 gün kalıyor. Bu arşiv onları tam metinleriyle saklar; sistem yeni duyuruları kendiliğinden ekler.</p>
+            <dl>
+                <dt>Kartlar ve grafikler</dt>
+                <dd>Seçili dönem ve filtrelere göre özet verir. Sektör ve kaynak grafiğinde bir satıra tıklamak listeyi ona göre filtreler.</dd>
+                <dt>KVKK listesinden kalkmış</dt>
+                <dd>KVKK'nın sitesinde artık görünmeyen, yalnızca bu arşivde duran bildirim sayısı.</dd>
+                <dt>Liste ve filtreler</dt>
+                <dd>Firma adıyla arayın, tür, sektör, veri, kaynak ya da tarihe göre daraltın. Bir satıra tıklayınca duyurunun tam metni ve ayrıntıları açılır.</dd>
+                <dt>AI sütunu</dt>
+                <dd>
+                    <span class="yardim-renk"><span class="ai-nokta evet"></span> Yapay zekâ duyuruyu okuyup alanları doldurdu.</span>
+                    <span class="yardim-renk"><span class="ai-nokta hayir"></span> Henüz analiz edilmedi; sıradaki otomatik kontrolde işlenecek.</span>
+                    <span class="yardim-renk"><span class="ai-nokta yok"></span> Duyurunun tam metni bulunamadı, analiz edilemiyor.</span>
+                </dd>
+                <dt>Boş alanlar</dt>
+                <dd>"—" o bilginin duyuruda yazmadığını ya da bulunamadığını gösterir. Excel'de "Belirtilmemiş" yazar.</dd>
+                <dt>Excel</dt>
+                <dd>Ekrandaki listeyi standart rapor olarak indirir. Satır seçerseniz yalnızca seçtikleriniz iner.</dd>
+                <dt>Asistan</dt>
+                <dd>Arşive Türkçe soru sorabilirsiniz; cevaplar arşivdeki kayıtlara dayanır. Önemli bilgiyi kaydın tam metninden doğrulayın ve gizli bilgi yazmayın.</dd>
+                <dt>Güncellik</dt>
+                <dd>Sol alttaki "Kapsam" kutusu son kontrolün zamanını ve arşivin hangi dönemi kapsadığını gösterir.</dd>
+            </dl>
+        </div>
+    </div>
+}
 
 @if (!Veri.Yuklendi)
 {
@@ -203,6 +242,7 @@ else
     int sayfa = 1;
     bool indiriliyor;
     string sekme = "aylik";
+    bool yardimAcik;
 
     protected override async Task OnInitializedAsync()
     {
