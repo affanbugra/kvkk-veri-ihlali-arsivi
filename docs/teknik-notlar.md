@@ -60,4 +60,7 @@ Model, arşivde yalnız okuma yapan üç araç kullanır: kayıt arama, istatist
 
 ## Kuruma geçişte değişecekler (öngörü)
 
+Arayüz dışarıdan dosya yüklemez: yazı tipi (`wwwroot/fonts`, SIL OFL 1.1) ve stil değerleri uygulamanın içindedir; internetsiz ağda da aynı görünür. Botun yalnızca `kvkk.gov.tr` adresine çıkması gerekir.
+
+
 Kullanıcı girişi (Windows/Active Directory), SQL Server için okuma **ve yazma** katmanı, zamanlanmış görev, kurum modeli (bağlantı biçimi uyarsa ayarla). Kurum ağında henüz denenmedi.
