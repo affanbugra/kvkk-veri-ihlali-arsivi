@@ -148,6 +148,7 @@ else
                             <th>Tarih</th>
                             <th>Veri sorumlusu</th>
                             <th>Tür</th>
+                            <th class="ai" title="Yapay zekâ analizi yapıldı mı?">AI</th>
                             <th>Sektör</th>
                             <th class="sag">Etkilenen</th>
                             <th>Veriler</th>
@@ -163,8 +164,9 @@ else
                                     <input type="checkbox" aria-label="@($"{i.VeriSorumlusu} seç")" checked="@secili" @onchange="() => Degistir(i.Id)" />
                                 </td>
                                 <td class="tarih">@i.DuyuruTarihi?.ToString("dd.MM.yyyy")</td>
-                                <td class="firma"><a href="ihlal/@i.Id" @onclick:stopPropagation="true">@i.VeriSorumlusu</a>@if (i.AnalizDurumu == Ihlal.AnalizBekliyor) { <span class="hap bekliyor" title="Tam metin analizi bir sonraki otomatik çalışmada tamamlanır; tür, kategori ve kişi bilgileri o zaman dolar.">analiz bekliyor</span> }</td>
+                                <td class="firma"><a href="ihlal/@i.Id" @onclick:stopPropagation="true">@i.VeriSorumlusu</a></td>
                                 <td><span class="hap">@(i.IhlalTuru ?? "—")</span></td>
+                                <td class="ai"><span class="ai-nokta @AiSinif(i)" role="img" title="@AiAciklama(i)" aria-label="@AiAciklama(i)"></span></td>
                                 <td class="soluk">@(i.Sektor ?? "—")</td>
                                 <td class="sag sayi">@(i.EtkilenenKisiSayisi?.ToString("N0", Tr) ?? "—")</td>
                                 <td class="soluk veriler">@(i.VeriKategorileri.Count == 0 ? "—" : string.Join(", ", i.VeriKategorileri))</td>
@@ -239,6 +241,15 @@ else
 
     // Tabloda kısa gösterim: "KVKK Sitesi" → "KVKK", "webrecord.media" → "webrecord"
     static string KaynakKisa(string k) => k == "KVKK Sitesi" ? "KVKK" : k.Split('.')[0];
+
+    // Yeşil: analiz edildi · kırmızı: sırada (sonraki otomatik çalışmalarda) · gri: tam metni yok, analiz edilemez.
+    static string AiSinif(Ihlal i) => i.AnalizDurumu switch { Ihlal.AnalizTamam => "evet", Ihlal.AnalizBekliyor => "hayir", _ => "yok" };
+    static string AiAciklama(Ihlal i) => i.AnalizDurumu switch
+    {
+        Ihlal.AnalizTamam => "Yapay zekâ analizi yapıldı",
+        Ihlal.AnalizBekliyor => "Analiz bekliyor: sonraki otomatik çalışmalarda işlenecek",
+        _ => "Tam metni olmadığı için analiz edilemiyor",
+    };
 
     int KaynakSayisi => Veri.Tumu.Select(x => x.Kaynak).Distinct().Count();
 

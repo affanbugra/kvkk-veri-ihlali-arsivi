@@ -154,7 +154,6 @@ button { font-family: inherit; }
   background: #f3f1f1; color: var(--metin-2); font-size: 12px; font-weight: 500; white-space: nowrap;
 }
 .hap.gecmis { background: #fff4e5; color: #9a4d0a; }
-.hap.bekliyor { margin-left: 8px; background: #eef2ff; color: #3730a3; font-size: 11px; padding: 2px 8px; }
 .analiz-notu {
   display: flex; gap: 8px; align-items: flex-start; margin: 0 0 16px; padding: 10px 14px; border-radius: 12px;
   background: #eef2ff; color: #3730a3; font-size: 14px; line-height: 1.45;
@@ -290,7 +289,7 @@ td.soluk:not(.veriler) { white-space: nowrap; }
 .firma a { text-decoration: none; }
 .firma a:hover { color: var(--birincil); }
 .sayi { white-space: nowrap; font-weight: 600; font-variant-numeric: tabular-nums; }
-.veriler { font-size: 12.5px; min-width: 180px; max-width: 280px; }
+.veriler { font-size: 12.5px; min-width: 160px; max-width: 280px; }
 
 .sayfalama { display: flex; justify-content: flex-end; align-items: center; gap: 8px; padding: 12px 0 8px; font-size: 12.5px; }
 
@@ -508,3 +507,9 @@ td.soluk:not(.veriler) { white-space: nowrap; }
 .ipucu-balonu { position: fixed; transform: translate(-50%, calc(-100% - 12px)); padding: 5px 10px; border-radius: 8px; z-index: 60; background: #1c1414; color: #fff; font-size: 12.5px; font-weight: 600; pointer-events: none; }
 .ipucu-balonu[hidden] { display: none; }
 @media (max-width: 720px) { .pasta { flex-direction: column; align-items: stretch; gap: 12px; } .pasta svg { align-self: center; } }
+
+/* Tabloda yapay zekâ analizi göstergesi */
+.tablo th.ai, .tablo td.ai, th.ai, td.ai { width: 26px; padding-left: 0; padding-right: 0; text-align: center; }
+.ai-nokta { display: inline-block; width: 9px; height: 9px; border-radius: 50%; vertical-align: middle; background: var(--kenar-2); }
+.ai-nokta.evet { background: var(--tamam); }
+.ai-nokta.hayir { background: var(--birincil); }
