@@ -38,9 +38,9 @@ else
                 <strong title="@SayiliBildirim bildirimde sayı belirtilmiş">@BilinenKisi.ToString("N0", Tr)</strong>
             </div>
             <div class="istatistik">
-                <span class="ikon-kutu"><Ikon Ad="kamyon" Boyut="16" /></span>
-                <span class="etiket">Tedarikçi kaynaklı</span>
-                <strong>%@TedarikciOrani</strong>
+                <span class="ikon-kutu"><Ikon Ad="belge" Boyut="16" /></span>
+                <span class="etiket">KVKK listesinden kalkmış</span>
+                <strong title="Tüm arşivde: son başarılı kontrolde KVKK listesinde olmayan, bizde kayıtlı bildirim">@(ListedenKalkan?.ToString("N0", Tr) ?? "—")</strong>
             </div>
             <div class="istatistik">
                 <span class="ikon-kutu"><Ikon Ad="kalkan" Boyut="16" /></span>
@@ -54,12 +54,14 @@ else
                 <button role="tab" aria-selected="@(sekme == "aylik" ? "true" : "false")" class="@(sekme == "aylik" ? "aktif" : null)" @onclick="@(() => sekme = "aylik")"><Ikon Ad="grafik" Boyut="15" /> Aylık</button>
                 <button role="tab" aria-selected="@(sekme == "tur" ? "true" : "false")" class="@(sekme == "tur" ? "aktif" : null)" @onclick="@(() => sekme = "tur")"><Ikon Ad="kalkan" Boyut="15" /> Tür</button>
                 <button role="tab" aria-selected="@(sekme == "sektor" ? "true" : "false")" class="@(sekme == "sektor" ? "aktif" : null)" @onclick="@(() => sekme = "sektor")"><Ikon Ad="bina" Boyut="15" /> Sektör</button>
+                <button role="tab" aria-selected="@(sekme == "kaynak" ? "true" : "false")" class="@(sekme == "kaynak" ? "aktif" : null)" @onclick="@(() => sekme = "kaynak")"><Ikon Ad="belge" Boyut="15" /> Kaynak</button>
             </div>
             <div class="grafik-govde" role="tabpanel">
                 @switch (sekme)
                 {
                     case "tur": <CubukGrafik Veriler="TurDagilimi" Secili="@F.Tur" Secildi="TurSec" />; break;
-                    case "sektor": <CubukGrafik Veriler="SektorDagilimi" Secili="@F.Sektor" Secildi="SektorSec" />; break;
+                    case "sektor": <PastaGrafik Dilimler="SektorDilimleri" Etiket="Sektör dağılımı" Secili="@F.Sektor" Secildi="SektorSec" />; break;
+                    case "kaynak": <PastaGrafik Dilimler="KaynakDilimleri" Etiket="Kayıtların kaynağı" Secili="@F.Kaynak" Secildi="KaynakSec" />; break;
                     default: <AylikGrafik Kayitlar="Sonuc" />; break;
                 }
             </div>
@@ -221,6 +223,8 @@ else
     void TurSec(string v) { F.Tur = F.Tur == v ? "" : v; Degisti(); }
     void SektorSec(string v) { F.Sektor = F.Sektor == v ? "" : v; Degisti(); }
 
+    void KaynakSec(string v) { F.Kaynak = F.Kaynak == v ? "" : v; Degisti(); }
+
     void Temizle()
     {
         F.Temizle();
@@ -240,11 +244,37 @@ else
 
     long BilinenKisi => Sonuc.Sum(x => x.EtkilenenKisiSayisi ?? 0);
     int SayiliBildirim => Sonuc.Count(x => x.EtkilenenKisiSayisi is not null);
-    int TedarikciOrani => Sonuc.Count == 0 ? 0 : (int)Math.Round(100.0 * Sonuc.Count(x => x.VeriIsleyenKaynakli == true) / Sonuc.Count);
+
+    /// <summary>KVKK'nın güncel listesinde artık olmayan kayıtlar (filtreden bağımsız). Son kontrol başarısızsa bilinmez.</summary>
+    int? ListedenKalkan => Veri.Durum is { Basarili: true, SitedekiDuyuruSayisi: > 0 } d ? Veri.Tumu.Count - d.ArsivdeOlanSayisi : null;
+
+    // Renk değere aittir, sıraya değil: filtre değişince aynı sektör / kaynak aynı renkte kalır.
+    static readonly Dictionary<string, string> Renkler = new()
+    {
+        ["Perakende ve E-Ticaret"] = "#b91c1c", ["Sanayi ve İnşaat"] = "#4a63d8", ["Telekom ve Teknoloji"] = "#0e9384", ["Sağlık"] = "#c8760c",
+        ["Turizm ve Konaklama"] = "#8b45b5", ["Finans ve Sigorta"] = "#2f7d32", ["Ulaşım ve Lojistik"] = "#0f7fa8", ["Eğitim"] = "#a3366f",
+        ["Gıda ve Restoran"] = "#8a6d1b", ["Kamu"] = "#5b6472", ["Vakıf ve Dernek"] = "#b5651d", ["Bahis ve Şans Oyunları"] = "#6b1010",
+        ["archive.org"] = "#b91c1c", ["KVKK Sitesi"] = "#4a63d8", ["github.com"] = "#0e9384", ["webrecord.media"] = "#c8760c",
+    };
+    const string Gri = "#c9c2c2";
+
+    /// <summary>İlk 5 sektör; kalanlar (adı "Diğer" olan sektör dahil) tek dilimde.</summary>
+    List<PastaGrafik.Dilim> SektorDilimleri
+    {
+        get
+        {
+            var ilk = Sonuc.GroupBy(x => x.Sektor ?? "Diğer").Where(g => g.Key != "Diğer").OrderByDescending(g => g.Count()).ThenBy(g => g.Key).Take(5)
+                .Select(g => new PastaGrafik.Dilim(g.Key, g.Count(), Renkler.GetValueOrDefault(g.Key, Gri), g.Key)).ToList();
+            ilk.Add(new("Diğer sektörler", Sonuc.Count - ilk.Sum(x => x.Sayi), Gri, null));
+            return ilk;
+        }
+    }
+
+    List<PastaGrafik.Dilim> KaynakDilimleri => Sonuc.GroupBy(x => x.Kaynak).OrderByDescending(g => g.Count())
+        .Select(g => new PastaGrafik.Dilim(g.Key == "KVKK Sitesi" ? "KVKK (canlı)" : g.Key, g.Count(), Renkler.GetValueOrDefault(g.Key, Gri), g.Key)).ToList();
     string? EnSikTur => Sonuc.GroupBy(x => x.IhlalTuru ?? "Diğer").OrderByDescending(g => g.Count()).FirstOrDefault()?.Key;
 
     List<(string, int)> TurDagilimi => Dagilim(x => x.IhlalTuru ?? "Diğer");
-    List<(string, int)> SektorDagilimi => Dagilim(x => x.Sektor ?? "Diğer");
 
     // Grafikler filtrelenmiş listeyi gösterir (en çok görülen 8 değer).
     List<(string, int)> Dagilim(Func<Ihlal, string> sec) =>
