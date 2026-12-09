@@ -1,0 +1,22 @@
+Kamuoyu Duyurusu (Veri İhlali Bildirimi) – Av. Koray TOPAÇ
+Yayınlanma Tarihi: 09.12.2026
+Kaynak: https://www.kvkk.gov.tr/Icerik/9251/kamuoyu-duyurusu-veri-ihlali-bildirimi-av-koray-topac
+Arşivlenme: 09.12.2026 20:48 UTC
+
+Bilindiği üzere, 6698 sayılı Kişisel Verilerin Korunması Kanununun “Veri güvenliğine ilişkin yükümlülükler” başlıklı 12 nci maddesinin (5) numaralı fıkrası “İşlenen kişisel verilerin kanuni olmayan yollarla başkaları tarafından elde edilmesi hâlinde, veri sorumlusu bu durumu en kısa sürede ilgilisine ve Kurula bildirir. Kurul, gerekmesi hâlinde bu durumu, kendi internet sitesinde ya da uygun göreceği başka bir yöntemle ilan edebilir.” hükmünü amirdir.
+
+Veri sorumlusu sıfatını haiz Av. Koray TOPAÇ tarafından Kurula iletilen veri ihlal bildiriminde özetle;
+
+• 10.11.2026 tarihinde veri sorumlusunun bilişim sistemlerine yetkisiz erişilmesi sonucunda verilerin silindiği ve bir kısım dosya üzerinde şifreleme yapıldığı; sunucuda bulunan işlem günlüğünde 10.11.2026 günü 17:58 ile 18:31 saatleri arasında 275 dosyanın şifrelendiğine ilişkin kayıtlar bulunduğu,
+
+• Kayıtlarda saldırıyla bağlantılı olabileceği değerlendirilen bir adrese yönelik ağ trafiğinin görüldüğü; ancak bu trafiğin içeriğinin belirlenemediği,
+
+• İhlalden alacaklı, davacı ve davalı müvekkillere ve işlemin karşı tarafı durumunda ki kişilere ilişkin kimlik ve hukuki işlem verilerinin etkilendiği,
+
+• Veri sızıntısının kaç kişiye ait hangi verileri içerdiğinin henüz tespit edilemediği ve incelemenin devam ettiği
+
+bilgilerine yer verilmiştir.
+
+Konuya ilişkin inceleme devam etmekle birlikte, Kişisel Verileri Koruma Kurulunun 09.12.2026 tarih ve 2026/2789 sayılı Kararı ile söz konusu veri ihlal bildiriminin Kurumun internet sitesinde ilan edilmesine karar verilmiştir.
+
+Kamuoyuna saygıyla duyurulur.

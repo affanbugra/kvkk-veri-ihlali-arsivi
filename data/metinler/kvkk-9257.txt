@@ -1,0 +1,24 @@
+Kamuoyu Duyurusu (Veri İhlali Bildirimi) – B.Braun Medikal Dış Ticaret AŞ
+Yayınlanma Tarihi: 09.12.2026
+Kaynak: https://www.kvkk.gov.tr/Icerik/9257/kamuoyu-duyurusu-veri-ihlali-bildirimi-b-braun-medikal-dis-ticaret-as
+Arşivlenme: 09.12.2026 20:48 UTC
+
+Bilindiği üzere, 6698 sayılı Kişisel Verilerin Korunması Kanununun “Veri güvenliğine ilişkin yükümlülükler” başlıklı 12 nci maddesinin (5) numaralı fıkrası “İşlenen kişisel verilerin kanuni olmayan yollarla başkaları tarafından elde edilmesi hâlinde, veri sorumlusu bu durumu en kısa sürede ilgilisine ve Kurula bildirir. Kurul, gerekmesi hâlinde bu durumu, kendi internet sitesinde ya da uygun göreceği başka bir yöntemle ilan edebilir.” hükmünü amirdir.
+
+Veri sorumlusu sıfatını haiz B.Braun Medikal Dış Ticaret AŞ tarafından Kurula iletilen veri ihlal bildiriminde özetle;
+
+• İhlalin 26.11.2026 tarihinde başladığı ve aynı tarihte tespit edildiği,
+
+• Veri sorumlusunun Microsoft Entra ID sisteminden veri elde edildiği ve kullanıcı dizininin önemli bir bölümünün yetkisiz olarak sistem dışına aktarıldığı varsayılan siber saldırının, harici bir saldırgan tarafından Java tabanlı bir ortamdaki güvenlik açığından yararlanılarak erişim sağlanması ve ardından veri sorumlusunun bilgi teknolojileri ortamında yatay hareket gerçekleştirilmesi suretiyle verilere erişim elde edildiği,
+
+• İhlalden etkilenen ilgili kişi grubunun; çalışanlar olduğu,
+
+• Veri ihlalinden etkilenen kişisel veri kategorilerinin; kimlik (ad ve soyad), iletişim (kurumsal e-posta adresleri, telefon numaraları), özlük (iş unvanları, departman, şirket, çalışan kimlik numarası, geçici veya tam zamanlı çalışan olmak üzere istihdam türü, ilgili yöneticiye ilişkin bilgiler), lokasyon (ofis konumu, ülke) ve işlem güvenliği (kullanıcı kimlikleri) olduğu,
+
+• İhlalden etkilenen ilgili kişi sayısının ilk aşamada tespit edilemediği, incelemelerin devam ettiği,
+
+bilgilerine yer verilmiştir.
+
+Konuya ilişkin inceleme devam etmekle birlikte, Kişisel Verileri Koruma Kurulunun 09.12.2026 tarih ve 2026/2799 sayılı Kararı ile söz konusu veri ihlal bildiriminin Kurumun internet sitesinde ilan edilmesine karar verilmiştir.
+
+Kamuoyuna saygıyla duyurulur.

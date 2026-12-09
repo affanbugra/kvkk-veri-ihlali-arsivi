@@ -1,0 +1,24 @@
+Kamuoyu Duyurusu (Veri İhlali Bildirimi) – Türkiye Diyanet Vakfı
+Yayınlanma Tarihi: 09.12.2026
+Kaynak: https://www.kvkk.gov.tr/Icerik/9255/kamuoyu-duyurusu-veri-ihlali-bildirimi-turkiye-diyanet-vakfi
+Arşivlenme: 09.12.2026 20:48 UTC
+
+Bilindiği üzere, 6698 sayılı Kişisel Verilerin Korunması Kanununun “Veri güvenliğine ilişkin yükümlülükler” başlıklı 12 nci maddesinin (5) numaralı fıkrası “İşlenen kişisel verilerin kanuni olmayan yollarla başkaları tarafından elde edilmesi hâlinde, veri sorumlusu bu durumu en kısa sürede ilgilisine ve Kurula bildirir. Kurul, gerekmesi hâlinde bu durumu, kendi internet sitesinde ya da uygun göreceği başka bir yöntemle ilan edebilir.” hükmünü amirdir.
+
+Veri sorumlusu sıfatını haiz Türkiye Diyanet Vakfı tarafından Kurula iletilen veri ihlal bildiriminde özetle;
+
+• İhlalin 22.11.2026 tarihinde başladığı ve 25.11.2026 tarihinde tespit edildiği,
+
+• Veri sorumlusuna ait arşiv uygulaması DAYSIS'e (Doküman ve Arşiv Yönetim Sistemi) yönelik dış kaynaklı bir siber saldırı gerçekleştiği,
+
+• İhlalden etkilenen ilgili kişi gruplarının çalışanlar, öğrenciler, Müşteriler ve potansiyel müşteriler ile diğer (vakıfla yazışan vatandaşlar, taşınmaz bağışçıları/tapu malikleri, kurum temsilcileri, eski çalışanlar) olduğu,
+
+• İhlalden etkilenen arşivde; TC kimlik kartı/nüfus cüzdanı fotokopileri (ad soyad, TC kimlik no, doğum bilgileri, fotoğraf), tapu taramaları (taşınmaz ve malik bilgileri), elektronik yazışmalar (EBYS evrakı, dilekçeler; adres, telefon, e-posta) bilgilerinin bulunduğu,
+
+• İhlalden etkilenen ilgili kişi sayısının henüz bilinmediği
+
+bilgilerine yer verilmiştir.
+
+Konuya ilişkin inceleme devam etmekle birlikte, Kişisel Verileri Koruma Kurulunun 09.12.2026 tarih ve 2026/2726 sayılı Kararı ile söz konusu veri ihlal bildiriminin Kurumun internet sayfasında ilan edilmesine karar verilmiştir.
+
+Kamuoyuna saygıyla duyurulur.

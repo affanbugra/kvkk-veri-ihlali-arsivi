@@ -1,0 +1,28 @@
+Kamuoyu Duyurusu (Veri İhlali Bildirimi) – Backloggd LLC
+Yayınlanma Tarihi: 09.12.2026
+Kaynak: https://www.kvkk.gov.tr/Icerik/9252/kamuoyu-duyurusu-veri-ihlali-bildirimi-backloggd-llc
+Arşivlenme: 09.12.2026 20:48 UTC
+
+Bilindiği üzere, 6698 sayılı Kişisel Verilerin Korunması Kanununun “Veri güvenliğine ilişkin yükümlülükler” başlıklı 12 nci maddesinin (5) numaralı fıkrası “İşlenen kişisel verilerin kanuni olmayan yollarla başkaları tarafından elde edilmesi hâlinde, veri sorumlusu bu durumu en kısa sürede ilgilisine ve Kurula bildirir. Kurul, gerekmesi hâlinde bu durumu, kendi internet sitesinde ya da uygun göreceği başka bir yöntemle ilan edebilir.” hükmünü amirdir.
+
+Veri sorumlusu sıfatını haiz Backloggd LLC tarafından Kurula iletilen veri ihlali bildiriminde özetle;
+
+• İhlalin 26.11.2026 tarihinde gerçekleştiği ve aynı gün tespit edildiği,
+
+• Siber saldırgan/saldırganların veri sorumlusu sistemlerine yetkisiz bir şekilde erişmesi, kullanıcı hesap tablosunun bir kopyasını ele geçirmesi ve bazı kişisel veriler üzerinde değişiklik yapması neticesinde kişisel veri ihlalinin meydana geldiği,
+
+• Kişisel veriler üzerinde yapılan yetkisiz değişikliklerin yedekler kullanılarak geri alındığı (düzeltildiği),
+
+• İhlalden etkilenen kişisel verilerin; e-posta adresi, hash’li parolalar, IP adresleri (giriş yapılan mevcut ve son IP adresleri), kullanıcı adı, dahili kullanıcı kimlik numarası, hesap oluşturma tarihi ve e-posta adresi doğrulama tarihi olduğu,
+
+• İhlalden etkilenen ilgili kişi gruplarının kullanıcılar ve çocuklar olduğu,
+
+• İhlalden etkilenen ilgili kişi sayısının Türkiye’den yaklaşık 22.010 olduğu,
+
+• İlgili kişilerin, “privacy@backloggd.com” e-posta adresi üzerinden konuya ilişkin bilgi alabilecekleri
+
+bilgilerine yer verilmiştir.
+
+Konuya ilişkin inceleme devam etmekle birlikte, Kişisel Verileri Koruma Kurulunun 09.12.2026 tarih ve 2026/2803 sayılı Kararı ile söz konusu veri ihlal bildiriminin Kurumun internet sitesinde ilan edilmesine karar verilmiştir.
+
+Kamuoyuna saygıyla duyurulur.

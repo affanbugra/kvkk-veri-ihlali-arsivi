@@ -1,0 +1,26 @@
+Kamuoyu Duyurusu (Veri İhlali Bildirimi) – Adıyörem Grup Gıda İnşaat Lojistik Turizm Sanayi ve Ticaret Limited Şirketi
+Yayınlanma Tarihi: 09.12.2026
+Kaynak: https://www.kvkk.gov.tr/Icerik/9253/kamuoyu-duyurusu-veri-ihlali-bildirimi-adiyorem-grup-gida-insaat-lojistik-turizm-sanayi-ve-ticaret-limited-sirketi
+Arşivlenme: 09.12.2026 20:48 UTC
+
+Bilindiği üzere, 6698 sayılı Kişisel Verilerin Korunması Kanununun “Veri güvenliğine ilişkin yükümlülükler” başlıklı 12 nci maddesinin (5) numaralı fıkrası “İşlenen kişisel verilerin kanuni olmayan yollarla başkaları tarafından elde edilmesi hâlinde, veri sorumlusu bu durumu en kısa sürede ilgilisine ve Kurula bildirir. Kurul, gerekmesi hâlinde bu durumu, kendi internet sitesinde ya da uygun göreceği başka bir yöntemle ilan edebilir.” hükmünü amirdir.
+
+Veri sorumlusu sıfatını haiz Adıyörem Grup Gıda İnşaat Lojistik Turizm Sanayi ve Ticaret Limited Şirketi tarafından Kurula iletilen veri ihlal bildiriminde özetle;
+
+• İhlalin 30.11.2026 tarihinde gerçekleştiği ve aynı gün tespit edildiği,
+
+• Veri sorumlusunun bayi sipariş sisteminde bulunan bir açıklık kullanılarak siber saldırı gerçekleştirildiği,
+
+• İhlalden etkilenen ilgili kişi grubunun kullanıcılar olduğu,
+
+• İhlal sonucunda kredi kartı verilerinin açık metin hâlinde ele geçirildiği ve üçüncü bir kişiye iletildiği (kayıtlarda kart numarası, son kullanma tarihi ve CVV2 güvenlik kodunun birlikte bulunduğu),
+
+• İhlalden etkilenen diğer verilerin bayi hesapları (kullanıcı adı, şifre ve e-posta adresleri) ve yönetici hesapları olduğu,
+
+• İhlalden etkilenen ilgili kişi sayısının 1858 olduğu
+
+bilgilerine yer verilmiştir.
+
+Konuya ilişkin inceleme devam etmekle birlikte, Kişisel Verileri Koruma Kurulunun 09.12.2026 tarih ve 2026/2792 sayılı Kararı ile söz konusu veri ihlali bildiriminin Kurumun internet sitesinde ilan edilmesine karar verilmiştir.
+
+Kamuoyuna saygıyla duyurulur.

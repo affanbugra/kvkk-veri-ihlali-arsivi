@@ -1,0 +1,26 @@
+Kamuoyu Duyurusu (Veri İhlali Bildirimi) – Media Markt Turkey Ticaret Limited Şirketi
+Yayınlanma Tarihi: 09.12.2026
+Kaynak: https://www.kvkk.gov.tr/Icerik/9260/kamuoyu-duyurusu-veri-ihlali-bildirimi-media-markt-turkey-ticaret-limited-sirketi
+Arşivlenme: 09.12.2026 20:48 UTC
+
+Bilindiği üzere, 6698 sayılı Kişisel Verilerin Korunması Kanununun “Veri güvenliğine ilişkin yükümlülükler” başlıklı 12 nci maddesinin (5) numaralı fıkrası “İşlenen kişisel verilerin kanuni olmayan yollarla başkaları tarafından elde edilmesi hâlinde, veri sorumlusu bu durumu en kısa sürede ilgilisine ve Kurula bildirir. Kurul, gerekmesi hâlinde bu durumu, kendi internet sitesinde ya da uygun göreceği başka bir yöntemle ilan edebilir.” hükmünü amirdir.
+
+Veri sorumlusu sıfatını haiz Media Markt Turkey Ticaret Limited Şirketi tarafından Kurula iletilen veri ihlali bildiriminde özetle;
+
+• İhlalin 15.10.2026-22.10.2026 tarihleri arasında gerçekleştiği ve 29.11.2026 tarihinde tespit edildiği,
+
+• İhlalin, veri sorumlusunun internet sitesi ve mağazaları üzerinden gerçekleştirilen alışverişlere ilişkin müşteri değerlendirme (ürün yorumu) süreçlerinin yürütülmesi kapsamında hizmet alınan alt veri işleyenlerden birinin sistemlerinde meydana geldiği; siber saldırgan/saldırganların, kişisel verilerin yer aldığı bir bulut ortamına yetkisiz erişim sağladığı ve bazı kişisel verileri ele geçirdiği,
+
+• İhlalden etkilenen ilgili kişi gruplarının; çalışanlar, müşteriler ve potansiyel müşteriler olduğu,
+
+• Müşterilere ait ad-soyadı, e-posta adresi, sipariş numarası, siparişin teslim alındığı il bilgisi, sipariş tutarı, para birimi ve sipariş zaman bilgisi, kısmi IP adresi ve dil/bölge tercihi ile IP adresinin bağlı olduğu ülke bilgisinin ihlale konu veri setinde yer aldığının tespit edildiği; az sayıda çalışana ait kurumsal e-posta adresi bilgisinin de ihlale konu olabileceği; konuya ilişkin incelemelerin devam ettiği,
+
+• 09.2026-22.10.2026 dönemine ait siparişlere ilişkin kayıtların ihlale konu olduğu ve mevcut tespitlere göre 86.394 kişinin ihlalden etkilendiğinin belirlendiği; ihlalden etkilenen kayıt sayısının tespitine yönelik çalışmaların devam ettiği,
+
+• İlgili kişilerin, “tr.mm.kisiselveri@mediamarkt.com.tr” e-posta adresi üzerinden konuya ilişkin bilgi alabilecekleri
+
+bilgilerine yer verilmiştir.
+
+Konuya ilişkin inceleme devam etmekle birlikte, Kişisel Verileri Koruma Kurulunun 09.12.2026 tarih ve 2026/2805 sayılı Kararı ile söz konusu veri ihlal bildiriminin Kurumun internet sitesinde ilan edilmesine karar verilmiştir.
+
+Kamuoyuna saygıyla duyurulur.

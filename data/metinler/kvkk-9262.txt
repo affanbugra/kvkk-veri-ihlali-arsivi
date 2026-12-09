@@ -1,0 +1,24 @@
+Kamuoyu Duyurusu (Veri İhlali Bildirimi) – Veriban Elektronik Veri İşleme ve Saklama Hizmetleri AŞ
+Yayınlanma Tarihi: 09.12.2026
+Kaynak: https://www.kvkk.gov.tr/Icerik/9262/kamuoyu-duyurusu-veri-ihlali-bildirimi-veriban-elektronik-veri-isleme-ve-saklama-hizmetleri-as
+Arşivlenme: 09.12.2026 20:48 UTC
+
+Bilindiği üzere, 6698 sayılı Kişisel Verilerin Korunması Kanununun “Veri güvenliğine ilişkin yükümlülükler” başlıklı 12 nci maddesinin (5) numaralı fıkrası “İşlenen kişisel verilerin kanuni olmayan yollarla başkaları tarafından elde edilmesi hâlinde, veri sorumlusu bu durumu en kısa sürede ilgilisine ve Kurula bildirir. Kurul, gerekmesi hâlinde bu durumu, kendi internet sitesinde ya da uygun göreceği başka bir yöntemle ilan edebilir.” hükmünü amirdir.
+
+Veri sorumlusu sıfatını haiz olan Veriban Elektronik Veri İşleme ve Saklama Hizmetleri AŞ tarafından Kurula iletilen veri ihlal bildiriminde özetle;
+
+• İhlalin 22.10.2026 tarihinde başladığı ve 30.11.2026 tarihinde tespit edildiği,
+
+• Yetkisiz kişiler tarafından veri sorumlusuna ait uygulama üzerindeki bir güvenlik açığından faydalanılarak sunucu sistemine uzaktan erişim dosyalarının yerleştirildiği ve veritabanlarına erişim sağlandığı,
+
+• İhlalden etkilenen ilgili kişi gruplarının; müşteri yetkilileri ve çalışanları (portal kullanıcıları), başvuru formu dolduran kişiler ve fatura kayıtlarında bilgisi bulunan gerçek kişiler olduğu,
+
+• İhlalden etkilenen kişisel verilerin; müşterilere ait hesap bilgileri, iletişim detayları, başvuru formları olduğu, portal kullanıcılarına ait kimlik, iletişim bilgileri, kriptografik özet (hash) formatındaki kullanıcı parolaları, eski parola geçmişleri ve iki aşamalı doğrulama (OTP) verileri olduğu,
+
+• İhlalden etkilenen ilgili kişi sayısının henüz tespit edilemediği, tespit çalışmalarının devam ettiği
+
+bilgilerine yer verilmiştir.
+
+Konuya ilişkin inceleme devam etmekle birlikte, Kişisel Verileri Koruma Kurulunun 09.12.2026 tarih ve 2026/2797 sayılı Kararı ile söz konusu veri ihlali bildiriminin Kurumun internet sitesinde ilan edilmesine karar verilmiştir.
+
+Kamuoyuna saygıyla duyurulur.

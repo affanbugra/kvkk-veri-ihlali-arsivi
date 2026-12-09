@@ -1,0 +1,26 @@
+Kamuoyu Duyurusu (Veri İhlali Bildirimi) – Volt Lines Akıllı Ulaşım Teknolojileri ve Taşımacılık AŞ
+Yayınlanma Tarihi: 09.12.2026
+Kaynak: https://www.kvkk.gov.tr/Icerik/9263/kamuoyu-duyurusu-veri-ihlali-bildirimi-volt-lines-akilli-ulasim-teknolojileri-ve-tasimacilik-as
+Arşivlenme: 09.12.2026 20:48 UTC
+
+Bilindiği üzere, 6698 sayılı Kişisel Verilerin Korunması Kanununun “Veri güvenliğine ilişkin yükümlülükler” başlıklı 12 nci maddesinin (5) numaralı fıkrası “İşlenen kişisel verilerin kanuni olmayan yollarla başkaları tarafından elde edilmesi hâlinde, veri sorumlusu bu durumu en kısa sürede ilgilisine ve Kurula bildirir. Kurul, gerekmesi hâlinde bu durumu, kendi internet sitesinde ya da uygun göreceği başka bir yöntemle ilan edebilir.” hükmünü amirdir.
+
+Veri sorumlusu sıfatını haiz olan Volt Lines Akıllı Ulaşım Teknolojileri ve Taşımacılık AŞ tarafından Kurula iletilen veri ihlal bildiriminde özetle;
+
+• İhlalin 09.08.2026 tarihinde başladığı ve 26.11.2026 tarihinde tespit edildiği,
+
+• Veri sorumlusu tarafından raporlama amacıyla kullanılan üçüncü taraf iş zekâsı yazılımında bir güvenlik zafiyetinin bulunduğu, söz konusu zafiyet üzerinden yetkisiz kişilerce veri sorumlusunun sistemlerinde yer alan kişisel verilere erişildiği ve bu verilerin okunduğu,
+
+• İhlalden etkilenen ilgili kişi gruplarının; çalışanlar, kullanıcılar, öğrenciler, müşteriler ve potansiyel müşteriler ile çocuklar olduğu,
+
+• İhlalden etkilenen kişisel verilerin; ad-soyad (527 kişi için ek olarak T.C. kimlik numarası), e-posta adresi, telefon numarası ve adres verileri olduğu,
+
+• İhlalden etkilenen ilgili kişi sayısının 21.009 olduğu,
+
+• İlgili kişilerin ihlal ile ilgili olarak security@voltlines.com e-posta adresinden ve 0 850 532 8658 numaralı çağrı merkezinden bilgi alabilecekleri
+
+bilgilerine yer verilmiştir.
+
+Konuya ilişkin inceleme devam etmekle birlikte, Kişisel Verileri Koruma Kurulunun 09.12.2026 tarih ve 2026/2798 sayılı Kararı ile söz konusu veri ihlali bildiriminin Kurumun internet sitesinde ilan edilmesine karar verilmiştir.
+
+Kamuoyuna saygıyla duyurulur.

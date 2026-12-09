@@ -1,0 +1,24 @@
+Kamuoyu Duyurusu (Veri İhlali Bildirimi) – Aydın Adnan Menderes Üniversitesi Rektörlüğü
+Yayınlanma Tarihi: 09.12.2026
+Kaynak: https://www.kvkk.gov.tr/Icerik/9254/kamuoyu-duyurusu-veri-ihlali-bildirimi-aydin-adnan-menderes-universitesi-rektorlugu
+Arşivlenme: 09.12.2026 20:48 UTC
+
+Bilindiği üzere, 6698 sayılı Kişisel Verilerin Korunması Kanununun “Veri güvenliğine ilişkin yükümlülükler” başlıklı 12 nci maddesinin (5) numaralı fıkrası “İşlenen kişisel verilerin kanuni olmayan yollarla başkaları tarafından elde edilmesi hâlinde, veri sorumlusu bu durumu en kısa sürede ilgilisine ve Kurula bildirir. Kurul, gerekmesi hâlinde bu durumu, kendi internet sitesinde ya da uygun göreceği başka bir yöntemle ilan edebilir.” hükmünü amirdir.
+
+Veri sorumlusu sıfatını haiz Aydın Adnan Menderes Üniversitesi tarafından Kurula iletilen veri ihlal bildiriminde özetle;
+
+• İhlalin 22.11.2026 tarihinde başladığı ve 23.11.2026 tarihinde tespit edildiği,
+
+• Veri sorumlusunun internete açık olarak kullandığı bir uygulamada yer alan zafiyet nedeniyle bir öğrenci ve bir personel hesabının yetkisiz kişilerce ele geçirilerek üniversite genelindeki öğrencilerin, mezunların ve öğrenci adaylarının verilerine yetkisiz erişim sağlanması nedeniyle ihlalin gerçekleştiği,
+
+• İhlalden etkilenen ilgili kişi grubunun; öğrenciler, mezunlar ve öğrenci adayları olduğu,
+
+• İhlalden etkilenen kişisel veri kategorilerinin; kimlik (ad, soyad, T.C. kimlik numarası, doğum tarihi ve yeri, anne ve baba adı, nüfus il/ilçe, uyruk, cinsiyet), iletişim (e-posta adresi veya mezun listesinde rapor seçeneğine bağlı olarak telefon numarası) ve diğer (öğrenci numarası, birim/program, sınıf, öğrenim durumu, kayıt ve mezuniyet tarihi, not ortalaması, AKTS bilgileri, lise bilgileri, yerleştirme puanı ve sırası) olduğu,
+
+• İhlalden etkilenen kişi sayısının henüz tespit edilemediği
+
+bilgilerine yer verilmiştir.
+
+Konuya ilişkin inceleme devam etmekle birlikte, Kişisel Verileri Koruma Kurulunun 09.12.2026 tarih ve 2026/2727 sayılı Kararı ile söz konusu veri ihlal bildiriminin Kurumun internet sitesinde ilan edilmesine karar verilmiştir.
+
+Kamuoyuna saygıyla duyurulur.
