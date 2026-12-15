@@ -112,8 +112,23 @@ button { font-family: inherit; }
 .sayi-rozet { margin-left: auto; font-size: 12.5px; font-weight: 600; color: var(--metin-2); }
 
 /* Kapsam çubuğu: arşiv (geçmiş kaynaklar) + canlı (KVKK'dan otomatik) */
+.yan-alt { margin-top: auto; display: flex; flex-direction: column; gap: 6px; }
+.saglik-kutu {
+  display: flex; align-items: center; justify-content: space-between; gap: 6px;
+  padding: 5px 8px; border-radius: var(--r-kucuk);
+  background: transparent; border: 0;
+  color: var(--metin-3); font-size: 12px; font-weight: 500; text-decoration: none;
+  transition: background var(--gecis), color var(--gecis);
+}
+.saglik-kutu-sol { display: inline-flex; align-items: center; gap: 7px; }
+.saglik-kutu .durum-nokta { width: 7px; height: 7px; }
+.saglik-kutu .ikon { opacity: 0.6; }
+.saglik-kutu:hover { background: var(--yuzey-2); color: var(--metin); }
+.saglik-kutu.active { color: var(--birincil-koyu); font-weight: 600; }
+.saglik-kutu.active .ikon { color: var(--birincil); opacity: 1; }
+
 .kapsam {
-  margin-top: auto; padding: 14px; border-radius: var(--r-orta);
+  padding: 14px; border-radius: var(--r-orta);
   background: var(--yuzey); border: 1px solid var(--kenar); box-shadow: var(--golge-hafif);
 }
 .kapsam-bas { display: flex; justify-content: space-between; align-items: baseline; gap: 8px; margin-bottom: 10px; font-size: 12px; }
@@ -500,7 +515,7 @@ td.soluk:not(.veriler) { white-space: nowrap; }
   .marka { padding: 0; margin-right: auto; }
   .yan nav { flex-direction: row; flex-wrap: wrap; }
   .yan-baslik { display: none; }
-  .kapsam { margin-top: 0; width: 100%; }
+  .yan-alt { margin-top: 0; width: 100%; }
   .icerik { padding: var(--size-4) var(--size-3) var(--size-8); }
   .kutucuklar { grid-template-columns: 1fr 1fr; }
 }
@@ -559,3 +574,50 @@ td.soluk:not(.veriler) { white-space: nowrap; }
 .yardim-pencere dd { margin: 2px 0 0; font-size: 13px; line-height: 1.5; color: var(--metin-2); }
 .yardim-renk { display: flex; align-items: baseline; gap: 8px; }
 .yardim-renk .ai-nokta { flex: none; }
+
+/* Sistem durumu sayfası ve "i" bilgi baloncuğu */
+.durum-izgara { display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: var(--size-3); }
+@media (max-width: 900px) { .durum-izgara { grid-template-columns: 1fr; } }
+.durum-kart {
+  position: relative;
+  background: var(--yuzey); border: 1px solid var(--kenar); border-radius: 16px;
+  padding: 18px 20px; box-shadow: var(--golge-hafif);
+  display: flex; flex-direction: column; gap: 8px;
+}
+.durum-kart > :not(.durum-tik-kutu) { position: relative; z-index: 1; }
+.durum-tik-kutu {
+  position: absolute; inset: 0; overflow: hidden; border-radius: inherit;
+  pointer-events: none; z-index: 0;
+}
+.durum-tik {
+  position: absolute; right: 2px; top: 50%; transform: translateY(-50%);
+  width: 146px; height: 146px;
+  color: var(--tamam); opacity: 0.14;
+}
+.durum-kart-bas { display: flex; align-items: center; justify-content: space-between; gap: 8px; }
+.durum-etiket { display: inline-flex; align-items: center; gap: 8px; font-size: 13px; font-weight: 600; color: var(--metin-2); }
+.durum-nokta { width: 9px; height: 9px; border-radius: 50%; flex: none; background: var(--kenar-2); }
+.durum-nokta.tamam { background: var(--tamam); }
+.durum-nokta.uyari { background: var(--uyari); }
+.durum-deger { font-size: 22px; font-weight: 700; letter-spacing: -0.02em; font-variant-numeric: tabular-nums; }
+.durum-alt { margin: 0; font-size: 13px; color: var(--metin-2); line-height: 1.45; }
+.durum-uyari-kutu {
+  margin-top: var(--size-4); padding: 14px 18px; border-radius: var(--r-orta);
+  background: var(--birincil-acik); border: 1px solid var(--birincil-kenar); color: var(--birincil-koyu);
+  font-size: 13.5px; line-height: 1.5;
+}
+.bilgi-i {
+  position: relative; display: inline-grid; place-items: center;
+  width: 20px; height: 20px; border-radius: 50%;
+  border: 1px solid var(--kenar-2); background: var(--yuzey); color: var(--metin-2);
+  font-size: 12px; font-weight: 700; font-style: italic; cursor: help; flex: none;
+}
+.bilgi-i:hover, .bilgi-i:focus-visible { color: var(--birincil); border-color: var(--birincil-kenar); outline: none; }
+.bilgi-balon {
+  position: absolute; right: 0; top: calc(100% + 8px); z-index: 50;
+  width: 260px; padding: 10px 12px; border-radius: 10px;
+  background: #1c1414; color: #fff; font-size: 12.5px; font-weight: 400; font-style: normal; line-height: 1.45;
+  box-shadow: 0 12px 28px -12px rgb(28 20 20 / 0.45);
+  opacity: 0; visibility: hidden; pointer-events: none; transition: opacity var(--gecis);
+}
+.bilgi-i:hover .bilgi-balon, .bilgi-i:focus-visible .bilgi-balon { opacity: 1; visibility: visible; }

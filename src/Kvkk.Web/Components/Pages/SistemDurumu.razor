@@ -1,0 +1,164 @@
+@page "/sistem-sagligi"
+@inject VeriServisi Veri
+
+<PageTitle>Sistem sağlığı · KVKK Veri İhlal Arşivi</PageTitle>
+
+<header class="sayfa-bas">
+    <h1>Sistem sağlığı</h1>
+</header>
+
+@if (Veri.Hata is not null)
+{
+    <div class="durum-uyari-kutu">Veri yüklenemedi. Sayfayı yenileyin.</div>
+}
+else
+{
+    var d = Veri.Durum;
+    var bekleyen = Veri.Tumu.Count(x => x.AnalizDurumu == Ihlal.AnalizBekliyor);
+    var tamamlanan = Veri.Tumu.Count(x => x.AnalizDurumu == Ihlal.AnalizTamam);
+
+    var kapsamaTamam = d is { SitedekiDuyuruSayisi: > 0 } && d.ArsivdeOlanSayisi >= d.SitedekiDuyuruSayisi;
+    var kapsamaYuzde = d is { SitedekiDuyuruSayisi: > 0 }
+        ? (int)Math.Round(100.0 * d.ArsivdeOlanSayisi / d.SitedekiDuyuruSayisi)
+        : (int?)null;
+
+    var sonBasarili = d?.SonBasariliKontrol;
+    var gecenSure = sonBasarili is DateTime s
+        ? DateTime.UtcNow - DateTime.SpecifyKind(s, DateTimeKind.Utc)
+        : (TimeSpan?)null;
+    var tazelikTamam = d is { Basarili: true } && gecenSure is not null && gecenSure.Value.TotalHours <= 36;
+
+    <section class="durum-izgara">
+        <article class="durum-kart">
+            <div class="durum-kart-bas">
+                <span class="durum-etiket">
+                    <span class="durum-nokta @(d is null ? "bos" : kapsamaTamam ? "tamam" : "uyari")"></span>
+                    Kapsama
+                </span>
+                <span class="bilgi-i" tabindex="0" aria-label="Kapsama açıklaması">
+                    i
+                    <span class="bilgi-balon" role="tooltip">KVKK sitesindeki güncel listede yer alan duyuruların kaçının arşivimizde bulunduğunu gösterir. %100'ün altındaysa bazı duyurular indirilememiş demektir.</span>
+                </span>
+            </div>
+            <strong class="durum-deger">
+                @(d is { SitedekiDuyuruSayisi: > 0 } ? $"{d.ArsivdeOlanSayisi} / {d.SitedekiDuyuruSayisi} (%{kapsamaYuzde})" : "—")
+            </strong>
+            <p class="durum-alt">
+                @if (d is null)
+                {
+                    <span>Durum bilgisi (durum.json) bulunamadı.</span>
+                }
+                else if (kapsamaTamam)
+                {
+                    <span>Sitedeki güncel duyuruların tamamı arşivde.</span>
+                }
+                else
+                {
+                    <span>@(Math.Max(0, d.SitedekiDuyuruSayisi - d.ArsivdeOlanSayisi)) duyuru henüz arşivde yok.</span>
+                }
+            </p>
+            @if (kapsamaTamam)
+            {
+                <span class="durum-tik-kutu" aria-hidden="true">
+                    <svg class="durum-tik" viewBox="0 0 100 100" fill="currentColor">
+                        <path d="M9.5 52.5 C16 46 26 52 34.5 57 C52 36 74 14 89 6.5 C93.5 4.2 97 8.5 94 13 C75 34 55 61 40 92.5 C38 96.5 34.5 96.5 32.5 92.5 C25 76 16 64 7.5 57.5 C5 55.5 6.5 50 9.5 52.5 Z" />
+                    </svg>
+                </span>
+            }
+        </article>
+
+        <article class="durum-kart">
+            <div class="durum-kart-bas">
+                <span class="durum-etiket">
+                    <span class="durum-nokta @(d is null ? "bos" : tazelikTamam ? "tamam" : "uyari")"></span>
+                    Son başarılı kontrol
+                </span>
+                <span class="bilgi-i" tabindex="0" aria-label="Son başarılı kontrol açıklaması">
+                    i
+                    <span class="bilgi-balon" role="tooltip">Botun KVKK sitesinden en son ne zaman sorunsuz veri aldığını gösterir. 36 saatten uzun süredir güncellenmiyorsa bot durmuş ya da site erişimi engellemiş olabilir.</span>
+                </span>
+            </div>
+            <strong class="durum-deger">
+                @(sonBasarili is DateTime sb ? Yerel(sb) : "—")
+            </strong>
+            <p class="durum-alt">
+                @if (d is null)
+                {
+                    <span>Kontrol kaydı yok.</span>
+                }
+                else if (gecenSure is TimeSpan g)
+                {
+                    <span>@GecenMetin(g) · @(d.Basarili ? "son kontrol başarılı" : $"son kontrolde hata ({d.ArdisikHataSayisi}. kez)")</span>
+                }
+                else
+                {
+                    <span>Henüz başarılı kontrol yok.</span>
+                }
+            </p>
+            @if (tazelikTamam)
+            {
+                <span class="durum-tik-kutu" aria-hidden="true">
+                    <svg class="durum-tik" viewBox="0 0 100 100" fill="currentColor">
+                        <path d="M9.5 52.5 C16 46 26 52 34.5 57 C52 36 74 14 89 6.5 C93.5 4.2 97 8.5 94 13 C75 34 55 61 40 92.5 C38 96.5 34.5 96.5 32.5 92.5 C25 76 16 64 7.5 57.5 C5 55.5 6.5 50 9.5 52.5 Z" />
+                    </svg>
+                </span>
+            }
+        </article>
+
+        <article class="durum-kart">
+            <div class="durum-kart-bas">
+                <span class="durum-etiket">
+                    <span class="durum-nokta @(bekleyen == 0 ? "tamam" : "uyari")"></span>
+                    Analiz bekleyen kayıt
+                </span>
+                <span class="bilgi-i" tabindex="0" aria-label="Analiz bekleyen kayıt açıklaması">
+                    i
+                    <span class="bilgi-balon" role="tooltip">Tam metni alınmış ama henüz yapay zekâ tarafından ayrıştırılmamış (ihlal türü, özet, sektör vb.) kayıt sayısıdır. Birkaç gün boyunca sıfırlanmıyorsa yapay zekâ bağlantısında veya kredide sorun var demektir.</span>
+                </span>
+            </div>
+            <strong class="durum-deger">@bekleyen.ToString("N0", VeriServisi.Tr)</strong>
+            <p class="durum-alt">
+                @tamamlanan.ToString("N0", VeriServisi.Tr) kayıt analiz edildi
+            </p>
+            @if (bekleyen == 0)
+            {
+                <span class="durum-tik-kutu" aria-hidden="true">
+                    <svg class="durum-tik" viewBox="0 0 100 100" fill="currentColor">
+                        <path d="M9.5 52.5 C16 46 26 52 34.5 57 C52 36 74 14 89 6.5 C93.5 4.2 97 8.5 94 13 C75 34 55 61 40 92.5 C38 96.5 34.5 96.5 32.5 92.5 C25 76 16 64 7.5 57.5 C5 55.5 6.5 50 9.5 52.5 Z" />
+                    </svg>
+                </span>
+            }
+        </article>
+    </section>
+
+    @if (d is { Basarili: false } && !string.IsNullOrWhiteSpace(d.Hata))
+    {
+        <div class="durum-uyari-kutu">
+            <strong>Son kontrol hatası:</strong> @d.Hata
+        </div>
+    }
+}
+
+@code {
+    protected override async Task OnInitializedAsync() => await Veri.YukleAsync();
+
+    static readonly TimeZoneInfo Istanbul = Bul();
+
+    static TimeZoneInfo Bul()
+    {
+        try { return TimeZoneInfo.FindSystemTimeZoneById("Europe/Istanbul"); }
+        catch { return TimeZoneInfo.CreateCustomTimeZone("TRT", TimeSpan.FromHours(3), "TRT", "TRT"); }
+    }
+
+    static string Yerel(DateTime utc) =>
+        TimeZoneInfo.ConvertTimeFromUtc(DateTime.SpecifyKind(utc, DateTimeKind.Utc), Istanbul)
+            .ToString("d MMM yyyy HH:mm", VeriServisi.Tr);
+
+    static string GecenMetin(TimeSpan g)
+    {
+        if (g.TotalMinutes < 2) return "az önce";
+        if (g.TotalHours < 1) return $"{(int)g.TotalMinutes} dakika önce";
+        if (g.TotalHours < 48) return $"{(int)g.TotalHours} saat önce";
+        return $"{(int)g.TotalDays} gün önce";
+    }
+}

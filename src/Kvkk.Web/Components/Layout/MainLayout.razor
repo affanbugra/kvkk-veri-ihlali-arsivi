@@ -29,36 +29,53 @@
             </a>
         </nav>
 
-        @if (Veri.Yuklendi && Veri.Tumu.Count > 0)
-        {
-            var k = Kapsam();
-            var tamam = Veri.Durum is { } d && d.Basarili && d.ArsivdeOlanSayisi >= d.SitedekiDuyuruSayisi;
-            <div class="kapsam" aria-label="Veri kapsamı">
-                <div class="kapsam-bas">
-                    <span>Kapsam</span>
-                    @if (Veri.Durum is { } durum)
-                    {
-                        <span class="kapsam-durum @(tamam ? null : "uyari")" title="@(tamam ? $"KVKK sitesindeki {durum.SitedekiDuyuruSayisi} duyurunun tamamı arşivde" : durum.Hata)">
-                            @(tamam ? "Güncel" : "Kontrol bekliyor") · @Yerel(durum.SonKontrol)
-                        </span>
-                    }
-                </div>
-                <div class="kapsam-cubuk">
-                    <span class="parca arsiv @(k.ArsivSayi == 0 ? "yer-tutucu" : null)" style="flex-grow:@k.ArsivPay"></span>
-                    <span class="parca canli @(tamam ? null : "uyari")" style="flex-grow:@k.CanliPay"></span>
-                </div>
-                <dl class="kapsam-satirlar">
-                    <div class="arsiv">
-                        <dt>Arşiv</dt>
-                        <dd>@(k.ArsivSayi == 0 ? "Eski kayıtlar eklenecek" : $"{Ay(k.ArsivBas)} – {Ay(k.ArsivSon)} · {k.ArsivSayi} kayıt")</dd>
+        <div class="yan-alt">
+            @{
+                var saglikTamam = Veri.Durum is { Basarili: true, SitedekiDuyuruSayisi: > 0 } sd
+                    && sd.ArsivdeOlanSayisi >= sd.SitedekiDuyuruSayisi
+                    && sd.SonBasariliKontrol is DateTime sb
+                    && (DateTime.UtcNow - DateTime.SpecifyKind(sb, DateTimeKind.Utc)).TotalHours <= 36
+                    && Veri.Tumu.All(x => x.AnalizDurumu != Ihlal.AnalizBekliyor);
+            }
+            <NavLink class="saglik-kutu" href="sistem-sagligi">
+                <span class="saglik-kutu-sol">
+                    <span class="durum-nokta @(saglikTamam ? "tamam" : "uyari")"></span>
+                    <span>Sistem sağlığı</span>
+                </span>
+                <Ikon Ad="sag" Boyut="14" />
+            </NavLink>
+
+            @if (Veri.Yuklendi && Veri.Tumu.Count > 0)
+            {
+                var k = Kapsam();
+                var tamam = Veri.Durum is { } d && d.Basarili && d.ArsivdeOlanSayisi >= d.SitedekiDuyuruSayisi;
+                <div class="kapsam" aria-label="Veri kapsamı">
+                    <div class="kapsam-bas">
+                        <span>Kapsam</span>
+                        @if (Veri.Durum is { } durum)
+                        {
+                            <span class="kapsam-durum @(tamam ? null : "uyari")" title="@(tamam ? $"KVKK sitesindeki {durum.SitedekiDuyuruSayisi} duyurunun tamamı arşivde" : durum.Hata)">
+                                @(tamam ? "Güncel" : "Kontrol bekliyor") · @Yerel(durum.SonKontrol)
+                            </span>
+                        }
                     </div>
-                    <div class="canli @(tamam ? null : "uyari")">
-                        <dt>Canlı</dt>
-                        <dd>@(k.CanliBas is null ? "—" : $"{k.CanliBas.Value.ToString("d MMM yyyy", VeriServisi.Tr)}'dan beri · {k.CanliSayi} kayıt")</dd>
+                    <div class="kapsam-cubuk">
+                        <span class="parca arsiv @(k.ArsivSayi == 0 ? "yer-tutucu" : null)" style="flex-grow:@k.ArsivPay"></span>
+                        <span class="parca canli @(tamam ? null : "uyari")" style="flex-grow:@k.CanliPay"></span>
                     </div>
-                </dl>
-            </div>
-        }
+                    <dl class="kapsam-satirlar">
+                        <div class="arsiv">
+                            <dt>Arşiv</dt>
+                            <dd>@(k.ArsivSayi == 0 ? "Eski kayıtlar eklenecek" : $"{Ay(k.ArsivBas)} – {Ay(k.ArsivSon)} · {k.ArsivSayi} kayıt")</dd>
+                        </div>
+                        <div class="canli @(tamam ? null : "uyari")">
+                            <dt>Canlı</dt>
+                            <dd>@(k.CanliBas is null ? "—" : $"{k.CanliBas.Value.ToString("d MMM yyyy", VeriServisi.Tr)}'dan beri · {k.CanliSayi} kayıt")</dd>
+                        </div>
+                    </dl>
+                </div>
+            }
+        </div>
     </aside>
 
     <main class="icerik">
