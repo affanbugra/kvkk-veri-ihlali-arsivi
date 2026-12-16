@@ -2,9 +2,9 @@ name: KVKK günlük kontrol
 
 on:
   schedule:
-    # 3 saatte bir (Türkiye saatiyle 00:17, 03:17, 06:17 ... 21:17). Yeni duyurular aynı çalışmada LLM ile işlenir,
-    # böylece bir duyuru yayınlandıktan en geç ~3 saat sonra arşivde tam olur. Ayda ~240 çalışma, gizli repoda
-    # ücretsiz 2.000 dakikanın içinde kalır. Dakika tam saat değil: GitHub tam saatlerde yoğun.
+    # 3 saatte bir (Türkiye saatiyle 00:17, 03:17, 06:17 ... 21:17). Yeni duyurular aynı çalışmada LLM ile işlenir.
+    # GitHub zamanlanmış çalışmaları geciktirebilir ya da atlayabilir; pratikte günde 1-3 kez çalışıyor.
+    # Dakika tam saat değil: GitHub tam saatlerde yoğun.
     - cron: "17 */3 * * *"
   workflow_dispatch:        # Actions sekmesinden elle çalıştırmak için
 
@@ -68,6 +68,6 @@ jobs:
     steps:
       - name: Üst üste başarısız çekim
         run: |
-          echo "::error::KVKK sitesinden yaklaşık 2 gündür veri alınamıyor. data/durum.json dosyasındaki hata mesajına bakın."
+          echo "::error::KVKK sitesinden 36 saatten uzun süredir veri alınamıyor. data/durum.json dosyasındaki hata mesajına bakın."
           echo "Duyurular sitede 60 gün kaldığı için şimdilik kayıp yok, ama sorun sürerse incelenmeli."
           exit 1

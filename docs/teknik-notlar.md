@@ -15,7 +15,7 @@
 - **Sektör, tedarikçi kaynaklı mı:** elle düzeltme → yapay zekâ → kural. "Belli değil" cevabı alanı boş bırakır; cevap alınamazsa kural kalır (`AlanKurallari.cs`).
 - **Diğer yorum alanları:** doğrulanan yapay zekâ değeri kuralın yerine geçer, yoksa kural kalır.
 - **Özel nitelikli veri kategorileri:** kuralın bulduğu kategoriler korunur.
-- **Analiz:** 427 kayıt Claude, 70 kayıt EVREN (DeepSeek) ile yapıldı; kayıttaki ayrıştırma yöntemi bunu gösterir.
+- **Analiz:** 427 kayıt Claude, 82 kayıt EVREN (DeepSeek) ile yapıldı; 3 kaydın tam metni olmadığı için analizi yok. Gönderilen metinler KVKK'nın herkese açık duyurularıdır. Kayıttaki ayrıştırma yöntemi hangi modelin kullanıldığını gösterir.
 
 ## Komutlar
 
@@ -50,6 +50,10 @@ Yapay zekâ çalışmazsa toplama sürer; kayıtlar "analiz bekliyor" kalır ve 
 
 Model, arşivde yalnız okuma yapan üç araç kullanır: kayıt arama, istatistik, kayıt detayı. Sayıları kod hesaplar; model yine de soruyu yanlış yorumlayabilir. Sohbetler `App_Data/` altında tutulur, git'e girmez.
 
+## Sistem sağlığı
+
+`/sistem-sagligi` sayfası üç şeyi gösterir: KVKK sitesindeki güncel duyuruların kaçının arşivde olduğu, son başarılı kontrolün zamanı (36 saati geçerse uyarı) ve analiz bekleyen kayıt sayısı. Üçü de yolundaysa sol menüdeki nokta yeşil olur. Bilgiler `data/durum.json` dosyasından ve kayıtlardan okunur.
+
 ## Kaynaklar
 
 - **archive.org:** KVKK sayfalarının geçmiş kopyaları; 2018'den beri kullanılan üç tasarım okunur.
@@ -58,9 +62,9 @@ Model, arşivde yalnız okuma yapan üç araç kullanır: kayıt arama, istatist
 - **Tam metni bulunamayan:** kvkk-8558, kvkk-8766, kvkk-8898.
 - **kvkk-7453:** Firmanın bildirimi değil, ihbar üzerine KVKK'nın duyurduğu ihlal.
 
-## Kuruma geçişte değişecekler (öngörü)
+## Kuruma geçiş
 
-Arayüz dışarıdan dosya yüklemez: yazı tipi (`wwwroot/fonts`, SIL OFL 1.1) ve stil değerleri uygulamanın içindedir; internetsiz ağda da aynı görünür. Botun yalnızca `kvkk.gov.tr` adresine çıkması gerekir.
-
-
-Kullanıcı girişi (Windows/Active Directory), SQL Server için okuma **ve yazma** katmanı, zamanlanmış görev, kurum modeli (bağlantı biçimi uyarsa ayarla). Kurum ağında henüz denenmedi.
+- **İnternet:** Arayüz dışarıdan dosya yüklemez; yazı tipi (`wwwroot/fonts`, SIL OFL 1.1) ve stil değerleri uygulamanın içindedir, internetsiz ağda da aynı görünür. Botun yalnızca `kvkk.gov.tr` adresine çıkması gerekir.
+- **Veritabanı:** SQL Server'a aktarımı kurumun kendi aracı yapacak. Veri şu an JSON ve metin dosyalarında.
+- **Kalan işler:** kullanıcı girişi (Windows/Active Directory); GitHub Actions yerine zamanlanmış görev (`dotnet Kvkk.Scraper.dll guncelle`); kurum içi yapay zekâ modeli (OpenAI uyumluysa yalnızca ayar değişir).
+- Kurum ağında henüz denenmedi.
