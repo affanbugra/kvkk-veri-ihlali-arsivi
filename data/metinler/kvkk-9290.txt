@@ -1,0 +1,30 @@
+Kamuoyu Duyurusu (Veri İhlali Bildirimi) – Teknosa İç ve Dış Ticaret Anonim Şirketi
+Yayınlanma Tarihi: 16.12.2026
+Kaynak: https://www.kvkk.gov.tr/Icerik/9290/kamuoyu-duyurusu-veri-ihlali-bildirimi-teknosa-ic-ve-dis-ticaret-anonim-sirketi
+Arşivlenme: 17.12.2026 00:02 UTC
+
+Bilindiği üzere, 6698 sayılı Kişisel Verilerin Korunması Kanununun “Veri güvenliğine ilişkin yükümlülükler” başlıklı 12 nci maddesinin (5) numaralı fıkrası “İşlenen kişisel verilerin kanuni olmayan yollarla başkaları tarafından elde edilmesi hâlinde, veri sorumlusu bu durumu en kısa sürede ilgilisine ve Kurula bildirir. Kurul, gerekmesi hâlinde bu durumu, kendi internet sitesinde ya da uygun göreceği başka bir yöntemle ilan edebilir.” hükmünü amirdir.
+
+Veri sorumlusu sıfatını haiz Teknosa İç ve Dış Ticaret Anonim Şirketi tarafından Kurula iletilen veri ihlali bildiriminde özetle;
+
+• İhlalin başlangıç tarihinin henüz belirlenemediği, ihlalin 07.12.2026 tarihinde tespit edildiği ve sona erdiği,
+
+• Bir tehdit aktörünün, veri sorumlusu müşterilerine ait kişisel verileri ele geçirdiğini iddia ettiği ve bu verileri Dark Web üzerinde satışa sunduğu,
+
+• Veri sorumlusunun internet sitesinde bulunan bir zafiyetin, sepet/sipariş aşamasındaki teslimat ve sipariş bilgilerine yetkisiz kişilerin erişebilmesine imkân verdiği; tehdit aktörünün bu yolla veri sorumlusu müşterilerine ait kişisel verileri ele geçirdiğinin değerlendirildiği,
+
+• İhlalden etkilenen ilgili kişi gruplarının müşteriler ve potansiyel müşteriler olduğu,
+
+• Tehdit aktörünün 40.000’den fazla kaydı ele geçirdiğini iddia ettiği ancak bu duruma ilişkin olarak veri sorumlusunun elinde teyit edilmiş bir bilginin bulunmadığı; konuya ilişkin teknik incelemenin devam ettiği,
+
+• Tehdit aktörünün paylaştığı örnek ekran görüntüsünde yer alan kayıtların veri sorumlusu müşterilerine ait olduğunun veri sorumlusu tarafından doğrulandığı; bu çerçevede, ihlalden etkilendiği doğrulanan kişi sayısının 28 olduğu,
+
+• Tehdit aktörünün paylaştığı ekran görüntüsünde yer alan kişisel verilerin; ad-soyadı (kimlik), siparişi veren kişinin ve teslimat alıcısının telefon numarası ile teslimat adresi ve il/ilçe bilgisi (iletişim), sipariş numarası ve sipariş tutarı (müşteri işlem) bilgileri olduğu; ihlalden etkilenen kişisel verilerin tespitine ilişkin incelemelerin devam ettiği,
+
+• İlgili kişilerin; KVKK başvuru kanalı/e-posta (bilgilendirme@teknosa.com) aracılığıyla ihlal hakkında veri sorumlusundan bilgi alabilecekleri
+
+bilgilerine yer verilmiştir.
+
+Konuya ilişkin inceleme devam etmekle birlikte, Kişisel Verileri Koruma Kurulunun 16.12.2026 tarih ve 2026/2999 sayılı Kararı ile söz konusu veri ihlal bildiriminin Kurumun internet sitesinde ilan edilmesine karar verilmiştir.
+
+Kamuoyuna saygıyla duyurulur.

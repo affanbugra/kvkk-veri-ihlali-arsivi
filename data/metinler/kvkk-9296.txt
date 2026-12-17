@@ -1,0 +1,28 @@
+Kamuoyu Duyurusu (Veri İhlali Bildirimi) – PIT İstanbul Otel İşletmeciliği A.Ş (The Peninsula İstanbul)
+Yayınlanma Tarihi: 16.12.2026
+Kaynak: https://www.kvkk.gov.tr/Icerik/9296/kamuoyu-duyurusu-veri-ihlali-bildirimi-pit-istanbul-otel-isletmeciligi-a-s-the-peninsula-istanbul
+Arşivlenme: 17.12.2026 00:01 UTC
+
+Bilindiği üzere, 6698 sayılı Kişisel Verilerin Korunması Kanununun “Veri güvenliğine ilişkin yükümlülükler” başlıklı 12 nci maddesinin (5) numaralı fıkrası “İşlenen kişisel verilerin kanuni olmayan yollarla başkaları tarafından elde edilmesi hâlinde, veri sorumlusu bu durumu en kısa sürede ilgilisine ve Kurula bildirir. Kurul, gerekmesi hâlinde bu durumu, kendi internet sitesinde ya da uygun göreceği başka bir yöntemle ilan edebilir.” hükmünü amirdir.
+
+Veri sorumlusu sıfatını haiz PIT İstanbul Otel İşletmeciliği A.Ş (The Peninsula İstanbul) tarafından Kurula iletilen veri ihlal bildiriminde özetle;
+
+• İhlalin 08.12.2026 tarihinde tespit edildiği ancak başlama tarihinin henüz tespit edilemediği,
+
+• 08 Aralık 2026 tarihinde veri sorumlusunun oteline telefonla ulaşan bir misafirin, "WhatsApp" uygulaması üzerinden otel adına gönderildiği izlenimi veren bir mesaj aldığını bildirdiği; sonraki günlerde başka misafirlerden de benzer bildirimler alındığı,
+
+• Söz konusu mesajlarda, misafirlerden rezervasyonlarını bir bağlantı (link) üzerinden doğrulamaları ve/veya ödeme yapmalarının istendiği ve misafirin adı, konaklama tarihleri ve rezervasyon numarası gibi gerçek rezervasyon bilgilerinin mesajlarda yer aldığı,
+
+• Konunun, grup şirketleri ve üçüncü taraf teknoloji iş ortaklarıyla birlikte incelenmekte olduğu; ilk bulguların, olayın misafir iletişimi ve misafir anketi işlevleri için kullanılan üçüncü taraf bir sistemle bağlantılı olabileceğine işaret etmekle birlikle, bu hususun henüz kesinleşmediği,
+
+• İlk bulgulara göre ihlalden etkilenen kişisel verilerin; ad, soyad, uyruk, telefon numarası ve iletişim bilgileri, konaklama tarihleri, rezervasyon numarası ve dil tercihi olduğu; özel nitelikli kişisel veri ve ödeme kartı bilgisinin etkilenmediği,
+
+• İhlalden etkilenen ilgili kişi sayısının tahmini 1367 olduğu,
+
+• İhlal ile ilgili olarak İlgili kişilerin internet sitelerindeki duyuru sayfası (https://www.peninsula.com/en/reminder- unsolicited-messages), rezervasyon teyit e-postalarında ve peninsula.com'da yer alan resmî İletişim bilgileri, otelin rezervasyon ekibi ile otelin +90 212 931 2888 numaralı telefonu ve otelin pit@peninsula.com e-posta adresi üzerinden bilgi alabilecekleri
+
+bilgilerine yer verilmiştir.
+
+Konuya ilişkin inceleme devam etmekle birlikte, Kişisel Verileri Koruma Kurulunun 16.12.2026 tarih ve 2026/3010 sayılı Kararı ile söz konusu veri ihlal bildiriminin Kurumun internet sitesinde ilan edilmesine karar verilmiştir.
+
+Kamuoyuna saygıyla duyurulur.

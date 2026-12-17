@@ -1,0 +1,24 @@
+Kamuoyu Duyurusu (Veri İhlali Bildirimi) – ICONS8 LLC
+Yayınlanma Tarihi: 16.12.2026
+Kaynak: https://www.kvkk.gov.tr/Icerik/9270/kamuoyu-duyurusu-veri-ihlali-bildirimi-icons8-llc
+Arşivlenme: 17.12.2026 00:03 UTC
+
+Bilindiği üzere, 6698 sayılı Kişisel Verilerin Korunması Kanununun “Veri güvenliğine ilişkin yükümlülükler” başlıklı 12 nci maddesinin (5) numaralı fıkrası “İşlenen kişisel verilerin kanuni olmayan yollarla başkaları tarafından elde edilmesi hâlinde, veri sorumlusu bu durumu en kısa sürede ilgilisine ve Kurula bildirir. Kurul, gerekmesi hâlinde bu durumu, kendi internet sitesinde ya da uygun göreceği başka bir yöntemle ilan edebilir.” hükmünü amirdir.
+
+Veri sorumlusu sıfatını haiz Icons8 LLC tarafından Kurula iletilen veri ihlal bildiriminde özetle;
+
+• İhlalin 05.12.2026 tarihinde başladığı ve 08.12.2026 tarihinde tespit edildiği,
+
+• Yetkisiz bir kişinin, tasarım uygulaması Lunacy’nin dahili bir yönetim aracındaki bir yazılım hatasını kullanarak kullanıcı veritabanlarını kopyaladığı ve kullanıcıların belgelerine ilişkin ayrıntıları görüntülediği,
+
+• İhlalden etkilenen ilgili kişi grubunun, kullanıcılar olduğu
+
+• İhlalden etkilenen kişisel veri kategorilerinin; kimlik (isim), İletişim (e-posta adresi) ve diğer (cihazların IP adresleri ve bilgisayar adları, belge ve dosya adları, ekip üyeliği, belgelere yapılan yorumlar ve destek ekibiyle yazışmalar) olduğu
+
+• İhlalden etkilenen ilgili kişi sayısının Türkiye’den en az 332 kişi olduğu ancak kayıt sayısının henüz belirlenemediği, incelemelerin devam ettiği
+
+bilgilerine yer verilmiştir.
+
+Konuya ilişkin inceleme devam etmekle birlikte, Kişisel Verileri Koruma Kurulunun 16.12.2026 tarih ve 2026/2995 sayılı Kararı ile söz konusu veri ihlali bildiriminin Kurumun internet sitesinde ilan edilmesine karar verilmiştir.
+
+Kamuoyuna saygıyla duyurulur.

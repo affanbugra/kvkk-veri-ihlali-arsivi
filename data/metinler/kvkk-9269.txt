@@ -1,0 +1,30 @@
+Kamuoyu Duyurusu (Veri İhlali Bildirimi) – Burgan Bank A.Ş.
+Yayınlanma Tarihi: 16.12.2026
+Kaynak: https://www.kvkk.gov.tr/Icerik/9269/kamuoyu-duyurusu-veri-ihlali-bildirimi-burgan-bank-a-s
+Arşivlenme: 17.12.2026 00:03 UTC
+
+Bilindiği üzere, 6698 sayılı Kişisel Verilerin Korunması Kanununun “Veri güvenliğine ilişkin yükümlülükler” başlıklı 12 nci maddesinin (5) numaralı fıkrası “İşlenen kişisel verilerin kanuni olmayan yollarla başkaları tarafından elde edilmesi hâlinde, veri sorumlusu bu durumu en kısa sürede ilgilisine ve Kurula bildirir. Kurul, gerekmesi hâlinde bu durumu, kendi internet sitesinde ya da uygun göreceği başka bir yöntemle ilan edebilir.” hükmünü amirdir.
+
+Veri sorumlusu sıfatını haiz Burgan Bank A.Ş. tarafından Kurula iletilen veri ihlal bildiriminde özetle;
+
+• İhlalin 27.11.2026 tarihinde başladığı ve 11.12.2026 tarihinde tespit edildiği,
+
+• İhlalin veri sorumlusunun, mobil bankacılık uygulamasına hizmet eden API geçidi konfigürasyonundan kaynaklı sıkılaştırma eksikliği sebebiyle meydana geldiği,
+
+• İhlalden etkilenen ilgili kişi grubunun müşteriler olduğu,
+
+• Veri sorumlusunun 516 müşterisinin TCKN, ad-soyad, cep telefonu numarası, e-posta adresi, banka müşteri no., banka ve yatırım hesap no. bilgisi, 234 müşterisinin TCKN, para transferi işlem tutarı ve IBAN bilgileri içeren uygulama içi anlık bildirim mesaj (Push Notification) kayıtları 17.065 müşterisinin ise TCKN ve uygulama içi diğer anlık işlem bildirim mesajları (Push Notification)
+
+• 516 müşterisinin TCKN, ad-soyad, cep telefonu numarası, e-posta adresi, banka müşteri no., banka ve yatırım hesap no. bilgisi,
+
+• 234 müşterisinin TCKN, para transferi işlem tutarı ve IBAN bilgileri içeren uygulama içi anlık bildirim mesaj (Push Notification) kayıtları
+
+• 17.065 müşterisinin ise TCKN ve uygulama içi diğer anlık işlem bildirim mesajları (Push Notification)
+
+ihlalde etkilendiği yönünde ilk incelemeler sonucunda tespit edildiği
+
+bilgilerine yer verilmiştir.
+
+Konuya ilişkin inceleme devam etmekle birlikte, Kişisel Verileri Koruma Kurulunun 16.12.2026 tarih ve 2026/2993 sayılı Kararı ile söz konusu veri ihlali bildiriminin Kurumun internet sitesinde ilan edilmesine karar verilmiştir.
+
+Kamuoyuna saygıyla duyurulur.

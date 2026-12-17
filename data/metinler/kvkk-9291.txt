@@ -1,0 +1,30 @@
+Kamuoyu Duyurusu (Veri İhlali Bildirimi) – Loop Ödeme Hizmetleri ve Elektronik Para A.Ş.
+Yayınlanma Tarihi: 16.12.2026
+Kaynak: https://www.kvkk.gov.tr/Icerik/9291/kamuoyu-duyurusu-veri-ihlali-bildirimi-loop-odeme-hizmetleri-ve-elektronik-para-a-s
+Arşivlenme: 17.12.2026 00:02 UTC
+
+Bilindiği üzere, 6698 sayılı Kişisel Verilerin Korunması Kanununun “Veri güvenliğine ilişkin yükümlülükler” başlıklı 12 nci maddesinin (5) numaralı fıkrası “İşlenen kişisel verilerin kanuni olmayan yollarla başkaları tarafından elde edilmesi hâlinde, veri sorumlusu bu durumu en kısa sürede ilgilisine ve Kurula bildirir. Kurul, gerekmesi hâlinde bu durumu, kendi internet sitesinde ya da uygun göreceği başka bir yöntemle ilan edebilir.” hükmünü amirdir.
+
+Veri sorumlusu sıfatını haiz Loop Ödeme Hizmetleri ve Elektronik Para A.Ş. tarafından Kurula iletilen veri ihlali bildiriminde özetle;
+
+• İhlalin 06.12.2026 tarihinde gerçekleştiği ve aynı gün tespit edildiği,
+
+• Siber saldırgan/saldırganların, veri sorumlusunun kullandığı bazı servislerde yer alan kişisel verilere yetkisiz bir şekilde eriştiği,
+
+• İhlalden etkilenen ilgili kişi gruplarının; kullanıcılar, çocuklar, müşteriler ve potansiyel müşteriler olduğu,
+
+• İhlalden etkilenen kişisel veriler ile ilgili olarak; 164 kişiye (veliler ve çocuklar) ait T.C. kimlik numarası, ad-soyadı, telefon numarası ve Starpay için anlamlı olan account ID ve cüzdan numarası bilgilerine erişildiği; bu 164 kişiden 9'u için cüzdan tutar bilgisi ve hesap hareketlerinin de görüntülendiği, 893 kişiye ait ad, soyadı ve doğum yılı bilgisine ulaşıldığı,
+
+• 164 kişiye (veliler ve çocuklar) ait T.C. kimlik numarası, ad-soyadı, telefon numarası ve Starpay için anlamlı olan account ID ve cüzdan numarası bilgilerine erişildiği; bu 164 kişiden 9'u için cüzdan tutar bilgisi ve hesap hareketlerinin de görüntülendiği,
+
+• 893 kişiye ait ad, soyadı ve doğum yılı bilgisine ulaşıldığı,
+
+• İhlalden etkilenen ilgili kişi sayısının 1.057 olduğu,
+
+• İlgili kişilerin, veri sorumlusunun çağrı merkezi aracılığıyla ihlal hakkında bilgi alabilecekleri
+
+bilgilerine yer verilmiştir.
+
+Konuya ilişkin inceleme devam etmekle birlikte, Kişisel Verileri Koruma Kurulunun 16.12.2026 tarih ve 2026/2996 sayılı Kararı ile söz konusu veri ihlal bildiriminin Kurumun internet sitesinde ilan edilmesine karar verilmiştir.
+
+Kamuoyuna saygıyla duyurulur.
