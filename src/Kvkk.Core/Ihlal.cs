@@ -3,7 +3,7 @@ namespace Kvkk.Core;
 /// <summary>
 /// Veritabanındaki tek bir veri ihlali kaydı.
 /// Boş (null) alanlar arayüzde ve raporlarda "Belirtilmemiş" olarak gösterilir.
-/// 2. aşamada (eski kayıtlar) da aynı model kullanılır.
+/// Hangi kaynaktan gelirse gelsin bütün kayıtlar bu modeli kullanır.
 /// </summary>
 public class Ihlal
 {
@@ -62,9 +62,14 @@ public class Ihlal
     };
 }
 
-/// <summary>Son çekim çalışmasının durumu (dashboard'daki "güncel" satırı bunu gösterir).</summary>
+/// <summary>Son çekim çalışmasının durumu (Sistem sağlığı sayfası ve bot alarmı bunu kullanır).</summary>
 public class CekimDurumu
 {
+    /// <summary>Son başarılı kontrolden bu kadar saat geçerse sistem sağlıksız sayılır ve bot alarm verir (KVKK_ALARM_SAAT, varsayılan 36).</summary>
+    public static double AlarmSaati { get; } =
+        double.TryParse(Environment.GetEnvironmentVariable("KVKK_ALARM_SAAT"), System.Globalization.NumberStyles.Float,
+            System.Globalization.CultureInfo.InvariantCulture, out var s) && s > 0 ? s : 36;
+
     public DateTime SonKontrol { get; set; }
     public bool Basarili { get; set; }
     public string? Hata { get; set; }

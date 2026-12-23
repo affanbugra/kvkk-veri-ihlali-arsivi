@@ -1,0 +1,569 @@
+<!doctype html>
+<html lang="tr">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Proje belgesi · KVKK Veri İhlal Arşivi</title>
+<!--
+  KVKK Veri İhlal Arşivi — proje belgesi.
+  Projeye dair her şeyin tek kaynağı: amaç, mimari, veri, bot, ayrıştırma, web uygulaması, asistan, ayarlar,
+  kuruma kurulum, sorun giderme. Kod, komut, ayar ya da veri yapısı değişince bu belge aynı değişiklikte güncellenir (bkz. CLAUDE.md).
+  Stil, uygulamanın kendi görünümüdür (src/Kvkk.Web/wwwroot/app.css): aynı renkler, aynı yazı tipi, aynı logo.
+  Belge internetsiz açılır; yazı tipi repodaki dosyadan okunur, bulunamazsa sistem yazı tipine düşer.
+-->
+<style>
+@font-face {
+  font-family: "Plus Jakarta Sans"; font-style: normal; font-weight: 200 800; font-display: swap;
+  src: url("../src/Kvkk.Web/wwwroot/fonts/plus-jakarta-sans-latin-ext.woff2") format("woff2");
+  unicode-range: U+0100-02BA, U+02BD-02C5, U+02C7-02CC, U+02CE-02D7, U+02DD-02FF, U+0304, U+0308, U+0329, U+1D00-1DBF, U+1E00-1E9F, U+1EF2-1EFF, U+2020, U+20A0-20AB, U+20AD-20C4, U+2113, U+2C60-2C7F, U+A720-A7FF;
+}
+@font-face {
+  font-family: "Plus Jakarta Sans"; font-style: normal; font-weight: 200 800; font-display: swap;
+  src: url("../src/Kvkk.Web/wwwroot/fonts/plus-jakarta-sans-latin.woff2") format("woff2");
+  unicode-range: U+0000-00FF, U+0131, U+0152-0153, U+02BB-02BC, U+02C6, U+02DA, U+02DC, U+0304, U+0308, U+0329, U+2000-206F, U+20AC, U+2122, U+2191, U+2193, U+2212, U+2215, U+FEFF, U+FFFD;
+}
+
+:root {
+  color-scheme: light;
+  --zemin: #f8f7f7; --yuzey: #ffffff; --yuzey-2: #faf9f9; --kenar: #ebe8e8; --kenar-2: #dedada;
+  --metin: #1c1414; --metin-2: #625a5a; --metin-3: #948a8a;
+  --birincil: #dc2626; --birincil-koyu: #b91c1c; --birincil-acik: #fef1f1; --birincil-kenar: #fbcaca;
+  --tamam: #16a34a; --uyari: #d97706;
+  --r-kart: 20px; --r-orta: 12px; --r-kucuk: 8px;
+  --golge: 0 1px 2px rgb(28 20 20 / 0.04), 0 12px 32px -18px rgb(220 38 38 / 0.18);
+  --yazi: "Plus Jakarta Sans", ui-sans-serif, system-ui, -apple-system, sans-serif;
+  --kod: ui-monospace, "SF Mono", Menlo, Consolas, monospace;
+}
+*, *::before, *::after { box-sizing: border-box; }
+html { scroll-behavior: smooth; scroll-padding-top: 16px; }
+body { margin: 0; background: var(--zemin); color: var(--metin); font-family: var(--yazi); font-size: 15px; line-height: 1.65; -webkit-font-smoothing: antialiased; }
+a { color: var(--birincil-koyu); text-underline-offset: 2px; }
+code { font-family: var(--kod); font-size: 0.86em; background: var(--yuzey-2); border: 1px solid var(--kenar); border-radius: 6px; padding: 0.05em 0.35em; overflow-wrap: anywhere; }
+pre { font-family: var(--kod); font-size: 13px; line-height: 1.55; background: #1c1414; color: #f6eeee; border-radius: var(--r-orta); padding: 14px 16px; overflow-x: auto; margin: 12px 0; }
+pre code { background: none; border: 0; padding: 0; color: inherit; font-size: inherit; }
+
+.kabuk { display: grid; grid-template-columns: 268px minmax(0, 1fr); min-height: 100vh; }
+.yan { position: sticky; top: 0; height: 100vh; overflow-y: auto; padding: 24px 16px; background: #fcfbfb; border-right: 1px solid var(--kenar); }
+.marka { display: flex; align-items: center; gap: 10px; padding: 0 8px 18px; text-decoration: none; color: var(--metin); }
+.marka b { display: block; font-size: 15px; letter-spacing: -0.01em; }
+.marka span { display: block; font-size: 12px; color: var(--metin-3); }
+.yan nav { display: flex; flex-direction: column; gap: 1px; }
+.yan nav a { display: flex; gap: 8px; padding: 6px 10px; border-radius: var(--r-kucuk); color: var(--metin-2); text-decoration: none; font-size: 13.5px; }
+.yan nav a span { color: var(--metin-3); font-variant-numeric: tabular-nums; min-width: 18px; }
+.yan nav a:hover { background: var(--birincil-acik); color: var(--birincil-koyu); }
+
+main { padding: 36px 40px 80px; max-width: 980px; }
+.bas { margin-bottom: 28px; }
+.etiket { display: inline-block; font-size: 12px; font-weight: 600; color: var(--birincil-koyu); background: var(--birincil-acik); border: 1px solid var(--birincil-kenar); border-radius: 999px; padding: 2px 10px; }
+h1 { font-size: 32px; line-height: 1.2; letter-spacing: -0.025em; margin: 12px 0 8px; }
+.bas p { color: var(--metin-2); margin: 0; max-width: 70ch; }
+.ust-bilgi { margin-top: 10px; font-size: 13px; color: var(--metin-3); }
+
+section.kart { background: var(--yuzey); border: 1px solid var(--kenar); border-radius: var(--r-kart); box-shadow: var(--golge); padding: 26px 28px; margin-bottom: 20px; }
+h2 { font-size: 21px; letter-spacing: -0.02em; margin: 0 0 12px; display: flex; align-items: baseline; gap: 10px; }
+h2 .no { font-size: 13px; color: var(--birincil); font-weight: 700; font-variant-numeric: tabular-nums; }
+h3 { font-size: 15.5px; margin: 22px 0 6px; letter-spacing: -0.01em; }
+p { margin: 8px 0; }
+ul, ol { margin: 8px 0; padding-left: 22px; }
+li { margin: 3px 0; }
+.soluk { color: var(--metin-2); }
+
+.tablo { overflow-x: auto; margin: 12px 0; border: 1px solid var(--kenar); border-radius: var(--r-orta); }
+table { width: 100%; border-collapse: collapse; font-size: 13.5px; }
+th, td { text-align: left; vertical-align: top; padding: 8px 12px; border-bottom: 1px solid var(--kenar); }
+th { background: var(--yuzey-2); font-weight: 600; color: var(--metin-2); font-size: 12.5px; white-space: nowrap; }
+tr:last-child td { border-bottom: 0; }
+td code { white-space: nowrap; }
+
+.not { border-left: 3px solid var(--birincil); background: var(--birincil-acik); border-radius: 0 var(--r-kucuk) var(--r-kucuk) 0; padding: 10px 14px; margin: 12px 0; }
+.not.uyari { border-color: var(--uyari); background: #fff8ed; }
+.not.tamam { border-color: var(--tamam); background: #f0fbf3; }
+.not b:first-child { display: block; margin-bottom: 2px; }
+
+.akis { display: flex; flex-wrap: wrap; align-items: stretch; gap: 8px; margin: 14px 0; }
+.akis .adim { flex: 1 1 150px; background: var(--yuzey-2); border: 1px solid var(--kenar); border-radius: var(--r-orta); padding: 10px 12px; font-size: 13px; }
+.akis .adim b { display: block; font-size: 13.5px; color: var(--metin); }
+.akis .adim span { color: var(--metin-2); }
+.akis .ok { align-self: center; color: var(--birincil); font-weight: 700; }
+
+@media (max-width: 860px) {
+  .kabuk { display: block; }
+  .yan { position: static; height: auto; border-right: 0; border-bottom: 1px solid var(--kenar); padding: 16px; }
+  .yan nav { display: grid; grid-template-columns: 1fr 1fr; }
+  main { padding: 24px 16px 60px; }
+  section.kart { padding: 20px 16px; }
+  h1 { font-size: 26px; }
+  .akis .ok { display: none; }
+  td code { white-space: normal; }
+}
+@media print {
+  .yan { display: none; } .kabuk { display: block; } main { max-width: none; padding: 0; }
+  section.kart { box-shadow: none; break-inside: avoid-page; }
+}
+</style>
+</head>
+<body>
+<div class="kabuk">
+<aside class="yan">
+  <a class="marka" href="#">
+    <svg width="38" height="38" viewBox="0 0 48 48" fill="none" aria-hidden="true">
+      <path d="M7 37A20 20 0 0 1 37 8" stroke="#b91c1c" stroke-width="3.4" stroke-linecap="round"/>
+      <g stroke-width="2.2" stroke-linecap="round"><path d="M14 32L21 22" stroke="#4a4446"/><path d="M21 22L30 27" stroke="#c0262d"/><path d="M30 27L36 18" stroke="#1f4e79"/><path d="M21 22L19 13" stroke="#2a9d9f"/></g>
+      <circle cx="14" cy="32" r="4.2" fill="#4a4446"/><circle cx="21" cy="22" r="3.6" fill="#c0262d"/><circle cx="30" cy="27" r="4.4" fill="#2a9d9f"/><circle cx="36" cy="18" r="3.2" fill="#1f4e79"/><circle cx="19" cy="13" r="2.6" fill="#2a9d9f"/>
+      <circle cx="29" cy="12" r="1.5" fill="#4a4446"/><circle cx="11" cy="22" r="1.4" fill="#c0262d"/><circle cx="39" cy="31" r="1.6" fill="#c0262d"/><circle cx="24" cy="36" r="1.3" fill="#1f4e79"/>
+    </svg>
+    <div><b>KVKK</b><span>Veri İhlal Arşivi · Proje belgesi</span></div>
+  </a>
+  <nav aria-label="İçindekiler">
+    <a href="#amac"><span>1</span>Amaç ve kapsam</a>
+    <a href="#mimari"><span>2</span>Genel yapı</a>
+    <a href="#klasorler"><span>3</span>Klasörler ve dosyalar</a>
+    <a href="#veri"><span>4</span>Veri</a>
+    <a href="#bot"><span>5</span>Bot: güncelleme</a>
+    <a href="#ayristirma"><span>6</span>Ayrıştırma ve analiz</a>
+    <a href="#web"><span>7</span>Web uygulaması</a>
+    <a href="#asistan"><span>8</span>Asistan</a>
+    <a href="#ayarlar"><span>9</span>Ayarlar</a>
+    <a href="#komutlar"><span>10</span>Komutlar</a>
+    <a href="#kaynaklar"><span>11</span>Kaynaklar ve geçmiş</a>
+    <a href="#kurulum"><span>12</span>Kuruma kurulum</a>
+    <a href="#sorunlar"><span>13</span>Sorun giderme</a>
+    <a href="#degisiklik"><span>14</span>Değişiklik yaparken</a>
+    <a href="#sinirlar"><span>15</span>Bilinen sınırlar</a>
+    <a href="#lisans"><span>16</span>Teknoloji ve lisanslar</a>
+  </nav>
+</aside>
+
+<main>
+<header class="bas">
+  <span class="etiket">Proje belgesi</span>
+  <h1>KVKK Veri İhlal Arşivi</h1>
+  <p>Projeye dair her şeyin tek kaynağı. Sorun çıktığında, projeyi kuruma kurarken ya da kodda değişiklik yaparken ilk bakılacak yer burasıdır. Çalışanlar ve yapay zekâ modelleri için yazıldı.</p>
+  <div class="ust-bilgi">Son güncelleme: 23 Aralık 2026 · Kayıt sayısı gibi değişen rakamlar burada yazılmaz; güncel hâli uygulamanın <b>Sistem sağlığı</b> sayfasındadır.</div>
+</header>
+
+<!-- 1 -->
+<section class="kart" id="amac">
+  <h2><span class="no">1</span>Amaç ve kapsam</h2>
+  <p>KVKK (Kişisel Verileri Koruma Kurumu), veri sorumlularının bildirdiği veri ihlallerini <a href="https://www.kvkk.gov.tr/veri-ihlali-bildirimi">kvkk.gov.tr/veri-ihlali-bildirimi</a> sayfasında "Kamuoyu Duyurusu (Veri İhlali Bildirimi)" başlığıyla yayımlar ve yaklaşık <b>60 gün</b> sonra listeden kaldırır. Bu proje duyuruları tam metinleriyle kalıcı olarak saklar ve üzerinde çalışmayı kolaylaştırır.</p>
+  <ul>
+    <li><b>Toplar:</b> KVKK sitesini düzenli aralıklarla kontrol eder, yeni duyuruyu tam metniyle arşive ekler.</li>
+    <li><b>Yapılandırır:</b> Her duyurudan tarih, kişi sayısı, ihlal türü, veri kategorileri, sektör gibi alanları çıkarır.</li>
+    <li><b>Sunar:</b> Aranabilir bir web arayüzü, standart Excel raporu, JSON/SQLite indirme ve arşive Türkçe soru sorulabilen bir asistan.</li>
+  </ul>
+  <p><b>Kapsam:</b> Mayıs 2018'den bugüne <b>ulaşılabilen</b> duyurular. Sistemin kendisi Eylül 2026 sonundan beri KVKK sitesini eksiksiz takip ediyor; daha eskiler archive.org ve başka kaynaklardan toplandı (<a href="#kaynaklar">bölüm 11</a>). Geçmişin eksiksiz olduğu garanti edilmez; yıllar arasındaki sayı farkı gerçek artışı yansıtmayabilir.</p>
+  <p><b>Kullanıcılar:</b> Kurum içi çalışanlar. Uygulama kurum içinde kullanılmak üzere tasarlandı; şu an GitHub üzerinde çalışan bir prototip olarak duruyor (<a href="#kurulum">bölüm 12</a>).</p>
+</section>
+
+<!-- 2 -->
+<section class="kart" id="mimari">
+  <h2><span class="no">2</span>Genel yapı</h2>
+  <div class="akis">
+    <div class="adim"><b>KVKK sitesi</b><span>Duyuru listesi ve detay sayfaları</span></div>
+    <div class="ok">→</div>
+    <div class="adim"><b>Bot</b><span><code>Kvkk.Scraper guncelle</code>: çeker, ayrıştırır, yapay zekâyla analiz eder</span></div>
+    <div class="ok">→</div>
+    <div class="adim"><b>Arşiv</b><span><code>data/</code>: JSON ve metin dosyaları</span></div>
+    <div class="ok">→</div>
+    <div class="adim"><b>Web uygulaması</b><span><code>Kvkk.Web</code>: arayüz, Excel, asistan</span></div>
+  </div>
+  <p>Üç parça birbirinden bağımsızdır ve <b>yalnızca <code>data/</code> klasörü üzerinden</b> konuşur. Veritabanı yoktur. Bot klasöre yazar, web uygulaması okur. Web uygulaması dosya değişince yeni veriyi kendisi yükler, yeniden başlatmak gerekmez.</p>
+  <ul>
+    <li><b>Kvkk.Core</b> (kütüphane): veri modeli, arşiv okuma/yazma, kural tabanlı ayrıştırma, yapay zekâ bağlantısı ve doğrulaması. Bot ve web uygulaması bunu kullanır.</li>
+    <li><b>Kvkk.Scraper</b> (komut satırı): günlük bot (<code>guncelle</code>) ve bakım komutları (<a href="#komutlar">bölüm 10</a>).</li>
+    <li><b>Kvkk.Web</b> (Blazor, sunucu taraflı): arayüz, Excel ve indirmeler, asistan.</li>
+  </ul>
+  <p><b>Bugünkü çalışma ortamı:</b> Kod ve veri GitHub'da. Bot GitHub Actions ile çalışır (<code>.github/workflows/kvkk-gunluk-kontrol.yml</code>): 3 saatte bir botu çalıştırır, <code>data/</code> değiştiyse "Veri güncellemesi: N yeni duyuru" mesajıyla commit atar. Yani veri geçmişi git'te saklanır. Web uygulaması şu an yalnızca yerelde açılıyor.</p>
+</section>
+
+<!-- 3 -->
+<section class="kart" id="klasorler">
+  <h2><span class="no">3</span>Klasörler ve dosyalar</h2>
+  <div class="tablo"><table>
+    <tr><th>Yol</th><th>İçerik</th></tr>
+    <tr><td><code>src/Kvkk.Core/Ihlal.cs</code></td><td>Kayıt modeli (<code>Ihlal</code>) ve son kontrolün durumu (<code>CekimDurumu</code>)</td></tr>
+    <tr><td><code>src/Kvkk.Core/Arsiv.cs</code></td><td><code>ihlaller.json</code> okuma/yazma; aynı kaydın iki kez girmesini engeller</td></tr>
+    <tr><td><code>src/Kvkk.Core/KvkkAyristirici.cs</code></td><td>Duyuru metninden alanları düzenli ifadelerle çıkaran kurallar</td></tr>
+    <tr><td><code>src/Kvkk.Core/Siniflandirici.cs</code></td><td>Anahtar kelimeyle ihlal türü, veri kategorisi ve (yedek) sektör tahmini</td></tr>
+    <tr><td><code>src/Kvkk.Core/AlanKurallari.cs</code></td><td>Sektör listesi ve tanımları; sektör/tedarikçi alanlarında öncelik; elle düzeltmeler</td></tr>
+    <tr><td><code>src/Kvkk.Core/LlmAyristirici.cs</code></td><td>Yapay zekâ talimatı, sabit tür/kategori listeleri, doğrulama, sonuç deposu</td></tr>
+    <tr><td><code>src/Kvkk.Core/LlmBaglantisi.cs</code></td><td>OpenAI uyumlu servise bağlantının tek tanımlandığı yer (bot ve asistan ortak)</td></tr>
+    <tr><td><code>src/Kvkk.Scraper/Program.cs</code></td><td>Komutların girişi</td></tr>
+    <tr><td><code>src/Kvkk.Scraper/Guncelleyici.cs</code></td><td>Bot: listeyi al, eksikleri ekle, analiz et, durumu yaz, alarm kararı ver</td></tr>
+    <tr><td><code>src/Kvkk.Scraper/KvkkSayfa.cs</code></td><td>KVKK sayfalarının HTML'ini okur (bugünkü ve iki eski site tasarımı)</td></tr>
+    <tr><td><code>src/Kvkk.Scraper/MetinDosyasi.cs</code></td><td>Tam metin dosyasının biçimi</td></tr>
+    <tr><td><code>src/Kvkk.Scraper/WaybackAktarici.cs</code></td><td>archive.org'dan eski duyuruları ekleme</td></tr>
+    <tr><td><code>src/Kvkk.Scraper/EkKaynakAktarici.cs</code></td><td>GitHub ve webrecord.media'dan eksikleri ekleme</td></tr>
+    <tr><td><code>src/Kvkk.Scraper/SqliteAktarici.cs</code></td><td>Arşivden SQLite veritabanı üretir</td></tr>
+    <tr><td><code>src/Kvkk.Scraper/LlmKarsilastirma.cs</code></td><td>Kural ile yapay zekâ sonuçlarını yan yana raporlar; tam metin okuma yardımcısı</td></tr>
+    <tr><td><code>src/Kvkk.Web/Program.cs</code></td><td>Web uygulamasının kurulumu, indirme adresleri, kullanıcı ayırt etme</td></tr>
+    <tr><td><code>src/Kvkk.Web/Services/</code></td><td><code>ArsivDeposu</code> (veriyi okur, değişince yeniler), <code>VeriServisi</code> (filtre/arama), <code>RaporOlusturucu</code> (Excel), <code>MiniMarkdown</code></td></tr>
+    <tr><td><code>src/Kvkk.Web/Services/Asistan/</code></td><td>Asistanın motoru, araçları, model seçimi ve sohbet deposu</td></tr>
+    <tr><td><code>src/Kvkk.Web/Components/</code></td><td>Sayfalar (<code>Pages/</code>), yan menü (<code>Layout/</code>), grafik ve ikonlar (<code>Ortak/</code>)</td></tr>
+    <tr><td><code>src/Kvkk.Web/wwwroot/</code></td><td>Stil (<code>app.css</code>), yazı tipi, logo, küçük JavaScript dosyaları</td></tr>
+    <tr><td><code>data/</code></td><td>Arşiv (<a href="#veri">bölüm 4</a>)</td></tr>
+    <tr><td><code>.github/workflows/</code></td><td>Botu 3 saatte bir çalıştıran GitHub Actions işi</td></tr>
+    <tr><td><code>scripts/yerel-calistir.sh</code></td><td>Web uygulamasını yerelde açar: http://localhost:5080</td></tr>
+    <tr><td><code>CLAUDE.md</code></td><td>Projede çalışan yapay zekâ ajanlarına talimat (bu belgenin güncel tutulması)</td></tr>
+  </table></div>
+</section>
+
+<!-- 4 -->
+<section class="kart" id="veri">
+  <h2><span class="no">4</span>Veri</h2>
+  <h3>Dosyalar (<code>data/</code>)</h3>
+  <div class="tablo"><table>
+    <tr><th>Dosya</th><th>İçerik</th><th>Kim yazar</th></tr>
+    <tr><td><code>ihlaller.json</code></td><td>Tüm kayıtlar; duyuru tarihine göre yeniden eskiye sıralı (git farkları küçük kalsın diye)</td><td>Bot, bakım komutları</td></tr>
+    <tr><td><code>metinler/{id}.txt</code></td><td>Duyurunun tam metni</td><td>Bot, aktarım komutları</td></tr>
+    <tr><td><code>llm-sonuclari.json</code></td><td>Kayıt başına doğrulanmış yapay zekâ sonucu. Bir kayıt yapay zekâya bir kez gönderilir; sonuç burada saklanır ve yeniden işlemede tekrar uygulanır</td><td>Bot, <code>elle-uygula</code></td></tr>
+    <tr><td><code>elle-duzeltmeler.json</code></td><td>Gerekçeli elle düzeltmeler (sektör, tedarikçi kaynaklı). En son uygulanır, hiçbir yeniden işlemede kaybolmaz</td><td>Elle</td></tr>
+    <tr><td><code>durum.json</code></td><td>Son kontrolün sonucu: zaman, başarı, hata mesajı, üst üste hata sayısı, sitedeki/arşivdeki duyuru sayısı</td><td>Bot</td></tr>
+  </table></div>
+  <p>Klasörün tamamı birkaç MB'tır. <b>Asıl değer bu klasördedir</b>: KVKK sildiği duyuruları geri getirmez, bu yüzden <code>data/</code> kaybolursa geri alınamaz (<a href="#kurulum">yedek: bölüm 12</a>).</p>
+
+  <h3>Kayıt kimliği</h3>
+  <p>KVKK duyuruları için <code>kvkk-{İçerik No}</code>; İçerik No duyuru adresindeki sayıdır (<code>kvkk.gov.tr/Icerik/<b>9296</b>/…</code>). Duyuru hangi kaynaktan gelirse gelsin KVKK numarası biliniyorsa kimlik budur. Aynı kimlik ya da aynı firma + aynı duyuru tarihi zaten varsa kayıt ikinci kez eklenmez (<code>Arsiv.Ekle</code>; firma adı "A.Ş.", "Ltd. Şti." ve Türkçe harfler sadeleştirilerek karşılaştırılır).</p>
+
+  <h3>Tam metin dosyası biçimi</h3>
+  <p>Biçim sabittir; okuyan kod buna güvenir. Önce boş satırsız bir bilgi bloğu, bir boş satır, sonra duyuru metni. Maddeler <code>• </code> ile başlar.</p>
+<pre><code>Kamuoyu Duyurusu (Veri İhlali Bildirimi) – Örnek A.Ş.
+Yayınlanma Tarihi: 16.12.2026
+Kaynak: https://www.kvkk.gov.tr/Icerik/…
+Arşivlenme: 17.12.2026 00:01 UTC
+
+Bilindiği üzere, 6698 sayılı …
+
+• İhlalin 08.12.2026 tarihinde tespit edildiği …</code></pre>
+
+  <h3>Kayıt alanları</h3>
+  <div class="tablo"><table>
+    <tr><th>Alan</th><th>Anlamı</th><th>Nereden gelir</th></tr>
+    <tr><td><code>duyuruTarihi</code></td><td>KVKK'nın duyuruyu yayımladığı tarih</td><td>Site</td></tr>
+    <tr><td><code>veriSorumlusu</code>, <code>webSitesi</code></td><td>Bildirimi yapan kurum ve web adresi</td><td>Başlık</td></tr>
+    <tr><td><code>sektor</code></td><td>Sabit listeden ana faaliyet sektörü</td><td>Elle → yapay zekâ → kural</td></tr>
+    <tr><td><code>ihlalTuru</code></td><td>Sabit listeden ihlal türü</td><td>Yapay zekâ, yoksa kural</td></tr>
+    <tr><td><code>ihlalOzeti</code></td><td>İhlalin nasıl olduğu, 1–2 cümle</td><td>Yapay zekâ, yoksa kural</td></tr>
+    <tr><td><code>veriIsleyenKaynakli</code></td><td>İhlal bir tedarikçi/veri işleyen üzerinden mi oldu</td><td>Elle → yapay zekâ → kural</td></tr>
+    <tr><td><code>ihlalBaslangicTarihi</code>, <code>ihlalBitisTarihi</code>, <code>tespitTarihi</code></td><td>Duyuruda yazan tarihler</td><td>Yapay zekâ (metinde geçmeli), yoksa kural</td></tr>
+    <tr><td><code>etkilenenKisiSayisi</code></td><td>Sayı; birden fazla grup varsa toplam</td><td>Yapay zekâ (metinle doğrulanır), yoksa kural</td></tr>
+    <tr><td><code>etkilenenKisiAciklama</code></td><td>Sayıya ilişkin ifade ("tahmini 1.690 kişi", "henüz belirlenemedi")</td><td>Yapay zekâ, yoksa kural</td></tr>
+    <tr><td><code>etkilenenKisiGrubu</code></td><td>Müşteriler, çalışanlar…</td><td>Yapay zekâ, yoksa kural</td></tr>
+    <tr><td><code>veriKategorileri</code></td><td>Sabit listeden kategoriler (Kimlik, İletişim, Finans…)</td><td>Yapay zekâ; kuralın bulduğu özel nitelikli kategoriler korunur</td></tr>
+    <tr><td><code>veriDetayi</code></td><td>Etkilenen veriler, duyurudaki ifadeye yakın</td><td>Yapay zekâ, yoksa kural</td></tr>
+    <tr><td><code>kurulKararNo</code>, <code>kurulKararTarihi</code></td><td>İlan kararının sayısı ve tarihi</td><td>Kural</td></tr>
+    <tr><td><code>baslik</code>, <code>kaynak</code>, <code>kaynakUrl</code></td><td>Özgün başlık, kaynağın adı ("KVKK Sitesi", "archive.org", "github.com", "webrecord.media") ve adresi</td><td>Toplayan kod</td></tr>
+    <tr><td><code>eklenmeZamani</code></td><td>Arşive eklendiği an (UTC)</td><td>Toplayan kod</td></tr>
+    <tr><td><code>ayristirmaYontemi</code></td><td><code>kural</code> (analiz bekliyor), <code>kural+llm (model)</code> ya da <code>llm (model)</code> (analiz tamam), <code>liste</code> (tam metin yok)</td><td>Ayrıştırma</td></tr>
+  </table></div>
+  <p>Boş alan "bu bilgi duyuruda yok ya da bulunamadı" demektir. Ekranda "—", Excel'de "Belirtilmemiş" görünür.</p>
+</section>
+
+<!-- 5 -->
+<section class="kart" id="bot">
+  <h2><span class="no">5</span>Bot: güncelleme</h2>
+  <p>Komut: <code>dotnet run --project src/Kvkk.Scraper -c Release -- guncelle</code> (yayınlanmış hâlde <code>dotnet Kvkk.Scraper.dll guncelle</code>). Kod: <code>Guncelleyici.cs</code>.</p>
+  <h3>Her çalışmada sırayla</h3>
+  <ol>
+    <li><b>Listeyi alır.</b> KVKK liste sayfasının ilk sayfasını ve sayfalamadaki tüm sayfaları (<code>?page=N</code>) indirir. Yalnız "(Veri İhlali Bildirimi)" ya da eski "(İhlal Bildirimi)" başlıklı duyurular sayılır; genel KVKK duyuruları alınmaz.</li>
+    <li><b>Karşılaştırır.</b> Sitedeki her duyurunun kimliği arşivde var mı bakar. Yalnız eksikler indirilir; sitedeki duyurular hiç güncellenmez.</li>
+    <li><b>Eksikleri ekler.</b> Her eksik duyurunun detay sayfasını indirir, tam metni <code>metinler/</code>'e yazar, kurallarla ilk alanları çıkarır ve kaydı ekler. Her kayıttan sonra <code>ihlaller.json</code> diske yazılır; iş yarıda kesilse de eklenenler kaybolmaz.</li>
+    <li><b>Analiz eder.</b> Henüz yapay zekâdan geçmemiş ve tam metni olan kayıtları yapay zekâya gönderir (önce KVKK sitesinden gelenler, her grupta en yeniler önce). Sınırlar: çalışma başına en fazla 60 kayıt, 25 dakika, aynı anda 2 istek. Bitmeyenler sonraki çalışmaya kalır. Bu adım başarısız olsa da toplama etkilenmez.</li>
+    <li><b>Durumu yazar.</b> <code>durum.json</code>'a sonucu yazar.</li>
+    <li><b>Alarm kararını verir</b> ve çıkış koduyla biter.</li>
+  </ol>
+  <h3>Hata durumları</h3>
+  <ul>
+    <li><b>Site yanıt vermezse:</b> her istek 3 kez denenir (5 ve 10 sn arayla). İstekler arasında 1,5 sn beklenir.</li>
+    <li><b>Bir duyuru alınamazsa:</b> diğerleri eklenir; o çalışma "başarısız" sayılır ve eksik duyuru sonraki çalışmada tekrar denenir.</li>
+    <li><b>Site bot kontrol sayfası döndürürse:</b> çalışma hemen durur, sonra tekrar denenir. Bot bu kontrolü aşmaya çalışmaz.</li>
+    <li><b>Liste boş gelirse:</b> sayfa yapısı değişmiş olabilir; çalışma başarısız sayılır (<a href="#sorunlar">bölüm 13</a>).</li>
+    <li><b>Yapay zekâ çalışmazsa</b> (ayar yok, anahtar geçersiz, kota bitti, yanıt yok): kayıtlar "analiz bekliyor" kalır ve sonraki çalışmada denenir.</li>
+  </ul>
+  <p>Duyurular sitede yaklaşık 60 gün kaldığı için birkaç günlük aksama kayıp yaratmaz; sonraki başarılı çalışma eksikleri tamamlar.</p>
+  <h3>Çıkış kodları ve alarm</h3>
+  <div class="tablo"><table>
+    <tr><th>Kod</th><th>Anlamı</th></tr>
+    <tr><td><code>0</code></td><td>Normal. Tek seferlik başarısız çekim de 0 döner; ayrıntı <code>durum.json</code>'dadır.</td></tr>
+    <tr><td><code>2</code></td><td><b>Alarm:</b> bu çalışma başarısız ve son başarılı kontrolden bu yana <code>KVKK_ALARM_SAAT</code> (varsayılan 36) saatten fazla geçti (hiç başarılı kontrol yoksa üst üste 12 başarısız çalışma). Biri bakmalı.</td></tr>
+    <tr><td>diğer</td><td>Beklenmeyen hata (program çöktü, bilinmeyen komut). Biri bakmalı.</td></tr>
+  </table></div>
+  <p>GitHub Actions'ta kod 2 gelince ayrı bir "alarm" işi kırmızıya düşer ve GitHub e-posta gönderir. Bot hiç çalışmazsa alarm da üretilmez; bunu web uygulamasındaki Sistem sağlığı sayfası gösterir (son başarılı kontrol eşiği geçerse uyarı).</p>
+</section>
+
+<!-- 6 -->
+<section class="kart" id="ayristirma">
+  <h2><span class="no">6</span>Ayrıştırma ve analiz</h2>
+  <p>Her kayıt iki katmandan geçer: önce <b>kurallar</b>, sonra <b>yapay zekâ</b>. Yapay zekânın verdiği her değer metne karşı denetlenir; tutmayan değer atılır ve kuralın sonucu kalır.</p>
+  <h3>Kurallar</h3>
+  <p>KVKK duyuruları kalıp cümlelerle yazılır ("… tarihinde başladığı", "etkilenen kişi sayısının …", "veri kategorilerinin; …"). <code>KvkkAyristirici</code> bunları düzenli ifadelerle okur: firma ve web sitesi, tarihler, kişi sayısı ve açıklaması, kişi grubu, veri bölümü, özet, kurul kararı. <code>Siniflandirici</code> anahtar kelimelerle tür ve veri kategorisi tahmin eder; sıralı listede ilk eşleşen kazanır, olumsuz ifadeler ("zafiyetten kaynaklı değil") sayılmaz.</p>
+  <h3>Yapay zekâ</h3>
+  <p>Talimat <code>LlmAyristirici.cs</code>'dedir. Model başlık ve tam metni alır, tek bir JSON döndürür. Sıcaklık 0'dır. Kurallar:</p>
+  <ul>
+    <li>Yalnız metinde yazan bilgi kullanılır; olmayan bilgi boş bırakılır.</li>
+    <li>Tür, kategori ve sektör yalnızca sabit listelerden seçilir.</li>
+    <li><b>Tek istisna sektör:</b> model firmayı tanıyorsa genel bilgisini kullanabilir; unvandaki tek kelimeye değil ana faaliyete bakar.</li>
+  </ul>
+  <h3>Doğrulama</h3>
+  <ul>
+    <li><b>Tarihler:</b> metinde bir biçimiyle geçmeli (07.06.2020, 7.6.2020, 7 Haziran 2020, aralık uçları…).</li>
+    <li><b>Kişi sayısı:</b> metinde birebir geçmeli ya da metindeki sayıların toplamı olmalı.</li>
+    <li><b>Tür, kategori, sektör:</b> listede yoksa atılır.</li>
+    <li>Model türe "Diğer" der ama kural somut bir tür bulduysa kural kalır.</li>
+    <li>Kuralın bulduğu <b>özel nitelikli</b> veri kategorileri her zaman korunur (KVKK bunları sabit kalıpla yazar).</li>
+  </ul>
+  <h3>Alanların önceliği</h3>
+  <ul>
+    <li><b>Sektör ve tedarikçi kaynaklı:</b> elle düzeltme → yapay zekâ → kural. Yapay zekâ açıkça "belli değil" (null) derse alan boş kalır; hiç cevap alınamadıysa kural kalır (<code>AlanKurallari.cs</code>).</li>
+    <li><b>Diğer yorum alanları:</b> doğrulanmış yapay zekâ değeri kuralın yerine geçer, yoksa kural kalır.</li>
+    <li><b>Kesin alanlar</b> (firma, duyuru tarihi, karar no, kaynak) yapay zekâyla değişmez.</li>
+  </ul>
+  <h3>Sabit listeler</h3>
+  <div class="tablo"><table>
+    <tr><th>Liste</th><th>Değerler</th><th>Yeri</th></tr>
+    <tr><td>İhlal türü</td><td>Fidye Yazılımı · Oltalama / Sosyal Mühendislik · Kayıp / Çalıntı · Hatalı Gönderim / Personel Hatası · Zafiyet İstismarı · Siber Saldırı · Yetkisiz Erişim · Diğer</td><td><code>LlmAyristirici.Turler</code>, <code>Siniflandirici</code></td></tr>
+    <tr><td>Veri kategorisi</td><td>Kimlik · İletişim · Lokasyon · Özlük · Hukuki İşlem · Müşteri İşlem · Finans · Fiziksel Mekan Güvenliği · İşlem Güvenliği · Risk Yönetimi · Mesleki Deneyim · Pazarlama · Görsel ve İşitsel Kayıtlar · ve KVKK m.6'daki özel nitelikli veriler (Sağlık, Ceza Mahkûmiyeti, Biyometrik, Irk ve Etnik Köken, Siyasi Düşünce, Din ve İnanç, Kılık ve Kıyafet, Dernek/Vakıf/Sendika Üyeliği, Cinsel Hayat, Genetik)</td><td><code>LlmAyristirici.Kategoriler</code>, <code>Siniflandirici</code></td></tr>
+    <tr><td>Sektör</td><td>Kamu · Sağlık · Eğitim · Finans ve Sigorta · Turizm ve Konaklama · Ulaşım ve Lojistik · Gıda ve Restoran · Bahis ve Şans Oyunları · Telekom ve Teknoloji · Perakende ve E-Ticaret · Sanayi ve İnşaat · Vakıf ve Dernek · Diğer</td><td><code>AlanKurallari.SektorTanimlari</code> (tek kaynak)</td></tr>
+  </table></div>
+  <h3>Hangi model kullanıldı</h3>
+  <p>Eski kaynaklardan (archive.org, GitHub, webrecord.media) gelen kayıtlar bir defalık Claude ile analiz edildi; analiz dışarıda hazırlanıp <code>elle-uygula</code> ile uygulandı. KVKK sitesinden bot ile gelen kayıtlar EVREN servisi (DeepSeek) ile analiz ediliyor. Her kaydın <code>ayristirmaYontemi</code> alanı modeli gösterir. Gönderilen metinler KVKK'nın herkese açık duyurularıdır. Tam metni olmayan kayıtlar analiz edilemez.</p>
+  <div class="not uyari"><b>Doğruluk</b>Ölçülmüş bir doğruluk oranı yok. Tarih ve sayılar metinle, tür ve kategoriler listeyle denetlenir; özet gibi serbest metinler ve sınıf seçimi otomatik denetlenmez. Önemli bilgi kaydın tam metninden teyit edilmeli.</div>
+</section>
+
+<!-- 7 -->
+<section class="kart" id="web">
+  <h2><span class="no">7</span>Web uygulaması</h2>
+  <div class="tablo"><table>
+    <tr><th>Adres</th><th>Ne var</th></tr>
+    <tr><td><code>/</code></td><td><b>Bildirimler:</b> dönem düğmeleri (30 gün, 90 gün, 1 yıl, tümü), özet kartları, aylık/tür/sektör/kaynak grafikleri, arama, filtreler, sıralama, liste, satır seçme, Excel indirme, "Yardım" penceresi</td></tr>
+    <tr><td><code>/ihlal/{id}</code></td><td><b>Kayıt detayı:</b> tüm alanlar ve duyurunun tam metni</td></tr>
+    <tr><td><code>/asistan</code></td><td><b>Asistan</b> (<a href="#asistan">bölüm 8</a>)</td></tr>
+    <tr><td><code>/sistem-sagligi</code></td><td><b>Sistem sağlığı:</b> sitedeki duyuruların kaçı arşivde, son başarılı kontrol (eşiği geçerse uyarı; varsayılan 36 saat), analiz bekleyen kayıt sayısı. Üçü de yolundaysa sol menüdeki nokta yeşildir</td></tr>
+    <tr><td><code>/indir/ihlaller.json</code></td><td>Arşivin ham JSON'u</td></tr>
+    <tr><td><code>/indir/ihlaller.db</code></td><td>İstek anında güncel veriden üretilen SQLite veritabanı (tam metinler dahil, tek tablo: <code>ihlaller</code>)</td></tr>
+  </table></div>
+  <ul>
+    <li><b>Arama:</b> firma, web sitesi, özet, veri detayı, kişi grubu ve karar no'da; Türkçe harf ve büyük/küçük harf duyarsız ("SİGORTA" = "sigorta"). Tüm kelimeler geçmeli.</li>
+    <li><b>Excel:</b> standart rapor (<code>RaporOlusturucu.cs</code>). Sütun sırası sabittir; tek kayıt, seçilenler ya da filtredekiler aynı biçimde iner. Raporun başında kapsam ve oluşturulma zamanı, analizi bitmemiş kayıt varsa uyarı yazar. Son sütun arşivdeki kalıcı kopyanın adresidir.</li>
+    <li><b>AI sütunu:</b> yeşil analiz tamam, sarı analiz bekliyor, gri tam metin yok.</li>
+    <li><b>"KVKK listesinden kalkmış":</b> son başarılı kontrolde KVKK listesinde olmayan, yalnız arşivde duran kayıtlar.</li>
+    <li><b>Veri yenileme:</b> <code>ArsivDeposu</code> her sayfa isteğinde <code>ihlaller.json</code>'un değişme zamanına bakar; değiştiyse yeniden yükler.</li>
+    <li><b>İnternetsiz çalışır:</b> yazı tipi (SIL OFL 1.1), stil ve ikonlar uygulamanın içindedir; dışarıdan dosya yüklenmez.</li>
+    <li><b>Kullanıcı ayırt etme:</b> giriş yapılmışsa Windows/AD kullanıcı adı, yoksa kalıcı bir tarayıcı çerezi (<code>kvkk_istemci</code>). Yalnız sohbetleri ayırmak için kullanılır; yetkilendirme değildir.</li>
+  </ul>
+</section>
+
+<!-- 8 -->
+<section class="kart" id="asistan">
+  <h2><span class="no">8</span>Asistan</h2>
+  <p>Kullanıcı arşive Türkçe soru sorar ("2026'da bankalarda kaç ihlal oldu?"). Model veriyi doğrudan görmez; sunucudaki üç <b>salt okunur</b> aracı çağırır, sayıları kod hesaplar.</p>
+  <div class="tablo"><table>
+    <tr><th>Araç</th><th>Ne yapar</th></tr>
+    <tr><td>Kayıt arama</td><td>Metin, sektör, tür, veri kategorisi, tarih aralığı, en az kişi, tedarikçi kaynaklı filtreleriyle kayıt listesi (varsayılan 20, en fazla 50)</td></tr>
+    <tr><td>İstatistik</td><td>Aynı filtrelerle sektör, tür, kategori, ay, yıl, kaynak ya da tedarikçiye göre sayım</td></tr>
+    <tr><td>Kayıt detayı</td><td>Tek kaydın tüm alanları ve tam metni</td></tr>
+  </table></div>
+  <ul>
+    <li><b>Talimat:</b> <code>AsistanAraclari.SistemMetni()</code>. Arşivin kapsamı her soruda güncel veriden yazılır. Model sayı uydurmaz, her kayda bağlantı verir, hukuki tavsiye vermez.</li>
+    <li><b>Modeller:</b> <code>appsettings.json</code> → <code>Asistan:Saglayicilar</code> ve <code>Asistan:Modeller</code>. Şu an EVREN üzerinde DeepSeek, "hızlı" ve "derin düşünme" olmak üzere iki profil var. Hiç profil yoksa <code>LLM_BASE_URL</code> / <code>LLM_MODEL</code> ortam değişkenlerinden tek profil kurulur.</li>
+    <li><b>Çalışma biçimi:</b> cevap arka planda üretilir; kullanıcı sayfadan çıksa da devam eder. Bir yanıtta en fazla 6 araç turu, 6 dakika süre. Kullanıcı durdurabilir ya da yeniden ürettirebilir.</li>
+    <li><b>Sohbetler:</b> kullanıcı başına <code>App_Data/sohbetler/{kullanıcı}.json</code>. Uygulama yeniden başlasa da kalır; git'e girmez.</li>
+  </ul>
+  <div class="not uyari"><b>Gizlilik</b>Asistana yazılan sorular yapay zekâ servisine gider. Kurum içi bir model kullanılmıyorsa asistana gizli bilgi yazılmamalı.</div>
+</section>
+
+<!-- 9 -->
+<section class="kart" id="ayarlar">
+  <h2><span class="no">9</span>Ayarlar</h2>
+  <h3>Bot (ortam değişkenleri)</h3>
+  <div class="tablo"><table>
+    <tr><th>Ayar</th><th>Varsayılan</th><th>Anlamı</th></tr>
+    <tr><td><code>KVKK_VERI_KLASORU</code></td><td><code>data</code></td><td>Veri klasörü. Verilmezse <b>çalışılan klasöre göre</b> <code>data</code> aranır</td></tr>
+    <tr><td><code>LLM_API_KEY</code></td><td>—</td><td>Yapay zekâ servisinin anahtarı. Repoda tutulmaz</td></tr>
+    <tr><td><code>LLM_BASE_URL</code></td><td>—</td><td>OpenAI uyumlu servis adresi (ör. <code>…/v1</code>)</td></tr>
+    <tr><td><code>LLM_MODEL</code></td><td>—</td><td>Model adı</td></tr>
+    <tr><td><code>LLM_EKSTRA</code></td><td>—</td><td>İsteğe eklenecek JSON alanları (ör. düşünmeyi kapatmak için <code>{"chat_template_kwargs":{"thinking":false}}</code>)</td></tr>
+    <tr><td><code>LLM_EN_FAZLA_KAYIT</code></td><td>60</td><td>Çalışma başına en fazla analiz</td></tr>
+    <tr><td><code>LLM_SURE_DK</code></td><td>25</td><td>Analiz adımının süre sınırı (dakika)</td></tr>
+    <tr><td><code>LLM_PARALEL</code></td><td>2</td><td>Aynı anda istek sayısı (EVREN hesap başına 2'ye izin veriyor)</td></tr>
+    <tr><td><code>KVKK_ALARM_SAAT</code></td><td>36</td><td>Bu kadar saat başarılı çekim yoksa çıkış kodu 2. Sistem sağlığı sayfası da aynı eşiği kullanır</td></tr>
+    <tr><td><code>KVKK_ONBELLEK</code></td><td><code>~/.cache/kvkk-arsiv/wayback</code></td><td>Yalnız <code>wayback</code> komutunun önbelleği</td></tr>
+  </table></div>
+  <p>Üç <code>LLM_*</code> bağlantı ayarından biri boşsa yapay zekâ kapalıdır; bot yalnız kurallarla çalışır. GitHub'da anahtar "secret", diğerleri "variable" olarak tanımlıdır.</p>
+  <h3>Web uygulaması (<code>appsettings.json</code> ya da ortam değişkeni)</h3>
+  <div class="tablo"><table>
+    <tr><th>Ayar</th><th>Varsayılan</th><th>Anlamı</th></tr>
+    <tr><td><code>VeriKlasoru</code></td><td>kaynak kodun yanındaki <code>data/</code></td><td>Arşivin okunacağı klasör. <b>Yayınlanmış kurulumda mutlaka verilmeli</b></td></tr>
+    <tr><td><code>KVKK_ALARM_SAAT</code></td><td>36</td><td>Sistem sağlığı sayfasının tazelik eşiği. Bota verilen değerle aynı olmalı</td></tr>
+    <tr><td><code>SohbetKlasoru</code></td><td><code>App_Data/sohbetler</code></td><td>Asistan sohbetlerinin yazıldığı klasör (yazma izni gerekir)</td></tr>
+    <tr><td><code>LLM_API_KEY</code></td><td>—</td><td>Asistanın anahtarı (profilde <code>AnahtarAyari</code> ile başka ad verilebilir)</td></tr>
+    <tr><td><code>LlmAyarDosyasi</code></td><td><code>~/.config/kvkk-arsiv/llm.env</code></td><td>Geliştirme bilgisayarında anahtarı repo dışında tutan dosya; ortam değişkeni her zaman önceliklidir</td></tr>
+    <tr><td><code>Asistan:Saglayicilar</code>, <code>Asistan:Modeller</code></td><td>EVREN, iki profil</td><td>Asistanın seçilebilir modelleri</td></tr>
+  </table></div>
+</section>
+
+<!-- 10 -->
+<section class="kart" id="komutlar">
+  <h2><span class="no">10</span>Komutlar</h2>
+  <p><code>dotnet run --project src/Kvkk.Scraper -- &lt;komut&gt;</code> (repo kökünden)</p>
+  <div class="tablo"><table>
+    <tr><th>Komut</th><th>Ne yapar</th><th>Arşivi değiştirir mi</th></tr>
+    <tr><td><code>guncelle</code></td><td>Bot (<a href="#bot">bölüm 5</a>). Komut verilmezse bu çalışır</td><td>Evet</td></tr>
+    <tr><td><code>yeniden-ayristir</code></td><td>Tam metni olan kayıtları güncel kurallarla yeniden işler; kayıtlı yapay zekâ sonuçlarını ve elle düzeltmeleri tekrar uygular, yeni istek atmaz</td><td>Evet</td></tr>
+    <tr><td><code>wayback [en fazla]</code></td><td>archive.org kopyalarından eksik eski duyuruları ekler (internet: archive.org)</td><td>Evet</td></tr>
+    <tr><td><code>ek-kaynak [--kuru]</code></td><td>GitHub ve webrecord.media'dan eksikleri ekler; <code>--kuru</code> yalnız gösterir (internet: GitHub, webrecord.media)</td><td>Evet</td></tr>
+    <tr><td><code>elle-uygula &lt;klasör&gt; [model]</code></td><td>Dışarıda hazırlanmış analizleri (klasördeki <code>*.json</code>, kayıt id → alanlar) aynı doğrulamadan geçirip uygular</td><td>Evet</td></tr>
+    <tr><td><code>sqlite [dosya]</code></td><td>SQLite kopyası üretir</td><td>Hayır</td></tr>
+    <tr><td><code>llm-karsilastir [önbellek] [rapor]</code></td><td>Kural ve yapay zekâ sonuçlarını yan yana HTML rapora döker</td><td>Hayır</td></tr>
+    <tr><td><code>test &lt;html klasörü&gt;</code></td><td>Kayıtlı HTML sayfalarında ayrıştırıcıyı dener</td><td>Hayır</td></tr>
+  </table></div>
+  <div class="not"><b>Deneme yaparken</b>Arşivi değiştiren komutları denerken <code>KVKK_VERI_KLASORU</code> ile <code>data/</code>'nın bir kopyasını kullanın.</div>
+  <p>Web uygulamasını yerelde açmak (.NET 10 SDK gerekir): <code>scripts/yerel-calistir.sh</code> → http://localhost:5080</p>
+</section>
+
+<!-- 11 -->
+<section class="kart" id="kaynaklar">
+  <h2><span class="no">11</span>Kaynaklar ve geçmiş arşiv</h2>
+  <p>Bot yalnız KVKK sitesini kullanır. Bot kurulmadan önce kaldırılmış eski duyurular bir defalık şu kaynaklardan toplandı; bu iş bitti, tekrar gerekmez.</p>
+  <ul>
+    <li><b>archive.org:</b> KVKK sayfalarının geçmiş kopyaları. Sitenin 2018'den beri kullandığı üç tasarım okunur (<code>KvkkSayfa.cs</code>): 2018–2019, 2020–2025 ve bugünkü tasarım. 2020–2025 detay sayfalarında tarih olmadığı için tarih arşivlenmiş liste sayfalarından alındı.</li>
+    <li><b>GitHub:</b> <a href="https://github.com/ramazansancar/Kvkk-Veri-Ihlal-Bildirimleri-Crawler-go">bağımsız bir KVKK tarayıcısı</a> (MIT). Okunan veri, o anki commit'e sabitlenmiş adresle kaynak gösterilir.</li>
+    <li><b>webrecord.media:</b> Bir kaydın KVKK metni buradan alındı (kvkk-8780). kvkk-8766'nın yalnız özet ve bilgileri bu siteden geldi; tam metni yok, ekranda ve Excel'de belirtilir.</li>
+  </ul>
+  <p><b>Tam metni bulunamayan kayıtlar:</b> kvkk-8558, kvkk-8766, kvkk-8898. Bunlar analiz edilemez ("Metin yok").</p>
+  <p><b>Özel durum:</b> kvkk-7453, firmanın bildirimi değil; ihbar üzerine KVKK'nın duyurduğu bir ihlaldir.</p>
+</section>
+
+<!-- 12 -->
+<section class="kart" id="kurulum">
+  <h2><span class="no">12</span>Kuruma kurulum</h2>
+  <p>Proje kurum içinde iki parça olarak çalışır: zamanlanmış görev olarak <b>bot</b> ve sürekli açık <b>web uygulaması</b>. İkisi aynı veri klasörünü kullanır. Bu bölüm GitHub'daki bugünkü düzenin kurumdaki karşılığını anlatır; kuruma özel adres, sunucu adı ve anahtarlar bu belgeye yazılmaz.</p>
+
+  <h3>1. Gereksinimler</h3>
+  <ul>
+    <li>.NET 10 çalışma ortamı (ASP.NET Core dahil). Windows ya da Linux.</li>
+    <li>Bot ve web uygulamasının okuyup yazabildiği tek bir veri klasörü.</li>
+    <li>Ağ: bot için <code>https://www.kvkk.gov.tr</code>; yapay zekâ kullanılacaksa servis adresi. Başka hiçbir adrese çıkış gerekmez.</li>
+  </ul>
+
+  <h3>2. Yayınlama</h3>
+<pre><code>dotnet publish src/Kvkk.Scraper -c Release -o publish/bot
+dotnet publish src/Kvkk.Web -c Release -o publish/web</code></pre>
+  <p>Mevcut <code>data/</code> klasörü (içindeki <code>metinler/</code> dahil) olduğu gibi veri klasörüne kopyalanır. Arşiv baştan toplanamaz; KVKK'nın kaldırdığı duyurular yalnız bu klasörde vardır.</p>
+
+  <h3>3. Bot: zamanlanmış görev</h3>
+  <p>GitHub Actions'ın yerine işletim sisteminin zamanlayıcısı (Windows Görev Zamanlayıcısı, cron, systemd timer) kullanılır. Komut:</p>
+<pre><code>dotnet Kvkk.Scraper.dll guncelle</code></pre>
+  <div class="tablo"><table>
+    <tr><th>GitHub Actions'ta</th><th>Kurumda karşılığı</th></tr>
+    <tr><td>3 saatte bir (<code>17 */3 * * *</code>)</td><td>Günde 1 ile 3 saatte bir arası. Duyurular sitede yaklaşık 60 gün kaldığı için günde 1 çalışma da yeterli. Bu durumda <code>KVKK_ALARM_SAAT</code> en az 48 yapılmalı ki tek bir aksama alarm vermesin</td></tr>
+    <tr><td>Aynı anda tek çalışma (<code>concurrency</code>)</td><td>"Görev zaten çalışıyorsa yenisini başlatma" ayarı</td></tr>
+    <tr><td>33 dakikada kesme</td><td>"40 dakikadan uzun sürerse durdur" ayarı. Kesilse de o ana kadar eklenenler diske yazılmış olur</td></tr>
+    <tr><td><code>LLM_*</code> secret ve variable'lar</td><td>Görevin ortam değişkenleri ya da kurumun gizli bilgi kasası</td></tr>
+    <tr><td>Çalışılan klasör repo kökü</td><td><code>KVKK_VERI_KLASORU</code> mutlaka verilmeli; verilmezse görevin başladığı klasörde <code>data</code> aranır ve boş bir arşiv açılır</td></tr>
+    <tr><td>Çıkış kodu 2 → alarm işi → e-posta</td><td>Çıkış kodu 0 değilse kurumun izleme sistemi bildirim gönderir</td></tr>
+    <tr><td>Her çalışmadan sonra git commit</td><td>Veri klasörünün yedeği (aşağıda)</td></tr>
+  </table></div>
+
+  <h3>4. Web uygulaması</h3>
+  <ul>
+    <li>IIS altında ya da Windows hizmeti / systemd servisi olarak çalıştırılır: <code>dotnet Kvkk.Web.dll</code>.</li>
+    <li><code>VeriKlasoru</code> bot ile aynı klasörü göstermeli. Uygulama bu klasörü yalnız okur.</li>
+    <li><code>SohbetKlasoru</code> için yazma izni verilmeli.</li>
+    <li>Asistanın anahtarı <code>LLM_API_KEY</code> ortam değişkeniyle verilir; <code>appsettings.json</code>'a yazılmaz.</li>
+    <li>Bot veri yazınca uygulama yeni veriyi kendisi okur; yeniden başlatma gerekmez.</li>
+  </ul>
+
+  <h3>5. Yedek</h3>
+  <div class="not uyari"><b>En önemli adım</b>GitHub'da her veri güncellemesi bir commit olduğu için geçmiş kendiliğinden saklanıyor. Kurumda git yoksa veri klasörünün tamamı (<code>ihlaller.json</code>, <code>metinler/</code>, <code>llm-sonuclari.json</code>, <code>elle-duzeltmeler.json</code>, <code>durum.json</code>) düzenli yedeklenmelidir. KVKK kaldırdığı duyuruları geri getirmez.</div>
+
+  <h3>6. Ağ ve proxy</h3>
+  <p>Bot ve asistan .NET'in standart HTTP istemcisini kullanır; işletim sisteminin proxy ayarını ve <code>HTTPS_PROXY</code> ortam değişkenini kendiliğinden tanır. Kod değişikliği gerekmez. Bot isteklerinde kendini <code>KvkkIhlalArsivi/1.0</code> diye tanıtır.</p>
+
+  <h3>7. Kurum içi yapay zekâ modeli</h3>
+  <p>Bağlantı OpenAI uyumlu her servisle çalışır (<code>LlmBaglantisi.cs</code>). Kurum içi model OpenAI uyumluysa yalnız ayarlar değişir: bot için <code>LLM_BASE_URL</code>, <code>LLM_MODEL</code>, <code>LLM_API_KEY</code>; asistan için <code>appsettings.json</code>'daki sağlayıcı ve model profilleri. Limitsiz bir modelde <code>LLM_PARALEL</code> ve <code>LLM_EN_FAZLA_KAYIT</code> büyütülebilir. Kurum içi model kullanılırsa asistandaki gizlilik uyarısı da gevşer.</p>
+
+  <h3>8. Kullanıcı girişi</h3>
+  <p>Uygulamada giriş ve yetkilendirme yoktur. Kurumda IIS'te Windows kimlik doğrulaması (Active Directory) açılırsa uygulama kullanıcı adını kendiliğinden alır ve sohbetleri kullanıcıya göre ayırır (<code>Program.cs</code>). Erişimi kısıtlamak için ayrıca yetkilendirme kuralı eklenmelidir.</p>
+
+  <h3>9. Veritabanı</h3>
+  <p>Veri JSON ve metin dosyalarındadır. SQL Server'a aktarılacaksa <code>/indir/ihlaller.db</code> (SQLite) ya da <code>ihlaller.json</code> kaynak olarak kullanılabilir. Web uygulamasının veriyi veritabanından okuması gerekirse değişecek tek yer <code>ArsivDeposu</code>'dur; arayüz değişmez.</p>
+
+  <h3>10. Kurulumdan sonra kontrol</h3>
+  <ol>
+    <li>Botu bir kez elle çalıştırın; çıkış kodu 0 olmalı ve "Sitede N duyuru var" satırı görünmeli.</li>
+    <li>Web uygulamasında <b>Sistem sağlığı</b> sayfasını açın: kapsama %100, son kontrol birkaç dakika önce, nokta yeşil.</li>
+    <li>Bir kaydın detayını açıp tam metnin göründüğünü, Excel'in indiğini kontrol edin.</li>
+    <li>Asistana bir deneme sorusu sorun.</li>
+  </ol>
+  <div class="not"><b>Not</b>Uygulama kurum ağında henüz denenmedi.</div>
+</section>
+
+<!-- 13 -->
+<section class="kart" id="sorunlar">
+  <h2><span class="no">13</span>Sorun giderme</h2>
+  <p>İlk bakılacak yerler: web uygulamasının <b>Sistem sağlığı</b> sayfası, <code>data/durum.json</code>'daki <code>hata</code> alanı ve botun konsol çıktısı.</p>
+  <div class="tablo"><table>
+    <tr><th>Belirti</th><th>Olası neden</th><th>Ne yapılır</th></tr>
+    <tr><td>Son başarılı kontrol eşiği (varsayılan 36 saat) geçti, nokta sarı</td><td>Bot çalışmıyor ya da her çalışmada başarısız</td><td>Zamanlayıcıyı kontrol edin. <code>durum.json</code>'daki hatayı okuyun. Botu elle çalıştırın</td></tr>
+    <tr><td>"tarayıcı kontrolü döndürdü"</td><td>KVKK sitesi bot korumasını açtı</td><td>Beklenir, sonraki çalışmalar dener. Uzun sürerse sunucunun KVKK'ya erişimi ve proxy kontrol edilir. Kontrol aşılmaya çalışılmaz</td></tr>
+    <tr><td>"Liste sayfasında duyuru bulunamadı"</td><td>KVKK site tasarımını değiştirdi</td><td><code>KvkkSayfa.cs</code>'deki seçicileri yeni sayfaya göre güncelleyin; sayfayı kaydedip <code>test</code> komutuyla deneyin</td></tr>
+    <tr><td>"duyuru içeriği okunamadı"</td><td>Detay sayfasının tasarımı değişti</td><td>Aynı şekilde <code>KvkkSayfa.Detay</code></td></tr>
+    <tr><td>Kapsama %100'ün altında</td><td>Bazı duyurular alınamadı</td><td>Genelde sonraki çalışmada kendiliğinden tamamlanır; sürerse konsoldaki "!" satırlarına bakın</td></tr>
+    <tr><td>Analiz bekleyen kayıtlar birikiyor</td><td>Yapay zekâ ayarı yok, anahtar geçersiz (401/403), kota bitti (402) ya da servis yanıt vermiyor</td><td>Bot çıktısındaki "LLM …" satırlarına bakın; ayarları kontrol edin. Kayıtlar kaybolmaz, servis düzelince işlenir</td></tr>
+    <tr><td>Asistan "yapılandırılmamış" diyor</td><td>Web uygulamasında <code>LLM_API_KEY</code> yok</td><td>Ortam değişkenini verip uygulamayı yeniden başlatın</td></tr>
+    <tr><td>Asistan "servis yoğun" diyor</td><td>Servisin eşzamanlı istek sınırı (429)</td><td>Birkaç saniye sonra tekrar deneyin</td></tr>
+    <tr><td>Arayüz "Veri yüklenemedi"</td><td><code>VeriKlasoru</code> yanlış ya da <code>ihlaller.json</code> bozuk</td><td>Uygulama günlüğünde "Arşiv okunamadı" satırına bakın; gerekirse yedekten dönün</td></tr>
+    <tr><td>Bot boş arşivle başladı, her şeyi baştan indiriyor</td><td><code>KVKK_VERI_KLASORU</code> verilmemiş, yanlış klasörde çalışıyor</td><td>Ayarı verin; yanlış oluşan klasörü silin</td></tr>
+    <tr><td>Bir kayıtta sektör ya da tedarikçi bilgisi yanlış</td><td>Yapay zekâ ya da kural hatası</td><td><code>elle-duzeltmeler.json</code>'a gerekçesiyle ekleyin, <code>yeniden-ayristir</code> çalıştırın</td></tr>
+  </table></div>
+</section>
+
+<!-- 14 -->
+<section class="kart" id="degisiklik">
+  <h2><span class="no">14</span>Değişiklik yaparken</h2>
+  <ul>
+    <li><b>Yeni ihlal türü ya da veri kategorisi:</b> hem <code>LlmAyristirici</code>'deki listeye hem <code>Siniflandirici</code>'deki kurallara eklenir. Var olan kayıtlar yeniden analiz edilmedikçe yeni değeri almaz.</li>
+    <li><b>Yeni sektör:</b> yalnız <code>AlanKurallari.SektorTanimlari</code>'ya eklenir. Firma başına kelime kuralı eklenmez; kelime kuralları yalnız yedektir.</li>
+    <li><b>Kural iyileştirmesi:</b> <code>KvkkAyristirici</code> değişince <code>yeniden-ayristir</code> çalıştırılır; kayıtlı yapay zekâ sonuçları ve elle düzeltmeler korunur, yeni istek atılmaz.</li>
+    <li><b>Yapay zekâ talimatı değişirse:</b> yalnız yeni kayıtları etkiler. Eskilerin yeniden analizi için ilgili kayıtlar <code>llm-sonuclari.json</code>'dan çıkarılır; bot onları sonraki çalışmalarda yeniden işler.</li>
+    <li><b>Excel sütunları:</b> yalnız <code>RaporOlusturucu.Sutunlar</code>'da tanımlıdır.</li>
+    <li><b>Metin dosyası biçimi</b> değiştirilmemeli; <code>yeniden-ayristir</code> ve analiz bu biçime güvenir.</li>
+    <li><b>Deneme:</b> arşivi değiştiren komutları <code>data/</code>'nın kopyasında deneyin (<code>KVKK_VERI_KLASORU</code>).</li>
+    <li><b>Bu belge:</b> kod, komut, ayar ya da veri yapısı değişince aynı değişiklikte güncellenir ve üstteki tarih yenilenir.</li>
+  </ul>
+  <div class="not uyari"><b>Herkese açık repo</b>Repo herkese açıktır. Anahtar, kuruma özel adres ya da iç bilgi koda, ayar dosyalarına ve bu belgeye yazılmaz.</div>
+</section>
+
+<!-- 15 -->
+<section class="kart" id="sinirlar">
+  <h2><span class="no">15</span>Bilinen sınırlar</h2>
+  <ul>
+    <li><b>Geçmiş eksik olabilir:</b> 2018 – Eylül 2026 arası yalnız ulaşılabilen kopyalar kadardır.</li>
+    <li><b>Doğruluk ölçülmedi:</b> önemli bilgi tam metinden teyit edilmeli.</li>
+    <li><b>Zamanlama:</b> GitHub zamanlanmış çalışmaları geciktirebilir ya da atlayabilir; pratikte günde birkaç kez çalışıyor.</li>
+    <li><b>Giriş yok:</b> kullanıcı girişi ve yetkilendirme yok; resmî güvenlik testi yapılmadı.</li>
+    <li><b>Dış yapay zekâ:</b> analiz ve asistan şu an dış servis kullanıyor. Analize giden metinler herkese açık duyurulardır; asistana yazılan sorular da servise gider.</li>
+    <li><b>Tek dosya veri:</b> veri JSON'dadır; birkaç bin kayda kadar sorun değildir.</li>
+  </ul>
+</section>
+
+<!-- 16 -->
+<section class="kart" id="lisans">
+  <h2><span class="no">16</span>Teknoloji ve lisanslar</h2>
+  <div class="tablo"><table>
+    <tr><th>Bileşen</th><th>Kullanım</th></tr>
+    <tr><td>C# / .NET 10, Blazor Web App (sunucu taraflı)</td><td>Tüm uygulama</td></tr>
+    <tr><td>AngleSharp</td><td>KVKK sayfalarının HTML'ini okuma</td></tr>
+    <tr><td>Microsoft.Extensions.AI (+ OpenAI)</td><td>Yapay zekâ bağlantısı ve asistanın araç döngüsü</td></tr>
+    <tr><td>ClosedXML</td><td>Excel raporu</td></tr>
+    <tr><td>Microsoft.Data.Sqlite</td><td>SQLite indirme</td></tr>
+    <tr><td>Plus Jakarta Sans (SIL OFL 1.1)</td><td>Yazı tipi; <code>wwwroot/fonts/OFL.txt</code></td></tr>
+    <tr><td>Open Props (MIT)</td><td>Birkaç boşluk/geçiş değeri <code>app.css</code>'e kopyalandı</td></tr>
+  </table></div>
+  <p class="soluk">Logo uygulamanın kendi tasarımıdır; KVKK'nın resmî logosu değildir. Proje KVKK ile bağlantılı değildir.</p>
+</section>
+</main>
+</div>
+</body>
+</html>

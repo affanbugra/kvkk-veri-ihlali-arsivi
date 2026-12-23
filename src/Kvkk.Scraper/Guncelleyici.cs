@@ -16,7 +16,7 @@ public class Guncelleyici(string veriKlasoru)
 
     // Çalışma sıklığından bağımsız ayarlar (ortam değişkeniyle değiştirilebilir; kurumda limitsiz modelle büyütülür):
     /// <summary>Son başarılı çekimden bu kadar saat geçmişse ve bu çalışma da başarısızsa alarm (iş kırmızıya düşer).</summary>
-    static readonly double AlarmSaati = Ayar("KVKK_ALARM_SAAT", 36);
+    static readonly double AlarmSaati = CekimDurumu.AlarmSaati;
     /// <summary>Bir çalışmada LLM'e gönderilecek en fazla kayıt. Yeni KVKK kayıtları her zaman önce gelir.</summary>
     static readonly int LlmEnFazlaKayit = (int)Ayar("LLM_EN_FAZLA_KAYIT", 60);
     /// <summary>LLM adımının üst süre sınırı (dakika); kalanlar sonraki çalışmada işlenir.</summary>
@@ -213,7 +213,7 @@ public class Guncelleyici(string veriKlasoru)
     static HttpClient YeniIstemci()
     {
         var h = new HttpClient { Timeout = TimeSpan.FromSeconds(30) };
-        h.DefaultRequestHeaders.UserAgent.ParseAdd("KvkkIhlalArsivi/1.0 (kamuya acik duyuru arsivi; gunde 2 kontrol)");
+        h.DefaultRequestHeaders.UserAgent.ParseAdd("KvkkIhlalArsivi/1.0 (kamuya acik duyuru arsivi)");
         h.DefaultRequestHeaders.AcceptLanguage.ParseAdd("tr-TR");
         return h;
     }

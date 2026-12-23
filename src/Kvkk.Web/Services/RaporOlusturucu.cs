@@ -17,7 +17,7 @@ public static class RaporOlusturucu
     [
         new("KVKK Duyuru Tarihi", 13, (i, _) => i.DuyuruTarihi, "KVKK'nın kamuoyu duyurusunu yayımladığı tarih.", Tarih: true),
         new("Veri Sorumlusu", 34, (i, _) => i.VeriSorumlusu, "İhlali bildiren kurum / firma."),
-        new("Sektör", 18, (i, _) => i.Sektor, "Firma adından otomatik tahmin edilir."),
+        new("Sektör", 18, (i, _) => i.Sektor, "Yapay zekâ belirler; analiz yoksa firma adından tahmin edilir."),
         new("İhlal Türü", 20, (i, _) => i.IhlalTuru, "Duyuru metninden otomatik sınıflandırılır."),
         new("İhlal Özeti", 60, (i, _) => i.IhlalOzeti is not null && i.AnalizDurumu == Ihlal.AnalizMetinYok ? $"{i.IhlalOzeti} (Özet {i.Kaynak} sitesinden alınmıştır; tam metin bulunamadığı için doğrulanmamıştır.)" : i.IhlalOzeti, "İhlalin nasıl gerçekleştiğini anlatan cümle."),
         new("İhlal Başlangıç Tarihi", 13, (i, _) => i.IhlalBaslangicTarihi, "Duyuruda belirtilen başlangıç tarihi.", Tarih: true),

@@ -24,9 +24,9 @@ public static class LlmKarsilastirma
         var eksik = kayitlar.Where(x => !onbellek.ContainsKey(x.Id)).ToList();
         Console.WriteLine($"{kayitlar.Count} kayıt, {eksik.Count} tanesi LLM'e gönderilecek (diğerleri önbellekte).");
 
-        // EVREN hesap başına 2 eşzamanlı isteğe izin veriyor (LLM_ESZAMANLI ile değiştirilebilir).
+        // EVREN hesap başına 2 eşzamanlı isteğe izin veriyor (LLM_PARALEL ile değiştirilebilir).
         // Her sonuç gelir gelmez önbelleğe yazılır; yarıda kesilirse kaldığı yerden devam eder.
-        var eszamanli = int.TryParse(Environment.GetEnvironmentVariable("LLM_ESZAMANLI"), out var e) && e > 0 ? e : 2;
+        var eszamanli = int.TryParse(Environment.GetEnvironmentVariable("LLM_PARALEL"), out var e) && e > 0 ? e : 2;
         var kilit = new object();
         await Parallel.ForEachAsync(eksik, new ParallelOptions { MaxDegreeOfParallelism = eszamanli }, async (kayit, iptal) =>
         {

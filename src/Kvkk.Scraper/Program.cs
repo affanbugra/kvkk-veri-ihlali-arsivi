@@ -2,11 +2,8 @@
 using Kvkk.Core;
 using Kvkk.Scraper;
 
-// Kullanım (depo kök klasöründen):
-//   dotnet run --project src/Kvkk.Scraper -- guncelle            → KVKK sitesini kontrol eder, eksikleri data/ altına ekler
-//   dotnet run --project src/Kvkk.Scraper -- sqlite <çıkış.db>     → data/ihlaller.json'dan SQLite veritabanı üretir
-//   dotnet run --project src/Kvkk.Scraper -- test <html klasörü>   → kayıtlı HTML'ler üzerinde ayrıştırıcıyı dener
-//   dotnet run --project src/Kvkk.Scraper -- wayback [en fazla]    → KVKK'nın kaldırdığı eski duyuruları archive.org'dan ekler
+// Kullanım (depo kök klasöründen): dotnet run --project src/Kvkk.Scraper -- <komut>
+// Komutların listesi ve açıklamaları: docs/proje-belgesi.html, Komutlar bölümü.
 var komut = args.FirstOrDefault() ?? "guncelle";
 var veri = Environment.GetEnvironmentVariable("KVKK_VERI_KLASORU") ?? "data";
 

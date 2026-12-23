@@ -9,7 +9,7 @@ namespace Kvkk.Core;
 
 /// <summary>
 /// data/ihlaller.json dosyasını okur, yazar ve kayıt ekler.
-/// 2. aşamada eski kayıtları ekleyen kod da bu sınıfı kullanmalı: aynı kayıt iki kez girmez.
+/// Kayıt ekleyen her kod bu sınıfı kullanır: aynı kayıt iki kez girmez.
 /// </summary>
 public class Arsiv
 {

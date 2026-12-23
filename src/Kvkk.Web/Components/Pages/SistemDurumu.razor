@@ -26,7 +26,7 @@ else
     var gecenSure = sonBasarili is DateTime s
         ? DateTime.UtcNow - DateTime.SpecifyKind(s, DateTimeKind.Utc)
         : (TimeSpan?)null;
-    var tazelikTamam = d is { Basarili: true } && gecenSure is not null && gecenSure.Value.TotalHours <= 36;
+    var tazelikTamam = d is { Basarili: true } && gecenSure is not null && gecenSure.Value.TotalHours <= CekimDurumu.AlarmSaati;
 
     <section class="durum-izgara">
         <article class="durum-kart">
@@ -75,7 +75,7 @@ else
                 </span>
                 <span class="bilgi-i" tabindex="0" aria-label="Son başarılı kontrol açıklaması">
                     i
-                    <span class="bilgi-balon" role="tooltip">Botun KVKK sitesinden en son ne zaman sorunsuz veri aldığını gösterir. 36 saatten uzun süredir güncellenmiyorsa bot durmuş ya da site erişimi engellemiş olabilir.</span>
+                    <span class="bilgi-balon" role="tooltip">Botun KVKK sitesinden en son ne zaman sorunsuz veri aldığını gösterir. @CekimDurumu.AlarmSaati saatten uzun süredir güncellenmiyorsa bot durmuş ya da site erişimi engellemiş olabilir.</span>
                 </span>
             </div>
             <strong class="durum-deger">

@@ -34,7 +34,7 @@
                 var saglikTamam = Veri.Durum is { Basarili: true, SitedekiDuyuruSayisi: > 0 } sd
                     && sd.ArsivdeOlanSayisi >= sd.SitedekiDuyuruSayisi
                     && sd.SonBasariliKontrol is DateTime sb
-                    && (DateTime.UtcNow - DateTime.SpecifyKind(sb, DateTimeKind.Utc)).TotalHours <= 36
+                    && (DateTime.UtcNow - DateTime.SpecifyKind(sb, DateTimeKind.Utc)).TotalHours <= CekimDurumu.AlarmSaati
                     && Veri.Tumu.All(x => x.AnalizDurumu != Ihlal.AnalizBekliyor);
             }
             <NavLink class="saglik-kutu" href="sistem-sagligi">
