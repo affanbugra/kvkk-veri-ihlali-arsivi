@@ -10602,5 +10602,307 @@
       "veriIsleyenKaynakli"
     ],
     "model": "deepseek-v4.1-flash"
+  },
+  "kvkk-9302": {
+    "ihlalTuru": "Fidye Yazılımı",
+    "ihlalOzeti": "Veri sorumlusunun uğradığı fidye yazılımı saldırısı sonucunda sistemdeki bütün evrak ve muhtelif yazılımlara erişim engellenmiştir.",
+    "ihlalBaslangicTarihi": "2026-12-16",
+    "tespitTarihi": "2026-12-16",
+    "etkilenenKisiDokum": "Etkilenen ilgili kişi sayısı henüz tespit edilemedi",
+    "etkilenenKisiGrubu": "Çalışanlar, Kullanıcılar, Öğrenciler, Hastalar, Çocuklar",
+    "veriKategorileri": [
+      "Kimlik",
+      "İletişim",
+      "Özlük",
+      "İşlem Güvenliği",
+      "Görsel ve İşitsel Kayıtlar",
+      "Biyometrik (Özel Nitelikli)"
+    ],
+    "veriDetayi": "Kimlik, iletişim, özlük, işlem güvenliği, görsel ve işitsel kayıtlar ile biyometrik veri",
+    "veriIsleyenKaynakli": false,
+    "sektor": "Sağlık",
+    "reddedilenler": [],
+    "model": "deepseek-v4.1-flash"
+  },
+  "kvkk-9303": {
+    "ihlalTuru": "Yetkisiz Erişim",
+    "ihlalOzeti": "Yetkisiz bir üçüncü taraf, veri sorumlusunun sadakat programı ve ürün değerlendirmeleri için kullandığı veri işleyen konumundaki dış hizmet sağlayıcısının dahili veri sistemine erişmiştir.",
+    "ihlalBaslangicTarihi": "2026-12-10",
+    "tespitTarihi": "2026-12-13",
+    "etkilenenKisiSayisi": 558,
+    "etkilenenKisiDokum": "Türkiye\u0027deki kayıtlı müşteri sayısı baz alınarak 558; sayı henüz kesin değil",
+    "etkilenenKisiGrubu": "Müşteriler, Aboneler",
+    "veriKategorileri": [
+      "Kimlik",
+      "İletişim",
+      "Müşteri İşlem"
+    ],
+    "veriDetayi": "Ad, soyad, e-posta adresi, bazı kişilere ait telefon numaraları ve bazı kayıtlar için sipariş bilgileri (sipariş numarası ve satın alınan ürünler)",
+    "veriIsleyenKaynakli": true,
+    "sektor": "Perakende ve E-Ticaret",
+    "reddedilenler": [],
+    "model": "deepseek-v4.1-flash"
+  },
+  "kvkk-9304": {
+    "ihlalTuru": "Zafiyet İstismarı",
+    "ihlalOzeti": "Sanal mağaza yazılımındaki sipariş API servisinde yer alan bir güvenlik açığını kullanan siber saldırganlar, sanal mağazadan alışveriş yapan bazı müşterilere ilişkin sipariş bilgilerine yetkisiz şekilde erişti.",
+    "ihlalBaslangicTarihi": "2026-12-13",
+    "ihlalBitisTarihi": "2026-12-14",
+    "tespitTarihi": "2026-12-16",
+    "etkilenenKisiDokum": "Etkilenen kişi sayısı henüz tespit edilemedi; çalışmalar devam ediyor.",
+    "etkilenenKisiGrubu": "Müşteriler, Potansiyel müşteriler",
+    "veriKategorileri": [
+      "Kimlik",
+      "İletişim",
+      "Müşteri İşlem"
+    ],
+    "veriDetayi": "İsim, adres bilgisi, e-posta adresi bilgisi ve sipariş bilgileri.",
+    "veriIsleyenKaynakli": false,
+    "sektor": "Perakende ve E-Ticaret",
+    "reddedilenler": [],
+    "model": "deepseek-v4.1-flash"
+  },
+  "kvkk-9305": {
+    "ihlalTuru": "Zafiyet İstismarı",
+    "ihlalOzeti": "Sanal mağaza yazılımındaki sipariş API servisinde yer alan bir güvenlik açığını kullanan siber saldırganlar, sanal mağazadan alışveriş yapan bazı müşterilere ilişkin sipariş bilgilerine yetkisiz bir şekilde erişti.",
+    "ihlalBaslangicTarihi": "2026-12-13",
+    "ihlalBitisTarihi": "2026-12-14",
+    "tespitTarihi": "2026-12-16",
+    "etkilenenKisiDokum": "Etkilenen kişi sayısı henüz tespit edilemedi; çalışmalar devam ediyor.",
+    "etkilenenKisiGrubu": "Müşteriler, Potansiyel müşteriler",
+    "veriKategorileri": [
+      "Kimlik",
+      "İletişim",
+      "Müşteri İşlem"
+    ],
+    "veriDetayi": "İsim, adres bilgisi ve e-posta adresi bilgisi; sipariş bilgileri.",
+    "veriIsleyenKaynakli": false,
+    "sektor": "Gıda ve Restoran",
+    "reddedilenler": [],
+    "model": "deepseek-v4.1-flash"
+  },
+  "kvkk-9306": {
+    "ihlalTuru": "Zafiyet İstismarı",
+    "ihlalOzeti": "Sanal mağaza yazılımındaki sipariş API servisinde yer alan bir güvenlik açığını kullanan siber saldırganlar, sanal mağazadan alışveriş yapan bazı müşterilere ilişkin sipariş bilgilerine yetkisiz bir şekilde erişti.",
+    "ihlalBaslangicTarihi": "2026-12-13",
+    "ihlalBitisTarihi": "2026-12-14",
+    "tespitTarihi": "2026-12-17",
+    "etkilenenKisiDokum": "Etkilenen kişi sayısı henüz tespit edilemedi; çalışmalar devam ediyor.",
+    "etkilenenKisiGrubu": "Müşteriler, Potansiyel müşteriler",
+    "veriKategorileri": [
+      "Kimlik",
+      "İletişim"
+    ],
+    "veriDetayi": "İsim, adres bilgisi ve e-posta adresi bilgisi.",
+    "veriIsleyenKaynakli": false,
+    "sektor": "Perakende ve E-Ticaret",
+    "reddedilenler": [],
+    "model": "deepseek-v4.1-flash"
+  },
+  "kvkk-9307": {
+    "ihlalTuru": "Zafiyet İstismarı",
+    "ihlalOzeti": "Sanal mağaza yazılımındaki sipariş API servisinde yer alan bir güvenlik açığını kullanan siber saldırganlar, sanal mağazadan alışveriş yapan bazı müşterilerin sipariş bilgilerine yetkisiz şekilde erişti.",
+    "ihlalBaslangicTarihi": "2026-12-13",
+    "ihlalBitisTarihi": "2026-12-14",
+    "tespitTarihi": "2026-12-16",
+    "etkilenenKisiDokum": "Etkilenen kişi sayısı henüz tespit edilemedi; çalışmalar devam ediyor.",
+    "etkilenenKisiGrubu": "Müşteriler, Potansiyel müşteriler",
+    "veriKategorileri": [
+      "Kimlik",
+      "İletişim"
+    ],
+    "veriDetayi": "İsim, adres bilgisi ve e-posta adresi bilgisi.",
+    "veriIsleyenKaynakli": false,
+    "sektor": "Sanayi ve İnşaat",
+    "reddedilenler": [],
+    "model": "deepseek-v4.1-flash"
+  },
+  "kvkk-9308": {
+    "ihlalTuru": "Zafiyet İstismarı",
+    "ihlalOzeti": "Sanal mağaza yazılımındaki sipariş API servisinde yer alan bir güvenlik açığını kullanan siber saldırganlar, sanal mağazadan alışveriş yapan bazı müşterilere ilişkin sipariş bilgilerine yetkisiz şekilde erişti.",
+    "ihlalBaslangicTarihi": "2026-12-13",
+    "ihlalBitisTarihi": "2026-12-14",
+    "tespitTarihi": "2026-12-17",
+    "etkilenenKisiDokum": "Siber saldırganın paylaştığı örnek kayıtlarda yer alan 7 kişinin ihlalden etkilendiği doğrulandı; inceleme devam ediyor, toplam sayı belirlenemedi.",
+    "etkilenenKisiGrubu": "Müşteriler, potansiyel müşteriler",
+    "veriKategorileri": [
+      "Kimlik",
+      "İletişim",
+      "Müşteri İşlem"
+    ],
+    "veriDetayi": "Ad-soyadı, teslimat adresi, telefon numarası, e-posta adresi ve siparişe ilişkin bilgiler (sipariş numarası, sipariş tarihi, sipariş tutarı, ödeme yöntemi ve teslimat durumu). Örnek kayıtlardaki e-posta adresleri pazaryerlerince üretilen maskelenmiş adresler; telefon numaralarının büyük bölümü maskelenmiş varsayılan numaralar. Üye müşterilere ait veriler, yönetici parolaları, API anahtarları ve üçüncü taraf entegrasyon verileri etkilenmedi.",
+    "veriIsleyenKaynakli": false,
+    "sektor": "Sanayi ve İnşaat",
+    "reddedilenler": [],
+    "model": "deepseek-v4.1-flash"
+  },
+  "kvkk-9309": {
+    "ihlalTuru": "Zafiyet İstismarı",
+    "ihlalOzeti": "Sanal mağaza yazılımındaki sipariş API servisinde yer alan bir güvenlik açığını kullanan siber saldırganlar, sanal mağazadan alışveriş yapan bazı müşterilere ilişkin sipariş bilgilerine yetkisiz bir şekilde erişti.",
+    "ihlalBaslangicTarihi": "2026-12-13",
+    "ihlalBitisTarihi": "2026-12-14",
+    "tespitTarihi": "2026-12-16",
+    "etkilenenKisiDokum": "Etkilenen kişi sayısı henüz tespit edilemedi; çalışmalar devam ediyor.",
+    "etkilenenKisiGrubu": "Müşteriler, potansiyel müşteriler",
+    "veriKategorileri": [
+      "Kimlik",
+      "İletişim"
+    ],
+    "veriDetayi": "İsim, adres bilgisi ve e-posta adresi bilgisi.",
+    "veriIsleyenKaynakli": false,
+    "sektor": "Perakende ve E-Ticaret",
+    "reddedilenler": [],
+    "model": "deepseek-v4.1-flash"
+  },
+  "kvkk-9311": {
+    "ihlalTuru": "Zafiyet İstismarı",
+    "ihlalOzeti": "Sanal mağaza yazılımındaki sipariş API servisinde yer alan bir güvenlik açığını kullanan siber saldırganlar, sanal mağazadan alışveriş yapan bazı müşterilere ilişkin sipariş bilgilerine yetkisiz şekilde erişti.",
+    "ihlalBaslangicTarihi": "2026-12-13",
+    "ihlalBitisTarihi": "2026-12-14",
+    "tespitTarihi": "2026-12-16",
+    "etkilenenKisiDokum": "Etkilenen kişi sayısı henüz tespit edilemedi; çalışmalar devam ediyor.",
+    "etkilenenKisiGrubu": "Müşteriler, Potansiyel müşteriler",
+    "veriKategorileri": [
+      "Kimlik",
+      "İletişim"
+    ],
+    "veriDetayi": "İsim, adres bilgisi ve e-posta adresi bilgisi.",
+    "veriIsleyenKaynakli": false,
+    "sektor": "Perakende ve E-Ticaret",
+    "reddedilenler": [],
+    "model": "deepseek-v4.1-flash"
+  },
+  "kvkk-9312": {
+    "ihlalTuru": "Zafiyet İstismarı",
+    "ihlalOzeti": "Sanal mağaza yazılımındaki sipariş API servisinde yer alan bir güvenlik açığını kullanan siber saldırganlar, sanal mağazadan alışveriş yapan bazı müşterilere ilişkin sipariş bilgilerine yetkisiz bir şekilde erişti.",
+    "ihlalBaslangicTarihi": "2026-12-13",
+    "ihlalBitisTarihi": "2026-12-14",
+    "tespitTarihi": "2026-12-16",
+    "etkilenenKisiDokum": "Etkilenen kişi sayısı henüz tespit edilemedi; çalışmalar devam ediyor.",
+    "etkilenenKisiGrubu": "Müşteriler, Potansiyel müşteriler",
+    "veriKategorileri": [
+      "Kimlik",
+      "İletişim"
+    ],
+    "veriDetayi": "İsim, adres bilgisi ve e-posta adresi bilgisi.",
+    "veriIsleyenKaynakli": false,
+    "sektor": "Gıda ve Restoran",
+    "reddedilenler": [],
+    "model": "deepseek-v4.1-flash"
+  },
+  "kvkk-9313": {
+    "ihlalTuru": "Zafiyet İstismarı",
+    "ihlalOzeti": "Veri sorumlusunun hizmet sunduğu bazı okullarda, üçüncü kişi hizmet sağlayıcı tarafından sağlanan turnike geçiş sistemlerine ilişkin bilişim altyapısındaki güvenlik zafiyeti sebebiyle veri sızıntısı ve kişisel veri ihlali meydana gelmiştir.",
+    "ihlalBaslangicTarihi": "2026-12-16",
+    "tespitTarihi": "2026-12-16",
+    "etkilenenKisiDokum": "Etkilenmiş olabilecek toplam ilgili kişi sayısı belirlenemedi.",
+    "veriKategorileri": [],
+    "veriDetayi": "İhlalden etkilenen kişisel veri kategorileri henüz tespit edilmedi.",
+    "veriIsleyenKaynakli": true,
+    "sektor": "Gıda ve Restoran",
+    "reddedilenler": [],
+    "model": "deepseek-v4.1-flash"
+  },
+  "kvkk-9314": {
+    "ihlalTuru": "Zafiyet İstismarı",
+    "ihlalOzeti": "Veri sorumlusunun internet sitelerini destekleyen içerik yönetim platformunda yetkisiz üçüncü kişiler tarafından bir güvenlik açığının istismar edilmesiyle gerçekleşmiştir.",
+    "ihlalBaslangicTarihi": "2026-12-05",
+    "tespitTarihi": "2026-12-11",
+    "etkilenenKisiSayisi": 132,
+    "etkilenenKisiDokum": "Türkiye\u0027den potansiyel 132 kişi; bunların 98\u0027i hastalar kategorisinde",
+    "etkilenenKisiGrubu": "Müşteriler, Hastalar, Sağlık meslek mensupları",
+    "veriKategorileri": [
+      "Kimlik",
+      "İletişim",
+      "Sağlık (Özel Nitelikli)"
+    ],
+    "veriDetayi": "Kimlik, iletişim ve sağlık verileri",
+    "sektor": "Sağlık",
+    "reddedilenler": [],
+    "belliDegil": [
+      "veriIsleyenKaynakli"
+    ],
+    "model": "deepseek-v4.1-flash"
+  },
+  "kvkk-9315": {
+    "ihlalTuru": "Yetkisiz Erişim",
+    "ihlalOzeti": "Veri sorumlusu sistemlerinde kayıtlı kullanıcılara ait verilerin yetkisiz üçüncü kişiler tarafından ele geçirilmesi neticesinde veri ihlali gerçekleşmiştir.",
+    "ihlalBaslangicTarihi": "2026-12-11",
+    "tespitTarihi": "2026-12-17",
+    "etkilenenKisiDokum": "2500’e yakın sayıda",
+    "etkilenenKisiGrubu": "Hastalar, Öğrenciler",
+    "veriKategorileri": [
+      "Kimlik",
+      "İletişim",
+      "Görsel ve İşitsel Kayıtlar",
+      "Sağlık (Özel Nitelikli)"
+    ],
+    "veriDetayi": "Kimlik, iletişim, görsel ve işitsel kayıtlar ve sağlık bilgileri",
+    "veriIsleyenKaynakli": false,
+    "sektor": "Eğitim",
+    "reddedilenler": [],
+    "model": "deepseek-v4.1-flash"
+  },
+  "kvkk-9316": {
+    "ihlalTuru": "Fidye Yazılımı",
+    "ihlalOzeti": "Veri sorumlusunun kullandığı yazılım ürününe ait sunucu altyapısına yapılan siber saldırı sonucunda siber saldırganlar, müşterilere ait kişisel verilerin bulunduğu sunucu ortamına yetkisiz erişim sağlayarak fidye talebinde bulunmuştur.",
+    "ihlalBaslangicTarihi": "2026-11-09",
+    "tespitTarihi": "2026-12-12",
+    "etkilenenKisiSayisi": 1200,
+    "etkilenenKisiDokum": "1200 kişi",
+    "etkilenenKisiGrubu": "Müşteriler",
+    "veriKategorileri": [
+      "Kimlik",
+      "İletişim",
+      "Müşteri İşlem"
+    ],
+    "veriDetayi": "Kimlik (ad soyad), iletişim (telefon no), müşteri işlem (otel adı, konaklama başlangıç/bitiş tarihi, rezervasyon referansı)",
+    "sektor": "Turizm ve Konaklama",
+    "reddedilenler": [],
+    "belliDegil": [
+      "veriIsleyenKaynakli"
+    ],
+    "model": "deepseek-v4.1-flash"
+  },
+  "kvkk-9317": {
+    "ihlalTuru": "Yetkisiz Erişim",
+    "ihlalOzeti": "Veri sorumlusunun hizmet sağlayıcısına ait erişim bilgilerinin yetkisiz kişilerce kullanılmasıyla LR veri tabanından bazı veriler sorgulanmış ve sistemlerde kontrol sağlanmaya çalışılmıştır.",
+    "ihlalBaslangicTarihi": "2026-12-11",
+    "ihlalBitisTarihi": "2026-12-14",
+    "etkilenenKisiSayisi": 18491,
+    "etkilenenKisiDokum": "Türkiye\u0027den etkilenen kişi sayısı 18.491",
+    "etkilenenKisiGrubu": "Müşteriler, potansiyel müşteriler",
+    "veriKategorileri": [
+      "Kimlik",
+      "İletişim",
+      "Müşteri İşlem",
+      "Finans",
+      "İşlem Güvenliği"
+    ],
+    "veriDetayi": "Ad, soyad, doğum tarihi, cinsiyet, varsa firma adı, fatura/teslimat adresi, e-posta adresi, telefon, faks bilgileri, 2018 yılından bu yana tüm sipariş bilgileri, müşteri tipi ve giriş/kayıt tarihi, vergi numarası",
+    "veriIsleyenKaynakli": true,
+    "sektor": "Perakende ve E-Ticaret",
+    "reddedilenler": [],
+    "model": "deepseek-v4.1-flash"
+  },
+  "kvkk-9318": {
+    "ihlalTuru": "Diğer",
+    "ihlalOzeti": "Veri sorumlusunun internet sitesindeki bir yapılandırma hatası nedeniyle kişisel verilerin kanuni olmayan yollarla elde edilmesi.",
+    "ihlalBaslangicTarihi": "2026-12-05",
+    "ihlalBitisTarihi": "2026-12-05",
+    "tespitTarihi": "2026-12-09",
+    "etkilenenKisiDokum": "Türkiye\u0027den tahmini olarak 100.000 ve üzerinde kişi",
+    "etkilenenKisiGrubu": "Çalışanlar, Müşteriler",
+    "veriKategorileri": [
+      "Kimlik",
+      "İletişim",
+      "Müşteri İşlem",
+      "İşlem Güvenliği"
+    ],
+    "veriDetayi": "İsim, doğum tarihi, kullanıcı adları/parolalar, e-posta adresleri, cinsiyet, ülke, oyun içi karakter ID, oynama süresi verileri",
+    "veriIsleyenKaynakli": false,
+    "sektor": "Diğer",
+    "reddedilenler": [],
+    "model": "deepseek-v4.1-flash"
   }
 }

@@ -1,0 +1,26 @@
+Kamuoyu Duyurusu (Veri İhlali Bildirimi) – Rubi Otelcilik ve Turizm AŞ
+Yayınlanma Tarihi: 23.12.2026
+Kaynak: https://www.kvkk.gov.tr/Icerik/9316/kamuoyu-duyurusu-veri-ihlali-bildirimi-rubi-otelcilik-ve-turizm-as
+Arşivlenme: 24.12.2026 01:25 UTC
+
+Bilindiği üzere, 6698 sayılı Kişisel Verilerin Korunması Kanununun “Veri güvenliğine ilişkin yükümlülükler” başlıklı 12 nci maddesinin (5) numaralı fıkrası “İşlenen kişisel verilerin kanuni olmayan yollarla başkaları tarafından elde edilmesi hâlinde, veri sorumlusu bu durumu en kısa sürede ilgilisine ve Kurula bildirir. Kurul, gerekmesi hâlinde bu durumu, kendi internet sitesinde ya da uygun göreceği başka bir yöntemle ilan edebilir.” hükmünü amirdir.
+
+Veri sorumlusu sıfatını haiz Rubi Otelcilik ve Turizm AŞ tarafından Kurula iletilen veri ihlal bildiriminde özetle;
+
+• İhlalin 09.11.2026 tarihinde başladığı ve 12.12.2026 tarihinde tespit edildiği,
+
+• Veri sorumlusunun kullanmış olduğu yazılım ürününe ait sunucu altyapısına yapılan bir siber saldırı neticesinde veri sorumlusu müşterilerine ait kişisel verilerin yer aldığı sunucu ortamına siber saldırganlarca yetkisiz erişim gerçekleştirerek fidye talebinde bulundukları,
+
+• İhlalden etkilenen kişisel verilerin; kimlik (ad soyad), iletişim (telefon no), müşteri işlem (otel adı, konaklama başlangıç/bitiş tarihi, rezervasyon referansı) olduğu,
+
+• İhlalden etkilenen kişi sayısının 1200 olduğu,
+
+• İhlalden etkilenen ilgili kişi grubunun müşteriler olduğu,
+
+• İlgili kişilerin, 0 533 204 30 76 numaralı telefon kanalıyla veri ihlali hakkında bilgi alabileceği
+
+bilgilerine yer verilmiştir.
+
+Konuya ilişkin inceleme devam etmekle birlikte, Kişisel Verileri Koruma Kurulunun 23.12.2026 tarih ve 2026/3169 sayılı Kararı ile söz konusu veri ihlal bildiriminin Kurumun internet sitesinde ilan edilmesine karar verilmiştir.
+
+Kamuoyuna saygıyla duyurulur.

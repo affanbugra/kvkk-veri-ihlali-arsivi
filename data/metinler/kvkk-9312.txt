@@ -1,0 +1,26 @@
+Kamuoyu Duyurusu (Veri İhlali Bildirimi) – Saraçoğlu Naturel Gıda Ürünleri Anonim Şirketi
+Yayınlanma Tarihi: 23.12.2026
+Kaynak: https://www.kvkk.gov.tr/Icerik/9312/kamuoyu-duyurusu-veri-ihlali-bildirimi-saracoglu-naturel-gida-urunleri-anonim-sirketi
+Arşivlenme: 24.12.2026 01:25 UTC
+
+Bilindiği üzere, 6698 sayılı Kişisel Verilerin Korunması Kanununun “Veri güvenliğine ilişkin yükümlülükler” başlıklı 12 nci maddesinin (5) numaralı fıkrası “İşlenen kişisel verilerin kanuni olmayan yollarla başkaları tarafından elde edilmesi hâlinde, veri sorumlusu bu durumu en kısa sürede ilgilisine ve Kurula bildirir. Kurul, gerekmesi hâlinde bu durumu, kendi internet sitesinde ya da uygun göreceği başka bir yöntemle ilan edebilir.” hükmünü amirdir.
+
+Veri sorumlusu sıfatını haiz Saraçoğlu Naturel Gıda Ürünleri Anonim Şirketi tarafından Kurula iletilen veri ihlali bildiriminde özetle;
+
+• İhlalin 13.12.2026-14.12.2026 tarihleri arasında gerçekleştiği ve 16.12.2026 tarihinde tespit edildiği,
+
+• Veri sorumlusunun kullandığı sanal mağaza yazılımındaki (sipariş API servisinde yer alan) bir güvenlik açığını kullanan siber saldırgan/saldırganların, sanal mağazadan alışveriş yapan bazı müşterilere ilişkin sipariş bilgilerine yetkisiz bir şekilde eriştiği,
+
+• İhlalden etkilenen ilgili kişi gruplarının müşteriler ve potansiyel müşteriler olduğu,
+
+• İhlalden etkilenen kişisel verilerin; isim, adres bilgisi ve e-posta adresi bilgisi olduğu,
+
+• İhlalden etkilenen kişi sayısının henüz tespit edilemediği, bu konudaki çalışmaların devam ettiği,
+
+• İlgili kişilerin; e-posta ve telefon aracılığıyla veri sorumlusundan ihlal hakkında bilgi alabilecekleri
+
+bilgilerine yer verilmiştir.
+
+Konuya ilişkin inceleme devam etmekle birlikte, Kişisel Verileri Koruma Kurulunun 23.12.2026 tarih ve 2026/3166 sayılı Kararı ile söz konusu veri ihlal bildiriminin Kurumun internet sitesinde ilan edilmesine karar verilmiştir.
+
+Kamuoyuna saygıyla duyurulur.

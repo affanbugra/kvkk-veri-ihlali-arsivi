@@ -1,0 +1,32 @@
+Kamuoyu Duyurusu (Veri İhlali Bildirimi) – Kütahya Porselen Sanayi A.Ş.
+Yayınlanma Tarihi: 23.12.2026
+Kaynak: https://www.kvkk.gov.tr/Icerik/9308/kamuoyu-duyurusu-veri-ihlali-bildirimi-kutahya-porselen-sanayi-a-s
+Arşivlenme: 24.12.2026 01:25 UTC
+
+Bilindiği üzere, 6698 sayılı Kişisel Verilerin Korunması Kanununun “Veri güvenliğine ilişkin yükümlülükler” başlıklı 12 nci maddesinin (5) numaralı fıkrası “İşlenen kişisel verilerin kanuni olmayan yollarla başkaları tarafından elde edilmesi hâlinde, veri sorumlusu bu durumu en kısa sürede ilgilisine ve Kurula bildirir. Kurul, gerekmesi hâlinde bu durumu, kendi internet sitesinde ya da uygun göreceği başka bir yöntemle ilan edebilir.” hükmünü amirdir.
+
+Veri sorumlusu sıfatını haiz Kütahya Porselen Sanayi A.Ş. tarafından Kurula iletilen veri ihlali bildiriminde özetle;
+
+• İhlalin 13.12.2026-14.12.2026 tarihleri arasında gerçekleştiği ve 17.12.2026 tarihinde tespit edildiği,
+
+• Veri sorumlusunun kullandığı sanal mağaza yazılımındaki (sipariş API servisinde yer alan) bir güvenlik açığını kullanan siber saldırgan/saldırganların, sanal mağazadan alışveriş yapan bazı müşterilere ilişkin sipariş bilgilerine yetkisiz bir şekilde eriştiği,
+
+• İhlalden etkilenen ilgili kişi gruplarının; müşteriler ve potansiyel müşteriler olduğu,
+
+• Siber saldırgan/saldırganların örnek olarak paylaştığı kayıtlarda yer alan 7 kişinin ihlalden etkilendiğinin doğrulandığı; konu ile ilgili incelemenin devam ettiği,
+
+• İhlalden etkilenen kişisel veriler ile ilgili olarak; Ad-soyadı, teslimat adresi, telefon numarası, e-posta adresi ve siparişe ilişkin bilgilerin (sipariş numarası, sipariş tarihi, sipariş tutarı, ödeme yöntemi ve teslimat durumu) ihlalden etkilendiği, Siber saldırganın paylaştığı örnek kayıtlarda (7 kayıt) yer alan e-posta adreslerinin tamamının pazaryerlerince üretilen maskelenmiş (takma) adresler olduğu; telefon numaralarının da büyük bölümünün pazaryerlerince maskelenmiş varsayılan numaralar olduğu, İhlale konu servisin yalnızca üyeliksiz siparişlere ve pazaryeri siparişlerine ait kayıtları döndürmekte olduğu; üye müşterilere ait veriler, yönetici parolaları, API anahtarları ve üçüncü taraf entegrasyon verilerinin ihlalden etkilenmediği,
+
+• Ad-soyadı, teslimat adresi, telefon numarası, e-posta adresi ve siparişe ilişkin bilgilerin (sipariş numarası, sipariş tarihi, sipariş tutarı, ödeme yöntemi ve teslimat durumu) ihlalden etkilendiği,
+
+• Siber saldırganın paylaştığı örnek kayıtlarda (7 kayıt) yer alan e-posta adreslerinin tamamının pazaryerlerince üretilen maskelenmiş (takma) adresler olduğu; telefon numaralarının da büyük bölümünün pazaryerlerince maskelenmiş varsayılan numaralar olduğu,
+
+• İhlale konu servisin yalnızca üyeliksiz siparişlere ve pazaryeri siparişlerine ait kayıtları döndürmekte olduğu; üye müşterilere ait veriler, yönetici parolaları, API anahtarları ve üçüncü taraf entegrasyon verilerinin ihlalden etkilenmediği,
+
+• İlgili kişilerin; e-posta (kvkk@kutahyaporselen.com.tr) ve müşteri merkezi (0850 255 00 43) aracılığıyla veri sorumlusundan ihlal hakkında bilgi alabilecekleri
+
+bilgilerine yer verilmiştir.
+
+Konuya ilişkin inceleme devam etmekle birlikte, Kişisel Verileri Koruma Kurulunun 23.12.2026 tarih ve 2026/3166 sayılı Kararı ile söz konusu veri ihlal bildiriminin Kurumun internet sitesinde ilan edilmesine karar verilmiştir.
+
+Kamuoyuna saygıyla duyurulur.
