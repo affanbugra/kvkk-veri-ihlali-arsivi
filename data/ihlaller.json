@@ -568,6 +568,34 @@
     "ayristirmaYontemi": "kural\u002Bllm (deepseek-v4.1-flash)"
   },
   {
+    "id": "kvkk-9321",
+    "duyuruTarihi": "2026-12-30",
+    "veriSorumlusu": "Saat ve Saat Mağazacılık A.Ş.",
+    "sektor": "Perakende ve E-Ticaret",
+    "ihlalTuru": "Yetkisiz Erişim",
+    "ihlalOzeti": "Veri sorumlusuna e-ticaret altyapısı sağlayan veri işleyenin çalışanlarından birine ait yönetim paneli hesabına yetkisiz olarak erişilmesi neticesinde ihlal meydana gelmiştir.",
+    "veriIsleyenKaynakli": true,
+    "ihlalBaslangicTarihi": "2026-12-20",
+    "ihlalBitisTarihi": "2026-12-20",
+    "tespitTarihi": "2026-12-20",
+    "etkilenenKisiAciklama": "Etkilenen kişi sayısı belirtilmemiş; kayıtların ilgili kişi bazında birleştirilmesi ve kontrolü devam etmektedir.",
+    "etkilenenKisiGrubu": "Aboneler/üyeler, Müşteriler, Potansiyel müşteriler",
+    "veriKategorileri": [
+      "Kimlik",
+      "Müşteri İşlem",
+      "İşlem Güvenliği",
+      "Pazarlama"
+    ],
+    "veriDetayi": "Kimlik, müşteri işlem, işlem güvenliği ve pazarlama verileri; etkilenen veri kategorileri kişiden kişiye değişmektedir.",
+    "kurulKararNo": "2026/3284",
+    "kurulKararTarihi": "2026-12-30",
+    "baslik": "Kamuoyu Duyurusu (Veri İhlali Bildirimi) – Saat ve Saat Mağazacılık A.Ş.",
+    "kaynak": "KVKK Sitesi",
+    "kaynakUrl": "https://www.kvkk.gov.tr/Icerik/9321/kamuoyu-duyurusu-veri-ihlali-bildirimi-saat-ve-saat-magazacilik-a-s",
+    "eklenmeZamani": "2026-12-31T21:23:18.2974391Z",
+    "ayristirmaYontemi": "kural\u002Bllm (deepseek-v4.1-flash)"
+  },
+  {
     "id": "kvkk-9318",
     "duyuruTarihi": "2026-12-23",
     "veriSorumlusu": "Fenris Creations hf.",

@@ -10905,6 +10905,26 @@
     "reddedilenler": [],
     "model": "deepseek-v4.1-flash"
   },
+  "kvkk-9321": {
+    "ihlalTuru": "Yetkisiz Erişim",
+    "ihlalOzeti": "Veri sorumlusuna e-ticaret altyapısı sağlayan veri işleyenin çalışanlarından birine ait yönetim paneli hesabına yetkisiz olarak erişilmesi neticesinde ihlal meydana gelmiştir.",
+    "ihlalBaslangicTarihi": "2026-12-20",
+    "ihlalBitisTarihi": "2026-12-20",
+    "tespitTarihi": "2026-12-20",
+    "etkilenenKisiDokum": "Etkilenen kişi sayısı belirtilmemiş; kayıtların ilgili kişi bazında birleştirilmesi ve kontrolü devam etmektedir.",
+    "etkilenenKisiGrubu": "Aboneler/üyeler, Müşteriler, Potansiyel müşteriler",
+    "veriKategorileri": [
+      "Kimlik",
+      "Müşteri İşlem",
+      "İşlem Güvenliği",
+      "Pazarlama"
+    ],
+    "veriDetayi": "Kimlik, müşteri işlem, işlem güvenliği ve pazarlama verileri; etkilenen veri kategorileri kişiden kişiye değişmektedir.",
+    "veriIsleyenKaynakli": true,
+    "sektor": "Perakende ve E-Ticaret",
+    "reddedilenler": [],
+    "model": "deepseek-v4.1-flash"
+  },
   "kvkk-9322": {
     "ihlalTuru": "Siber Saldırı",
     "ihlalOzeti": "Veri sorumlusuna kimlik belgesi ve selfie doğrulama hizmetleri sunan tedarikçinin sistemlerinde bir siber güvenlik olayı meydana gelmiş ve müşteri kabul süreci kontrolleri kapsamında veri sorumlusu adına işlenen kişisel veriler ihlalden etkilenmiştir.",
