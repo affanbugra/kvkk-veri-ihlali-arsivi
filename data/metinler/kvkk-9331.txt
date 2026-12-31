@@ -1,0 +1,24 @@
+Kamuoyu Duyurusu (Veri İhlali Bildirimi) – Santanyani Ayakkabı Ticaret Limited Şirketi
+Yayınlanma Tarihi: 30.12.2026
+Kaynak: https://www.kvkk.gov.tr/Icerik/9331/kamuoyu-duyurusu-veri-ihlali-bildirimi-santanyani-ayakkabi-ticaret-limited-sirketi
+Arşivlenme: 31.12.2026 06:12 UTC
+
+Bilindiği üzere, 6698 sayılı Kişisel Verilerin Korunması Kanununun “Veri güvenliğine ilişkin yükümlülükler” başlıklı 12 nci maddesinin (5) numaralı fıkrası “İşlenen kişisel verilerin kanuni olmayan yollarla başkaları tarafından elde edilmesi hâlinde, veri sorumlusu bu durumu en kısa sürede ilgilisine ve Kurula bildirir. Kurul, gerekmesi hâlinde bu durumu, kendi internet sitesinde ya da uygun göreceği başka bir yöntemle ilan edebilir.” hükmünü amirdir.
+
+Veri sorumlusu sıfatını haiz Santanyani Ayakkabı Ticaret Limited Şirketi tarafından Kurula iletilen veri ihlal bildiriminde özetle;
+
+• İhlalin; 05.12.2026 tarihinde başladığı ve 17.12.2026 tarihinde sona erdiği,
+
+• İhlalin; http://www.camper.com'un içerik yönetim sistemine yetkisiz erişim sağlanması neticesinde gerçekleştiği,
+
+• İhlalden etkilenen ilgili kişi grubunun; kullanıcılar olduğu,
+
+• İhlalden etkilenen kişisel verilerin; sipariş numaraları, telefon numaraları, e-posta adresleri, ülkeler ve posta kodları olduğu, ayrıca ek kişisel veriler barındıran üçüncü taraf sistemlere (Emarsys ve Zendesk) ait şifrelenmemiş (açık metin hâlindeki) kimlik doğrulama bilgileri (kullanıcı adları, parolalar, API anahtarları ve erişim belirteçleri) etkilendiği,
+
+• İhlalden etkilenen ilgili kişi sayısının 3.998 olduğu
+
+bilgilerine yer verilmiştir.
+
+Konuya ilişkin inceleme devam etmekle birlikte, Kişisel Verileri Koruma Kurulunun 30.12.2026 tarih ve 2026/3287 sayılı Kararı ile söz konusu veri ihlal bildiriminin Kurumun internet sitesinde ilan edilmesine karar verilmiştir.
+
+Kamuoyuna saygıyla duyurulur.

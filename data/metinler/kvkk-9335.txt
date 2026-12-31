@@ -1,0 +1,26 @@
+Kamuoyu Duyurusu (Veri İhlali Bildirimi) – KTO Karatay Üniversitesi
+Yayınlanma Tarihi: 30.12.2026
+Kaynak: https://www.kvkk.gov.tr/Icerik/9335/kamuoyu-duyurusu-veri-ihlali-bildirimi-kto-karatay-universitesi
+Arşivlenme: 31.12.2026 06:12 UTC
+
+Bilindiği üzere, 6698 sayılı Kişisel Verilerin Korunması Kanununun “Veri güvenliğine ilişkin yükümlülükler” başlıklı 12 nci maddesinin (5) numaralı fıkrası “İşlenen kişisel verilerin kanuni olmayan yollarla başkaları tarafından elde edilmesi hâlinde, veri sorumlusu bu durumu en kısa sürede ilgilisine ve Kurula bildirir. Kurul, gerekmesi hâlinde bu durumu, kendi internet sitesinde ya da uygun göreceği başka bir yöntemle ilan edebilir.” hükmünü amirdir.
+
+Veri sorumlusu sıfatını haiz KTO Karatay Üniversitesi Rektörlüğü tarafından Kurula iletilen veri ihlal bildiriminde özetle;
+
+• İhlalin 22.12.2026 tarihinde başladığı ve 25.12.2026 tarihinde tespit edildiği,
+
+• İhlalin veri sorumlusu tarafından kullanılan, uzaktan eğitim hizmeti veren Eğitim365’i çalıştıran sunuculara yetkisiz erişim sağlanmasıyla meydana geldiği,
+
+• İhlalden etkilenen ilgili kişi grubunun; öğrenciler, akademik ve idari personeller olduğu,
+
+• İhlalden etkilenen olası kişisel verilerin; ad, soyad, kullanıcı adı, T.C. kimlik numarası, doğum tarihi, cinsiyet, unvan, e-posta adresi, cep telefonu numarası, il, ülke, ırk, meslek, rol, ders, sınavlar, sınav cevapları, IP adresi, son giriş tarihi, konumu, sosyal medya ile giriş tanımlayıcıları, parolalar ile parola soruları ve cevapları, öğrenci ve personel numaraları, fotoğrafları ve mesajları olduğu,
+
+• İhlalden etkilenen kişi sayısının yaklaşık 10.893 kişi olduğu,
+
+• İlgili kişilerin, UZEM Çağrı Merkezi 0 532 560 89 36 numaralı telefon kanalıyla veri ihlali hakkında bilgi alabileceği
+
+bilgilerine yer verilmiştir.
+
+Konuya ilişkin inceleme devam etmekle birlikte, Kişisel Verileri Koruma Kurulunun 30.12.2026 tarih ve 2026/3270 sayılı Kararı ile söz konusu veri ihlal bildiriminin Kurumun internet sitesinde ilan edilmesine karar verilmiştir.
+
+Kamuoyuna saygıyla duyurulur.

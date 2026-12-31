@@ -1,0 +1,26 @@
+Kamuoyu Duyurusu (Veri İhlali Bildirimi) – Egemen Yazılım ve Otomasyon San. ve. Tic. Ltd. Şti.
+Yayınlanma Tarihi: 30.12.2026
+Kaynak: https://www.kvkk.gov.tr/Icerik/9328/kamuoyu-duyurusu-veri-ihlali-bildirimi-egemen-yazilim-ve-otomasyon-san-ve-tic-ltd-sti
+Arşivlenme: 31.12.2026 06:12 UTC
+
+Bilindiği üzere, 6698 sayılı Kişisel Verilerin Korunması Kanununun “Veri güvenliğine ilişkin yükümlülükler” başlıklı 12 nci maddesinin (5) numaralı fıkrası “İşlenen kişisel verilerin kanuni olmayan yollarla başkaları tarafından elde edilmesi hâlinde, veri sorumlusu bu durumu en kısa sürede ilgilisine ve Kurula bildirir. Kurul, gerekmesi hâlinde bu durumu, kendi internet sitesinde ya da uygun göreceği başka bir yöntemle ilan edebilir.” hükmünü amirdir.
+
+Veri sorumlusu sıfatını haiz olan Egemen Yazılım ve Otomasyon San. ve. Tic. Ltd. Şti. tarafından Kurula iletilen veri ihlal bildiriminde özetle;
+
+• İhlalin 14.12.2026 tarihinde başladığı ve 22.12.2026 tarihinde sona erdiği,
+
+• İhlalin, yetkisiz bir kişinin web servisinin SQL komutu çalıştıran metodunu kullanarak veri sorumlusunun veri tabanına erişim sağlaması sonucunda gerçekleştiği,
+
+• İhlalden etkilenen ilgili kişi grubunun; çalışanlar, kullanıcılar, müşteriler ve potanesiyel müşteriler olduğu,
+
+• İhlalden etkilenen kişisel verilerin; personel adı, kullanıcı adı, kullanıcı şifresi, firma adı, telefon, e-posta ve adres verileri olduğu,
+
+• İhlalden etkilenen ilgili kişi sayısının tahmini olarak 500 olduğu ancak kesin sayının henüz tespit edilemediği,
+
+• İlgili kişiler, veri ihlali hakkında bilgi almak üzere veri sorumlusuna info@egemenyazilim.com e-posta adresi, 0212 421 16 04 numaralı telefon veya WhatsApp üzerinden 0555 397 04 13 numaralı hat aracılığıyla ulaşabileceği
+
+bilgilerine yer verilmiştir.
+
+Konuya ilişkin inceleme devam etmekle birlikte, Kişisel Verileri Koruma Kurulunun 30.12.2026 tarih ve 2026/3251 sayılı Kararı ile söz konusu veri ihlali bildiriminin Kurumun internet sitesinde ilan edilmesine karar verilmiştir.
+
+Kamuoyuna saygıyla duyurulur.

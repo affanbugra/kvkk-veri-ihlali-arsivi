@@ -1,0 +1,26 @@
+Kamuoyu Duyurusu (Veri İhlali Bildirimi) – Eudialyte Limited
+Yayınlanma Tarihi: 30.12.2026
+Kaynak: https://www.kvkk.gov.tr/Icerik/9336/kamuoyu-duyurusu-veri-ihlali-bildirimi-eudialyte-limited
+Arşivlenme: 31.12.2026 06:12 UTC
+
+Bilindiği üzere, 6698 sayılı Kişisel Verilerin Korunması Kanununun “Veri güvenliğine ilişkin yükümlülükler” başlıklı 12 nci maddesinin (5) numaralı fıkrası “İşlenen kişisel verilerin kanuni olmayan yollarla başkaları tarafından elde edilmesi hâlinde, veri sorumlusu bu durumu en kısa sürede ilgilisine ve Kurula bildirir. Kurul, gerekmesi hâlinde bu durumu, kendi internet sitesinde ya da uygun göreceği başka bir yöntemle ilan edebilir.” hükmünü amirdir.
+
+Veri sorumlusu sıfatını haiz Eudialyte Limited tarafından Kurula iletilen veri ihlal bildiriminde özetle;
+
+• İhlalin 14.12.2026 tarihinde başladığı ve 14.12.2026 tarihinde sona erdiği,
+
+• Veri sorumlusunun internet sitelerinde (my-trip-online.com, my-pro-travel.com ve travibly.com) kullanılan ortak API üzerinden yetkisiz erişim sağlanarak müşteri ve sipariş kayıtlarının görüntülendiği, mevcut müşteri hesapları kullanılarak sahte siparişler oluşturulduğu, personel hesaplarına ve parola yöneticisine yönelik girişimlerde bulunulduğu ancak bu girişimlerin başarılı olduğuna ilişkin bulguya rastlanmadığı,
+
+• İhlalden etkilenen ilgili kişi grubunun kullanıcılar, aboneler/üyeler ve müşteriler olduğu,
+
+• İhlalden etkilenen kişisel verilerin; kimlik (ad, cinsiyet, uyruk, doğum yeri ve tarihi, pasaport veya kimlik belgesi numarası), iletişim (e-posta, telefon ve ev adresi), konum (IP adresi, ülke, ev ve varış adresleri, uçuş detayları), müşteri işlemleri (sipariş formları, hesap, başvuru ve abonelik kayıtları), finans (faturalandırma kayıtları, ödeme kartının son dört hanesi ve son işlem tutarı) ile uçuş ve bilet numarası olduğu,
+
+• İhlalden tahmini 6526 adet Türk hesabının (sipariş anında kaydedilen IP adresinin ait olduğu) etkilendiği,
+
+• İhlal ile ilgili olarak ilgili kişilerin contact@eudialyteltd.com e-posta adresi üzerinden veya siparişlerini verdikleri web sitesindeki müşteri destek kanalları aracılığıyla veri sorumlusu ile iletişime geçebilecekleri
+
+bilgilerine yer verilmiştir.
+
+Konuya ilişkin inceleme devam etmekle birlikte, Kişisel Verileri Koruma Kurulunun 30.12.2026 tarih ve 2026/3257 sayılı Kararı ile söz konusu veri ihlal bildiriminin Kurumun internet sitesinde ilan edilmesine karar verilmiştir.
+
+Kamuoyuna saygıyla duyurulur.

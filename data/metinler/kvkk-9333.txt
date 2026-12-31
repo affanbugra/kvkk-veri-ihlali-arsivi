@@ -1,0 +1,26 @@
+Kamuoyu Duyurusu (Veri İhlali Bildirimi) – Caz Bilişim Hizmetleri Ticaret Anonim Şirketi
+Yayınlanma Tarihi: 30.12.2026
+Kaynak: https://www.kvkk.gov.tr/Icerik/9333/kamuoyu-duyurusu-veri-ihlali-bildirimi-caz-bilisim-hizmetleri-ticaret-anonim-sirketi
+Arşivlenme: 31.12.2026 06:12 UTC
+
+Bilindiği üzere, 6698 sayılı Kişisel Verilerin Korunması Kanununun “Veri güvenliğine ilişkin yükümlülükler” başlıklı 12 nci maddesinin (5) numaralı fıkrası “İşlenen kişisel verilerin kanuni olmayan yollarla başkaları tarafından elde edilmesi hâlinde, veri sorumlusu bu durumu en kısa sürede ilgilisine ve Kurula bildirir. Kurul, gerekmesi hâlinde bu durumu, kendi internet sitesinde ya da uygun göreceği başka bir yöntemle ilan edebilir.” hükmünü amirdir.
+
+Veri sorumlusu sıfatını haiz Caz Bilişim Hizmetleri Ticaret Anonim Şirketi tarafından Kurula iletilen veri ihlal bildiriminde özetle;
+
+• İhlalin 03.09.2026 tarihinde başladığı ve 22.12.2026 tarihinde tespit edildiği,
+
+• İhlalin üniversiteler tarafından kullanılan çevrim içi bir eğitim platformu olan Eğitim365’i çalıştıran sunuculara yetkisiz erişim sağlanmasıyla meydana geldiği,
+
+• İhlalden etkilenen ilgili kişi grubunun; öğrenciler, akademik ve idari personeller olduğu,
+
+• İhlalden etkilenen olası kişisel verilerin; ad, soyad, kullanıcı adı, T.C. kimlik numarası, doğum tarihi, cinsiyet, unvan, e-posta adresi, cep telefonu numarası, il, ülke, memleket, meslek, parola özeti (hash), parola sorusu ve cevabı, son oturum açma tarihi, IP adresi ve konum bilgisi ile sosyal medya hesabıyla oturum açma tanımlayıcı bilgiler olduğu,
+
+• İhlalden en az 9.396 kişinin etkilendiği, ancak net etkilenen kişi sayısının henüz belirlenemediği ve konuya ilişkin incelemenin devam ettiği,
+
+• İlgili kişilerin, İhlal ile ilgili “privacy@constructor.tech” e-posta adresi üzerinden bilgi alabilecekleri
+
+bilgilerine yer verilmiştir.
+
+Konuya ilişkin inceleme devam etmekle birlikte, Kişisel Verileri Koruma Kurulunun 30.12.2026 tarih ve 2026/3268 sayılı Kararı ile söz konusu veri ihlal bildiriminin Kurumun internet sitesinde ilan edilmesine karar verilmiştir.
+
+Kamuoyuna saygıyla duyurulur.

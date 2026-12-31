@@ -1,0 +1,26 @@
+Kamuoyu Duyurusu (Veri İhlali Bildirimi) – Haydigiy E-Ticaret Tekstil Sanayi ve Ticaret Limited Şirketi
+Yayınlanma Tarihi: 30.12.2026
+Kaynak: https://www.kvkk.gov.tr/Icerik/9324/kamuoyu-duyurusu-veri-ihlali-bildirimi-haydigiy-e-ticaret-tekstil-sanayi-ve-ticaret-limited-sirketi
+Arşivlenme: 31.12.2026 06:13 UTC
+
+Bilindiği üzere, 6698 sayılı Kişisel Verilerin Korunması Kanununun “Veri güvenliğine ilişkin yükümlülükler” başlıklı 12 nci maddesinin (5) numaralı fıkrası “İşlenen kişisel verilerin kanuni olmayan yollarla başkaları tarafından elde edilmesi hâlinde, veri sorumlusu bu durumu en kısa sürede ilgilisine ve Kurula bildirir. Kurul, gerekmesi hâlinde bu durumu, kendi internet sitesinde ya da uygun göreceği başka bir yöntemle ilan edebilir.” hükmünü amirdir.
+
+Veri sorumlusu sıfatını haiz Haydigiy E-Ticaret Tekstil Sanayi ve Ticaret Limited Şirketi tarafından Kurula iletilen veri ihlali bildiriminde özetle;
+
+• İhlalin 23.12.2026 tarihinde gerçekleştiği ve aynı gün tespit edildiği,
+
+• Yönetim panelinin çalıştığı ön yüz (frontend) sunucusuna yetkisiz bir şekilde erişilmesi neticesinde ihlalin meydana geldiği,
+
+• İhlalden etkilenen ilgili kişi gruplarının henüz bilinmediği,
+
+• İhlalden etkilenen kişisel veri kategorilerinin henüz tespit edilemediği,
+
+• İhlalden etkilenen ilgili kişi sayısının henüz tespit edilemediği,
+
+• İlgili kişilerin; internet adresi (www.haydigiy.com), e-posta (kvkk@haydigiy.com ve info@haydigiy.com) ve çağrı merkezi (0850 259 04 49) aracılığıyla ihlal hakkında veri sorumlusundan bilgi alabilecekleri
+
+bilgilerine yer verilmiştir.
+
+Konuya ilişkin inceleme devam etmekle birlikte, Kişisel Verileri Koruma Kurulunun 30.12.2026 tarih ve 2026/3282 sayılı Kararı ile söz konusu veri ihlal bildiriminin Kurumun internet sitesinde ilan edilmesine karar verilmiştir.
+
+Kamuoyuna saygıyla duyurulur.

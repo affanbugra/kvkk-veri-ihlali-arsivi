@@ -1,0 +1,38 @@
+Kamuoyu Duyurusu (Veri İhlali Bildirimi) – Ata Express Elektronik İletişim Tanıtım Pazarlama Dağıtım Sanayi ve Ticaret Anonim Şirketi
+Yayınlanma Tarihi: 30.12.2026
+Kaynak: https://www.kvkk.gov.tr/Icerik/9323/kamuoyu-duyurusu-veri-ihlali-bildirimi-ata-express-elektronik-iletisim-tanitim-pazarlama-dagitim-sanayi-ve-ticaret-anonim-sirketi
+Arşivlenme: 31.12.2026 06:13 UTC
+
+Bilindiği üzere, 6698 sayılı Kişisel Verilerin Korunması Kanununun “Veri güvenliğine ilişkin yükümlülükler” başlıklı 12 nci maddesinin (5) numaralı fıkrası “İşlenen kişisel verilerin kanuni olmayan yollarla başkaları tarafından elde edilmesi hâlinde, veri sorumlusu bu durumu en kısa sürede ilgilisine ve Kurula bildirir. Kurul, gerekmesi hâlinde bu durumu, kendi internet sitesinde ya da uygun göreceği başka bir yöntemle ilan edebilir.” hükmünü amirdir.
+
+Veri sorumlusu sıfatını haiz Ata Express Elektronik İletişim Tanıtım Pazarlama Dağıtım Sanayi ve Ticaret Anonim Şirketi tarafından Kurula iletilen veri ihlali bildiriminde özetle;
+
+• İhlalin 24.12.2026 tarihinde gerçekleştiği ve aynı gün tespit edildiği,
+
+• Siber saldırgan/saldırganların, veri sorumlusu sistemlerine yetkisiz bir şekilde erişmesi neticesinde veri ihlalinin meydana geldiği,
+
+• İhlalden veri gizliliğinin etkilendiği,
+
+• İhlalden etkilenen ilgili kişi gruplarının; çalışanlar, kuryeler, kurye adayları, müşteri restoran yetkilileri ve işletme sahipleri olduğu,
+
+• İhlalden etkilenen kişi sayısının 24.620 olduğu,
+
+• İhlalden etkilenen kişisel ve özel nitelikli kişisel verilerin (sağlık bilgileri) aşağıda belirtildiği şekilde olduğu; Kimlik: Ad, soyadı, TCKN, doğum tarihi (personel için) ve cinsiyet (personel için), İletişim: Telefon, adres, e-posta adresi, Özlük: Birim, görev, işe giriş ve çıkış tarihi, vardiya saatleri, İşlem güvenliği: Kullanıcı adı, hash’li parola, Sağlık bilgileri: Kan grubu bilgisi,
+
+• Kimlik: Ad, soyadı, TCKN, doğum tarihi (personel için) ve cinsiyet (personel için),
+
+• İletişim: Telefon, adres, e-posta adresi,
+
+• Özlük: Birim, görev, işe giriş ve çıkış tarihi, vardiya saatleri,
+
+• İşlem güvenliği: Kullanıcı adı, hash’li parola,
+
+• Sağlık bilgileri: Kan grubu bilgisi,
+
+• İlgili kişilerin, bilgilendir@fiyuu.com.tr e-posta adresi aracılığıyla ihlale ilişkin olarak veri sorumlusundan bilgi alabilecekleri
+
+bilgilerine yer verilmiştir.
+
+Konuya ilişkin inceleme devam etmekle birlikte, Kişisel Verileri Koruma Kurulunun 30.12.2026 tarih ve 2026/3281 sayılı Kararı ile söz konusu veri ihlal bildiriminin Kurumun internet sitesinde ilan edilmesine karar verilmiştir.
+
+Kamuoyuna saygıyla duyurulur.

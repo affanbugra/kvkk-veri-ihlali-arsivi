@@ -1,0 +1,26 @@
+Kamuoyu Duyurusu (Veri İhlali Bildirimi) – Batı Nakliyat ve Ticaret A.Ş.
+Yayınlanma Tarihi: 30.12.2026
+Kaynak: https://www.kvkk.gov.tr/Icerik/9327/kamuoyu-duyurusu-veri-ihlali-bildirimi-bati-nakliyat-ve-ticaret-a-s
+Arşivlenme: 31.12.2026 06:13 UTC
+
+Bilindiği üzere, 6698 sayılı Kişisel Verilerin Korunması Kanununun “Veri güvenliğine ilişkin yükümlülükler” başlıklı 12 nci maddesinin (5) numaralı fıkrası “İşlenen kişisel verilerin kanuni olmayan yollarla başkaları tarafından elde edilmesi hâlinde, veri sorumlusu bu durumu en kısa sürede ilgilisine ve Kurula bildirir. Kurul, gerekmesi hâlinde bu durumu, kendi internet sitesinde ya da uygun göreceği başka bir yöntemle ilan edebilir.” hükmünü amirdir.
+
+Veri sorumlusu sıfatını haiz Batı Nakliyat ve Ticaret Anonim Şirketi tarafından Kurula iletilen veri ihlal bildiriminde özetle;
+
+• İhlalin, 08.12.2026 tarihinde başladığı ve aynı gün sona erdiği,
+
+• Veri sorumlusu ait Microsoft 365 hesabına geçerli parola ile giriş yapılması sonucunda bir yöneticinin erişim yetkisine sahip olduğu OneDrive ve SharePoint alanlarında toplu dosya indirme faaliyetinin gerçekleştirildiği,
+
+• İhlalden etkilenen ilgili kişi grubunun; çalışan, müşteriler ve potansiyel müşteriler ile diğer kategorisindeki kişiler olduğu,
+
+• İhlalden etkilenen kişisel veri kategorilerinin; kimlik, iletişim, müşteri işlem, görsel ve işitsel kayıtlar olduğu,
+
+• İhlalden etkilenen kayıt sayısının 4.900 olduğu, mükerrer kayıtlar olmasından dolayı ihlalden etkilenen ilgili kişi sayısının tespit edilmesine yönelik çalışmalarının devam ettiği,
+
+• İlgili kişilerin veri ihlali ile ilgili olarak veri sorumlusuna ait privacy@batigroup.com.tr e-posta adresinden bilgi alabilecekleri
+
+bilgilerine yer verilmiştir.
+
+Konuya ilişkin inceleme devam etmekle birlikte, Kişisel Verileri Koruma Kurulunun 30.12.2026 tarih ve 2026/3277 sayılı Kararı ile söz konusu veri ihlal bildiriminin Kurumun internet sitesinde ilan edilmesine karar verilmiştir.
+
+Kamuoyuna saygıyla duyurulur.

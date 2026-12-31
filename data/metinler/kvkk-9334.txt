@@ -1,0 +1,24 @@
+Kamuoyu Duyurusu (Veri İhlali Bildirimi) – Kahramanmaraş Sütçü İmam Üniversitesi
+Yayınlanma Tarihi: 30.12.2026
+Kaynak: https://www.kvkk.gov.tr/Icerik/9334/kamuoyu-duyurusu-veri-ihlali-bildirimi-kahramanmaras-sutcu-imam-universitesi
+Arşivlenme: 31.12.2026 06:12 UTC
+
+Bilindiği üzere, 6698 sayılı Kişisel Verilerin Korunması Kanununun “Veri güvenliğine ilişkin yükümlülükler” başlıklı 12 nci maddesinin (5) numaralı fıkrası “İşlenen kişisel verilerin kanuni olmayan yollarla başkaları tarafından elde edilmesi hâlinde, veri sorumlusu bu durumu en kısa sürede ilgilisine ve Kurula bildirir. Kurul, gerekmesi hâlinde bu durumu, kendi internet sitesinde ya da uygun göreceği başka bir yöntemle ilan edebilir.” hükmünü amirdir.
+
+Veri sorumlusu sıfatını haiz Kahramanmaraş Sütçü İmam Üniversitesi Rektörlüğü tarafından Kurula iletilen veri ihlal bildiriminde özetle;
+
+• İhlalin 22.12.2026 tarihinde başladığı ve 25.12.2026 tarihinde tespit edildiği,
+
+• İhlalin veri sorumlusu tarafından kullanılan, uzaktan eğitim hizmeti veren Eğitim365’i çalıştıran sunuculara yetkisiz erişim sağlanmasıyla meydana geldiği,
+
+• İhlalden etkilenen ilgili kişi grubunun; öğrenciler, akademik ve idari personeller olduğu,
+
+• İhlalden etkilenen olası kişisel verilerin; ad ve soyad, kullanıcı adı, T.C. kimlik numarası, doğum tarihi, cinsiyet, unvan, e-posta adresi, cep telefonu numarası, il, ülke, memleket, meslek, rol, dersler, sınavlar ve sınav cevapları, IP adresi, son giriş tarihi ve konumu, sosyal medya ile giriş tanımlayıcıları, parolalar ile parola soruları ve cevaplarının, öğrenci veya personel numaralarının, fotoğrafların, sonuçların, mesajları olduğu,
+
+• İhlalden etkilenen kişi sayısının halihazırda belirlenemediği ve incelemenin devam ettiği
+
+bilgilerine yer verilmiştir.
+
+Konuya ilişkin inceleme devam etmekle birlikte, Kişisel Verileri Koruma Kurulunun 30.12.2026 tarih ve 2026/3269 sayılı Kararı ile söz konusu veri ihlal bildiriminin Kurumun internet sitesinde ilan edilmesine karar verilmiştir.
+
+Kamuoyuna saygıyla duyurulur.

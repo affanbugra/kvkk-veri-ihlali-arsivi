@@ -1,0 +1,24 @@
+Kamuoyu Duyurusu (Veri İhlali Bildirimi) – Han Tools Hırdavat Makina Sanayi Limited Şirketi
+Yayınlanma Tarihi: 30.12.2026
+Kaynak: https://www.kvkk.gov.tr/Icerik/9325/kamuoyu-duyurusu-veri-ihlali-bildirimi-han-tools-hirdavat-makina-sanayi-limited-sirketi
+Arşivlenme: 31.12.2026 06:13 UTC
+
+Bilindiği üzere, 6698 sayılı Kişisel Verilerin Korunması Kanunu’nun “Veri güvenliğine ilişkin yükümlülükler” başlıklı 12’nci maddesinin (5) numaralı fıkrası “İşlenen kişisel verilerin kanuni olmayan yollarla başkaları tarafından elde edilmesi hâlinde, veri sorumlusu bu durumu en kısa sürede ilgilisine ve Kurula bildirir. Kurul, gerekmesi hâlinde bu durumu, kendi internet sitesinde ya da uygun göreceği başka bir yöntemle ilan edebilir.” hükmünü amirdir.
+
+Veri sorumlusu sıfatını haiz Han Tools Hırdavat Makine Sanayi Limited Şirketi tarafından Kurula iletilen veri ihlal bildiriminde özetle;
+
+• İhlalin 22.12.2026 tarihinde başladığı ve 26.12.2026 tarihinde tespit edildiği,
+
+• Veri sorumlusu CRM sistemine gerçekleştirilen yetkisiz erişim ve sistemden veri aktarılması sonrasında, veri sorumlusuna ait müşteri bilgilerinin ve sipariş kayıtlarının yetkisiz üçüncü kişilerin eline geçtiği,
+
+• İhlalden etkilenen ilgili kişi gruplarının kullanıcılar, abone/üyeler, öğrenciler, müşteri/potansiyel müşteriler olduğu,
+
+• İhlal kapsamında, CRM sisteminde tutulan müşterilere ait kimlik, iletişim ve müşteri işlem verilerinin yetkisiz üçüncü kişiler tarafından ele geçirildiği,
+
+• Veri sorumlusu CRM sisteminde yapılan incelemede toplam 51.237 müşteri kaydının bulunduğunun tespit edildiği, ancak söz konusu kayıtların bir kısmının aynı müşterilere ait mükerrer kayıtlar içerebilmesi nedeniyle, ihlalden etkilenen benzersiz ilgili kişi sayısının henüz kesin olarak belirlenemediği
+
+bilgilerine yer verilmiştir.
+
+Konuya ilişkin inceleme devam etmekle birlikte, Kişisel Verileri Koruma Kurulunun 30.12.2026 tarih ve 2026/3273 sayılı Kararı ile söz konusu veri ihlali bildiriminin Kurumun internet sitesinde ilan edilmesine karar verilmiştir.
+
+Kamuoyuna saygıyla duyurulur.
