@@ -1,11 +1,10 @@
 {
-  "sonKontrol": "2027-01-01T06:44:59.2931896Z",
-  "basarili": true,
-  "ardisikHataSayisi": 0,
+  "sonKontrol": "2027-01-01T17:20:01.7287477Z",
+  "basarili": false,
+  "hata": "The request was canceled due to the configured HttpClient.Timeout of 30 seconds elapsing.",
+  "ardisikHataSayisi": 1,
   "sonBasariliKontrol": "2027-01-01T06:44:59.2931896Z",
-  "sitedekiDuyuruSayisi": 104,
-  "arsivdeOlanSayisi": 104,
-  "buCalismadaEklenen": 0,
-  "sitedekiEnYeniDuyuru": "2026-12-30",
-  "sitedekiEnEskiDuyuru": "2026-11-04"
+  "sitedekiDuyuruSayisi": 0,
+  "arsivdeOlanSayisi": 0,
+  "buCalismadaEklenen": 0
 }
